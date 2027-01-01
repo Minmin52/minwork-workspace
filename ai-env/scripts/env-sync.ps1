@@ -26,25 +26,33 @@ Write-Host "=========================================" -ForegroundColor Cyan
 Write-Host "  AI-ENV Sync ($env:COMPUTERNAME)" -ForegroundColor Cyan
 Write-Host "=========================================" -ForegroundColor Cyan
 
-# 1. Pull latest ai-env repo
-if (-not $SkipPull -and (Test-Path (Join-Path $aiEnvRoot ".git"))) {
-    Push-Location $aiEnvRoot
+# 1. Pull latest workspace / ai-env repo (supports standalone ai-env or parent monorepo)
+$gitRoot = if (Test-Path (Join-Path $aiEnvRoot ".git")) {
+    $aiEnvRoot
+} elseif (Test-Path (Join-Path $cfg.WorkspaceRoot ".git")) {
+    $cfg.WorkspaceRoot
+} else {
+    $null
+}
+if (-not $SkipPull -and $gitRoot) {
+    $repoLabel = Split-Path -Leaf $gitRoot
+    Push-Location $gitRoot
     try {
         $dirty = & git status --porcelain
         if ($dirty) {
-            Write-Warning "ai-env has uncommitted local changes. Skipping git pull to avoid conflicts."
-            Write-Host $dirty -ForegroundColor Yellow
+            Write-Warning "$repoLabel has uncommitted local changes. Skipping git pull to avoid conflicts."
+            Write-Host ($dirty | Select-Object -First 10) -ForegroundColor Yellow
         } else {
             $remotes = & git remote
             if ($remotes) {
                 if ($DryRun) {
-                    Write-Host "[DryRun] Would run: git pull --rebase" -ForegroundColor DarkGray
+                    Write-Host "[DryRun] Would run in $repoLabel`: git pull --rebase" -ForegroundColor DarkGray
                 } else {
-                    Write-Host "[Git] Pulling latest ai-env..."
+                    Write-Host "[Git] Pulling latest $repoLabel..."
                     Invoke-GitChecked -Arguments @("pull", "--rebase")
                 }
             } else {
-                Write-Host "[Info] ai-env has no git remote configured yet; skipping pull." -ForegroundColor Yellow
+                Write-Host "[Info] $repoLabel has no git remote configured yet; skipping pull." -ForegroundColor Yellow
             }
         }
     } finally {
@@ -137,15 +145,19 @@ if (Test-Path $reposManifestPath) {
                     Write-Host "[Missing] $($repo.name) (run 'env-sync -CloneMissing' to clone)" -ForegroundColor Yellow
                 }
             } else {
-                Push-Location $repoPath
-                try {
-                    $branch = (& git rev-parse --abbrev-ref HEAD 2>$null)
-                    $changes = @(& git status --porcelain 2>$null)
-                    $statusLabel = if ($changes.Count -gt 0) { "$($changes.Count) uncommitted" } else { "clean" }
-                    $color = if ($changes.Count -gt 0) { "Yellow" } else { "Green" }
-                    Write-Host "[Repo] $($repo.name) | branch: $branch | $statusLabel" -ForegroundColor $color
-                } finally {
-                    Pop-Location
+                if (Test-Path -LiteralPath (Join-Path $repoPath ".git")) {
+                    Push-Location $repoPath
+                    try {
+                        $branch = (& git rev-parse --abbrev-ref HEAD 2>$null)
+                        $changes = @(& git status --porcelain 2>$null)
+                        $statusLabel = if ($changes.Count -gt 0) { "$($changes.Count) uncommitted" } else { "clean" }
+                        $color = if ($changes.Count -gt 0) { "Yellow" } else { "Green" }
+                        Write-Host "[Repo] $($repo.name) | branch: $branch | $statusLabel" -ForegroundColor $color
+                    } finally {
+                        Pop-Location
+                    }
+                } else {
+                    Write-Host "[Repo] $($repo.name) | tracked in workspace monorepo" -ForegroundColor Green
                 }
                 if (Test-Path -LiteralPath (Join-Path $repoPath ".ai-env") -PathType Container) {
                     Invoke-EnvRepoApply -EnvRepoScript $envRepoScript -TargetDir $repoPath -Label $repo.name -DryRun:$DryRun
@@ -155,25 +167,24 @@ if (Test-Path $reposManifestPath) {
     }
 }
 
-# 4. Health check: Tailscale & Syncthing
+# 4. Health check: Optional multi-machine sync services (Tailscale & Syncthing)
 Write-Host "`n--- Connectivity & Sync Services ---" -ForegroundColor Cyan
 $tsCmd = Get-Command tailscale -ErrorAction SilentlyContinue
-if ($tsCmd) {
-    $tsIp = (& tailscale ip -4 2>$null) | Select-Object -First 1
-    if ($tsIp) {
-        Write-Host "[OK] Tailscale connected: $tsIp" -ForegroundColor Green
-    } else {
-        Write-Host "[Warn] Tailscale installed but not connected." -ForegroundColor Yellow
-    }
-} else {
-    Write-Host "[Warn] Tailscale CLI not found in PATH." -ForegroundColor Yellow
-}
-
 $stProc = Get-Process -Name "syncthing" -ErrorAction SilentlyContinue
-if ($stProc) {
-    Write-Host "[OK] Syncthing is running (PID: $($stProc[0].Id))." -ForegroundColor Green
+if (-not $tsCmd -and -not $stProc) {
+    Write-Host "[Info] Single-machine mode (Tailscale & Syncthing optional; skipped)." -ForegroundColor Green
 } else {
-    Write-Host "[Warn] Syncthing process is not running." -ForegroundColor Yellow
+    if ($tsCmd) {
+        $tsIp = (& tailscale ip -4 2>$null) | Select-Object -First 1
+        if ($tsIp) {
+            Write-Host "[OK] Tailscale connected: $tsIp" -ForegroundColor Green
+        } else {
+            Write-Host "[Warn] Tailscale installed but not connected." -ForegroundColor Yellow
+        }
+    }
+    if ($stProc) {
+        Write-Host "[OK] Syncthing is running (PID: $($stProc[0].Id))." -ForegroundColor Green
+    }
 }
 
 Write-Host ""

@@ -404,8 +404,37 @@ if (Test-Path -LiteralPath $reposManifestPath -PathType Leaf) {
 }
 # Validate the complete candidate before replacing the active config.
 # Pass generated TOML via stdin, not command-line arguments or log output.
-$pythonCmd = Get-Command python -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
-if (-not $pythonCmd) { throw "Python 3.11+ is required for TOML validation. Codex config was not replaced." }
+function Resolve-Python311 {
+    $candidates = New-Object System.Collections.Generic.List[string]
+    foreach ($cmd in @(Get-Command python, python3 -CommandType Application -ErrorAction SilentlyContinue)) {
+        if ($cmd.Source -and ($cmd.Source -notmatch '\\Microsoft\\WindowsApps\\')) {
+            $candidates.Add($cmd.Source)
+        }
+    }
+    if ($env:LOCALAPPDATA) {
+        $pyBin = Join-Path $env:LOCALAPPDATA "Python\bin\python.exe"
+        if (Test-Path -LiteralPath $pyBin -PathType Leaf) { $candidates.Add($pyBin) }
+        foreach ($coreDir in @(Get-ChildItem -LiteralPath (Join-Path $env:LOCALAPPDATA "Python") -Directory -Filter "pythoncore-3.*" -ErrorAction SilentlyContinue | Sort-Object Name -Descending)) {
+            $corePy = Join-Path $coreDir.FullName "python.exe"
+            if (Test-Path -LiteralPath $corePy -PathType Leaf) { $candidates.Add($corePy) }
+        }
+    }
+    $uvCmd = Get-Command uv -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
+    if ($uvCmd) {
+        $uvPy = (& $uvCmd.Source python find '>=3.11' 2>$null | Select-Object -First 1)
+        if ($uvPy -and (Test-Path -LiteralPath $uvPy.Trim() -PathType Leaf)) { $candidates.Add($uvPy.Trim()) }
+    }
+    foreach ($cand in ($candidates | Select-Object -Unique)) {
+        $ok = & $cand -c "import sys; print(int(sys.version_info >= (3, 11)))" 2>$null
+        if ($LASTEXITCODE -eq 0 -and ($ok -join '').Trim() -eq '1') {
+            return $cand
+        }
+    }
+    return $null
+}
+
+$pythonExe = Resolve-Python311
+if (-not $pythonExe) { throw "Python 3.11+ is required for TOML validation. Codex config was not replaced." }
 $guardPath = Join-Path $PSScriptRoot "codex-config-guard.py"
 $guardArgs = @($guardPath, "--config", $codexTomlPath, "--template", $codexTemplatePath)
 if ($DryRun) { $guardArgs += "--dry-run" }
@@ -416,7 +445,7 @@ $payload = ConvertTo-Json -Compress -Depth 5 -InputObject @{
 $oldOutputEncoding = $OutputEncoding
 try {
     $OutputEncoding = New-Object System.Text.UTF8Encoding($false)
-    $payload | & $pythonCmd.Source @guardArgs
+    $payload | & $pythonExe @guardArgs
     if ($LASTEXITCODE -ne 0) { throw "Codex config validation failed; existing config was not replaced." }
 } finally {
     $OutputEncoding = $oldOutputEncoding

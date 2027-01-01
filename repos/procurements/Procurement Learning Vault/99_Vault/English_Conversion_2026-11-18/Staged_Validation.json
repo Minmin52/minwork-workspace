@@ -1,0 +1,57 @@
+{
+  "root": "D:\\CodexData\\.codex\\visualizations\\2026\\11\\18\\01a1ecf1-ee4f-7873-ab4e-b7fbeac56d6f\\english_conversion\\translated",
+  "passed": true,
+  "failures": [],
+  "text_language_hits": [],
+  "notes": 512,
+  "links_checked": 3928,
+  "missing_links": [],
+  "missing_headings": [],
+  "lessons": 60,
+  "design_hours": 300.0,
+  "part_counts": {
+    "B": 24,
+    "C": 20,
+    "A": 16
+  },
+  "learner_states_preserved": true,
+  "gate_states": {
+    "G1": "UNASSESSED",
+    "G2": "UNASSESSED",
+    "G3": "UNASSESSED"
+  },
+  "office_files_unchanged": 289,
+  "office_files_changed": [],
+  "original_english_source_markdown_unchanged": 388,
+  "source_drift": [],
+  "concepts_matching_glossary": 24,
+  "zip_member_changes": [
+    {
+      "file": "Learning/Part_A_Word_Excel_Downloads/Course_Cases_Templates_Quality.zip",
+      "member": "Procurement_Part_A_Word_Excel/10_conversion_qa/Historical_Source_Format_Statements.csv"
+    },
+    {
+      "file": "Learning/Part_A_Word_Excel_Downloads/Course_Cases_Templates_Quality.zip",
+      "member": "Procurement_Part_A_Word_Excel/10_conversion_qa/Table_Classification.csv"
+    },
+    {
+      "file": "Learning/Part_A_Word_Excel_Downloads/Procurement_Part_A_Word_Excel_Complete.zip",
+      "member": "Procurement_Part_A_Word_Excel/10_conversion_qa/Historical_Source_Format_Statements.csv"
+    },
+    {
+      "file": "Learning/Part_A_Word_Excel_Downloads/Procurement_Part_A_Word_Excel_Complete.zip",
+      "member": "Procurement_Part_A_Word_Excel/10_conversion_qa/Table_Classification.csv"
+    }
+  ],
+  "archive_language_hits": [],
+  "pdf_pages": 11,
+  "pdf_source_links": 15,
+  "base_views": [
+    "Overview",
+    "In Progress",
+    "Due for Review",
+    "By Part"
+  ],
+  "canvas_nodes": 16,
+  "canvas_edges": 11
+}

@@ -1,0 +1,94 @@
+source_record,target_record,relation,source_id,source_version,locator,case_id,provenance,review_status,scope_reason
+KM-MKT-ENV,KM-IND-STRUCT,enables_prerequisite,P-MKT-02,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-MKT-ENV is a prerequisite for KM-IND-STRUCT.
+KM-IND-STRUCT,KM-PRICE-WATERFALL,constrains,P-MKT-02,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-IND-STRUCT constrains decision scope in KM-PRICE-WATERFALL.
+KM-IND-STRUCT,KM-SOM-ADAMS,produces,P-MKT-02,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-IND-STRUCT produces input or gate state for KM-SOM-ADAMS.
+KM-IND-STRUCT,P-MKT-02,supported_by,P-MKT-02,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-IND-STRUCT cites registered evidence P-MKT-02.
+KM-IND-STRUCT,P-MKT-03,supported_by,P-MKT-03,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-IND-STRUCT cites registered evidence P-MKT-03.
+KM-IND-STRUCT,P-MKT-04,supported_by,P-MKT-04,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-IND-STRUCT cites registered evidence P-MKT-04.
+KM-IND-STRUCT,S-MKT-METRICS,supported_by,S-MKT-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-IND-STRUCT cites registered evidence S-MKT-METRICS.
+KM-IND-STRUCT,KM-PRICE-WATERFALL,enables_prerequisite,P-MKT-08,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-IND-STRUCT is a prerequisite for KM-PRICE-WATERFALL.
+KM-BUYING-CENTER,KM-PRICE-WATERFALL,enables_prerequisite,P-MKT-08,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-BUYING-CENTER is a prerequisite for KM-PRICE-WATERFALL.
+KM-PRICE-WATERFALL,PM-G2-DISCOUNT-GATE,constrains,P-MKT-08,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-PRICE-WATERFALL constrains decision scope in PM-G2-DISCOUNT-GATE.
+KM-PRICE-WATERFALL,PM-B2B-CASH-GATE,constrains,P-MKT-08,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-PRICE-WATERFALL constrains decision scope in PM-B2B-CASH-GATE.
+KM-PRICE-WATERFALL,PM-G2-DISCOUNT-GATE,produces,P-MKT-08,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-PRICE-WATERFALL produces input or gate state for PM-G2-DISCOUNT-GATE.
+KM-PRICE-WATERFALL,PM-B2B-CASH-GATE,produces,P-MKT-08,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-PRICE-WATERFALL produces input or gate state for PM-B2B-CASH-GATE.
+KM-PRICE-WATERFALL,KM-RTM-CONFLICT,produces,P-MKT-08,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-PRICE-WATERFALL produces input or gate state for KM-RTM-CONFLICT.
+KM-PRICE-WATERFALL,P-MKT-08,supported_by,P-MKT-08,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-PRICE-WATERFALL cites registered evidence P-MKT-08.
+KM-PRICE-WATERFALL,P-MKT-09,supported_by,P-MKT-09,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-PRICE-WATERFALL cites registered evidence P-MKT-09.
+KM-PRICE-WATERFALL,P-MKT-10,supported_by,P-MKT-10,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-PRICE-WATERFALL cites registered evidence P-MKT-10.
+KM-PRICE-WATERFALL,S-MKT-METRICS,supported_by,S-MKT-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-PRICE-WATERFALL cites registered evidence S-MKT-METRICS.
+KM-PRICE-WATERFALL,KM-RTM-CONFLICT,enables_prerequisite,P-MKT-09,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-PRICE-WATERFALL is a prerequisite for KM-RTM-CONFLICT.
+KM-RTM-CONFLICT,PM-G3-O2C-HANDOVER,constrains,P-MKT-09,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-RTM-CONFLICT constrains decision scope in PM-G3-O2C-HANDOVER.
+KM-RTM-CONFLICT,PM-G3-O2C-HANDOVER,produces,P-MKT-09,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-RTM-CONFLICT produces input or gate state for PM-G3-O2C-HANDOVER.
+KM-RTM-CONFLICT,P-MKT-09,supported_by,P-MKT-09,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-RTM-CONFLICT cites registered evidence P-MKT-09.
+KM-RTM-CONFLICT,P-MKT-10,supported_by,P-MKT-10,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-RTM-CONFLICT cites registered evidence P-MKT-10.
+KM-RTM-CONFLICT,S-MKT-METRICS,supported_by,S-MKT-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-RTM-CONFLICT cites registered evidence S-MKT-METRICS.
+KM-SOM-ADAMS,KM-BUYING-CENTER,enables_prerequisite,P-MKT-06,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-SOM-ADAMS is a prerequisite for KM-BUYING-CENTER.
+KM-BUYING-CENTER,PM-B2B-CASH-GATE,constrains,P-MKT-06,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-BUYING-CENTER constrains decision scope in PM-B2B-CASH-GATE.
+KM-BUYING-CENTER,KM-PRICE-WATERFALL,produces,P-MKT-06,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-BUYING-CENTER produces input or gate state for KM-PRICE-WATERFALL.
+KM-BUYING-CENTER,P-MKT-06,supported_by,P-MKT-06,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-BUYING-CENTER cites registered evidence P-MKT-06.
+KM-BUYING-CENTER,P-MKT-07,supported_by,P-MKT-07,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-BUYING-CENTER cites registered evidence P-MKT-07.
+KM-BUYING-CENTER,S-MKT-ROADMAP,supported_by,S-MKT-ROADMAP,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-BUYING-CENTER cites registered evidence S-MKT-ROADMAP.
+KM-MKT-ENV,KM-IND-STRUCT,constrains,P-MKT-01,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-MKT-ENV constrains decision scope in KM-IND-STRUCT.
+KM-MKT-ENV,PM-G1-SEGMENT-GATE,constrains,P-MKT-01,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-MKT-ENV constrains decision scope in PM-G1-SEGMENT-GATE.
+KM-MKT-ENV,KM-IND-STRUCT,produces,P-MKT-01,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-MKT-ENV produces input or gate state for KM-IND-STRUCT.
+KM-MKT-ENV,P-MKT-01,supported_by,P-MKT-01,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-MKT-ENV cites registered evidence P-MKT-01.
+KM-MKT-ENV,P-MKT-03,supported_by,P-MKT-03,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-MKT-ENV cites registered evidence P-MKT-03.
+KM-MKT-ENV,S-MKT-ROADMAP,supported_by,S-MKT-ROADMAP,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-MKT-ENV cites registered evidence S-MKT-ROADMAP.
+KM-IND-STRUCT,KM-SOM-ADAMS,enables_prerequisite,P-MKT-04,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-IND-STRUCT is a prerequisite for KM-SOM-ADAMS.
+KM-SOM-ADAMS,PM-G1-SEGMENT-GATE,constrains,P-MKT-04,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-SOM-ADAMS constrains decision scope in PM-G1-SEGMENT-GATE.
+KM-SOM-ADAMS,PM-G1-SEGMENT-GATE,produces,P-MKT-04,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-SOM-ADAMS produces input or gate state for PM-G1-SEGMENT-GATE.
+KM-SOM-ADAMS,KM-BUYING-CENTER,produces,P-MKT-04,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-SOM-ADAMS produces input or gate state for KM-BUYING-CENTER.
+KM-SOM-ADAMS,P-MKT-04,supported_by,P-MKT-04,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-SOM-ADAMS cites registered evidence P-MKT-04.
+KM-SOM-ADAMS,P-MKT-05,supported_by,P-MKT-05,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-SOM-ADAMS cites registered evidence P-MKT-05.
+KM-SOM-ADAMS,S-MKT-METRICS,supported_by,S-MKT-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-SOM-ADAMS cites registered evidence S-MKT-METRICS.
+KM-BUYING-CENTER,PM-B2B-CASH-GATE,enables_prerequisite,P-MKT-07,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-BUYING-CENTER is a prerequisite for PM-B2B-CASH-GATE.
+KM-PRICE-WATERFALL,PM-B2B-CASH-GATE,enables_prerequisite,P-MKT-07,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-PRICE-WATERFALL is a prerequisite for PM-B2B-CASH-GATE.
+PM-B2B-CASH-GATE,PM-G3-O2C-HANDOVER,constrains,P-MKT-07,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-B2B-CASH-GATE constrains decision scope in PM-G3-O2C-HANDOVER.
+PM-B2B-CASH-GATE,CM-B2B-SVC-GTM,produces,P-MKT-07,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-B2B-CASH-GATE produces input or gate state for CM-B2B-SVC-GTM.
+PM-B2B-CASH-GATE,P-MKT-07,supported_by,P-MKT-07,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-B2B-CASH-GATE cites registered evidence P-MKT-07.
+PM-B2B-CASH-GATE,P-MKT-10,supported_by,P-MKT-10,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-B2B-CASH-GATE cites registered evidence P-MKT-10.
+PM-B2B-CASH-GATE,S-MKT-METRICS,supported_by,S-MKT-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-B2B-CASH-GATE cites registered evidence S-MKT-METRICS.
+KM-PRICE-WATERFALL,PM-G2-DISCOUNT-GATE,enables_prerequisite,P-MKT-03,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-PRICE-WATERFALL is a prerequisite for PM-G2-DISCOUNT-GATE.
+PM-G2-DISCOUNT-GATE,PM-G3-O2C-HANDOVER,constrains,P-MKT-03,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G2-DISCOUNT-GATE constrains decision scope in PM-G3-O2C-HANDOVER.
+PM-G2-DISCOUNT-GATE,CM-VN-DAIRY-GTM,produces,P-MKT-03,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G2-DISCOUNT-GATE produces input or gate state for CM-VN-DAIRY-GTM.
+PM-G2-DISCOUNT-GATE,P-MKT-03,supported_by,P-MKT-03,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G2-DISCOUNT-GATE cites registered evidence P-MKT-03.
+PM-G2-DISCOUNT-GATE,P-MKT-08,supported_by,P-MKT-08,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G2-DISCOUNT-GATE cites registered evidence P-MKT-08.
+PM-G2-DISCOUNT-GATE,P-MKT-09,supported_by,P-MKT-09,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G2-DISCOUNT-GATE cites registered evidence P-MKT-09.
+PM-G2-DISCOUNT-GATE,S-MKT-METRICS,supported_by,S-MKT-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G2-DISCOUNT-GATE cites registered evidence S-MKT-METRICS.
+PM-G1-SEGMENT-GATE,PM-G3-O2C-HANDOVER,enables_prerequisite,P-MKT-09,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G1-SEGMENT-GATE is a prerequisite for PM-G3-O2C-HANDOVER.
+PM-G2-DISCOUNT-GATE,PM-G3-O2C-HANDOVER,enables_prerequisite,P-MKT-09,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G2-DISCOUNT-GATE is a prerequisite for PM-G3-O2C-HANDOVER.
+KM-RTM-CONFLICT,PM-G3-O2C-HANDOVER,enables_prerequisite,P-MKT-09,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-RTM-CONFLICT is a prerequisite for PM-G3-O2C-HANDOVER.
+PM-G3-O2C-HANDOVER,P-MKT-09,supported_by,P-MKT-09,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G3-O2C-HANDOVER cites registered evidence P-MKT-09.
+PM-G3-O2C-HANDOVER,P-MKT-10,supported_by,P-MKT-10,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G3-O2C-HANDOVER cites registered evidence P-MKT-10.
+PM-G3-O2C-HANDOVER,S-MKT-ROADMAP,supported_by,S-MKT-ROADMAP,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G3-O2C-HANDOVER cites registered evidence S-MKT-ROADMAP.
+PM-G3-O2C-HANDOVER,S-MKT-METRICS,supported_by,S-MKT-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G3-O2C-HANDOVER cites registered evidence S-MKT-METRICS.
+KM-MKT-ENV,PM-G1-SEGMENT-GATE,enables_prerequisite,P-MKT-01,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-MKT-ENV is a prerequisite for PM-G1-SEGMENT-GATE.
+KM-SOM-ADAMS,PM-G1-SEGMENT-GATE,enables_prerequisite,P-MKT-01,1.0,YAML+Body,general,EXTRACTED,source_checked,KM-SOM-ADAMS is a prerequisite for PM-G1-SEGMENT-GATE.
+PM-G1-SEGMENT-GATE,PM-G3-O2C-HANDOVER,constrains,P-MKT-01,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G1-SEGMENT-GATE constrains decision scope in PM-G3-O2C-HANDOVER.
+PM-G1-SEGMENT-GATE,CM-VN-DAIRY-GTM,produces,P-MKT-01,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G1-SEGMENT-GATE produces input or gate state for CM-VN-DAIRY-GTM.
+PM-G1-SEGMENT-GATE,P-MKT-01,supported_by,P-MKT-01,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G1-SEGMENT-GATE cites registered evidence P-MKT-01.
+PM-G1-SEGMENT-GATE,P-MKT-04,supported_by,P-MKT-04,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G1-SEGMENT-GATE cites registered evidence P-MKT-04.
+PM-G1-SEGMENT-GATE,P-MKT-05,supported_by,P-MKT-05,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G1-SEGMENT-GATE cites registered evidence P-MKT-05.
+PM-G1-SEGMENT-GATE,S-MKT-METRICS,supported_by,S-MKT-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,PM-G1-SEGMENT-GATE cites registered evidence S-MKT-METRICS.
+KM-BUYING-CENTER,CM-B2B-SVC-GTM,enables_prerequisite,P-MKT-06,1.0,YAML+Body,CASE-B2B-SVC-GTM-01,EXTRACTED,source_checked,KM-BUYING-CENTER is a prerequisite for CM-B2B-SVC-GTM.
+KM-PRICE-WATERFALL,CM-B2B-SVC-GTM,enables_prerequisite,P-MKT-06,1.0,YAML+Body,CASE-B2B-SVC-GTM-01,EXTRACTED,source_checked,KM-PRICE-WATERFALL is a prerequisite for CM-B2B-SVC-GTM.
+CM-B2B-SVC-GTM,PM-G3-O2C-HANDOVER,constrains,P-MKT-06,1.0,YAML+Body,CASE-B2B-SVC-GTM-01,EXTRACTED,source_checked,CM-B2B-SVC-GTM constrains decision scope in PM-G3-O2C-HANDOVER.
+CM-B2B-SVC-GTM,PM-G3-O2C-HANDOVER,produces,P-MKT-06,1.0,YAML+Body,CASE-B2B-SVC-GTM-01,EXTRACTED,source_checked,CM-B2B-SVC-GTM produces input or gate state for PM-G3-O2C-HANDOVER.
+CM-B2B-SVC-GTM,P-MKT-06,supported_by,P-MKT-06,1.0,YAML+Body,CASE-B2B-SVC-GTM-01,EXTRACTED,source_checked,CM-B2B-SVC-GTM cites registered evidence P-MKT-06.
+CM-B2B-SVC-GTM,P-MKT-07,supported_by,P-MKT-07,1.0,YAML+Body,CASE-B2B-SVC-GTM-01,EXTRACTED,source_checked,CM-B2B-SVC-GTM cites registered evidence P-MKT-07.
+CM-B2B-SVC-GTM,P-MKT-10,supported_by,P-MKT-10,1.0,YAML+Body,CASE-B2B-SVC-GTM-01,EXTRACTED,source_checked,CM-B2B-SVC-GTM cites registered evidence P-MKT-10.
+CM-B2B-SVC-GTM,S-MKT-VAL,supported_by,S-MKT-VAL,1.0,YAML+Body,CASE-B2B-SVC-GTM-01,EXTRACTED,source_checked,CM-B2B-SVC-GTM cites registered evidence S-MKT-VAL.
+KM-SOM-ADAMS,CM-VN-DAIRY-GTM,enables_prerequisite,P-MKT-03,1.0,YAML+Body,CASE-VN-DAIRY-GTM-01,EXTRACTED,source_checked,KM-SOM-ADAMS is a prerequisite for CM-VN-DAIRY-GTM.
+KM-PRICE-WATERFALL,CM-VN-DAIRY-GTM,enables_prerequisite,P-MKT-03,1.0,YAML+Body,CASE-VN-DAIRY-GTM-01,EXTRACTED,source_checked,KM-PRICE-WATERFALL is a prerequisite for CM-VN-DAIRY-GTM.
+KM-RTM-CONFLICT,CM-VN-DAIRY-GTM,enables_prerequisite,P-MKT-03,1.0,YAML+Body,CASE-VN-DAIRY-GTM-01,EXTRACTED,source_checked,KM-RTM-CONFLICT is a prerequisite for CM-VN-DAIRY-GTM.
+CM-VN-DAIRY-GTM,PM-G3-O2C-HANDOVER,constrains,P-MKT-03,1.0,YAML+Body,CASE-VN-DAIRY-GTM-01,EXTRACTED,source_checked,CM-VN-DAIRY-GTM constrains decision scope in PM-G3-O2C-HANDOVER.
+CM-VN-DAIRY-GTM,PM-G3-O2C-HANDOVER,produces,P-MKT-03,1.0,YAML+Body,CASE-VN-DAIRY-GTM-01,EXTRACTED,source_checked,CM-VN-DAIRY-GTM produces input or gate state for PM-G3-O2C-HANDOVER.
+CM-VN-DAIRY-GTM,P-MKT-03,supported_by,P-MKT-03,1.0,YAML+Body,CASE-VN-DAIRY-GTM-01,EXTRACTED,source_checked,CM-VN-DAIRY-GTM cites registered evidence P-MKT-03.
+CM-VN-DAIRY-GTM,P-MKT-05,supported_by,P-MKT-05,1.0,YAML+Body,CASE-VN-DAIRY-GTM-01,EXTRACTED,source_checked,CM-VN-DAIRY-GTM cites registered evidence P-MKT-05.
+CM-VN-DAIRY-GTM,P-MKT-08,supported_by,P-MKT-08,1.0,YAML+Body,CASE-VN-DAIRY-GTM-01,EXTRACTED,source_checked,CM-VN-DAIRY-GTM cites registered evidence P-MKT-08.
+CM-VN-DAIRY-GTM,P-MKT-09,supported_by,P-MKT-09,1.0,YAML+Body,CASE-VN-DAIRY-GTM-01,EXTRACTED,source_checked,CM-VN-DAIRY-GTM cites registered evidence P-MKT-09.
+CM-VN-DAIRY-GTM,P-MKT-10,supported_by,P-MKT-10,1.0,YAML+Body,CASE-VN-DAIRY-GTM-01,EXTRACTED,source_checked,CM-VN-DAIRY-GTM cites registered evidence P-MKT-10.
+CM-VN-DAIRY-GTM,S-MKT-VAL,supported_by,S-MKT-VAL,1.0,YAML+Body,CASE-VN-DAIRY-GTM-01,EXTRACTED,source_checked,CM-VN-DAIRY-GTM cites registered evidence S-MKT-VAL.
+CM-VN-DAIRY-GTM,CM-B2B-SVC-GTM,semantically_similar_to,S-MKT-VAL,1.0,YAML+Body,cross-model comparison,INFERRED,reviewed_inference,Both simulated cases prove that headline revenue or accounting margin hides cash and cost-to-serve traps before O2C handover.
+PM-G2-DISCOUNT-GATE,PM-B2B-CASH-GATE,semantically_similar_to,S-MKT-METRICS,1.0,YAML+Body,MK05 gate pair,INFERRED,reviewed_inference,Both commercial gates block sales proposals that look profitable on headline price while breaching unit pocket contribution or cash buffers.

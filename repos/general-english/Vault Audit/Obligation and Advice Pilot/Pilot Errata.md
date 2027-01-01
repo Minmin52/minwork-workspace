@@ -1,0 +1,13 @@
+# Obligation and Advice — Teacher errata for pilot review
+
+These entries identify the original edition and the proposed correction. Preserving editions and the T2-L20-A form ID keeps the evidence comparable.
+
+| ID | Original and evidence | Impact | Proposed correction and disposition |
+| --- | --- | --- | --- |
+| E01 | *Events Problems and Advice* V04 L34 opens the 12-page legacy Pack 03 PDF V16, byte-identical to D17. Its printed p.1 promises a teacher appendix. All 12 pages and the PDF attachment catalog were reviewed. The actual answer appendix is in D20, OOXML ¶516 and ¶¶522–525, and in the split key D11/D23. | The learner route opens a different edition from the split Student Version on the course site. The legacy PDF's cover description is incomplete for that export. | The stage opens split Student v1, byte-identical to D10. Retain the legacy PDF and teacher files in their existing records. |
+| E02 | L18 classroom deck D04 slides 10–11, compared with L18 v1 Student D02 §§8–9 and private cards pp.13–14 and key D03 §§7–8. The deck case uses a membership card and a missing booking. The matched Riley task uses a ticket and the stated late-arrival and tiredness causes. | Carrying facts between variants changes either the required item or the reasons used for the scored reply. | Label the slide case as classroom rehearsal. Specify that the first-attempt L18 v1 paper and key use the Riley facts. Distribute the two assigned card pages separately before the information exchange, as the key instructs. Preserve the editions pending review. |
+| E03 | Month 02 cumulative transfer Student v1 D12 p.1 item 4 and D24 editable match. The item asks for the staff requirement. The supplied staff statement gives a changed closing time. The fresh p.2 case explicitly states the ID requirement. | The first task can lead a learner to infer a policy that was never given. | In a future edition, ask learners to preserve the updated closing-time constraint or supply a specific staff requirement in the fact list. Retain current v1. |
+| E04 | Grammar Topic Learning Map V05 lines 36–37 and Course Lesson Coverage V06 line 34. Row 20 groups several modal forms under one first-use link. Row 21 uses the advice note as preparation for deduction. V06 describes a too/enough contrast. D02 pp.4, 6–7 and D03 §§1 and 6 pin the narrower language. | Readers can attribute general reference forms, deduction or a full too/enough lesson to L18. | The stage names the L18 advice and requirement targets, points the deduction preparation to its own note and locates enough in the taught chunk. |
+
+[Evidence register](Pilot%20Evidence%20Register.md) · [Pilot review](Pilot%20Review.md)
+

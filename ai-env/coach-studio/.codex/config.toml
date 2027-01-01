@@ -1,0 +1,14 @@
+# BEGIN AI-ENV REPO PLUGINS
+[plugins."coach-office-kit@ai-env-93109def42c8bb78"]
+enabled = true
+
+[plugins."coach-pedagogy@ai-env-93109def42c8bb78"]
+enabled = true
+
+[plugins."coach-vector-kit@ai-env-93109def42c8bb78"]
+enabled = true
+
+[plugins."repo-continuity@ai-env-93109def42c8bb78"]
+enabled = true
+
+# END AI-ENV REPO PLUGINS

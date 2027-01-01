@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-11-18T17:18:01.500872+07:00",
+  "report": "99_Vault/English_Conversion_Report.md",
+  "evidence": "99_Vault/English_Conversion_2026-11-18/Validation.json",
+  "cli_enabled": true,
+  "native_visual_render_verified": true,
+  "native_base_runtime_verified": true,
+  "native_unresolved_links": 0,
+  "window_visibility_verified": true,
+  "window_visible": true,
+  "normal_launch_shortcut_tested": "D:\\Workspace\\repos\\procurements\\Open Procurement Vault.lnk",
+  "english_conversion_state": "passed",
+  "language": "en"
+}

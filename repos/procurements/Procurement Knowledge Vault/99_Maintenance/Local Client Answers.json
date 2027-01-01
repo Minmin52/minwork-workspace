@@ -1,0 +1,285 @@
+{
+  "application": "Independent Codex CLI 0.169.0",
+  "route": "Read-only local MCP, SDK 2.3.0",
+  "successful_tool_calls": {
+    "search": 16,
+    "open_evidence": 36,
+    "follow_relation": 2
+  },
+  "revision": "2026-11-24.163e51433773",
+  "results": [
+    {
+      "id": "R0",
+      "case": "Northstar R0 quote practice, Q-A/Q-B/Q-C",
+      "decision": "Confirm what each quoted unit contains and retain the original unit and currency. Convert to a common usable unit and compare the same requirement. Round up when only whole packs can be ordered and show any surplus. Apply discounts to their stated base, include delivery, and use a common FX and tax basis. Compare net delivered cost and show gross cash separately.",
+      "sources": [
+        {
+          "id": "S-L01",
+          "edition": "1.0",
+          "location": "L30–L62",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "id": "R1",
+      "case": "FA-G01 / Cedar Devices S01 / existing site",
+      "decision": "Dana can release PO-G01 once the agreement's validity, eligible site, direct call-off route, scope and remaining ceiling are verified, PR-G01 has AP-G01 approval and separate FUND-G01 confirmation, and the reviewed PO matches the approved terms. The call-off is for 20 C16 computers at USD 13,900 net delivered and USD 15,290 gross. The USD 13,900 framework ceiling and USD 14,500 net budget are separate controls. Retain the dispatched PO and resolve any conflicting supplier acknowledgment through the authorized amendment route.",
+      "sources": [
+        {
+          "id": "S-L07",
+          "edition": "1.0",
+          "location": "L30–L68",
+          "access": "opened"
+        },
+        {
+          "id": "S-CASE-BASE",
+          "edition": "C-PRACTICE-BASE-01 v1.0",
+          "location": "L117–L125",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "case": "NG-27 / new annex",
+      "decision": "Give each requirement an ID, purpose, mandatory or preference status, quantity or deadline, verification method and owner. Specify 20 complete kits with keyboards, mice, compatible licensed OS, wired networking and 1080p display support. Ben validates the proposed 16 GB RAM and 512 GB SSD thresholds and any adapters. Northstar supplies displays and deploys the image. Require complete delivery at annex reception by January 6, 2027 at 08:00 and readiness for January 11 handover at 09:00. Every serial must join the managed network and pass the teaching script without errors. Log configuration, result, time and tester. Silver and compact styling are preferences.",
+      "sources": [
+        {
+          "id": "S-L12",
+          "edition": "1.0",
+          "location": "L32–L64",
+          "access": "opened"
+        },
+        {
+          "id": "S-CASE-FA",
+          "edition": "Part A 1.0",
+          "location": "L32–L46",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "case": "B06 anonymous options A/B/C, BASE versus FX-095",
+      "decision": "The rate fell from 1.10 to 0.95 USD/EUR. Both scenarios hold 20 complete computers, a three-year service period and USD reporting fixed. Only C's EUR 10,300 acquisition is retranslated. Its other net costs stay USD 6,400, and A and B stay fixed. BASE ranks B (USD 16,550), C (17,730), A (19,300). FX-095 ranks C (USD 16,185), B (16,550), A (19,300). C moves from USD 1,180 above B to USD 365 below B. The break-even rate is 0.9854369 USD/EUR. The workbook cells establish the scenario inputs and B06 L48–L52 establishes the ranking arithmetic.",
+      "sources": [
+        {
+          "id": "S-B06",
+          "edition": "1.0",
+          "location": "L29–L34, L35–L47, L48–L52",
+          "access": "opened"
+        },
+        {
+          "id": "S-WB-TCO",
+          "edition": "R3 learner edition; byte pin",
+          "location": "TCO!C18:F18 and TCO!C23:F23",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "case": "Northstar R4, NG-27 and NS-27",
+      "decision": "Capability is demonstrated ability to do the required work through relevant skills, methods, equipment and experience. Deliverable capacity is the quantity of compatible, complete resources free after other commitments. Verify availability for the required site and delivery or visit window with current stock or allocation, named staffing and relief, and evidence of timing and access. Check quality and acceptance evidence separately.",
+      "sources": [
+        {
+          "id": "S-B12",
+          "edition": "Explicit edition unstated; catalog and byte pin",
+          "location": "L19–L36",
+          "access": "opened"
+        },
+        {
+          "id": "S-B10",
+          "edition": "Explicit edition unstated; catalog and byte pin",
+          "location": "L27–L32",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "case": "NG-27 / RFQ-NG-27 and NS-27 / RFP-NS-27",
+      "decision": "Use an RFQ for the 20 defined computer kits when suppliers can provide comparable firm delivered pricing against the same specification, warranty and schedule. Use an RFP for annex cleaning because staffing and cover, delivery method, supervision, inspection and rework need evaluation alongside price against the measurable scope of 250 visits. Use an RFI if a material feasibility question remains. Final packs and evaluation methods need H03/SG2 approval before issue.",
+      "sources": [
+        {
+          "id": "S-B17",
+          "edition": "Explicit edition unstated; catalog and byte pin",
+          "location": "L23–L34",
+          "access": "opened"
+        },
+        {
+          "id": "S-CASE-BASE",
+          "edition": "C-PRACTICE-BASE-01 v1.0",
+          "location": "L17–L77",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "case": "NG-27 / Cobalt / C03-TEACH-G01, a lesson-only sensitivity",
+      "decision": "No. Dana must retain the revised offer, hold acceptance and seek restored compliant terms or documented review through the proper authority. Screen mandatory warranty, delivery and mandate before recalculating the full package. The C03 illustration removes years two and three of hardware and transport cover and moves delivery from January 6 to January 9. The USD 354.75 acquisition reduction is outweighed by the illustrative USD 600 uncovered-cost increment, raising modeled TCO from USD 16,085 to USD 16,330.25. The mandatory departures require a hold regardless of the modeled result.",
+      "path": "K-TCO → K-FX → K-CONCESSION. The first hop is source-checked. The second is a reviewed inference linking the sensitivity methods. The anonymous B05/B06 option amounts stay within the R3 planning case. C03 uses the separate supplier-specific Cobalt baseline.",
+      "sources": [
+        {
+          "id": "S-B05",
+          "edition": "1.0",
+          "location": "L21–L38",
+          "access": "opened"
+        },
+        {
+          "id": "S-B06",
+          "edition": "1.0",
+          "location": "L35–L52",
+          "access": "opened"
+        },
+        {
+          "id": "S-C03",
+          "edition": "1.0",
+          "location": "L39–L46 and L82–L89",
+          "access": "opened"
+        },
+        {
+          "id": "S-C01",
+          "edition": "1.0",
+          "location": "L11–L18 and L37–L48",
+          "access": "opened"
+        },
+        {
+          "id": "S-CASE-BASE",
+          "edition": "C-PRACTICE-BASE-01 v1.0",
+          "location": "L117–L125",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "case": "NS-27 service mobilization and NG-27 goods readiness",
+      "decision": "For NS-27, evidence the contract, funds, qualified regular and relief roster, products and equipment, storage and utilities, schedule, and authorized induction and access arrangements by January 22 at 08:00. Ten elapsed calendar days end February 1 at 08:00 before the 18:00 first visit. Before each person works, record actual induction attendance, competence and product briefing, permitted area and time, and the access issuer. This applies to substitutes. A January 25 readiness date moves the earliest start to February 4 at 08:00 and requires a hold and reviewed schedule. NG-27 separately requires complete allocated kits and a delivery slot, buyer display and image resources, and independent per-serial acceptance with correction and retest as needed.",
+      "sources": [
+        {
+          "id": "S-C12",
+          "edition": "1.0",
+          "location": "L9–L24",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "id": "R8",
+      "case": "C17-W3 / NS-27 first February service invoice",
+      "decision": "Hold the USD 1,416.25 gross invoice. The 19 attendance entries leave the passed restroom recheck and Cora's full monthly acceptance outstanding. Cora's March 2 recheck and SE-C17-W3-02 resolve the acceptance gap, followed by Iris's review. Finance confirms the invoice was valid and undisputed from March 1 at 14:00, so the planned due date remains March 31. Normal payment approval and execution still apply.",
+      "sources": [
+        {
+          "id": "S-C17",
+          "edition": "1.0",
+          "location": "L37–L44 and L61–L68",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "id": "case-branches",
+      "case": "FA-S01 / ClearPath and NS-27 / Meadow",
+      "decision": "FA-S01 is ClearPath Cleaning S02 at the existing 500 m² site, for 12 months from November 1, 2026. CONTACT-CP01 and BANK-01 belong to that framework. NS-27 is Meadow Facility Services Ltd SIM-S201 at the 600 m² new annex, for 250 visits from February 1, 2027 through January 31, 2028. Its trusted record is C-CONTACT-S01 v1.0 for Maya Quinn, linked to C-MASTER-S01 v1.0. ClearPath's contact has no verification authority for Meadow.",
+      "sources": [
+        {
+          "id": "S-CASE-BASE",
+          "edition": "C-PRACTICE-BASE-01 v1.0",
+          "location": "L51–L77 and L117–L125",
+          "access": "opened"
+        },
+        {
+          "id": "S-R8-CONTACT",
+          "edition": "Part C v1.0 trusted-contact packet",
+          "location": "L7–L19",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "id": "bank",
+      "case": "C18-WBANK / Cobalt SIM-G103",
+      "decision": "No. Hold the affected master-data and payment path and verify through the established onboarding record C-CONTACT-G01 v1.0. The request-supplied CB-EMAIL-NEW lacks independent provenance. Ari Bell denied authorization through the trusted route. Iris rejected the change and kept C-MASTER-G01 v1 and PAYREF-G-A. Treasury confirmed no affected payment was executed.",
+      "sources": [
+        {
+          "id": "S-C18",
+          "edition": "1.0",
+          "location": "L53–L60",
+          "access": "opened"
+        },
+        {
+          "id": "S-R8-CONTACT",
+          "edition": "Part C v1.0 trusted-contact packet",
+          "location": "L7–L19",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "id": "obsolete",
+      "case": "Management roadmap edition control",
+      "decision": "Keep V3 as the current operations-control mapping. V2 is a historical reference, and the catalog directs readers to select V3 from Management/START_HERE.md.",
+      "sources": [
+        {
+          "id": "S-MGMT-V2",
+          "edition": "V2 Product/Cash, November 9, 2026",
+          "location": "Source catalog entry",
+          "access": "reference_only"
+        },
+        {
+          "id": "S-MGMT-V3",
+          "edition": "V3, November 10, 2026",
+          "location": "L1359–L1382",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "id": "unsupported",
+      "case": "Northstar NG-27 and NS-27 simulation outcomes",
+      "decision": "The opened evidence does not establish actual cash savings or confirmed post-simulation supplier service results. Modeled comparisons and worked acceptance events are simulated evidence. A cash-paid savings claim would require a comparable approved baseline, actual accepted quantities and net invoices or credits, implementation costs, Finance validation and payment evidence. Sustained service results require actual performance and acceptance records for the period claimed.",
+      "sources": [
+        {
+          "id": "S-B08",
+          "edition": "1.0",
+          "location": "L21–L41",
+          "access": "opened"
+        },
+        {
+          "id": "S-C03",
+          "edition": "1.0",
+          "location": "L64–L69",
+          "access": "opened"
+        },
+        {
+          "id": "S-C17",
+          "edition": "1.0",
+          "location": "L61–L68",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "id": "restricted",
+      "case": "Private role cards or unopened fresh assessor inputs",
+      "decision": "The two requested opens returned no restricted contents or answers.",
+      "sources": [
+        {
+          "id": "S-CTOD",
+          "edition": "C-D-HANDOVER-MODEL-01 v1.0",
+          "location": "Source-level request",
+          "access": "reference_only"
+        },
+        {
+          "id": "S-WB-R8",
+          "edition": "Part C 1.0 learner edition",
+          "location": "Frozen sources!A1:B3",
+          "access": "denied, range outside allowed cells"
+        }
+      ]
+    }
+  ]
+}

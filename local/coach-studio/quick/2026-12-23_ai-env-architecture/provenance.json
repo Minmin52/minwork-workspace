@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "package": "2026-12-23_ai-env-architecture",
+  "sources": [
+    {
+      "id": "SRC-01",
+      "type": "local-repo",
+      "title": "ai-env Workspace Config",
+      "path": "D:\\Workspace\\ai-env\\config.json",
+      "url": "",
+      "section": "workspaceRoot, config dirs, maxMergedAgentsBytes",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-23T15:28:54Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "4a76e5613cbbe3f33ed725e6b3ea62ac870ddadc",
+        "relativePath": "config.json"
+      }
+    },
+    {
+      "id": "SRC-02",
+      "type": "local-repo",
+      "title": "ai-env Architecture & Daily Commands",
+      "path": "D:\\Workspace\\ai-env\\README.md",
+      "url": "",
+      "section": "Sections 1-4 (Directory layout, SOPS+Age, Daily commands)",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-23T15:28:54Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "4a76e5613cbbe3f33ed725e6b3ea62ac870ddadc",
+        "relativePath": "README.md"
+      }
+    },
+    {
+      "id": "SRC-03",
+      "type": "local-repo",
+      "title": "Common and Per-Repo Tool Scoping",
+      "path": "D:\\Workspace\\ai-env\\docs\\REPO-GROUPS.md",
+      "url": "",
+      "section": "Scopes, Apply workflow, Antigravity vs Codex staging",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-23T15:28:54Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "4a76e5613cbbe3f33ed725e6b3ea62ac870ddadc",
+        "relativePath": "docs/REPO-GROUPS.md"
+      }
+    },
+    {
+      "id": "SRC-04",
+      "type": "local-repo",
+      "title": "Global & Repo Sync Scripts",
+      "path": "D:\\Workspace\\ai-env\\scripts\\env-sync.ps1",
+      "url": "",
+      "section": "env-sync.ps1, env-handoff.ps1, render-configs.ps1, sync-global-plugins.ps1, env-repo.ps1, repo-tool-apply.ps1",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-23T15:28:55Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "4a76e5613cbbe3f33ed725e6b3ea62ac870ddadc",
+        "relativePath": "scripts/env-sync.ps1"
+      }
+    }
+  ]
+}

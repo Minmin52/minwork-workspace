@@ -1,0 +1,8 @@
+branch_id,role_in_r9,upstream_ref,additive_with_r9,status,isolation_rule,simulation_status
+C16-BASE,"Active upstream baseline (Feb 2027 service, Jan 2027 goods)",C16-INPUT-01 v1.0,YES_PRIOR_PERIOD,ACTIVE_BASELINE,Keep February 2027 separate from P1-P3 monthly KPI rates; include Feb only where labeled in cumulative Benefits Register.,SIMULATED
+R9-PILOT-01,Active P1-P3 pilot continuation (Mar-May 2027),C-D-HANDOVER-MODEL-01 v1.0,ACTIVE,ACTIVE_PILOT,Unique key requires branch_id + period_id + record_id.,SIMULATED
+C17-W1/W2/W3,Isolated worked exception variants,R8_Branch_and_Evidence_Guide_v1.0.md,NO,ISOLATED_VARIANT,"Do not add quantities, delays, or invoice liabilities to R9-PILOT-01.",SIMULATED
+C17-I1/I2/I3,Isolated independent exception variants,R8_Branch_and_Evidence_Guide_v1.0.md,NO,ISOLATED_VARIANT,Do not merge with R9-PILOT-01 KPIs or payment status.,SIMULATED
+C18-WRET/IRET,Isolated excess-return credit branches,R8_Branch_and_Evidence_Guide_v1.0.md,NO,ISOLATED_VARIANT,Accepted NG-27 quantity stays 20; do not import return credits.,SIMULATED
+C18-WDUP/IDUP,Isolated duplicate-invoice branches,R8_Branch_and_Evidence_Guide_v1.0.md,NO,ISOLATED_VARIANT,Do not double-count NS-27 monthly fee liability.,SIMULATED
+C18-WBANK/IBANK,Isolated payment-master change branches,R8_Branch_and_Evidence_Guide_v1.0.md,NO,ISOLATED_VARIANT,Keep C-MASTER-G01/S01 v1.0 PAYREF-G-A/S-A unless a new verified master record is issued.,SIMULATED

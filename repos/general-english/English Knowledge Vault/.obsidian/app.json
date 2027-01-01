@@ -1,0 +1,9 @@
+{
+  "alwaysUpdateLinks": true,
+  "showUnsupportedFiles": true,
+  "newLinkFormat": "shortest",
+  "attachmentFolderPath": "Materials",
+  "userIgnoreFilters": [
+    "graphify-out/"
+  ]
+}

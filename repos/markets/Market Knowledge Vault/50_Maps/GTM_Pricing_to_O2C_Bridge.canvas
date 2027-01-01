@@ -1,0 +1,130 @@
+{
+  "nodes": [
+    {
+      "id": "e104b9f293a663b7",
+      "type": "file",
+      "x": 0,
+      "y": 40,
+      "width": 380,
+      "height": 170,
+      "file": "20_Playbooks_and_Tools/Run Gate G1 market sizing and ADAMS qualification.md",
+      "color": "4"
+    },
+    {
+      "id": "a669f0debca67796",
+      "type": "file",
+      "x": 0,
+      "y": 250,
+      "width": 380,
+      "height": 170,
+      "file": "20_Playbooks_and_Tools/Evaluate a trade discount proposal with price waterfall and volume hurdles.md",
+      "color": "3"
+    },
+    {
+      "id": "eddad0abdddc7d54",
+      "type": "file",
+      "x": 0,
+      "y": 460,
+      "width": 380,
+      "height": 170,
+      "file": "20_Playbooks_and_Tools/Check upfront working-capital funding on B2B service contracts.md",
+      "color": "3"
+    },
+    {
+      "id": "371772e8d03d4003",
+      "type": "file",
+      "x": 460,
+      "y": 130,
+      "width": 400,
+      "height": 190,
+      "file": "30_Cases/Vietnam chilled dairy GT versus MT and HoReCa route-to-market case.md",
+      "color": "5"
+    },
+    {
+      "id": "351900b772bf2cf1",
+      "type": "file",
+      "x": 460,
+      "y": 380,
+      "width": 400,
+      "height": 190,
+      "file": "30_Cases/B2B cold-chain QA service buying center and 120-day funding gap case.md",
+      "color": "5"
+    },
+    {
+      "id": "9d4d2667acfd5132",
+      "type": "file",
+      "x": 940,
+      "y": 240,
+      "width": 420,
+      "height": 190,
+      "file": "20_Playbooks_and_Tools/Hand over commercial GTM terms into Order-to-Cash operations.md",
+      "color": "2"
+    },
+    {
+      "id": "cf48d62add710ad0",
+      "type": "text",
+      "x": 1440,
+      "y": 210,
+      "width": 400,
+      "height": 250,
+      "color": "1",
+      "text": "## Sibling Repo: `procurements`\n\n- `M02` AR Cutoff & Cash Allocation\n- `M03` 13-Week Cash Forecast (`DSO` & `-280M` B2B trough)\n- `M04` Channel Cost-to-Serve & Flexed Budget\n- `M05` Replenishment (`L+R`) & Cold-Chain `OTIF`\n- `M06` Assortment Gates (`SP01`-`SP06`)"
+    }
+  ],
+  "edges": [
+    {
+      "id": "9fd19611d3946a5d",
+      "fromNode": "e104b9f293a663b7",
+      "fromSide": "right",
+      "toNode": "371772e8d03d4003",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "MK-VAL02/03"
+    },
+    {
+      "id": "6fc2f807ebeee86d",
+      "fromNode": "a669f0debca67796",
+      "fromSide": "right",
+      "toNode": "371772e8d03d4003",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "MK-VAL05/06/07"
+    },
+    {
+      "id": "2fd9a232c7bfaa0b",
+      "fromNode": "eddad0abdddc7d54",
+      "fromSide": "right",
+      "toNode": "351900b772bf2cf1",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "MK-VAL09 (-280M VND)"
+    },
+    {
+      "id": "675bfb591bf9fa8e",
+      "fromNode": "371772e8d03d4003",
+      "fromSide": "right",
+      "toNode": "9d4d2667acfd5132",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "goods O2C pack"
+    },
+    {
+      "id": "4faf936d31928f4f",
+      "fromNode": "351900b772bf2cf1",
+      "fromSide": "right",
+      "toNode": "9d4d2667acfd5132",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "service O2C pack"
+    },
+    {
+      "id": "1cbf3bbe2f63382b",
+      "fromNode": "9d4d2667acfd5132",
+      "fromSide": "right",
+      "toNode": "cf48d62add710ad0",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "cross-repo contract"
+    }
+  ]
+}

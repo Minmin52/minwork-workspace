@@ -1,0 +1,29 @@
+# Plaintext secrets & local keys MUST NEVER be committed
+secrets/*.plain.yaml
+secrets/*.plain.json
+secrets/keys.txt
+*.key
+.env
+.env.*
+!.env.example
+
+# Machine-local overrides
+*.local.json
+*.local.toml
+*.local.yaml
+
+# OS & Editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+*.tmp
+*.bak
+/.ai-env/runtime/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/

@@ -1,0 +1,3 @@
+source_control_id,export_id,currency,row_count,control_total,status
+SC-RAW-USD,NS-HIST-20261031-v1.0,USD,64,26191.00,SIMULATED raw export control; includes reimports and unresolved records
+SC-RAW-EUR,NS-HIST-20261031-v1.0,EUR,36,12734.00,SIMULATED raw export control; includes reimports and unresolved records

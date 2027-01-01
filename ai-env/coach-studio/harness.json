@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "name": "coach-studio",
+  "profile": "delivery-studio",
+  "agents_file": "AGENTS.md",
+  "agents_max_lines": 100,
+  "handoff_file": ".agents/HANDOFF.md",
+  "handoff_max_bytes": 2048,
+  "goal_file": "GOAL.md",
+  "ste_lint_files": ["AGENTS.md"],
+  "link_check_files": ["AGENTS.md"],
+  "theme_file": "theme/editorial-clean.json",
+  "required_scripts": [
+    "plugins/coach-office-kit/skills/pptx-builder/scripts/verify_pptx.py",
+    "plugins/coach-office-kit/skills/docx-builder/scripts/verify_docx.py",
+    "plugins/coach-office-kit/skills/xlsx-builder/scripts/verify_xlsx.py"
+  ],
+  "upstream_handshakes": ["markets", "sales", "procurements", "finance", "general-english"]
+}

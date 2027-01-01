@@ -1,0 +1,69 @@
+{
+  "nodes": [
+    {
+      "id": "a000000000000001",
+      "type": "file",
+      "x": 0,
+      "y": 0,
+      "width": 340,
+      "height": 160,
+      "file": "10_Domains/DOM-MARKETS.md"
+    },
+    {
+      "id": "a000000000000002",
+      "type": "file",
+      "x": 420,
+      "y": 0,
+      "width": 340,
+      "height": 160,
+      "file": "10_Domains/DOM-SALES.md"
+    },
+    {
+      "id": "a000000000000003",
+      "type": "file",
+      "x": 840,
+      "y": 0,
+      "width": 340,
+      "height": 160,
+      "file": "10_Domains/DOM-PROCUREMENTS.md"
+    },
+    {
+      "id": "a000000000000004",
+      "type": "file",
+      "x": 1260,
+      "y": 0,
+      "width": 340,
+      "height": 160,
+      "file": "10_Domains/DOM-FINANCE.md"
+    }
+  ],
+  "edges": [
+    {
+      "id": "b000000000000001",
+      "fromNode": "a000000000000001",
+      "fromSide": "right",
+      "toNode": "a000000000000002",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "SOM & net price"
+    },
+    {
+      "id": "b000000000000002",
+      "fromNode": "a000000000000002",
+      "fromSide": "right",
+      "toNode": "a000000000000003",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "deposits & S&OP"
+    },
+    {
+      "id": "b000000000000003",
+      "fromNode": "a000000000000003",
+      "fromSide": "right",
+      "toNode": "a000000000000004",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "COGS, AR/AP & CCC"
+    }
+  ]
+}

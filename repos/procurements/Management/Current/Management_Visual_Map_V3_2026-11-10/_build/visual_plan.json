@@ -1,0 +1,76 @@
+{
+  "version": "Visual 1.0",
+  "date": "2026-11-10",
+  "page": [
+    1400,
+    1050
+  ],
+  "expected_modules": 10,
+  "expected_hours": 336,
+  "expected_weeks": 28,
+  "core_product_hours": 72,
+  "reference": "G:/My Drive/EngLish Courses/General English/Tempo 2/Month 03/01 Roadmap/261021_GeneralEnglish_A1-A2_M03_RoadmapVisual_v1.pdf",
+  "v3_root": "D:/Workspace/repos/procurements/Management_Roadmap_V3_Operations_Manager_2026-11-09",
+  "cards": [
+    {
+      "id": "M01",
+      "title": "Financial Foundations",
+      "focus": "P&L, Balance Sheet, Cash Flow;\nUnits, ratios, Cutoff; Profit vs Cash.",
+      "can_do": "Can do: Đọc báo cáo; giải thích\nvì sao có Profit vẫn thiếu Cash."
+    },
+    {
+      "id": "M02",
+      "title": "Data & Receivables",
+      "focus": "Excel/Power Query; Grain, Keys, Data Quality;\nAR Allocation, Aging, Snapshot, Reconciliation.",
+      "can_do": "Can do: Đối chiếu AR, lập Aging và\nso sánh Snapshot theo cùng Cutoff."
+    },
+    {
+      "id": "M03",
+      "title": "Cash Flow & Working Capital",
+      "focus": "13-week Rolling Cash Forecast;\nAR, AP, PO; Minimum Cash; Scenarios.",
+      "can_do": "Can do: Tìm tuần thiếu tiền và chọn\nhành động xử lý trước hạn."
+    },
+    {
+      "id": "M04",
+      "title": "Economics & Budget Control",
+      "focus": "SKU/Channel Contribution; Cost-to-Serve;\nBudget, Flexed Budget, Actual; Variance.",
+      "can_do": "Can do: Giải thích Profit Variance,\nrồi chọn action theo cost drivers."
+    },
+    {
+      "id": "M05",
+      "title": "Inventory, Capacity & Service",
+      "focus": "Lot, FEFO, Quality Hold; Demand, MOQ;\nLead Time, Review Period; Capacity, OTIF.",
+      "can_do": "Can do: Ghép kế hoạch mua - tồn - giao\nvới Quality, Capacity và Cash."
+    },
+    {
+      "id": "M06",
+      "title": "Product & Category Management",
+      "focus": "SP01 Assortment; SP02 Customer Need;\nSP03 Economics & Cash; SP04 Pilot;\nSP05 Readout; SP06 Scale/Change/Hold/Stop.",
+      "can_do": "Can do: Chọn SKU/Pack cần giữ, thử,\nmở rộng hoặc dừng trong giới hạn tiền."
+    },
+    {
+      "id": "M07",
+      "title": "People & Cross-functional Management",
+      "focus": "Goals, Delegation, Decision Rights;\nCoaching, Feedback; Skills Matrix; Alignment.",
+      "can_do": "Can do: Giao việc có quyền, coaching\nvà kiểm người khác tự thực hiện."
+    },
+    {
+      "id": "M08",
+      "title": "Operating System & Improvement",
+      "focus": "O2C/P2P; SOP, RACI, KPI, WBR/MBR;\nPDCA, Root Cause; Risk, Supplier Review.",
+      "can_do": "Can do: Chuẩn hóa SOP, xử lý exception\nvà đo kết quả thay đổi."
+    },
+    {
+      "id": "M09",
+      "title": "Systems, Automation & AI",
+      "focus": "Repeatable refresh; ERP literacy;\nGrounded AI, tests, rights, logs, recovery.",
+      "can_do": "Can do: Hỗ trợ task bằng AI; kiểm\nnguồn, lỗi và quyền phê duyệt."
+    }
+  ],
+  "final_card": {
+    "id": "M10",
+    "title": "Strategy Execution & Manager Portfolio",
+    "focus": "E10 Manager Evidence Pack  |  90-day Plan + Business Case + JD Match + 5 cases có evidence",
+    "can_do": "Can do: Chốt ưu tiên, phân bổ nguồn lực và trình bày kết quả quản lý theo yêu cầu từng JD."
+  }
+}

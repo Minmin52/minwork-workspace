@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "name": "general-english",
+  "profile": "curriculum-vault",
+  "agents_file": "AGENTS.md",
+  "agents_max_lines": 100,
+  "handoff_file": "handoff.md",
+  "handoff_max_bytes": 2048,
+  "vault_dir": "English Knowledge Vault",
+  "vault_name": "English Knowledge Vault",
+  "vault_note_count_exact": 302,
+  "audit_script": "Vault Audit/verify_check_rules.py",
+  "link_check_files": ["AGENTS.md", "handoff.md"]
+}

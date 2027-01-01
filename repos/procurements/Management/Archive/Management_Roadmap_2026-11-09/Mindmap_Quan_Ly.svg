@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190.55pt" height="841.89pt" viewBox="0 0 1190.55 841.89" role="img" aria-labelledby="title desc"><title id="title">Mindmap quản lý công ty trứng, sữa</title><desc id="desc">Tám nhánh từ hiểu số đến công nợ, tiền, lợi nhuận, nguồn lực, sản phẩm, workflow và AI; mỗi nhánh có nội dung và đầu ra.</desc><rect width="100%" height="100%" fill="white"/><text x="38.00" y="42.00" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#163a43" text-anchor="start">BẢN ĐỒ KIẾN THỨC QUẢN LÝ</text>
+<text x="38.00" y="64.00" font-family="Arial,sans-serif" font-size="11.5" font-weight="400" fill="#51676d" text-anchor="start">Trứng, sữa • 16 tuần x 12 giờ = 192 giờ • Công nợ là bài thực hành ưu tiên</text>
+<text x="38.00" y="83.00" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#51676d" text-anchor="start">Mã M01-M08 khớp roadmap. Nền dữ liệu, kiểm tra và giao tiếp được dùng xuyên suốt.</text>
+<path d="M461.27559055118115,396.8897637795277 C424.6377952755906,396.8897637795277 424.6377952755906,187.8897637795277 388,187.8897637795277" fill="none" stroke="#9cb5b0" stroke-width=".8"/>
+<path d="M461.27559055118115,396.8897637795277 C424.6377952755906,396.8897637795277 424.6377952755906,342.8897637795277 388,342.8897637795277" fill="none" stroke="#9cb5b0" stroke-width=".8"/>
+<path d="M461.27559055118115,396.8897637795277 C424.6377952755906,396.8897637795277 424.6377952755906,497.8897637795277 388,497.8897637795277" fill="none" stroke="#9cb5b0" stroke-width=".8"/>
+<path d="M461.27559055118115,396.8897637795277 C424.6377952755906,396.8897637795277 424.6377952755906,652.8897637795277 388,652.8897637795277" fill="none" stroke="#9cb5b0" stroke-width=".8"/>
+<path d="M729.2755905511812,396.8897637795277 C765.9133858267717,396.8897637795277 765.9133858267717,187.8897637795277 802.5511811023623,187.8897637795277" fill="none" stroke="#9cb5b0" stroke-width=".8"/>
+<path d="M729.2755905511812,396.8897637795277 C765.9133858267717,396.8897637795277 765.9133858267717,342.8897637795277 802.5511811023623,342.8897637795277" fill="none" stroke="#9cb5b0" stroke-width=".8"/>
+<path d="M729.2755905511812,396.8897637795277 C765.9133858267717,396.8897637795277 765.9133858267717,497.8897637795277 802.5511811023623,497.8897637795277" fill="none" stroke="#9cb5b0" stroke-width=".8"/>
+<path d="M729.2755905511812,396.8897637795277 C765.9133858267717,396.8897637795277 765.9133858267717,652.8897637795277 802.5511811023623,652.8897637795277" fill="none" stroke="#9cb5b0" stroke-width=".8"/>
+<rect x="461.28" y="319.89" width="268" height="154" rx="12" fill="#163a43" stroke="#163a43" stroke-width=".6"/>
+<text x="595.28" y="353.89" font-family="Arial,sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">QUẢN LÝ BẰNG DỮ LIỆU</text>
+<text x="595.28" y="377.89" font-family="Arial,sans-serif" font-size="10.8" font-weight="400" fill="#ffffff" text-anchor="middle">TIỀN • HÀNG • NGƯỜI • GIÁ TRỊ</text>
+<text x="595.28" y="402.89" font-family="Arial,sans-serif" font-size="11.5" font-weight="400" fill="#ffffff" text-anchor="middle">Quyết định → Số → Nguồn</text>
+<text x="595.28" y="423.89" font-family="Arial,sans-serif" font-size="10.9" font-weight="400" fill="#ffffff" text-anchor="middle">Hành động → Đo lại → Chuẩn hóa</text>
+<text x="595.28" y="450.89" font-family="Arial,sans-serif" font-size="10.4" font-weight="400" fill="#ffffff" text-anchor="middle">Đầu tiên: công nợ đối chiếu được</text>
+<rect x="38.00" y="117.89" width="350" height="140" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="51.00" y="137.89" font-family="Arial,sans-serif" font-size="12.3" font-weight="700" fill="#176b63" text-anchor="start">M01  Hiểu ngôn ngữ số</text>
+<text x="51.00" y="153.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="400" fill="#51676d" text-anchor="start">Tuần 1 • 12h</text>
+<text x="51.00" y="170.89" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Ba báo cáo; số dư và số phát sinh</text>
+<text x="51.00" y="183.09" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Lợi nhuận khác tiền; phải thu/phải trả</text>
+<text x="51.00" y="195.29" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Tỷ lệ, đơn vị, thuế và thời điểm</text>
+<text x="51.00" y="207.49" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Đọc chênh lệch; hỏi đúng câu hỏi</text>
+<text x="51.00" y="219.69" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Nguồn số và giới hạn báo cáo</text>
+<text x="51.00" y="240.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="700" fill="#233c43" text-anchor="start">Đầu ra: Bản đọc số + phạm vi thử</text>
+<text x="51.00" y="252.89" font-family="Arial,sans-serif" font-size="7.9" font-weight="400" fill="#51676d" text-anchor="start">Nguồn: S01</text>
+<rect x="38.00" y="272.89" width="350" height="140" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="51.00" y="292.89" font-family="Arial,sans-serif" font-size="12.3" font-weight="700" fill="#176b63" text-anchor="start">M02  Dữ liệu và công nợ</text>
+<text x="51.00" y="308.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="400" fill="#51676d" text-anchor="start">Tuần 2-4 • 36h</text>
+<text x="51.00" y="325.89" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Khóa, một dòng là gì; chất lượng dữ liệu</text>
+<text x="51.00" y="338.09" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Hóa đơn - thu - phân bổ - giảm trừ</text>
+<text x="51.00" y="350.29" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Tuổi nợ, ngày chốt và thu chưa phân bổ</text>
+<text x="51.00" y="362.49" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Đối chiếu; snapshot; so cùng cơ sở</text>
+<text x="51.00" y="374.69" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Excel, Pivot, Power Query; kiểm tổng</text>
+<text x="51.00" y="395.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="700" fill="#233c43" text-anchor="start">Đầu ra: Sổ AR + aging + cầu nối</text>
+<text x="51.00" y="407.89" font-family="Arial,sans-serif" font-size="7.9" font-weight="400" fill="#51676d" text-anchor="start">Nguồn: S06, S07, S08, S09, S10, S11, S12</text>
+<rect x="38.00" y="427.89" width="350" height="140" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="51.00" y="447.89" font-family="Arial,sans-serif" font-size="12.3" font-weight="700" fill="#176b63" text-anchor="start">M03  Quản trị dòng tiền</text>
+<text x="51.00" y="463.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="400" fill="#51676d" text-anchor="start">Tuần 5-6 • 24h</text>
+<text x="51.00" y="480.89" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Thu/chi theo ngày tiền thực vào/ra</text>
+<text x="51.00" y="493.09" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Ngân hàng, AR, AP và nghĩa vụ khác</text>
+<text x="51.00" y="505.29" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Dự báo 13 tuần; thực tế; cuốn chiếu</text>
+<text x="51.00" y="517.49" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Kịch bản và mức tiền tối thiểu</text>
+<text x="51.00" y="529.69" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Vốn lưu động; DSO, DIO, DPO có điều kiện</text>
+<text x="51.00" y="550.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="700" fill="#233c43" text-anchor="start">Đầu ra: Dự báo tiền + hành động</text>
+<text x="51.00" y="562.89" font-family="Arial,sans-serif" font-size="7.9" font-weight="400" fill="#51676d" text-anchor="start">Nguồn: S02, S03</text>
+<rect x="38.00" y="582.89" width="350" height="140" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="51.00" y="602.89" font-family="Arial,sans-serif" font-size="12.3" font-weight="700" fill="#176b63" text-anchor="start">M04  Lợi nhuận SKU và kênh</text>
+<text x="51.00" y="618.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="400" fill="#51676d" text-anchor="start">Tuần 7-8 • 24h</text>
+<text x="51.00" y="635.89" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Doanh thu thuần, giá vốn, đóng góp</text>
+<text x="51.00" y="648.09" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Biến phí, định phí; hòa vốn có giả định</text>
+<text x="51.00" y="660.29" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Chiết khấu, trả hàng và hao hụt</text>
+<text x="51.00" y="672.49" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Giá - lượng - cơ cấu; tìm nguyên nhân</text>
+<text x="51.00" y="684.69" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• TCO; chi phí thay đổi; baseline lợi ích</text>
+<text x="51.00" y="705.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="700" fill="#233c43" text-anchor="start">Đầu ra: Bảng hiệu quả + phép thử</text>
+<text x="51.00" y="717.89" font-family="Arial,sans-serif" font-size="7.9" font-weight="400" fill="#51676d" text-anchor="start">Nguồn: S04, S05, S14, S18</text>
+<rect x="802.55" y="117.89" width="350" height="140" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="815.55" y="137.89" font-family="Arial,sans-serif" font-size="12.3" font-weight="700" fill="#176b63" text-anchor="start">M05  Hàng tươi và nguồn lực</text>
+<text x="815.55" y="153.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="400" fill="#51676d" text-anchor="start">Tuần 9-10 • 24h</text>
+<text x="815.55" y="170.89" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• SKU, lô, hạn dùng, FEFO và chất lượng</text>
+<text x="815.55" y="183.09" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Nhập - giao - trả - hủy; tồn khả dụng</text>
+<text x="815.55" y="195.29" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Nhu cầu; lead time; MOQ; phần đệm</text>
+<text x="815.55" y="207.49" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Tải kho, xe, người và điểm nghẽn</text>
+<text x="815.55" y="219.69" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Kế hoạch mua - tồn - giao - tiền</text>
+<text x="815.55" y="240.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="700" fill="#233c43" text-anchor="start">Đầu ra: Kế hoạch 14 ngày theo lô</text>
+<text x="815.55" y="252.89" font-family="Arial,sans-serif" font-size="7.9" font-weight="400" fill="#51676d" text-anchor="start">Nguồn: S02, S13, S14, S15, S16</text>
+<rect x="802.55" y="272.89" width="350" height="140" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="815.55" y="292.89" font-family="Arial,sans-serif" font-size="12.3" font-weight="700" fill="#176b63" text-anchor="start">M06  Sản phẩm và định hướng</text>
+<text x="815.55" y="308.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="400" fill="#51676d" text-anchor="start">Tuần 11-12 • 24h</text>
+<text x="815.55" y="325.89" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Nhóm khách; jobs, pains và gains</text>
+<text x="815.55" y="338.09" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Nhu cầu, đối thủ và hành vi mua lại</text>
+<text x="815.55" y="350.29" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• SKU/quy cách/kênh/điều khoản bán</text>
+<text x="815.55" y="362.49" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Ưu tiên theo tiền, năng lực, chứng cứ</text>
+<text x="815.55" y="374.69" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Thử nhỏ PDCA; kế hoạch 90 ngày</text>
+<text x="815.55" y="395.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="700" fill="#233c43" text-anchor="start">Đầu ra: Một phép thử + ba ưu tiên</text>
+<text x="815.55" y="407.89" font-family="Arial,sans-serif" font-size="7.9" font-weight="400" fill="#51676d" text-anchor="start">Nguồn: S05, S17, S19, S20</text>
+<rect x="802.55" y="427.89" width="350" height="140" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="815.55" y="447.89" font-family="Arial,sans-serif" font-size="12.3" font-weight="700" fill="#176b63" text-anchor="start">M07  Workflow và tự động hóa</text>
+<text x="815.55" y="463.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="400" fill="#51676d" text-anchor="start">Tuần 13-14 • 24h</text>
+<text x="815.55" y="480.89" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Luồng thực tế; vai trò và thẩm quyền</text>
+<text x="815.55" y="493.09" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• SOP: điều kiện, quy tắc và ngoại lệ</text>
+<text x="815.55" y="505.29" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Log hành động; review; kiểm và sao lưu</text>
+<text x="815.55" y="517.49" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Refresh; trigger - condition - action</text>
+<text x="815.55" y="529.69" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Chạy lại không trùng; lỗi chuyển người</text>
+<text x="815.55" y="550.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="700" fill="#233c43" text-anchor="start">Đầu ra: SOP + luồng thử + bàn giao</text>
+<text x="815.55" y="562.89" font-family="Arial,sans-serif" font-size="7.9" font-weight="400" fill="#51676d" text-anchor="start">Nguồn: S08, S10, S17, S21</text>
+<rect x="802.55" y="582.89" width="350" height="140" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="815.55" y="602.89" font-family="Arial,sans-serif" font-size="12.3" font-weight="700" fill="#176b63" text-anchor="start">M08  AI và vận dụng tổng hợp</text>
+<text x="815.55" y="618.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="400" fill="#51676d" text-anchor="start">Tuần 15-16 • 24h</text>
+<text x="815.55" y="635.89" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Dữ liệu - nhiệm vụ - quy tắc - đầu ra</text>
+<text x="815.55" y="648.09" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Tóm tắt, trích trường, nêu câu hỏi</text>
+<text x="815.55" y="660.29" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Kiểm 20 tình huống; số và nguồn</text>
+<text x="815.55" y="672.49" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Bảo mật; quyền; người kiểm tra</text>
+<text x="815.55" y="684.69" font-family="Arial,sans-serif" font-size="9.9" font-weight="400" fill="#233c43" text-anchor="start">• Tình huống mới; portfolio; đo lại</text>
+<text x="815.55" y="705.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="700" fill="#233c43" text-anchor="start">Đầu ra: Trợ lý có kiểm tra + portfolio</text>
+<text x="815.55" y="717.89" font-family="Arial,sans-serif" font-size="7.9" font-weight="400" fill="#51676d" text-anchor="start">Nguồn: S22</text>
+<text x="38.00" y="751.89" font-family="Arial,sans-serif" font-size="11.6" font-weight="700" fill="#163a43" text-anchor="start">TRÌNH TỰ CHÍNH:  M01 → M02 → M03 → M04 → M05 → M06 → M07 → M08</text>
+<text x="38.00" y="771.89" font-family="Arial,sans-serif" font-size="10.1" font-weight="400" fill="#233c43" text-anchor="start">Công nợ → lịch thu → tiền mua hàng  |  MOQ/hạn dùng → hao hụt → lợi nhuận  |  Nhu cầu khách → yêu cầu nhà cung cấp</text>
+<text x="38.00" y="789.89" font-family="Arial,sans-serif" font-size="9.8" font-weight="400" fill="#233c43" text-anchor="start">SOP và dữ liệu đã đối chiếu → AI hỗ trợ → lỗi quay lại sửa nguồn/quy trình. Power BI/SQL chỉ học khi có nhu cầu.</text>
+<text x="38.00" y="811.89" font-family="Arial,sans-serif" font-size="9" font-weight="400" fill="#51676d" text-anchor="start">09.11.2026 • Đề xuất học, không phải chuẩn chứng chỉ. Nguồn, logic và tiêu chí chuyển bước nằm trong roadmap.</text></svg>

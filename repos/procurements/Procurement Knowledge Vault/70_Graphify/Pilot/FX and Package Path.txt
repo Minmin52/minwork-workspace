@@ -1,0 +1,3 @@
+Shortest path (3 hops):
+  FX Ranking Reversal --references [EXTRACTED]--> Sensitivity Analysis --semantically_similar_to [INFERRED 0.85]--> Package Scope Sensitivity --references [EXTRACTED]--> Mandatory Package Screen
+Path confidence: INFERRED (weakest hop 2: semantically_similar_to, score 0.85)

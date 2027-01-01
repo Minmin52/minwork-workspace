@@ -1,0 +1,11 @@
+{
+  "alwaysUpdateLinks": true,
+  "newLinkFormat": "absolute",
+  "useMarkdownLinks": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "20_Study/Notes",
+  "attachmentFolderPath": "20_Study/Attachments",
+  "showUnsupportedFiles": true,
+  "defaultViewMode": "preview",
+  "readableLineLength": true
+}

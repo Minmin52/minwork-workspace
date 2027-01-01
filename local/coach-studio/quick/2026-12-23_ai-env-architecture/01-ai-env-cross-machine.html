@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ai-env · Cơ chế đồng bộ &amp; chuyển máy (vanvu ↔ oaoa)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;1,400&family=Be+Vietnam+Pro:wght@400;500;600&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --color-paper:       #faf9f6;
+      --color-paper-2:     #f1efea;
+      --color-surface:     #ffffff;
+      --color-ink:         #1b365d;
+      --color-muted:       #3d4f68;
+      --color-soft:        #52627a;
+      --color-rule:        rgba(27,54,93,0.14);
+      --color-rule-solid:  #b6c2d2;
+      --color-accent:      #b34a1c;
+      --color-accent-tint: rgba(179,74,28,0.08);
+      --color-link:        #1e4e8c;
+      --font-sans:   'Geist', 'Be Vietnam Pro', 'Segoe UI', system-ui, sans-serif;
+      --font-serif:  'Noto Serif', Georgia, serif;
+      --font-mono:   'Geist Mono', 'Cascadia Mono', Consolas, ui-monospace, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      min-height: 100vh;
+      padding: 2.5rem 2rem 3rem;
+      color: var(--color-ink);
+    }
+
+    .container { max-width: 1280px; margin: 0 auto; }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.75rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--color-rule);
+    }
+
+    .nav-tab {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      padding: 0.45rem 0.85rem;
+      border-radius: 4px;
+      border: 1px solid var(--color-rule);
+      color: var(--color-muted);
+      background: var(--color-surface);
+    }
+
+    .nav-tab.active {
+      color: var(--color-ink);
+      border-color: var(--color-ink);
+      background: rgba(27,54,93,0.05);
+      font-weight: 600;
+    }
+
+    .header { margin-bottom: 2rem; }
+
+    .header-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.65rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 2.5vw + 1rem, 2.35rem);
+      font-weight: 400;
+      letter-spacing: -0.015em;
+      line-height: 1.18;
+      color: var(--color-ink);
+      margin-bottom: 0.6rem;
+    }
+
+    .subtitle {
+      font-family: var(--font-sans);
+      font-size: 0.98rem;
+      line-height: 1.6;
+      color: var(--color-muted);
+      max-width: 72ch;
+    }
+
+    .diagram-container {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 0;
+      overflow-x: auto;
+    }
+
+    svg { width: 100%; min-width: 1280px; display: block; }
+
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr 0.85fr;
+      gap: 1rem;
+      margin-top: 1.75rem;
+    }
+
+    @media (max-width: 900px) {
+      .cards { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--color-surface);
+      border-radius: 6px;
+      border: 1px solid var(--color-rule);
+      padding: 1.25rem;
+    }
+
+    .card .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--color-soft);
+      margin-bottom: 0.45rem;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid rgba(27,54,93,0.08);
+    }
+
+    .card-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .card-dot.coral { background: var(--color-accent); }
+    .card-dot.ink   { background: var(--color-ink); }
+    .card-dot.muted { background: var(--color-muted); }
+
+    .card h3 {
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--color-ink);
+    }
+
+    .card ul {
+      list-style: none;
+      color: var(--color-muted);
+      font-size: 0.82rem;
+      line-height: 1.6;
+    }
+
+    .card li {
+      margin-bottom: 0.4rem;
+      padding-left: 0.95rem;
+      position: relative;
+    }
+
+    .card li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--color-soft);
+      font-size: 0.75rem;
+    }
+
+    .card code {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--color-ink);
+      background: var(--color-paper-2);
+      padding: 0.08rem 0.3rem;
+      border-radius: 3px;
+    }
+
+    .footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--color-rule);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.05em;
+      color: var(--color-soft);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <nav class="nav-tabs" aria-label="Chuyển sơ đồ kiến trúc ai-env">
+      <a class="nav-tab active" href="01-ai-env-cross-machine.html">01 · Đồng bộ &amp; Chuyển máy (vanvu ↔ oaoa)</a>
+      <a class="nav-tab" href="02-ai-env-client-provisioning.html">02 · Cấp cấu hình 2 tầng (Antigravity &amp; Codex)</a>
+    </nav>
+
+    <div class="header">
+      <p class="header-eyebrow">ARCHITECTURE · AI-ENV PART 01 / 02</p>
+      <h1>Cơ chế hoạt động trên hai máy (vanvu ↔ oaoa)</h1>
+      <p class="subtitle">Cả desktop <strong>vanvu</strong> và laptop <strong>oaoa</strong> dùng chung cấu trúc <strong>D:\Workspace</strong> (khai báo trong config.json và README.md), phân tách dữ liệu qua 4 kênh chuyên biệt và chuyển phiên bằng quy trình 3 bước.</p>
+    </div>
+
+    <div class="diagram-container">
+      <svg viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ai-env-cross-machine-title ai-env-cross-machine-desc">
+        <title id="ai-env-cross-machine-title">Cơ chế đồng bộ và chuyển máy vanvu - oaoa</title>
+        <desc id="ai-env-cross-machine-desc">Sơ đồ kiến trúc mô tả hai máy vanvu và oaoa đồng bộ D:\Workspace qua bốn kênh Git riêng tư, Syncthing P2P, Tailscale OpenSSH, SOPS Age và quy trình chuyển máy ba bước.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0 0, 8 3, 0 6" fill="#3d4f68"/>
+          </marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0 0, 8 3, 0 6" fill="#b34a1c"/>
+          </marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+            <polygon points="0 0, 8 3, 0 6" fill="#1e4e8c"/>
+          </marker>
+        </defs>
+
+        <!-- 1. Background -->
+        <rect width="100%" height="100%" fill="#faf9f6"/>
+
+        <!-- 2. Zones (drawn before arrows, labels, and nodes) -->
+        <!-- Zone 1: vanvu -->
+        <rect x="40" y="64" width="288" height="536" rx="8" fill="rgba(27,54,93,0.02)" stroke="rgba(27,54,93,0.14)" stroke-width="0.8"/>
+        <rect x="88" y="68" width="192" height="12" rx="2" fill="#faf9f6"/>
+        <text x="184" y="77" fill="#52627a" font-size="8" font-weight="500" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">MÁY NGUỒN · VANVU</text>
+
+        <!-- Zone 2: 4 Channels -->
+        <rect x="464" y="64" width="352" height="536" rx="8" fill="rgba(27,54,93,0.02)" stroke="rgba(27,54,93,0.14)" stroke-width="0.8"/>
+        <rect x="524" y="68" width="232" height="12" rx="2" fill="#faf9f6"/>
+        <text x="640" y="77" fill="#52627a" font-size="8" font-weight="500" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">4 KÊNH LƯU TRỮ &amp; BẢO MẬT</text>
+
+        <!-- Zone 3: oaoa -->
+        <rect x="952" y="64" width="288" height="536" rx="8" fill="rgba(27,54,93,0.02)" stroke="rgba(27,54,93,0.14)" stroke-width="0.8"/>
+        <rect x="1004" y="68" width="184" height="12" rx="2" fill="#faf9f6"/>
+        <text x="1096" y="77" fill="#52627a" font-size="8" font-weight="500" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">MÁY ĐÍCH · OAOA</text>
+
+        <!-- 3. Connectors (orthogonal only, zero crossings) -->
+        <!-- A1: Workspace vanvu (N2) -> Bước 1-2 Chuyển máy (N1) -->
+        <line x1="184" y1="236" x2="184" y2="188" stroke="#3d4f68" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+        <!-- A2 (FOCAL #2): Bước 1-2 Chuyển máy (N1) -> Git riêng tư (N4) -->
+        <line x1="304" y1="148" x2="480" y2="148" stroke="#b34a1c" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+
+        <!-- A3: Git riêng tư (N4) -> Bước 3 env-sync (N8) -->
+        <line x1="800" y1="148" x2="976" y2="148" stroke="#3d4f68" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+        <!-- A4: Bước 3 env-sync (N8) -> Workspace oaoa (N9) -->
+        <line x1="1096" y1="188" x2="1096" y2="236" stroke="#3d4f68" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+        <!-- A5: Workspace vanvu (N2) -> Syncthing P2P (N5) -->
+        <line x1="304" y1="276" x2="480" y2="276" stroke="#3d4f68" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+        <!-- A6: Syncthing P2P (N5) -> Workspace oaoa (N9) -->
+        <line x1="800" y1="276" x2="976" y2="276" stroke="#3d4f68" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+        <!-- A7: Workspace vanvu (N2) -> Tailscale + OpenSSH (N6) -->
+        <path d="M 184,316 V 396 Q 184,404 192,404 H 480" fill="none" stroke="#1e4e8c" stroke-width="1.2" marker-end="url(#arrow-link)"/>
+
+        <!-- A8: Tailscale + OpenSSH (N6) -> Workspace oaoa (N9) -->
+        <path d="M 800,404 H 1056 Q 1064,404 1064,396 V 316" fill="none" stroke="#1e4e8c" stroke-width="1.2" marker-end="url(#arrow-link)"/>
+
+        <!-- A9: Khóa riêng Age (N3) -> SOPS + Age (N7) -->
+        <line x1="304" y1="532" x2="480" y2="532" stroke="#3d4f68" stroke-width="1" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+
+        <!-- A10: SOPS + Age (N7) -> Workspace oaoa (N9) -->
+        <path d="M 800,532 H 1120 Q 1128,532 1128,524 V 316" fill="none" stroke="#3d4f68" stroke-width="1" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+
+        <!-- 4. Arrow Label Masks (6-10px clear of stroke, clear of all nodes) -->
+        <!-- Label A1 -->
+        <rect x="192" y="206" width="104" height="12" rx="2" fill="#faf9f6"/>
+        <text x="244" y="215" fill="#52627a" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">1. HANDOFF.MD</text>
+
+        <!-- Label A2 (Focal) -->
+        <rect x="344" y="128" width="96" height="12" rx="2" fill="#faf9f6"/>
+        <text x="392" y="137" fill="#b34a1c" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">2. PUSH WIP</text>
+
+        <!-- Label A3 -->
+        <rect x="840" y="128" width="96" height="12" rx="2" fill="#faf9f6"/>
+        <text x="888" y="137" fill="#52627a" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">3. GIT PULL</text>
+
+        <!-- Label A4 -->
+        <rect x="1104" y="206" width="108" height="12" rx="2" fill="#faf9f6"/>
+        <text x="1158" y="215" fill="#52627a" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">RENDER + CHECK</text>
+
+        <!-- Label A5 -->
+        <rect x="352" y="256" width="80" height="12" rx="2" fill="#faf9f6"/>
+        <text x="392" y="265" fill="#52627a" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">P2P SYNC</text>
+
+        <!-- Label A6 -->
+        <rect x="840" y="256" width="96" height="12" rx="2" fill="#faf9f6"/>
+        <text x="888" y="265" fill="#52627a" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">LOCAL + .ENV</text>
+
+        <!-- Label A7 -->
+        <rect x="348" y="384" width="88" height="12" rx="2" fill="#faf9f6"/>
+        <text x="392" y="393" fill="#1e4e8c" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">SSH / MESH</text>
+
+        <!-- Label A8 -->
+        <rect x="840" y="384" width="96" height="12" rx="2" fill="#faf9f6"/>
+        <text x="888" y="393" fill="#1e4e8c" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">TERMINAL XA</text>
+
+        <!-- Label A9 -->
+        <rect x="352" y="512" width="80" height="12" rx="2" fill="#faf9f6"/>
+        <text x="392" y="521" fill="#52627a" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">KEYS.TXT</text>
+
+        <!-- Label A10 -->
+        <rect x="840" y="512" width="96" height="12" rx="2" fill="#faf9f6"/>
+        <text x="888" y="521" fill="#52627a" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">DECRYPT RAM</text>
+
+        <!-- 5. Nodes (9 total, strict 4px grid) -->
+        <!-- N1: Bước 1-2 Chuyển máy -->
+        <rect x="64" y="108" width="240" height="80" rx="6" fill="#faf9f6"/>
+        <rect x="64" y="108" width="240" height="80" rx="6" fill="#ffffff" stroke="#1b365d" stroke-width="1"/>
+        <rect x="72" y="116" width="56" height="12" rx="2" fill="transparent" stroke="rgba(27,54,93,0.40)" stroke-width="0.8"/>
+        <text x="100" y="125" fill="#1b365d" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STEP 1-2</text>
+        <text x="184" y="148" fill="#1b365d" font-size="12" font-weight="600" font-family="'Geist', 'Be Vietnam Pro', sans-serif" text-anchor="middle">Bước 1–2: Chuyển máy</text>
+        <text x="184" y="168" fill="#3d4f68" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">env-handoff.ps1 · wip/vanvu</text>
+
+        <!-- N2: Workspace vanvu -->
+        <rect x="64" y="236" width="240" height="80" rx="6" fill="#faf9f6"/>
+        <rect x="64" y="236" width="240" height="80" rx="6" fill="rgba(61,79,104,0.08)" stroke="#52627a" stroke-width="1"/>
+        <rect x="72" y="244" width="44" height="12" rx="2" fill="transparent" stroke="rgba(82,98,122,0.45)" stroke-width="0.8"/>
+        <text x="94" y="253" fill="#52627a" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">HOST</text>
+        <text x="184" y="276" fill="#1b365d" font-size="12" font-weight="600" font-family="'Geist', 'Be Vietnam Pro', sans-serif" text-anchor="middle">Desktop vanvu</text>
+        <text x="184" y="296" fill="#3d4f68" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">D:\Workspace · config.json</text>
+
+        <!-- N3: Khóa riêng Age -->
+        <rect x="64" y="492" width="240" height="80" rx="6" fill="#faf9f6"/>
+        <rect x="64" y="492" width="240" height="80" rx="6" fill="rgba(27,54,93,0.03)" stroke="#3d4f68" stroke-width="1" stroke-dasharray="4,3"/>
+        <rect x="72" y="500" width="36" height="12" rx="2" fill="transparent" stroke="rgba(61,79,104,0.45)" stroke-width="0.8"/>
+        <text x="90" y="509" fill="#3d4f68" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">KEY</text>
+        <text x="184" y="532" fill="#1b365d" font-size="12" font-weight="600" font-family="'Geist', 'Be Vietnam Pro', sans-serif" text-anchor="middle">Khóa riêng Age (mỗi máy)</text>
+        <text x="184" y="552" fill="#3d4f68" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">keys.txt · giữ ngoài Git</text>
+
+        <!-- N4 (FOCAL #1): Git riêng tư -->
+        <rect x="480" y="108" width="320" height="80" rx="6" fill="#faf9f6"/>
+        <rect x="480" y="108" width="320" height="80" rx="6" fill="rgba(179,74,28,0.08)" stroke="#b34a1c" stroke-width="1.2"/>
+        <rect x="488" y="116" width="60" height="12" rx="2" fill="transparent" stroke="rgba(179,74,28,0.50)" stroke-width="0.8"/>
+        <text x="518" y="125" fill="#b34a1c" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">GIT·SSOT</text>
+        <text x="640" y="148" fill="#1b365d" font-size="12" font-weight="600" font-family="'Geist', 'Be Vietnam Pro', sans-serif" text-anchor="middle">1. Git riêng tư (ai-env &amp; repos\)</text>
+        <text x="640" y="168" fill="#3d4f68" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">rules · skills · plugins · MCP · code</text>
+
+        <!-- N5: Syncthing P2P -->
+        <rect x="480" y="236" width="320" height="80" rx="6" fill="#faf9f6"/>
+        <rect x="480" y="236" width="320" height="80" rx="6" fill="rgba(27,54,93,0.05)" stroke="#3d4f68" stroke-width="1"/>
+        <rect x="488" y="244" width="36" height="12" rx="2" fill="transparent" stroke="rgba(61,79,104,0.45)" stroke-width="0.8"/>
+        <text x="506" y="253" fill="#3d4f68" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">P2P</text>
+        <text x="640" y="276" fill="#1b365d" font-size="12" font-weight="600" font-family="'Geist', 'Be Vietnam Pro', sans-serif" text-anchor="middle">2. Syncthing P2P (local\ &amp; scratch\)</text>
+        <text x="640" y="296" fill="#3d4f68" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">tài liệu cục bộ · ngoài Git · .env · nháp</text>
+
+        <!-- N6: Tailscale + OpenSSH -->
+        <rect x="480" y="364" width="320" height="80" rx="6" fill="#faf9f6"/>
+        <rect x="480" y="364" width="320" height="80" rx="6" fill="rgba(27,54,93,0.03)" stroke="rgba(27,54,93,0.35)" stroke-width="1"/>
+        <rect x="488" y="372" width="44" height="12" rx="2" fill="transparent" stroke="rgba(82,98,122,0.40)" stroke-width="0.8"/>
+        <text x="510" y="381" fill="#52627a" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">MESH</text>
+        <text x="640" y="404" fill="#1b365d" font-size="12" font-weight="600" font-family="'Geist', 'Be Vietnam Pro', sans-serif" text-anchor="middle">4. Tailscale + OpenSSH</text>
+        <text x="640" y="424" fill="#3d4f68" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">mạng riêng vanvu ↔ oaoa · terminal từ xa</text>
+
+        <!-- N7: SOPS + Age -->
+        <rect x="480" y="492" width="320" height="80" rx="6" fill="#faf9f6"/>
+        <rect x="480" y="492" width="320" height="80" rx="6" fill="rgba(27,54,93,0.04)" stroke="#1b365d" stroke-width="1" stroke-dasharray="4,3"/>
+        <rect x="488" y="500" width="44" height="12" rx="2" fill="transparent" stroke="rgba(27,54,93,0.40)" stroke-width="0.8"/>
+        <text x="510" y="509" fill="#1b365d" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">SOPS</text>
+        <text x="640" y="532" fill="#1b365d" font-size="12" font-weight="600" font-family="'Geist', 'Be Vietnam Pro', sans-serif" text-anchor="middle">3. SOPS + Age (secrets.enc.yaml)</text>
+        <text x="640" y="552" fill="#3d4f68" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">bản mã API keys lưu Git · giải mã trên RAM</text>
+
+        <!-- N8: Bước 3 env-sync -->
+        <rect x="976" y="108" width="240" height="80" rx="6" fill="#faf9f6"/>
+        <rect x="976" y="108" width="240" height="80" rx="6" fill="#ffffff" stroke="#1b365d" stroke-width="1"/>
+        <rect x="984" y="116" width="48" height="12" rx="2" fill="transparent" stroke="rgba(27,54,93,0.40)" stroke-width="0.8"/>
+        <text x="1008" y="125" fill="#1b365d" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STEP 3</text>
+        <text x="1096" y="148" fill="#1b365d" font-size="12" font-weight="600" font-family="'Geist', 'Be Vietnam Pro', sans-serif" text-anchor="middle">Bước 3: Chạy env-sync</text>
+        <text x="1096" y="168" fill="#3d4f68" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">env-sync.ps1 · kéo Git + render</text>
+
+        <!-- N9: Workspace oaoa -->
+        <rect x="976" y="236" width="240" height="80" rx="6" fill="#faf9f6"/>
+        <rect x="976" y="236" width="240" height="80" rx="6" fill="rgba(61,79,104,0.08)" stroke="#52627a" stroke-width="1"/>
+        <rect x="984" y="244" width="44" height="12" rx="2" fill="transparent" stroke="rgba(82,98,122,0.45)" stroke-width="0.8"/>
+        <text x="1006" y="253" fill="#52627a" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">HOST</text>
+        <text x="1096" y="276" fill="#1b365d" font-size="12" font-weight="600" font-family="'Geist', 'Be Vietnam Pro', sans-serif" text-anchor="middle">Laptop oaoa</text>
+        <text x="1096" y="296" fill="#3d4f68" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">D:\Workspace + keys.txt (RAM)</text>
+
+        <!-- 6. Horizontal Bottom Legend Strip (y=624..688) -->
+        <line x1="40" y1="624" x2="1240" y2="624" stroke="rgba(27,54,93,0.12)" stroke-width="0.8"/>
+        <text x="40" y="644" fill="#52627a" font-size="8" font-weight="500" font-family="'Geist Mono', monospace" letter-spacing="0.16em">CHÚ GIẢI (LEGEND)</text>
+
+        <rect x="40" y="660" width="16" height="12" rx="2" fill="rgba(179,74,28,0.08)" stroke="#b34a1c" stroke-width="1.2"/>
+        <text x="64" y="670" fill="#3d4f68" font-size="9" font-family="'Geist', 'Be Vietnam Pro', sans-serif">Trọng tâm SSOT (Git riêng tư)</text>
+
+        <rect x="248" y="660" width="16" height="12" rx="2" fill="#ffffff" stroke="#1b365d" stroke-width="1"/>
+        <text x="272" y="670" fill="#3d4f68" font-size="9" font-family="'Geist', 'Be Vietnam Pro', sans-serif">Lệnh điều phối chuyển máy</text>
+
+        <rect x="456" y="660" width="16" height="12" rx="2" fill="rgba(27,54,93,0.05)" stroke="#3d4f68" stroke-width="1"/>
+        <text x="480" y="670" fill="#3d4f68" font-size="9" font-family="'Geist', 'Be Vietnam Pro', sans-serif">Đồng bộ P2P / Workspace</text>
+
+        <rect x="652" y="660" width="16" height="12" rx="2" fill="rgba(27,54,93,0.04)" stroke="#1b365d" stroke-width="1" stroke-dasharray="3,2"/>
+        <text x="676" y="670" fill="#3d4f68" font-size="9" font-family="'Geist', 'Be Vietnam Pro', sans-serif">Khóa Age &amp; SOPS trên RAM</text>
+
+        <line x1="864" y1="666" x2="892" y2="666" stroke="#b34a1c" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+        <text x="900" y="670" fill="#3d4f68" font-size="9" font-family="'Geist', 'Be Vietnam Pro', sans-serif">Đẩy nhánh chuẩn / WIP</text>
+
+        <line x1="1064" y1="666" x2="1092" y2="666" stroke="#1e4e8c" stroke-width="1.2" marker-end="url(#arrow-link)"/>
+        <text x="1100" y="670" fill="#3d4f68" font-size="9" font-family="'Geist', 'Be Vietnam Pro', sans-serif">Kết nối Tailscale SSH</text>
+      </svg>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <p class="eyebrow">QUY TRÌNH 3 BƯỚC</p>
+        <div class="card-header">
+          <span class="card-dot coral"></span>
+          <h3>Quy trình chuyển máy (vanvu ↔ oaoa)</h3>
+        </div>
+        <ul>
+          <li><strong>Bước 1:</strong> Trước khi rời máy hiện tại, yêu cầu client cập nhật trạng thái vào <code>.agents/HANDOFF.md</code>.</li>
+          <li><strong>Bước 2:</strong> Chạy <code>env-handoff</code> (<code>env-handoff.ps1</code>) để kiểm tra thay đổi hoặc đẩy nhánh tạm <code>wip/&lt;tên-máy&gt;</code>.</li>
+          <li><strong>Bước 3:</strong> Sang máy kia, chạy <code>env-sync</code> (<code>env-sync.ps1</code>) để kéo Git, sinh lại cấu hình và kiểm tra Syncthing.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">LƯU TRỮ &amp; MẠNG</p>
+        <div class="card-header">
+          <span class="card-dot ink"></span>
+          <h3>Phân tách kênh theo mục đích</h3>
+        </div>
+        <ul>
+          <li><strong>Git riêng tư:</strong> Lưu rules, memory, skills, plugins, MCP templates, manifests (<code>ai-env\</code>) và mã nguồn (<code>repos\</code>).</li>
+          <li><strong>Syncthing P2P:</strong> Đồng bộ trực tiếp tài liệu cục bộ, dự án ngoài Git, file <code>.env</code> và ghi chú nháp (<code>local\</code>, <code>scratch\</code>).</li>
+          <li><strong>Tailscale + OpenSSH:</strong> Kết nối mạng riêng giữa hai máy để mở terminal từ xa.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <p class="eyebrow">BẢO MẬT BÍ MẬT</p>
+        <div class="card-header">
+          <span class="card-dot muted"></span>
+          <h3>SOPS + Age giải mã trên RAM</h3>
+        </div>
+        <ul>
+          <li>Lưu bản mã hóa API keys trong <code>secrets.enc.yaml</code> ngay trong Git.</li>
+          <li>Mỗi máy giữ riêng khóa <code>keys.txt</code> ngoài Git.</li>
+          <li>Chỉ giải mã khóa trên RAM khi sinh file cấu hình cho client.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>ai-env · Cơ chế hai máy (vanvu ↔ oaoa) · Sơ đồ 01/02</span>
+      <span>Theme: coach-editorial (60-30-10) · Nguồn: config.json &amp; README.md</span>
+    </div>
+
+  </div>
+</body>
+</html>

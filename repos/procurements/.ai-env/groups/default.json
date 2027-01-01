@@ -1,0 +1,10 @@
+{
+  "skills": [
+    {
+      "name": "procurement-workflows",
+      "path": ".ai-env/skills/procurement-workflows"
+    }
+  ],
+  "plugins": [],
+  "schemaVersion": 2
+}

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "skills": [
+    {
+      "name": "finance-workflows",
+      "path": ".ai-env/skills/finance-workflows"
+    }
+  ],
+  "plugins": []
+}

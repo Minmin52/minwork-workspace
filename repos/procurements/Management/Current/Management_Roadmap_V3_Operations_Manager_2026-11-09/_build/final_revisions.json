@@ -1,0 +1,18 @@
+{
+  "pages": {
+    "procurement-scope": "## O2C và P2P dùng chung quyết định\nCustomer Need → Product/Pack Specification → Sourcing/PO → Receipt/Quality/Lot → Inventory/Delivery → Invoice/AR → Cash Receipt → Payment/Next Batch.\n\nYêu cầu đầu ra về hạn dùng, giao nhận và service phải đi ngược vào specification/NCC. Điều khoản đầu vào về MOQ/payment/lead time đi xuôi vào economics, tồn và Cash Calendar. Đây là điểm nối thực hành giữa quản trị và procurement. [S13] [S14]\n\n## Part A+B dừng ở đâu?\nPart A xây nền/lifecycle/needs; Part B đến sourcing plan, RFx, evaluation, recommendation và handover. B24 là G2 supplier-selection defense. Không xem đó là bằng chứng đã thành thạo Negotiation, legal contract drafting, post-award Contract Management hay Supplier Relationship Management.\n\nOperations Manager cần đủ để kiểm nghĩa vụ, acceptance/claim, supplier performance và escalation; Procurement Manager chuyên trách cần đào sâu thêm và có kinh nghiệm thể hiện. CIPS overview hiện hành phân biệt Delivering/Managing/Leading/Influencing, không cấp level dựa trên số giờ học. [S38]\n\nR6-R12 trong [Procurement Roadmap V2](../Procurement_Roadmap_V2_Mindmap.pdf) là kế hoạch phát triển tiếp; không tuyên bố đã có đủ thư viện/đã học xong các phần đó. V3 không tái tạo toàn bộ chương trình procurement.\n\n## Kiểm tải học\n336h quản lý + 200h core Part A+B = 536h core. Part A còn Entry Diagnostic 90 phút ngoài core: tổng dự kiến ban đầu ít nhất 537,5h, khoảng 45 tuần ở 12h/tuần; feedback diagnostic, preparation/remediation/reassessment phát sinh và các giai đoạn sau cần thêm giờ. Chưa trừ overlap đã chứng minh.\n[Part A course guide](../Part_A_Learning_Library/00_course/course_guide.md) xác nhận 80h core + 1,5h Entry Diagnostic. Không cộng chương trình procurement lên cùng 28 tuần mà bỏ qua tải thực. Nếu transfer một bài đã qua review, chỉ trừ phần giờ thực sự được chứng minh tương đương, ghi nhật ký điều chỉnh.\n\nƯu tiên học procurement “vừa lúc cần”: module nào cần evidence thì dùng lesson tương ứng, đồng thời giữ nền trước của thư viện. Case thực hành V3 không thay quyền mua hàng/ký hợp đồng."
+  },
+  "audit": {
+    "procurement": {
+      "v2_page": 31,
+      "v2_id": "procurement",
+      "v2_title": "Nối với quá trình học procurement",
+      "decision": "Retain/Correct time scope",
+      "finding": "Clarify200core hours: Part A adds1.5h separate Entry Diagnostic; full initial V3+PartA+B537.5h plus variable preparation/remediation; sourcing/handover scope.",
+      "v3_sections": "procurement-map; procurement-scope",
+      "basis": "Local PartA course_guide.md; PartA/B indices; S38",
+      "verification": "Hours and current local links",
+      "scope": "DOCUMENT_REVIEW_NOT_LEARNER_OR_COMPANY_AUDIT"
+    }
+  }
+}

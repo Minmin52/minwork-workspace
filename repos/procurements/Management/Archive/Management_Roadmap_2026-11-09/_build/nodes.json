@@ -1,0 +1,202 @@
+[
+  {
+    "id": "M01",
+    "title": "Hiểu ngôn ngữ số",
+    "weeks": "Tuần 1 • 12h",
+    "hours": 12,
+    "pre": [],
+    "topics": [
+      "Ba báo cáo; số dư và số phát sinh",
+      "Lợi nhuận khác tiền; phải thu/phải trả",
+      "Tỷ lệ, đơn vị, thuế và thời điểm",
+      "Đọc chênh lệch; hỏi đúng câu hỏi",
+      "Nguồn số và giới hạn báo cáo"
+    ],
+    "out": "Bản đọc số + phạm vi thử",
+    "src": [
+      "S01"
+    ],
+    "proc": "Part A L01-L03"
+  },
+  {
+    "id": "M02",
+    "title": "Dữ liệu và công nợ",
+    "weeks": "Tuần 2-4 • 36h",
+    "hours": 36,
+    "pre": [
+      "M01"
+    ],
+    "topics": [
+      "Khóa, một dòng là gì; chất lượng dữ liệu",
+      "Hóa đơn - thu - phân bổ - giảm trừ",
+      "Tuổi nợ, ngày chốt và thu chưa phân bổ",
+      "Đối chiếu; snapshot; so cùng cơ sở",
+      "Excel, Pivot, Power Query; kiểm tổng"
+    ],
+    "out": "Sổ AR + aging + cầu nối",
+    "src": [
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S12"
+    ],
+    "proc": "Part A L04; Part B B01-B03"
+  },
+  {
+    "id": "M03",
+    "title": "Quản trị dòng tiền",
+    "weeks": "Tuần 5-6 • 24h",
+    "hours": 24,
+    "pre": [
+      "M01",
+      "M02"
+    ],
+    "topics": [
+      "Thu/chi theo ngày tiền thực vào/ra",
+      "Ngân hàng, AR, AP và nghĩa vụ khác",
+      "Dự báo 13 tuần; thực tế; cuốn chiếu",
+      "Kịch bản và mức tiền tối thiểu",
+      "Vốn lưu động; DSO, DIO, DPO có điều kiện"
+    ],
+    "out": "Dự báo tiền + hành động",
+    "src": [
+      "S02",
+      "S03"
+    ],
+    "proc": "Part A L03; Part B B07"
+  },
+  {
+    "id": "M04",
+    "title": "Lợi nhuận SKU và kênh",
+    "weeks": "Tuần 7-8 • 24h",
+    "hours": 24,
+    "pre": [
+      "M01",
+      "M02",
+      "M03"
+    ],
+    "topics": [
+      "Doanh thu thuần, giá vốn, đóng góp",
+      "Biến phí, định phí; hòa vốn có giả định",
+      "Chiết khấu, trả hàng và hao hụt",
+      "Giá - lượng - cơ cấu; tìm nguyên nhân",
+      "TCO; chi phí thay đổi; baseline lợi ích"
+    ],
+    "out": "Bảng hiệu quả + phép thử",
+    "src": [
+      "S04",
+      "S05",
+      "S14",
+      "S18"
+    ],
+    "proc": "Part B B04-B06, B08"
+  },
+  {
+    "id": "M05",
+    "title": "Hàng tươi và nguồn lực",
+    "weeks": "Tuần 9-10 • 24h",
+    "hours": 24,
+    "pre": [
+      "M02",
+      "M03",
+      "M04"
+    ],
+    "topics": [
+      "SKU, lô, hạn dùng, FEFO và chất lượng",
+      "Nhập - giao - trả - hủy; tồn khả dụng",
+      "Nhu cầu; lead time; MOQ; phần đệm",
+      "Tải kho, xe, người và điểm nghẽn",
+      "Kế hoạch mua - tồn - giao - tiền"
+    ],
+    "out": "Kế hoạch 14 ngày theo lô",
+    "src": [
+      "S02",
+      "S13",
+      "S14",
+      "S15",
+      "S16"
+    ],
+    "proc": "L14-L15; B10/B12/B15; chuẩn bị R9-R10"
+  },
+  {
+    "id": "M06",
+    "title": "Sản phẩm và định hướng",
+    "weeks": "Tuần 11-12 • 24h",
+    "hours": 24,
+    "pre": [
+      "M03",
+      "M04",
+      "M05"
+    ],
+    "topics": [
+      "Nhóm khách; jobs, pains và gains",
+      "Nhu cầu, đối thủ và hành vi mua lại",
+      "SKU/quy cách/kênh/điều khoản bán",
+      "Ưu tiên theo tiền, năng lực, chứng cứ",
+      "Thử nhỏ PDCA; kế hoạch 90 ngày"
+    ],
+    "out": "Một phép thử + ba ưu tiên",
+    "src": [
+      "S05",
+      "S17",
+      "S19",
+      "S20"
+    ],
+    "proc": "L11-L13; B09-B16; chuẩn bị R11"
+  },
+  {
+    "id": "M07",
+    "title": "Workflow và tự động hóa",
+    "weeks": "Tuần 13-14 • 24h",
+    "hours": 24,
+    "pre": [
+      "M02",
+      "M05",
+      "M06"
+    ],
+    "topics": [
+      "Luồng thực tế; vai trò và thẩm quyền",
+      "SOP: điều kiện, quy tắc và ngoại lệ",
+      "Log hành động; review; kiểm và sao lưu",
+      "Refresh; trigger - condition - action",
+      "Chạy lại không trùng; lỗi chuyển người"
+    ],
+    "out": "SOP + luồng thử + bàn giao",
+    "src": [
+      "S08",
+      "S10",
+      "S17",
+      "S21"
+    ],
+    "proc": "Part A L05-L10; chuẩn bị R8/R11"
+  },
+  {
+    "id": "M08",
+    "title": "AI và vận dụng tổng hợp",
+    "weeks": "Tuần 15-16 • 24h",
+    "hours": 24,
+    "pre": [
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07"
+    ],
+    "topics": [
+      "Dữ liệu - nhiệm vụ - quy tắc - đầu ra",
+      "Tóm tắt, trích trường, nêu câu hỏi",
+      "Kiểm 20 tình huống; số và nguồn",
+      "Bảo mật; quyền; người kiểm tra",
+      "Tình huống mới; portfolio; đo lại"
+    ],
+    "out": "Trợ lý có kiểm tra + portfolio",
+    "src": [
+      "S22"
+    ],
+    "proc": "Procurement V2 R11-R12 (kế hoạch)"
+  }
+]

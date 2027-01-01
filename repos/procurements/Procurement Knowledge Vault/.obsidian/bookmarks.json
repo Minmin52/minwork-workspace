@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "path": "START_HERE.md",
+      "title": "Start here",
+      "ctime": 1795482000000
+    },
+    {
+      "type": "file",
+      "path": "00_Indexes/Decisions.md",
+      "title": "Decisions",
+      "ctime": 1795482000001
+    },
+    {
+      "type": "file",
+      "path": "20_Playbooks_and_Tools/Resolve a mismatched receipt and invoice.md",
+      "title": "Invoice exceptions",
+      "ctime": 1795482000002
+    },
+    {
+      "type": "file",
+      "path": "LLM_ACCESS.md",
+      "title": "AI access",
+      "ctime": 1795482000003
+    }
+  ]
+}

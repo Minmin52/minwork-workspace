@@ -1,0 +1,4 @@
+﻿row_id,simulation,supplier_key,legal_identity,legal_name,case_id,item,purchase_unit,each_per_purchase_unit,quantity,invoice_currency,net_price,payment_reference,contact_source
+D15-01,SIMULATED DRAFT NOT RELEASED,SIM-G103,SIMREG-G103,Cobalt Technical Systems Ltd,NG-27,C-ITEM-NG01,PACK5,5,20,USD,525,PAYREF-G-A,C-CONTACT-G01
+D15-02,SIMULATED DRAFT NOT RELEASED,SIM-S201,SIMREG-S201,Meadow Facility Services Ltd,NS-27,C-ITEM-NS01,MONTH,,12,USD,1137.50,PAYREF-S-A,C-CONTACT-S01
+D15-03,SIMULATED DRAFT NOT RELEASED,SIM-G103-DUP,SIMREG-G103,Cobalt Technical Systems Ltd,NG-27,C-ITEM-NG01,EACH,1,20,EUR,525,PAYREF-G-B,CB-NEW-CHANNEL-99

@@ -1,0 +1,11 @@
+{
+  "nodes": 25,
+  "edges": 34,
+  "communities": 5,
+  "directed": true,
+  "confidence": {
+    "EXTRACTED": 32,
+    "INFERRED": 2
+  },
+  "semantic_token_usage": null
+}

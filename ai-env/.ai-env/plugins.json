@@ -1,0 +1,8 @@
+{
+  "portable": [
+    {
+      "packagePath": "pilot/plugins/repo-continuity",
+      "marketplacePath": "pilot"
+    }
+  ]
+}

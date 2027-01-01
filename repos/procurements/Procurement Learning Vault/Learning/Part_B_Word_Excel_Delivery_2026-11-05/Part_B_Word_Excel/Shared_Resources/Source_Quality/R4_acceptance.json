@@ -1,0 +1,296 @@
+{
+  "status": "R4_ACCEPTED",
+  "date": "2026-10-28",
+  "checked_utc": "2026-10-28T11:56:30.388523+00:00",
+  "scope": "B09-B16 and R4 inputs/models/tools only; fullPartB goal incomplete",
+  "accepted_lesson_ids": [
+    "B09",
+    "B10",
+    "B11",
+    "B12",
+    "B13",
+    "B14",
+    "B15",
+    "B16"
+  ],
+  "lesson_files": [
+    {
+      "file": "02_R4/B09_lesson.md",
+      "sha256": "87f9f1459cb657b3d4132c4a91eb8d989d1510dcd6950725fdeff5b9d0f77dff",
+      "content_accepted": true
+    },
+    {
+      "file": "02_R4/B09_solutions.md",
+      "sha256": "8857a6598ef3cc01ebaa5f39ee3742db541813d91972de20aa2715d345816ef9",
+      "content_accepted": true
+    },
+    {
+      "file": "02_R4/B10_lesson.md",
+      "sha256": "9174551191e0a223305c4dd25383182a2ef42b8457849c1dba3cb8ce95247c22",
+      "content_accepted": true
+    },
+    {
+      "file": "02_R4/B10_solutions.md",
+      "sha256": "b51b4650558568a8fb840472a7ab68fbbca63eccbe978cbed4f68ac564253ca0",
+      "content_accepted": true
+    },
+    {
+      "file": "02_R4/B11_lesson.md",
+      "sha256": "93bb7274c3d904ca81e822d1ecf0d452c376fe54a0136077b631e528e56cd784",
+      "content_accepted": true
+    },
+    {
+      "file": "02_R4/B11_solutions.md",
+      "sha256": "7f7ab7d1ed5d474f7c9eb5bedf45d702297f8b790e4e69e58e9c4bc8a8a2da3b",
+      "content_accepted": true
+    },
+    {
+      "file": "02_R4/B12_lesson.md",
+      "sha256": "e936d4ed8461f82a5c232d26f8e94bc76a7e3030a68da1316e71eb3a156b6e41",
+      "content_accepted": true
+    },
+    {
+      "file": "02_R4/B12_solutions.md",
+      "sha256": "60fbf7618abce9e240c6656d2213cd55f1bd550299b8735156b0358bbd538513",
+      "content_accepted": true
+    },
+    {
+      "file": "02_R4/B13_lesson.md",
+      "sha256": "91636d4732130b617e328ff4b3ef0fdd4455cb23fa4a93dd34d7d211f0c64074",
+      "content_accepted": true
+    },
+    {
+      "file": "02_R4/B13_solutions.md",
+      "sha256": "838f311f70e886fa9205c04d8441151f0c01080498206355b5484166e38396a3",
+      "content_accepted": true
+    },
+    {
+      "file": "02_R4/B14_lesson.md",
+      "sha256": "6077056f3beff0bb3311277fe1cab0bb11da95c25bb1074813e66d84efebff9c",
+      "content_accepted": true
+    },
+    {
+      "file": "02_R4/B14_solutions.md",
+      "sha256": "7b37ce1a0a6c6c7873c5d89f23cae7d5a4960773b60575e416b7fd12d44908fc",
+      "content_accepted": true
+    },
+    {
+      "file": "02_R4/B15_lesson.md",
+      "sha256": "ce72c8f19eef453ac9f3adc1361392032f89c4956c78e61e855ade5e2bb54072",
+      "content_accepted": true
+    },
+    {
+      "file": "02_R4/B15_solutions.md",
+      "sha256": "fcb4d763eb0873f5e9284132e605db9cd3f1fb415631c57c5113efe2c12d5f03",
+      "content_accepted": true
+    },
+    {
+      "file": "02_R4/B16_lesson.md",
+      "sha256": "ad9da721e8ce3bc912787e1c180a210fad8f7f451a6c50827e4d94ffb7631c83",
+      "content_accepted": true
+    },
+    {
+      "file": "02_R4/B16_solutions.md",
+      "sha256": "844f298b477530f401689941e7d192a67b292b1490ba6d39b2741b4cca5e225c",
+      "content_accepted": true
+    }
+  ],
+  "workbook_files": [
+    {
+      "file": "07_workbooks/R4_Due_Diligence_Learner.xlsx",
+      "sha256": "119def3dcb155df0235f3c597e8f7a22dbd45b805c9a3b65d9cf3b4c9e88dd80",
+      "formulas": 479,
+      "sheets": 7,
+      "native_checked_hash_matches": true
+    },
+    {
+      "file": "07_workbooks/R4_Due_Diligence_Model.xlsx",
+      "sha256": "bcf731f360da06c91c261cea6bdc301ed101e411039719beab8ad6e85b9066cc",
+      "formulas": 645,
+      "sheets": 7,
+      "native_checked_hash_matches": true
+    },
+    {
+      "file": "07_workbooks/R4_Sourcing_Controls_Learner.xlsx",
+      "sha256": "347d0beb283303d94e681d187707b8897ea8f098d973e40b4dbea91d4f0798ff",
+      "formulas": 1529,
+      "sheets": 5,
+      "native_checked_hash_matches": true
+    },
+    {
+      "file": "07_workbooks/R4_Sourcing_Controls_Model.xlsx",
+      "sha256": "697dca0347a87099bc91c8d11fb0ae8872473213438a220ff13f8ef34e8a1391",
+      "formulas": 1547,
+      "sheets": 5,
+      "native_checked_hash_matches": true
+    }
+  ],
+  "core_minutes": 2400,
+  "core_hours": 40,
+  "formulas": 4200,
+  "native_base_expected_cells": 989,
+  "native_dynamic_scenarios": 16,
+  "png_views": 80,
+  "sheets": 24,
+  "independent_checks": {
+    "static_markdown_files": 25,
+    "broken_local_links": 0,
+    "internal_citation_tokens": 0,
+    "B11_raw_csv_model_fields_recalculated": 126,
+    "actual_workbook_readonly_bindings": 61,
+    "workbook_files": 4,
+    "all_passed": true,
+    "native_visual_boundary": "Workbook agent separately owns native recalculation, mutation and visual QA; reviewer did not perform those operations."
+  },
+  "reviewed_material_manifest": [
+    {
+      "file": "02_R4\\B09_lesson.md",
+      "sha256": "87f9f1459cb657b3d4132c4a91eb8d989d1510dcd6950725fdeff5b9d0f77dff",
+      "word_count": 1901
+    },
+    {
+      "file": "02_R4\\B09_solutions.md",
+      "sha256": "8857a6598ef3cc01ebaa5f39ee3742db541813d91972de20aa2715d345816ef9",
+      "word_count": 1629
+    },
+    {
+      "file": "02_R4\\B10_lesson.md",
+      "sha256": "9174551191e0a223305c4dd25383182a2ef42b8457849c1dba3cb8ce95247c22",
+      "word_count": 1602
+    },
+    {
+      "file": "02_R4\\B10_solutions.md",
+      "sha256": "b51b4650558568a8fb840472a7ab68fbbca63eccbe978cbed4f68ac564253ca0",
+      "word_count": 1649
+    },
+    {
+      "file": "02_R4\\B11_lesson.md",
+      "sha256": "93bb7274c3d904ca81e822d1ecf0d452c376fe54a0136077b631e528e56cd784",
+      "word_count": 1661
+    },
+    {
+      "file": "02_R4\\B11_solutions.md",
+      "sha256": "7f7ab7d1ed5d474f7c9eb5bedf45d702297f8b790e4e69e58e9c4bc8a8a2da3b",
+      "word_count": 1510
+    },
+    {
+      "file": "02_R4\\B12_lesson.md",
+      "sha256": "e936d4ed8461f82a5c232d26f8e94bc76a7e3030a68da1316e71eb3a156b6e41",
+      "word_count": 1676
+    },
+    {
+      "file": "02_R4\\B12_solutions.md",
+      "sha256": "60fbf7618abce9e240c6656d2213cd55f1bd550299b8735156b0358bbd538513",
+      "word_count": 1527
+    },
+    {
+      "file": "02_R4\\B13_lesson.md",
+      "sha256": "91636d4732130b617e328ff4b3ef0fdd4455cb23fa4a93dd34d7d211f0c64074",
+      "word_count": 1676
+    },
+    {
+      "file": "02_R4\\B13_solutions.md",
+      "sha256": "838f311f70e886fa9205c04d8441151f0c01080498206355b5484166e38396a3",
+      "word_count": 1477
+    },
+    {
+      "file": "02_R4\\B14_lesson.md",
+      "sha256": "6077056f3beff0bb3311277fe1cab0bb11da95c25bb1074813e66d84efebff9c",
+      "word_count": 1645
+    },
+    {
+      "file": "02_R4\\B14_solutions.md",
+      "sha256": "7b37ce1a0a6c6c7873c5d89f23cae7d5a4960773b60575e416b7fd12d44908fc",
+      "word_count": 1940
+    },
+    {
+      "file": "02_R4\\B15_lesson.md",
+      "sha256": "ce72c8f19eef453ac9f3adc1361392032f89c4956c78e61e855ade5e2bb54072",
+      "word_count": 1708
+    },
+    {
+      "file": "02_R4\\B15_solutions.md",
+      "sha256": "fcb4d763eb0873f5e9284132e605db9cd3f1fb415631c57c5113efe2c12d5f03",
+      "word_count": 1750
+    },
+    {
+      "file": "02_R4\\B16_lesson.md",
+      "sha256": "ad9da721e8ce3bc912787e1c180a210fad8f7f451a6c50827e4d94ffb7631c83",
+      "word_count": 1922
+    },
+    {
+      "file": "02_R4\\B16_solutions.md",
+      "sha256": "844f298b477530f401689941e7d192a67b292b1490ba6d39b2741b4cca5e225c",
+      "word_count": 2288
+    },
+    {
+      "file": "08_templates\\T04_market_review.md",
+      "sha256": "f4b9f0d284fdc2ad6583c3d05c9a9c56c620e9d8b93b5cbe249b4207202ca8dc",
+      "word_count": 630
+    },
+    {
+      "file": "08_templates\\model\\T04_market_review_example.md",
+      "sha256": "c0209cb20f3926b76ef9c80cada44ab99e147142b95c7862c138094d24cc88ac",
+      "word_count": 1271
+    },
+    {
+      "file": "08_templates\\T05_due_diligence.md",
+      "sha256": "3a5c3a8b8334dc794d1c3d399fc244a8c6684faafc38c8fbafee543f3deb4b8b",
+      "word_count": 737
+    },
+    {
+      "file": "08_templates\\model\\T05_due_diligence_example.md",
+      "sha256": "f53ed595ebcceb52cb3b177d992729a62596927f3ad9a281494e50571c3a29dd",
+      "word_count": 1185
+    },
+    {
+      "file": "08_templates\\T06_sourcing_controls.md",
+      "sha256": "ab9ce3b44adb63672307af209a0482ffd321c80da7df088c27ed554b5668f84a",
+      "word_count": 683
+    },
+    {
+      "file": "08_templates\\model\\T06_sourcing_controls_example.md",
+      "sha256": "598ca6bf3ebc675e1dcbd5a1bcc453839daea79a84566f530d3191bdf3c86206",
+      "word_count": 1805
+    },
+    {
+      "file": "08_templates\\T07_sourcing_plan.md",
+      "sha256": "67569e8914af60bb2157122c7a07e1aad4ffb0f68c962c1fdfc8fe8bb8075b4b",
+      "word_count": 631
+    },
+    {
+      "file": "08_templates\\model\\T07_sourcing_plan_example.md",
+      "sha256": "0a53da4b093536776759c2dad4b4aedd7f5757b2d39e7612f3747c11dd747672",
+      "word_count": 1693
+    },
+    {
+      "file": "05_shared\\SG1_review_and_closure.md",
+      "sha256": "f49599458e965a75536e562b405ab0d190dca8d8378d6cdbbde20005d164be8e",
+      "word_count": 2077
+    },
+    {
+      "file": "07_workbooks/R4_Due_Diligence_Learner.xlsx",
+      "sha256": "119def3dcb155df0235f3c597e8f7a22dbd45b805c9a3b65d9cf3b4c9e88dd80"
+    },
+    {
+      "file": "07_workbooks/R4_Due_Diligence_Model.xlsx",
+      "sha256": "bcf731f360da06c91c261cea6bdc301ed101e411039719beab8ad6e85b9066cc"
+    },
+    {
+      "file": "07_workbooks/R4_Sourcing_Controls_Learner.xlsx",
+      "sha256": "347d0beb283303d94e681d187707b8897ea8f098d973e40b4dbea91d4f0798ff"
+    },
+    {
+      "file": "07_workbooks/R4_Sourcing_Controls_Model.xlsx",
+      "sha256": "697dca0347a87099bc91c8d11fb0ae8872473213438a220ff13f8ef34e8a1391"
+    }
+  ],
+  "root_visual_sample": "Four primary learner/model views inspected; workbook author inspected representative views of every24 worksheet and wide sections across80 PNGs",
+  "limits": [
+    "Excel Desktop not directly opened; native LibreOffice Calc26.2.6.3 and HTML/Edge visual fallback used",
+    "No real supplier checks, approvals, spending, readiness, award, learner pass or competence established",
+    "OriginalOct27 source access plus actual targetedOct28 supplements support content; absent author-wide reread report is not treated as evidence"
+  ],
+  "H03_status": "OPEN atR4handoff; actual final common RFx/criteria/terms approval required inR5 before issue",
+  "full_goal_complete": false
+}

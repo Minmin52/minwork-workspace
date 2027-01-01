@@ -1,0 +1,9 @@
+category_raw,category_normalized,taxonomy,status
+IT Equip.,IT hardware,NS-CAT-v1.0,SIMULATED classification rule
+IT Support,IT support,NS-CAT-v1.0,SIMULATED classification rule
+Cleaning,Facilities cleaning,NS-CAT-v1.0,SIMULATED classification rule
+Office Supplies,Office consumables,NS-CAT-v1.0,SIMULATED classification rule
+Training Material,Training materials,NS-CAT-v1.0,SIMULATED classification rule
+Power,Utilities,NS-CAT-v1.0,SIMULATED classification rule
+Facilities Repair,Facilities repair,NS-CAT-v1.0,SIMULATED classification rule
+Travel,Business travel,NS-CAT-v1.0,SIMULATED classification rule

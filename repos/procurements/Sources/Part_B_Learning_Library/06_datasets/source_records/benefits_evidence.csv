@@ -1,0 +1,7 @@
+﻿evidence_id,evidence_type,content,status
+FBN-01,Approved comparison baseline,"SIMULATED future illustration only: Finance approves USD14000 net delivered for 20 identical complete units, same period, location and scope. This baseline is independent of option TCO-A.",FICTIONAL_APPROVED
+GR-F01,Acceptance,SIMULATED future illustration: all20 complete units accepted against the same scope; no rejected units or pending replacements.,FICTIONAL_ACCEPTED
+INV-F01,Validated invoice,"SIMULATED future illustration: USD13850 net delivered for20; invoice matched, recoverable tax excluded, no outstanding price/quantity dispute or credit.",FICTIONAL_VALIDATED
+IMPL-F01,Incremental implementation evidence,"SIMULATED future illustration: USD100 additional cash implementation cost, excluded from both FBN-01 and INV-F01. Deduct exactly once.",FICTIONAL_VALIDATED
+FIN-F01,Finance validation,"SIMULATED future illustration: Fran prepares and Eli validates the same-scope, quantity, period, accepted-invoice and incremental-cost evidence in FBN-01, GR-F01, INV-F01 and IMPL-F01. The learner must calculate the net amount once from those records. This exercise does not assert an actual procurement, payment or real Finance signoff.",FICTIONAL_FINANCE_VERIFIED
+CA-01,Uncommitted renewal comparison,"SIMULATED same-scope 20-unit indicative renewal price USD740 each versus proposed USD680 each; identical delivery separately excluded. Evidence is a counterfactual proposal, not historic paid cost.",FICTIONAL_UNCOMMITTED

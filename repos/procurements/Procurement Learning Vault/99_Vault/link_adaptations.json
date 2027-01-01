@@ -1,0 +1,1126 @@
+[
+  {
+    "path": "Learning/ABC_Source_Libraries.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Learning/Part_C_START_HERE.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/00_Course_Hub/ABC_Course_Map.md",
+    "links_adapted": 42
+  },
+  {
+    "path": "Sources/00_Course_Hub/AB_to_C_Handover.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/00_Course_Hub/C_to_D_Handover.md",
+    "links_adapted": 10
+  },
+  {
+    "path": "Sources/00_Course_Hub/Folder_Structure_Decision.md",
+    "links_adapted": 14
+  },
+  {
+    "path": "Sources/00_Course_Hub/Part_A_Entry.md",
+    "links_adapted": 8
+  },
+  {
+    "path": "Sources/00_Course_Hub/Part_B_Entry.md",
+    "links_adapted": 10
+  },
+  {
+    "path": "Sources/00_Course_Hub/README.md",
+    "links_adapted": 25
+  },
+  {
+    "path": "Sources/00_Course_Hub/Template_Reuse_Guide.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/file_index.md",
+    "links_adapted": 103
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/README.md",
+    "links_adapted": 25
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/file_index.md",
+    "links_adapted": 186
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/README.md",
+    "links_adapted": 14
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/README.md",
+    "links_adapted": 31
+  },
+  {
+    "path": "Sources/01_Shared/Case_Master/C00_Practice_Baseline_v1.0.md",
+    "links_adapted": 24
+  },
+  {
+    "path": "Sources/01_Shared/Case_Master/C01_Simulated_Process_and_Mandate_v1.0.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/01_Shared/Case_Master/C02_BATNA_Reconfirmations_v1.0.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/01_Shared/Case_Master/R7_Mobilization_and_Transition_v1.0.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/01_Shared/Case_Master/R7_Mock_Contract_Extract_v1.0.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/01_Shared/Case_Master/R8_Branch_and_Evidence_Guide_v1.0.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/01_Shared/Sources/README.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/01_Shared/Sources/Research_Verification_Notes.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/01_Shared/Case_Master/90_Model_States/R6_Standardized_Handover_v1.0.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/01_Shared/Case_Master/90_Model_States/R7_Standardized_Implementation_v1.0.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/00_course/course_guide.md",
+    "links_adapted": 15
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/00_course/coverage_matrix.md",
+    "links_adapted": 49
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/00_course/eight_week_schedule.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/00_course/lesson_index.md",
+    "links_adapted": 32
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/01_diagnostic/diagnostic.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/01_diagnostic/diagnostic_solutions.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/02_R0/L01_lesson.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/02_R0/L01_solutions.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/02_R0/L02_lesson.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/02_R0/L02_solutions.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/02_R0/L03_lesson.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/02_R0/L03_solutions.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/02_R0/L04_lesson.md",
+    "links_adapted": 10
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/02_R0/L04_solutions.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/03_R1/L05_lesson.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/03_R1/L05_solutions.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/03_R1/L06_lesson.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/03_R1/L06_solutions.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/03_R1/L07_lesson.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/03_R1/L07_solutions.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/03_R1/L08_lesson.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/03_R1/L08_solutions.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/03_R1/L09_lesson.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/03_R1/L09_solutions.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/03_R1/L10_lesson.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/03_R1/L10_solutions.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/04_R2/L11_lesson.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/04_R2/L11_solutions.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/04_R2/L12_lesson.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/04_R2/L12_solutions.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/04_R2/L13_lesson.md",
+    "links_adapted": 8
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/04_R2/L13_solutions.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/04_R2/L14_lesson.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/04_R2/L14_solutions.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/04_R2/L15_lesson.md",
+    "links_adapted": 8
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/04_R2/L15_solutions.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/04_R2/L16_lesson.md",
+    "links_adapted": 15
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/04_R2/L16_solutions.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/05_shared/acceptance_evidence.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/05_shared/case_brief.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/05_shared/policy_and_frameworks.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/06_datasets/annex_evidence_dictionary.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/06_datasets/dataset_catalog.md",
+    "links_adapted": 19
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/06_datasets/data_dictionary.md",
+    "links_adapted": 9
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/06_datasets/transaction_source_notes.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/07_templates/T01_quotes_and_data_quality.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/07_templates/T02_clarification.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/07_templates/T03_process_raci_authority.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/07_templates/T04_request_and_order.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/07_templates/T05_receipt_acceptance_invoice.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/07_templates/T06_exception_decision_risk_change.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/07_templates/T07_need_and_stakeholders.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/07_templates/T08_specification_and_sow.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/07_templates/T09_acceptance_kpi_timeline.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/07_templates/T10_feedback_revision.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/07_templates/template_library.md",
+    "links_adapted": 13
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/08_G1/G1_assessment.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/08_G1/G1_solutions.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/08_G1/reassessment.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/08_G1/reassessment_solutions.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/08_G1/rubric_and_remediation.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/09_quality/completion_audit.md",
+    "links_adapted": 27
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/09_quality/coverage_independent_review.md",
+    "links_adapted": 41
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/09_quality/planning_review.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/09_quality/progress_tracker.md",
+    "links_adapted": 25
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/09_quality/quality_report.md",
+    "links_adapted": 13
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/09_quality/r2_independent_review.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/09_quality/source_register.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_A_Learning_Library/09_quality/template_independent_review.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/00_course/course_guide.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/00_course/coverage_matrix.md",
+    "links_adapted": 100
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/00_course/learner_index.md",
+    "links_adapted": 27
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/00_course/Part_C_handover.md",
+    "links_adapted": 21
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/00_course/readiness_check.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/00_course/readiness_solutions.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/00_course/solutions_index.md",
+    "links_adapted": 32
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B01_lesson.md",
+    "links_adapted": 13
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B01_solutions.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B02_lesson.md",
+    "links_adapted": 9
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B02_solutions.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B03_lesson.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B03_solutions.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B04_lesson.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B04_solutions.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B05_lesson.md",
+    "links_adapted": 8
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B05_solutions.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B06_lesson.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B06_solutions.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B07_lesson.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B07_solutions.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B08_lesson.md",
+    "links_adapted": 8
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/01_R3/B08_solutions.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B09_lesson.md",
+    "links_adapted": 10
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B09_solutions.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B10_lesson.md",
+    "links_adapted": 11
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B10_solutions.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B11_lesson.md",
+    "links_adapted": 12
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B11_solutions.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B12_lesson.md",
+    "links_adapted": 15
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B12_solutions.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B13_lesson.md",
+    "links_adapted": 11
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B13_solutions.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B14_lesson.md",
+    "links_adapted": 12
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B14_solutions.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B15_lesson.md",
+    "links_adapted": 9
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B15_solutions.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B16_lesson.md",
+    "links_adapted": 15
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/02_R4/B16_solutions.md",
+    "links_adapted": 23
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/03_R5/B17_lesson.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/03_R5/B18_lesson.md",
+    "links_adapted": 8
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/03_R5/B19_lesson.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/03_R5/B20_lesson.md",
+    "links_adapted": 11
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/03_R5/B21_lesson.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/03_R5/B21_solutions.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/03_R5/B22_lesson.md",
+    "links_adapted": 8
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/03_R5/B23_lesson.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/03_R5/B24_lesson.md",
+    "links_adapted": 13
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/03_R5/B24_solutions.md",
+    "links_adapted": 10
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/04_G2/G2_inputs.md",
+    "links_adapted": 12
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/04_G2/G2_learner.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/04_G2/G2_reassessment_inputs.md",
+    "links_adapted": 12
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/04_G2/G2_reassessment_learner.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/04_G2/G2_reassessment_solutions_assessor.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/04_G2/G2_remediation.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/04_G2/G2_solutions_assessor.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/05_shared/benefits_planning_memo.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/05_shared/goods_supplier_dossiers.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/05_shared/market_evidence_pack.md",
+    "links_adapted": 9
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/05_shared/market_input_dictionary.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/05_shared/R4_supporting_records.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/05_shared/R5_correspondence.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/05_shared/R5_goods_offers.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/05_shared/R5_release_and_method.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/05_shared/R5_services_offers.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/05_shared/RFx_goods_pack.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/05_shared/RFx_services_pack.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/05_shared/services_supplier_dossiers.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/05_shared/SG1_review_and_closure.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/05_shared/sourcing_policy.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/06_datasets/data_dictionary.md",
+    "links_adapted": 10
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/07_workbooks/README.md",
+    "links_adapted": 20
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/T01_spend_controls.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/T02_cost_TCO_sensitivity.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/T03_benefits_baseline.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/T04_market_review.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/T05_due_diligence.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/T06_sourcing_controls.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/T07_sourcing_plan.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/T08_rfx_and_response.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/T09_evaluation_and_moderation.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/T10_recommendation_and_handover.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/09_quality/final_coverage_audit.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/09_quality/G2_acceptance.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/09_quality/progress_tracker.md",
+    "links_adapted": 52
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/09_quality/quality_report.md",
+    "links_adapted": 11
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/09_quality/R3_acceptance.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/09_quality/R4_acceptance.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/09_quality/R5_practice_acceptance.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/09_quality/source_register.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/model/T01_spend_controls_example.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/model/T02_cost_TCO_sensitivity_example.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/model/T03_benefits_baseline_example.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/model/T04_market_review_example.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/model/T05_due_diligence_example.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/model/T06_sourcing_controls_example.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/model/T07_sourcing_plan_example.md",
+    "links_adapted": 10
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/model/T08_rfx_and_response_example.md",
+    "links_adapted": 13
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/model/T09_evaluation_and_moderation_example.md",
+    "links_adapted": 9
+  },
+  {
+    "path": "Sources/Part_B_Learning_Library/08_templates/model/T10_recommendation_and_handover_example.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/00_course/10_Week_Schedule.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/00_course/Course_Guide.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/00_course/Learner_Index.md",
+    "links_adapted": 26
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/04_G3/README.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/90_Assessor_Index/README.md",
+    "links_adapted": 53
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/99_Quality_and_Progress/File_Manifest.md",
+    "links_adapted": 238
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/99_Quality_and_Progress/Integration_and_Verification_Report.md",
+    "links_adapted": 18
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/99_Quality_and_Progress/Objective_Audit_Summary.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/99_Quality_and_Progress/README.md",
+    "links_adapted": 14
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C01_Negotiation_Readiness/01_Learner.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C01_Negotiation_Readiness/02_Practice.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C01_Negotiation_Readiness/README.md",
+    "links_adapted": 17
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C02_Targets_and_Alternatives/01_Learner.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C02_Targets_and_Alternatives/02_Practice.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C02_Targets_and_Alternatives/README.md",
+    "links_adapted": 18
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C03_Conditional_Package_Trades/01_Learner.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C03_Conditional_Package_Trades/02_Practice.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C03_Conditional_Package_Trades/README.md",
+    "links_adapted": 21
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C04_Round_One_Negotiation/01_Learner.md",
+    "links_adapted": 8
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C04_Round_One_Negotiation/02_Practice.md",
+    "links_adapted": 10
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C04_Round_One_Negotiation/README.md",
+    "links_adapted": 11
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C05_Round_Two_and_Changed_Terms/01_Learner.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C05_Round_Two_and_Changed_Terms/02_Practice.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C05_Round_Two_and_Changed_Terms/README.md",
+    "links_adapted": 8
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C06_Package_Defense_and_Handover/01_Learner.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C06_Package_Defense_and_Handover/02_Practice.md",
+    "links_adapted": 9
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C06_Package_Defense_and_Handover/README.md",
+    "links_adapted": 10
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C01_Negotiation_Readiness/03_Inputs/C01_Starter_and_Readiness_v1.0.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C02_Targets_and_Alternatives/03_Inputs/C02_Analyst_Tasks_v1.0.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C02_Targets_and_Alternatives/90_Solutions/Worked_Solutions.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C03_Conditional_Package_Trades/03_Inputs/C03_Package_Exercises_v1.0.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C03_Conditional_Package_Trades/90_Solutions/Worked_Solutions.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C04_Round_One_Negotiation/03_Inputs/01_Buyer_and_Observer_Roles.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C04_Round_One_Negotiation/90_Solutions/Worked_Solutions.md",
+    "links_adapted": 7
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C05_Round_Two_and_Changed_Terms/90_Solutions/Worked_Solutions.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/01_R6/C06_Package_Defense_and_Handover/90_Solutions/Worked_Solutions.md",
+    "links_adapted": 9
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C07_Terms_Reconciliation/01_Learner.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C07_Terms_Reconciliation/README.md",
+    "links_adapted": 14
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C08_Scope_Price_and_Change/01_Learner.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C08_Scope_Price_and_Change/README.md",
+    "links_adapted": 13
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C09_Acceptance_Payment_and_Warranty/01_Learner.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C09_Acceptance_Payment_and_Warranty/README.md",
+    "links_adapted": 15
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C10_Specialist_Contract_Review/01_Learner.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C10_Specialist_Contract_Review/README.md",
+    "links_adapted": 15
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C11_Obligations_and_Owners/01_Learner.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C11_Obligations_and_Owners/README.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C12_Mobilization_and_Transition/01_Learner.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C12_Mobilization_and_Transition/README.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C13_Performance_Measurement_Setup/01_Learner.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C13_Performance_Measurement_Setup/README.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C14_Implementation_Rehearsal/01_Learner.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C14_Implementation_Rehearsal/README.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C07_Terms_Reconciliation/90_Solutions/Worked_Solutions.md",
+    "links_adapted": 6
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C08_Scope_Price_and_Change/90_Solutions/Worked_Solutions.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C09_Acceptance_Payment_and_Warranty/90_Solutions/Worked_Solutions.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C10_Specialist_Contract_Review/90_Solutions/Worked_Solutions.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C13_Performance_Measurement_Setup/03_Inputs/01_Measurement_Design_Brief.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/02_R7/C14_Implementation_Rehearsal/90_Solutions/Worked_Solutions.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C15_Process_and_Master_Data/02_Practice.md",
+    "links_adapted": 5
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C15_Process_and_Master_Data/README.md",
+    "links_adapted": 13
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C16_Linked_Transaction_Chains/02_Practice.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C16_Linked_Transaction_Chains/README.md",
+    "links_adapted": 15
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C17_Invoice_and_Receipt_Exceptions/01_Learner.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C17_Invoice_and_Receipt_Exceptions/02_Practice.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C17_Invoice_and_Receipt_Exceptions/README.md",
+    "links_adapted": 15
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C18_Duplicates_Credits_and_Bank_Changes/01_Learner.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C18_Duplicates_Credits_and_Bank_Changes/02_Practice.md",
+    "links_adapted": 4
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C18_Duplicates_Credits_and_Bank_Changes/README.md",
+    "links_adapted": 13
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C19_Fresh_G3_Assessment/01_Learner.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C19_Fresh_G3_Assessment/02_Practice.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C19_Fresh_G3_Assessment/README.md",
+    "links_adapted": 13
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C20_Defense_Revision_and_Handover/01_Learner.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C20_Defense_Revision_and_Handover/02_Practice.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C20_Defense_Revision_and_Handover/README.md",
+    "links_adapted": 10
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C16_Linked_Transaction_Chains/03_Inputs/C16_Transaction_Source_Pack_v1.0.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C19_Fresh_G3_Assessment/90_Solutions/Worked_Solutions.md",
+    "links_adapted": 11
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/03_R8/C20_Defense_Revision_and_Handover/90_Solutions/Worked_Solutions.md",
+    "links_adapted": 10
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/04_G3/01_Assessment/README.md",
+    "links_adapted": 11
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/04_G3/02_Reassessment/README.md",
+    "links_adapted": 11
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/04_G3/90_Assessor/README.md",
+    "links_adapted": 8
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/04_G3/90_Assessor/Rubric_and_Scoring.md",
+    "links_adapted": 1
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/04_G3/01_Assessment/03_Inputs/Packet_1_Requirements_and_Proposals_v1.0.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/04_G3/01_Assessment/03_Inputs/Packet_2_Standardized_Transactions_v1.0.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/04_G3/01_Assessment/90_Solutions/Model_Responses.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/04_G3/02_Reassessment/03_Inputs/Packet_1_Requirements_and_Proposals_v1.0.md",
+    "links_adapted": 3
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/04_G3/02_Reassessment/03_Inputs/Packet_2_Standardized_Transactions_v1.0.md",
+    "links_adapted": 2
+  },
+  {
+    "path": "Sources/Part_C_Learning_Library/04_G3/02_Reassessment/90_Solutions/Model_Responses.md",
+    "links_adapted": 2
+  }
+]

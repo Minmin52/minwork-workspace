@@ -1,0 +1,65 @@
+﻿{
+  "revision": "2026-12-22.85e7695ba015",
+  "endpoints": [
+    {
+      "node_id": "k_units",
+      "record_id": "K-UNITS",
+      "title": "Put packs and eaches on a common basis",
+      "path": "10_Knowledge/Put packs and eaches on a common basis.md",
+      "case_id": "",
+      "source_id": "S-L01",
+      "source_version": "1.0",
+      "source_location": "L30-L39"
+    },
+    {
+      "node_id": "k_fx",
+      "record_id": "K-FX",
+      "title": "Find why an exchange rate reverses a TCO ranking",
+      "path": "10_Knowledge/Find why an exchange rate reverses a TCO ranking.md",
+      "case_id": "",
+      "source_id": "S-B06",
+      "source_version": "1.0",
+      "source_location": "L29-L34"
+    }
+  ],
+  "status": 0,
+  "graphify_output": "Shortest path (3 hops):\n  Put packs and eaches on a common basis --produces [EXTRACTED]--> Normalize supplier offers before comparing price --produces [EXTRACTED]--> Compare total cost over an equivalent service period --produces [EXTRACTED]--> Find why an exchange rate reverses a TCO ranking\nPath confidence: EXTRACTED (weakest hop 1: produces)",
+  "reviewed_hops": [
+    {
+      "source_record": "K-UNITS",
+      "target_record": "K-QUOTE",
+      "relation": "produces",
+      "source_id": "S-L02",
+      "source_version": "1.0",
+      "locator": "L30-L37",
+      "case_id": "general method",
+      "provenance": "EXTRACTED",
+      "review_status": "source_checked_for_scope",
+      "scope_reason": "The common comparison uses stated pack and usable quantity before ranking."
+    },
+    {
+      "source_record": "K-QUOTE",
+      "target_record": "K-TCO",
+      "relation": "produces",
+      "source_id": "S-B05",
+      "source_version": "1.0",
+      "locator": "L21-L37",
+      "case_id": "B05 anonymous goods options",
+      "provenance": "EXTRACTED",
+      "review_status": "source_checked_for_scope",
+      "scope_reason": "A common specification and price basis allow whole-life comparison."
+    },
+    {
+      "source_record": "K-TCO",
+      "target_record": "K-FX",
+      "relation": "produces",
+      "source_id": "S-B06",
+      "source_version": "1.0",
+      "locator": "L35-L52",
+      "case_id": "B05/B06 anonymous goods options",
+      "provenance": "EXTRACTED",
+      "review_status": "source_checked_for_scope",
+      "scope_reason": "The checked three-year baseline feeds B06's changed-input test."
+    }
+  ]
+}

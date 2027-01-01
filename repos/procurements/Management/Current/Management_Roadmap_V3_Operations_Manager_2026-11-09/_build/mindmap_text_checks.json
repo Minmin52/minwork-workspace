@@ -1,0 +1,1591 @@
+[
+  {
+    "text": "OPERATIONS MANAGER | KNOWLEDGE MAP V3",
+    "x": 36,
+    "y": 802.89,
+    "size": 21,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "Vietnam • Agricultural food / FMCG distribution • Target context: 50-200 staff, 50-300bn VND revenue",
+    "x": 36,
+    "y": 779.89,
+    "size": 10.9,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "28 weeks × 12h = 336h. Professional terms in English; explanations, sources and gates in the Roadmap.",
+    "x": 36,
+    "y": 760.89,
+    "size": 9.8,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "OPERATIONS MANAGER",
+    "x": 595.28,
+    "y": 493,
+    "size": 12,
+    "max_width": 250
+  },
+  {
+    "text": "DECISIONS WITH EVIDENCE",
+    "x": 595.28,
+    "y": 471,
+    "size": 12,
+    "max_width": 250
+  },
+  {
+    "text": "Data • Cash • Stock • People",
+    "x": 595.28,
+    "y": 449,
+    "size": 10.4,
+    "max_width": 250
+  },
+  {
+    "text": "Read → Diagnose → Decide",
+    "x": 595.28,
+    "y": 427,
+    "size": 10.4,
+    "max_width": 250
+  },
+  {
+    "text": "Delegate → Review → Improve",
+    "x": 595.28,
+    "y": 405,
+    "size": 10.4,
+    "max_width": 250
+  },
+  {
+    "text": "Start: comparable AR baseline",
+    "x": 595.28,
+    "y": 383,
+    "size": 10.4,
+    "max_width": 250
+  },
+  {
+    "text": "M01  Financial Foundations",
+    "x": 48,
+    "y": 703,
+    "size": 11.4,
+    "max_width": 326
+  },
+  {
+    "text": "Weeks 1 • 12h",
+    "x": 48,
+    "y": 689,
+    "size": 9.2,
+    "max_width": null
+  },
+  {
+    "text": "• Manager scope & evidence",
+    "x": 48,
+    "y": 674.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• P&L, Balance Sheet, Cash Flow",
+    "x": 48,
+    "y": 662.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Units, ratios, cutoff",
+    "x": 48,
+    "y": 651.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Profit vs Cash; control totals",
+    "x": 48,
+    "y": 639.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "Output: E01 Financial Readout",
+    "x": 48,
+    "y": 626,
+    "size": 9.1,
+    "max_width": 326
+  },
+  {
+    "text": "Sources: S01, S29",
+    "x": 48,
+    "y": 615,
+    "size": 7.9,
+    "max_width": 326
+  },
+  {
+    "text": "M02  Data & Receivables",
+    "x": 48,
+    "y": 580,
+    "size": 11.4,
+    "max_width": 326
+  },
+  {
+    "text": "Weeks 2-4 • 36h",
+    "x": 48,
+    "y": 566,
+    "size": 9.2,
+    "max_width": null
+  },
+  {
+    "text": "• Grain, Keys, Quality, Ownership",
+    "x": 48,
+    "y": 551.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Invoice–Receipt–Allocation",
+    "x": 48,
+    "y": 539.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Aging, Snapshot, Reconciliation",
+    "x": 48,
+    "y": 528.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Excel Tables, Pivot, Power Query",
+    "x": 48,
+    "y": 516.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "Output: E02 Reconciled AR Pack",
+    "x": 48,
+    "y": 503,
+    "size": 9.1,
+    "max_width": 326
+  },
+  {
+    "text": "Sources: S06, S07, S08, S09, S10, S11, S12",
+    "x": 48,
+    "y": 492,
+    "size": 7.9,
+    "max_width": 326
+  },
+  {
+    "text": "M03  Cash Flow & Working Capital",
+    "x": 48,
+    "y": 457,
+    "size": 11.4,
+    "max_width": 326
+  },
+  {
+    "text": "Weeks 5-6 • 24h",
+    "x": 48,
+    "y": 443,
+    "size": 9.2,
+    "max_width": null
+  },
+  {
+    "text": "• 13-week Rolling Cash Forecast",
+    "x": 48,
+    "y": 428.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• AR, AP, PO, payroll, tax, debt",
+    "x": 48,
+    "y": 416.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Scenario, Minimum Cash, funding",
+    "x": 48,
+    "y": 405.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• DSO/DIO/DPO with valid bases",
+    "x": 48,
+    "y": 393.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "Output: E03 Cash Decision Pack",
+    "x": 48,
+    "y": 380,
+    "size": 9.1,
+    "max_width": 326
+  },
+  {
+    "text": "Sources: S02, S03",
+    "x": 48,
+    "y": 369,
+    "size": 7.9,
+    "max_width": 326
+  },
+  {
+    "text": "M04  Economics & Budget Control",
+    "x": 48,
+    "y": 334,
+    "size": 11.4,
+    "max_width": 326
+  },
+  {
+    "text": "Weeks 7-9 • 36h",
+    "x": 48,
+    "y": 320,
+    "size": 9.2,
+    "max_width": null
+  },
+  {
+    "text": "• SKU/Channel Contribution",
+    "x": 48,
+    "y": 305.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Relevant Cost; Cost-to-Serve",
+    "x": 48,
+    "y": 293.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Budget, Flexed Budget, Actual",
+    "x": 48,
+    "y": 282.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Price/Volume/Mix; action bridge",
+    "x": 48,
+    "y": 270.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "Output: E04 Budget Review Pack",
+    "x": 48,
+    "y": 257,
+    "size": 9.1,
+    "max_width": 326
+  },
+  {
+    "text": "Sources: S04, S05, S14, S33, S37",
+    "x": 48,
+    "y": 246,
+    "size": 7.9,
+    "max_width": 326
+  },
+  {
+    "text": "M05  Inventory, Capacity & Service",
+    "x": 48,
+    "y": 211,
+    "size": 11.4,
+    "max_width": 326
+  },
+  {
+    "text": "Weeks 10-12 • 36h",
+    "x": 48,
+    "y": 197,
+    "size": 9.2,
+    "max_width": null
+  },
+  {
+    "text": "• Lot, FEFO, Quality Hold, Recall",
+    "x": 48,
+    "y": 182.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Forecast, Review Period, MOQ",
+    "x": 48,
+    "y": 170.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Inventory Position; cash limits",
+    "x": 48,
+    "y": 159.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Capacity, bottleneck, OTIF, claims",
+    "x": 48,
+    "y": 147.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "Output: E05 Integrated Operating Plan",
+    "x": 48,
+    "y": 134,
+    "size": 9.1,
+    "max_width": 326
+  },
+  {
+    "text": "Sources: S13, S15, S16, S34, S35, S36",
+    "x": 48,
+    "y": 123,
+    "size": 7.9,
+    "max_width": 326
+  },
+  {
+    "text": "M06  Product & Category Management",
+    "x": 816.55,
+    "y": 703,
+    "size": 11.4,
+    "max_width": 326
+  },
+  {
+    "text": "Weeks 13-18 • 72h",
+    "x": 816.55,
+    "y": 689,
+    "size": 9.2,
+    "max_width": null
+  },
+  {
+    "text": "• SP01 Assortment Review",
+    "x": 816.55,
+    "y": 674.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• SP02 Customer Need & Proposition",
+    "x": 816.55,
+    "y": 662.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• SP03 Economics & Peak Funding",
+    "x": 816.55,
+    "y": 651.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• SP04–SP06 Pilot, Review, Decision",
+    "x": 816.55,
+    "y": 639.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "Output: E06 Product Decision Pack",
+    "x": 816.55,
+    "y": 626,
+    "size": 9.1,
+    "max_width": 326
+  },
+  {
+    "text": "Sources: S05, S17, S19, S20, S25, S26, S27, S28",
+    "x": 816.55,
+    "y": 615,
+    "size": 7.9,
+    "max_width": 326
+  },
+  {
+    "text": "M07  People & Stakeholder Management",
+    "x": 816.55,
+    "y": 580,
+    "size": 11.4,
+    "max_width": 326
+  },
+  {
+    "text": "Weeks 19-21 • 36h",
+    "x": 816.55,
+    "y": 566,
+    "size": 9.2,
+    "max_width": null
+  },
+  {
+    "text": "• Goals, Delegation, Decision Rights",
+    "x": 816.55,
+    "y": 551.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Coaching, Feedback, Performance",
+    "x": 816.55,
+    "y": 539.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Skills Matrix; Onboarding; backup",
+    "x": 816.55,
+    "y": 528.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Sales–Finance–Ops alignment",
+    "x": 816.55,
+    "y": 516.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "Output: E07 Team Management Pack",
+    "x": 816.55,
+    "y": 503,
+    "size": 9.1,
+    "max_width": 326
+  },
+  {
+    "text": "Sources: S29, S30, S31, S32",
+    "x": 816.55,
+    "y": 492,
+    "size": 7.9,
+    "max_width": 326
+  },
+  {
+    "text": "M08  Operating System & Improvement",
+    "x": 816.55,
+    "y": 457,
+    "size": 11.4,
+    "max_width": 326
+  },
+  {
+    "text": "Weeks 22-24 • 36h",
+    "x": 816.55,
+    "y": 443,
+    "size": 9.2,
+    "max_width": null
+  },
+  {
+    "text": "• SOP, RACI, Control, Exception",
+    "x": 816.55,
+    "y": 428.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• KPI, WBR, MBR, Decision Log",
+    "x": 816.55,
+    "y": 416.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• PDCA, Root Cause, Change Project",
+    "x": 816.55,
+    "y": 405.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Supplier Review; Risk; Continuity",
+    "x": 816.55,
+    "y": 393.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "Output: E08 Controlled Workflow",
+    "x": 816.55,
+    "y": 380,
+    "size": 9.1,
+    "max_width": 326
+  },
+  {
+    "text": "Sources: S13, S17, S18, S21, S30, S36, S38",
+    "x": 816.55,
+    "y": 369,
+    "size": 7.9,
+    "max_width": 326
+  },
+  {
+    "text": "M09  Systems, Automation & AI",
+    "x": 816.55,
+    "y": 334,
+    "size": 11.4,
+    "max_width": 326
+  },
+  {
+    "text": "Weeks 25-26 • 24h",
+    "x": 816.55,
+    "y": 320,
+    "size": 9.2,
+    "max_width": null
+  },
+  {
+    "text": "• Excel control & ERP literacy",
+    "x": 816.55,
+    "y": 305.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Trigger–Condition–Action",
+    "x": 816.55,
+    "y": 293.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Grounded AI; test set; approval",
+    "x": 816.55,
+    "y": 282.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Logging, duplicate guard, recovery",
+    "x": 816.55,
+    "y": 270.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "Output: E09 Tested Assistant",
+    "x": 816.55,
+    "y": 257,
+    "size": 9.1,
+    "max_width": 326
+  },
+  {
+    "text": "Sources: S07, S08, S10, S21, S22",
+    "x": 816.55,
+    "y": 246,
+    "size": 7.9,
+    "max_width": 326
+  },
+  {
+    "text": "M10  Execution & Manager Portfolio",
+    "x": 816.55,
+    "y": 211,
+    "size": 11.4,
+    "max_width": 326
+  },
+  {
+    "text": "Weeks 27-28 • 24h",
+    "x": 816.55,
+    "y": 197,
+    "size": 9.2,
+    "max_width": null
+  },
+  {
+    "text": "• 90-day Plan & Business Case",
+    "x": 816.55,
+    "y": 182.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Evidence, trade-offs, follow-up",
+    "x": 816.55,
+    "y": 170.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• JD Match; Case Interview; English",
+    "x": 816.55,
+    "y": 159.0,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "• Portfolio & team handover",
+    "x": 816.55,
+    "y": 147.5,
+    "size": 9.5,
+    "max_width": 326
+  },
+  {
+    "text": "Output: E10 Manager Evidence Pack",
+    "x": 816.55,
+    "y": 134,
+    "size": 9.1,
+    "max_width": 326
+  },
+  {
+    "text": "Sources: S29, S30, S39, S40, S42, S43, S44",
+    "x": 816.55,
+    "y": 123,
+    "size": 7.9,
+    "max_width": 326
+  },
+  {
+    "text": "CROSS-LINKS:  M02 → M03 → M04/M05 → M06  |  M07 → M08 → M09  |  M10 → next plan & review",
+    "x": 36,
+    "y": 90,
+    "size": 10.1,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "Procurement: Need → Specification → Sourcing / PO → Receipt / Lot → Sale / AR → Cash → Next Batch",
+    "x": 36,
+    "y": 70,
+    "size": 10.2,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "Habits for People, Quality, Controls and AI verification start in Week 1; module weeks mark deeper practice.",
+    "x": 36,
+    "y": 50,
+    "size": 9.6,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "10.11.2026 • Learning design, not a qualification or hiring guarantee. Optional BI/SQL depends on the actual role.",
+    "x": 36,
+    "y": 29,
+    "size": 9,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "PRODUCT & CATEGORY MANAGEMENT | CASH THROUGH THE CYCLE",
+    "x": 36,
+    "y": 802.89,
+    "size": 21,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "M06 • Weeks 13-18 • SP01-SP06 × 12h = 72h, already included in 336h",
+    "x": 36,
+    "y": 779.89,
+    "size": 10.9,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "Existing assortment + new SKU / Pack Size. Every decision checks demand, economics, cash, quality and capacity.",
+    "x": 36,
+    "y": 760.89,
+    "size": 9.8,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "PRODUCT → CASH",
+    "x": 595.28,
+    "y": 493,
+    "size": 12,
+    "max_width": 250
+  },
+  {
+    "text": "→ NEXT BATCH",
+    "x": 595.28,
+    "y": 471,
+    "size": 12,
+    "max_width": 250
+  },
+  {
+    "text": "Desirability • Feasibility",
+    "x": 595.28,
+    "y": 449,
+    "size": 10.4,
+    "max_width": 250
+  },
+  {
+    "text": "Viability • Funding",
+    "x": 595.28,
+    "y": 427,
+    "size": 10.4,
+    "max_width": 250
+  },
+  {
+    "text": "Cohort & collection maturity",
+    "x": 595.28,
+    "y": 405,
+    "size": 10.4,
+    "max_width": 250
+  },
+  {
+    "text": "Evidence → decision → review",
+    "x": 595.28,
+    "y": 383,
+    "size": 10.4,
+    "max_width": 250
+  },
+  {
+    "text": "SP01  Existing Assortment",
+    "x": 49,
+    "y": 700,
+    "size": 12,
+    "max_width": 324
+  },
+  {
+    "text": "Week 13 • 12h • Roadmap: sp01",
+    "x": 49,
+    "y": 684,
+    "size": 9.4,
+    "max_width": 324
+  },
+  {
+    "text": "• SKU × Channel × Customer",
+    "x": 49,
+    "y": 666,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Contribution, Stock, AR, Service",
+    "x": 49,
+    "y": 653,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Relevant / Avoidable Costs",
+    "x": 49,
+    "y": 640,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Cannibalization & portfolio effect",
+    "x": 49,
+    "y": 627,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Keep / change / investigate",
+    "x": 49,
+    "y": 614,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "Output: Assortment Scorecard",
+    "x": 49,
+    "y": 579,
+    "size": 9.8,
+    "max_width": 324
+  },
+  {
+    "text": "Sources: S05, S28",
+    "x": 49,
+    "y": 563,
+    "size": 8.2,
+    "max_width": 324
+  },
+  {
+    "text": "SP02  Customer Need & Proposition",
+    "x": 49,
+    "y": 502,
+    "size": 12,
+    "max_width": 324
+  },
+  {
+    "text": "Week 14 • 12h • Roadmap: sp02",
+    "x": 49,
+    "y": 486,
+    "size": 9.4,
+    "max_width": 324
+  },
+  {
+    "text": "• Jobs, Pains, Current Alternatives",
+    "x": 49,
+    "y": 468,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• SKU / Pack / Price / Channel / Terms",
+    "x": 49,
+    "y": 455,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Measurable Specification",
+    "x": 49,
+    "y": 442,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Desirability • Feasibility • Viability",
+    "x": 49,
+    "y": 429,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Evidence & assumptions",
+    "x": 49,
+    "y": 416,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "Output: Product Opportunity Brief",
+    "x": 49,
+    "y": 381,
+    "size": 9.8,
+    "max_width": 324
+  },
+  {
+    "text": "Sources: S19, S20, S26",
+    "x": 49,
+    "y": 365,
+    "size": 8.2,
+    "max_width": 324
+  },
+  {
+    "text": "SP03  Economics & Cash",
+    "x": 49,
+    "y": 304,
+    "size": 12,
+    "max_width": 324
+  },
+  {
+    "text": "Week 15 • 12h • Roadmap: sp03-economics",
+    "x": 49,
+    "y": 288,
+    "size": 9.4,
+    "max_width": 324
+  },
+  {
+    "text": "• Net Sales, COGS, cost scope",
+    "x": 49,
+    "y": 270,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Sold / Scrap / Ending Inventory",
+    "x": 49,
+    "y": 257,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Cash Calendar & Peak Funding",
+    "x": 49,
+    "y": 244,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Overlapping batches / downside",
+    "x": 49,
+    "y": 231,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Company Cash Forecast link",
+    "x": 49,
+    "y": 218,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "Output: Business Case + Cash Model",
+    "x": 49,
+    "y": 183,
+    "size": 9.8,
+    "max_width": 324
+  },
+  {
+    "text": "Sources: S02, S03, S04, S37",
+    "x": 49,
+    "y": 167,
+    "size": 8.2,
+    "max_width": 324
+  },
+  {
+    "text": "SP04  Feasibility & Pilot",
+    "x": 817.55,
+    "y": 700,
+    "size": 12,
+    "max_width": 324
+  },
+  {
+    "text": "Week 16 • 12h • Roadmap: sp04",
+    "x": 817.55,
+    "y": 684,
+    "size": 9.4,
+    "max_width": 324
+  },
+  {
+    "text": "• Supplier / Quality / Acceptance",
+    "x": 817.55,
+    "y": 666,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• MOQ, Lead Time, shelf life, capacity",
+    "x": 817.55,
+    "y": 653,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Hypothesis, Metric, Window, Threshold",
+    "x": 817.55,
+    "y": 640,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Cash cap / Stop Rule / Approval",
+    "x": 817.55,
+    "y": 627,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Dry-run O2C + P2P",
+    "x": 817.55,
+    "y": 614,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "Output: Approved / Proposed Pilot Plan",
+    "x": 817.55,
+    "y": 579,
+    "size": 9.8,
+    "max_width": 324
+  },
+  {
+    "text": "Sources: S13, S17, S27, S36",
+    "x": 817.55,
+    "y": 563,
+    "size": 8.2,
+    "max_width": 324
+  },
+  {
+    "text": "SP05  Pilot Readout",
+    "x": 817.55,
+    "y": 502,
+    "size": 12,
+    "max_width": 324
+  },
+  {
+    "text": "Week 17 • 12h • Roadmap: sp05",
+    "x": 817.55,
+    "y": 486,
+    "size": 9.4,
+    "max_width": 324
+  },
+  {
+    "text": "• Actual vs locked Plan",
+    "x": 817.55,
+    "y": 468,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Eligible Cohort / Repeat Purchase",
+    "x": 817.55,
+    "y": 455,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Sell-in vs Sell-through",
+    "x": 817.55,
+    "y": 442,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• AR due / Allocations / Cash",
+    "x": 817.55,
+    "y": 429,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Observed • Pending • Uncertain",
+    "x": 817.55,
+    "y": 416,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "Output: Pilot Evidence Readout",
+    "x": 817.55,
+    "y": 381,
+    "size": 9.8,
+    "max_width": 324
+  },
+  {
+    "text": "Sources: S17, S27",
+    "x": 817.55,
+    "y": 365,
+    "size": 8.2,
+    "max_width": 324
+  },
+  {
+    "text": "SP06  Portfolio Decision",
+    "x": 817.55,
+    "y": 304,
+    "size": 12,
+    "max_width": 324
+  },
+  {
+    "text": "Week 18 • 12h • Roadmap: sp06",
+    "x": 817.55,
+    "y": 288,
+    "size": 9.4,
+    "max_width": 324
+  },
+  {
+    "text": "• Scale / Change / Hold / Stop",
+    "x": 817.55,
+    "y": 270,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Cash + Quality + Capacity gates",
+    "x": 817.55,
+    "y": 257,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Next batches & Cannibalization",
+    "x": 817.55,
+    "y": 244,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Exit: Stock / PO / AR / AP tail",
+    "x": 817.55,
+    "y": 231,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Owner, approval, next review",
+    "x": 817.55,
+    "y": 218,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "Output: Decision Memo + Follow-up",
+    "x": 817.55,
+    "y": 183,
+    "size": 9.8,
+    "max_width": 324
+  },
+  {
+    "text": "Sources: S25, S28",
+    "x": 817.55,
+    "y": 167,
+    "size": 8.2,
+    "max_width": 324
+  },
+  {
+    "text": "CASH MODEL: Setup / Supplier → Inventory → Delivery / Sale → AR → Receipt → overlapping next batches",
+    "x": 36,
+    "y": 99,
+    "size": 10.3,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "Simulated example: one-batch Peak Funding 22.95m VND; two batches 43.90m; budget30m/reserve0 → gap13.90m.",
+    "x": 36,
+    "y": 78,
+    "size": 10,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "Trial Result is not Company Net Profit. Include ending stock, tax, finance, shared obligations and cash constraints as applicable.",
+    "x": 36,
+    "y": 57,
+    "size": 9.5,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "10.11.2026 • Pilot time may extend beyond study weeks; Hold is valid when collection / repeat evidence is still pending.",
+    "x": 36,
+    "y": 33,
+    "size": 9,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "MANAGER PRACTICE | PEOPLE, CONTROL & EXECUTION",
+    "x": 36,
+    "y": 802.89,
+    "size": 21,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "Expanded branches of M04 / M07 / M08 / M10 • no additional hours beyond 336h",
+    "x": 36,
+    "y": 779.89,
+    "size": 10.9,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "Professional scope: deliver through others, coordinate functions, control risks and explain outcomes with evidence.",
+    "x": 36,
+    "y": 760.89,
+    "size": 9.8,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "LEAD → MEASURE",
+    "x": 595.28,
+    "y": 493,
+    "size": 12,
+    "max_width": 250
+  },
+  {
+    "text": "→ IMPROVE",
+    "x": 595.28,
+    "y": 471,
+    "size": 12,
+    "max_width": 250
+  },
+  {
+    "text": "Goals + resources + authority",
+    "x": 595.28,
+    "y": 449,
+    "size": 10.4,
+    "max_width": 250
+  },
+  {
+    "text": "Action + evidence + follow-up",
+    "x": 595.28,
+    "y": 427,
+    "size": 10.4,
+    "max_width": 250
+  },
+  {
+    "text": "SOP / Data ready → M09 AI",
+    "x": 595.28,
+    "y": 405,
+    "size": 10.4,
+    "max_width": 250
+  },
+  {
+    "text": "Portfolio → specific JD fit",
+    "x": 595.28,
+    "y": 383,
+    "size": 10.4,
+    "max_width": 250
+  },
+  {
+    "text": "P01  People & Delegation",
+    "x": 49,
+    "y": 700,
+    "size": 12,
+    "max_width": 324
+  },
+  {
+    "text": "M07 • Roadmap: m07-people",
+    "x": 49,
+    "y": 684,
+    "size": 9.4,
+    "max_width": 324
+  },
+  {
+    "text": "• Role Clarity & Goals",
+    "x": 49,
+    "y": 666,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Outcome / Authority / Checkpoints",
+    "x": 49,
+    "y": 653,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Skills Matrix / Training / Backup",
+    "x": 49,
+    "y": 640,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Coaching / Feedback / Review",
+    "x": 49,
+    "y": 627,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Evidence of independent work",
+    "x": 49,
+    "y": 614,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "Output: E07 Team Management Pack",
+    "x": 49,
+    "y": 579,
+    "size": 9.8,
+    "max_width": 324
+  },
+  {
+    "text": "Sources: S29, S31, S32",
+    "x": 49,
+    "y": 563,
+    "size": 8.2,
+    "max_width": 324
+  },
+  {
+    "text": "P02  Cross-functional Alignment",
+    "x": 49,
+    "y": 502,
+    "size": 12,
+    "max_width": 324
+  },
+  {
+    "text": "M07 • Roadmap: m07-stakeholders",
+    "x": 49,
+    "y": 486,
+    "size": 9.4,
+    "max_width": 324
+  },
+  {
+    "text": "• Sales / Finance / Quality / Ops",
+    "x": 49,
+    "y": 468,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Shared Data & Assumptions",
+    "x": 49,
+    "y": 455,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Options / trade-offs / decision",
+    "x": 49,
+    "y": 442,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Decision Rights / Escalation",
+    "x": 49,
+    "y": 429,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• English executive readout",
+    "x": 49,
+    "y": 416,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "Output: Decision + owner + due date",
+    "x": 49,
+    "y": 381,
+    "size": 9.8,
+    "max_width": 324
+  },
+  {
+    "text": "Sources: S29, S30",
+    "x": 49,
+    "y": 365,
+    "size": 8.2,
+    "max_width": 324
+  },
+  {
+    "text": "P03  Controls & Exceptions",
+    "x": 49,
+    "y": 304,
+    "size": 12,
+    "max_width": 324
+  },
+  {
+    "text": "M08 • Roadmap: m08-sop",
+    "x": 49,
+    "y": 288,
+    "size": 9.4,
+    "max_width": 324
+  },
+  {
+    "text": "• O2C / P2P Process Map",
+    "x": 49,
+    "y": 270,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• SOP / RACI / audit trail",
+    "x": 49,
+    "y": 257,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Prevent / Detect / Review",
+    "x": 49,
+    "y": 244,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Reconcile: Net + Count + Absolute",
+    "x": 49,
+    "y": 231,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Handover & exception test",
+    "x": 49,
+    "y": 218,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "Output: E08 Controlled Workflow",
+    "x": 49,
+    "y": 183,
+    "size": 9.8,
+    "max_width": 324
+  },
+  {
+    "text": "Sources: S06, S13, S30",
+    "x": 49,
+    "y": 167,
+    "size": 8.2,
+    "max_width": 324
+  },
+  {
+    "text": "P04  Performance Review",
+    "x": 817.55,
+    "y": 700,
+    "size": 12,
+    "max_width": 324
+  },
+  {
+    "text": "M04 • Roadmap: m04-budget",
+    "x": 817.55,
+    "y": 684,
+    "size": 9.4,
+    "max_width": 324
+  },
+  {
+    "text": "• Budget / Flexed / Actual / Forecast",
+    "x": 817.55,
+    "y": 666,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Profit / Cash / Service / Quality",
+    "x": 817.55,
+    "y": 653,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Daily Huddle • WBR • MBR",
+    "x": 817.55,
+    "y": 640,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Driver analysis + Action Log",
+    "x": 817.55,
+    "y": 627,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Check effect, not only activity",
+    "x": 817.55,
+    "y": 614,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "Output: E04 + E08 Business Review",
+    "x": 817.55,
+    "y": 579,
+    "size": 9.8,
+    "max_width": 324
+  },
+  {
+    "text": "Sources: S33, S30",
+    "x": 817.55,
+    "y": 563,
+    "size": 8.2,
+    "max_width": 324
+  },
+  {
+    "text": "P05  Improvement & Continuity",
+    "x": 817.55,
+    "y": 502,
+    "size": 12,
+    "max_width": 324
+  },
+  {
+    "text": "M08 • Roadmap: m08-improve",
+    "x": 817.55,
+    "y": 486,
+    "size": 9.4,
+    "max_width": 324
+  },
+  {
+    "text": "• Problem → Evidence → Root Cause",
+    "x": 817.55,
+    "y": 468,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• PDCA / small Change Project",
+    "x": 817.55,
+    "y": 455,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Adoption / benefits / rework",
+    "x": 817.55,
+    "y": 442,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Supplier Review / Risk Register",
+    "x": 817.55,
+    "y": 429,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Contingency / restore / recall drill",
+    "x": 817.55,
+    "y": 416,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "Output: Tested change + response plan",
+    "x": 817.55,
+    "y": 381,
+    "size": 9.8,
+    "max_width": 324
+  },
+  {
+    "text": "Sources: S17, S18, S30, S36",
+    "x": 817.55,
+    "y": 365,
+    "size": 8.2,
+    "max_width": 324
+  },
+  {
+    "text": "P06  Execution & Role Evidence",
+    "x": 817.55,
+    "y": 304,
+    "size": 12,
+    "max_width": 324
+  },
+  {
+    "text": "M10 • Roadmap: m10-portfolio",
+    "x": 817.55,
+    "y": 288,
+    "size": 9.4,
+    "max_width": 324
+  },
+  {
+    "text": "• 90-day priorities & Business Case",
+    "x": 817.55,
+    "y": 270,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Resource / Budget / Cash limits",
+    "x": 817.55,
+    "y": 257,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Five cases with source & scope",
+    "x": 817.55,
+    "y": 244,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Must-have vs Preferred in JD",
+    "x": 817.55,
+    "y": 231,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "• Explain / Perform / Lead & Sustain",
+    "x": 817.55,
+    "y": 218,
+    "size": 10,
+    "max_width": 324
+  },
+  {
+    "text": "Output: E10 Manager Evidence Pack",
+    "x": 817.55,
+    "y": 183,
+    "size": 9.8,
+    "max_width": 324
+  },
+  {
+    "text": "Sources: S29, S30, S42, S43, S44",
+    "x": 817.55,
+    "y": 167,
+    "size": 8.2,
+    "max_width": 324
+  },
+  {
+    "text": "ROLE EVIDENCE: self-report → demonstrated work → handover / repeated results; do not convert study hours into experience.",
+    "x": 36,
+    "y": 99,
+    "size": 10,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "JD Match: scope, industry, team/P&L, education, English, systems and results. No universal manager-ready percentage.",
+    "x": 36,
+    "y": 78,
+    "size": 10,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "Procurement depth: selection/handover differs from Negotiation, Contract Management and post-award Supplier Management.",
+    "x": 36,
+    "y": 57,
+    "size": 9.6,
+    "max_width": 1118.5511811023623
+  },
+  {
+    "text": "10.11.2026 • Sources and old/closed job-post status are documented in Roadmap and source register.",
+    "x": 36,
+    "y": 33,
+    "size": 9,
+    "max_width": 1118.5511811023623
+  }
+]

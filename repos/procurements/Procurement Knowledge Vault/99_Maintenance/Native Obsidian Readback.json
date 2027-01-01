@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-22",
+  "revision": "2026-12-22.85e7695ba015",
+  "cli": "C:\\Program Files\\Obsidian\\Obsidian.com",
+  "vault": "Procurement Knowledge Vault",
+  "vaults_listed": [
+    "Procurement Learning Vault",
+    "Procurement Knowledge Vault"
+  ],
+  "unresolved_links_initial_run": 31,
+  "unresolved_links_after_fix": 0,
+  "unresolved_links_message": "No unresolved links found.",
+  "fix_applied": "Kept , & ( ) - unencoded in 00_Indexes/Remote Lookup.md Markdown links and appended .canvas extension to 3 Canvas wikilinks in START_HERE.md, 00_Indexes/Management.md, and 70_Graphify/Graphify.md.",
+  "searches": {
+    "dự báo dòng tiền": [
+      "LLM_ACCESS.md",
+      "10_Knowledge/Build a 13-week rolling cash forecast with daily minimum checks.md",
+      "10_Knowledge/Read P&L, balance sheet, and cash flow as one linked system.md",
+      "00_Indexes/Remote Lookup.md"
+    ],
+    "FEFO": [
+      "START_HERE.md",
+      "70_Graphify/graphify-out/GRAPH_REPORT.md",
+      "30_Cases/Vietnam chilled dairy distribution P2P to O2C simulation.md",
+      "30_Cases/M10 Vietnam Operations Manager readiness and JD evidence benchmark.md",
+      "40_Sources/P-LOG-FEFO.md"
+    ],
+    "K08c": [
+      "30_Cases/Vietnam chilled dairy distribution P2P to O2C simulation.md",
+      "30_Cases/M07-M09 cross-functional trade-off, SOP control, and AI verification gate.md",
+      "30_Cases/M02 AR change, unallocated cash, and net-zero reconciliation traps.md",
+      "40_Sources/S-MGMT-METRICS.md",
+      "20_Playbooks_and_Tools/Resolve a cold-chain delivery mismatch before payment.md"
+    ],
+    "E08": [
+      "30_Cases/M10 Vietnam Operations Manager readiness and JD evidence benchmark.md",
+      "30_Cases/M07-M09 cross-functional trade-off, SOP control, and AI verification gate.md",
+      "40_Sources/S-B04.md",
+      "20_Playbooks_and_Tools/Run WBR and MBR cadences with an auditable SOP and risk log.md",
+      "20_Playbooks_and_Tools/Assemble a verified manager evidence portfolio and JD match.md"
+    ],
+    "CASE-VN-DAIRY-01": [
+      "START_HERE.md",
+      "30_Cases/Vietnam chilled dairy distribution P2P to O2C simulation.md",
+      "20_Playbooks_and_Tools/Resolve a cold-chain delivery mismatch before payment.md",
+      "20_Playbooks_and_Tools/Evaluate a supplier discount with MOQ, shelf-life, and payment trade-offs.md",
+      "10_Knowledge/Plan replenishment using periodic review protection period and MOQ.md"
+    ]
+  },
+  "backlink_counts": {
+    "10_Knowledge/Connect procurement commitments to cash and service.md": 18,
+    "20_Playbooks_and_Tools/Evaluate a supplier discount with MOQ, shelf-life, and payment trade-offs.md": 9,
+    "20_Playbooks_and_Tools/Run WBR and MBR cadences with an auditable SOP and risk log.md": 10
+  },
+  "bases_listed": [
+    "60_Bases/Exceptions.base",
+    "60_Bases/Management_and_KPIs.base",
+    "60_Bases/P2P_to_O2C_Bridges.base",
+    "60_Bases/Review Status.base",
+    "60_Bases/Sources.base",
+    "60_Bases/Tools.base",
+    "60_Bases/Topics.base"
+  ],
+  "canvases_listed": [
+    "50_Maps/Contract to payment.canvas",
+    "50_Maps/Operations Cadence and Part D Bridge.canvas",
+    "50_Maps/P2P to O2C Cash and Perishable Inventory.canvas",
+    "50_Maps/Procurement Knowledge Map.canvas",
+    "50_Maps/Requirements to obligations.canvas",
+    "50_Maps/TCO to negotiation.canvas"
+  ],
+  "opened_views_verified": [
+    "60_Bases/Management_and_KPIs.base",
+    "60_Bases/P2P_to_O2C_Bridges.base",
+    "50_Maps/P2P to O2C Cash and Perishable Inventory.canvas",
+    "50_Maps/Operations Cadence and Part D Bridge.canvas",
+    "50_Maps/Procurement Knowledge Map.canvas"
+  ],
+  "dev_errors": "No errors captured."
+}

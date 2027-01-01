@@ -1,0 +1,163 @@
+{
+  "nodes": [
+    {
+      "id": "bed6148f1d8154c1",
+      "type": "group",
+      "x": 0,
+      "y": 0,
+      "width": 460,
+      "height": 500,
+      "label": "Layer 1: Macro & Industry (MK01-MK02)",
+      "color": "5"
+    },
+    {
+      "id": "ca34722b3ce160aa",
+      "type": "group",
+      "x": 540,
+      "y": 0,
+      "width": 460,
+      "height": 500,
+      "label": "Layer 2: Demand, SOM & Buying Center (MK03-MK04)",
+      "color": "4"
+    },
+    {
+      "id": "f7fd8b683ea31f00",
+      "type": "group",
+      "x": 1080,
+      "y": 0,
+      "width": 500,
+      "height": 680,
+      "label": "Layer 3: Price Waterfall, Channels & O2C (MK05-MK06)",
+      "color": "2"
+    },
+    {
+      "id": "831ebd0bfe39fb1e",
+      "type": "file",
+      "x": 30,
+      "y": 50,
+      "width": 400,
+      "height": 180,
+      "file": "10_Knowledge/Scan macro PESTLE shifts and competition-law boundaries.md"
+    },
+    {
+      "id": "3c065197339e1338",
+      "type": "file",
+      "x": 30,
+      "y": 280,
+      "width": 400,
+      "height": 180,
+      "file": "10_Knowledge/Classify market structure differentiation and price-war traps.md"
+    },
+    {
+      "id": "c56cc667a101a7bc",
+      "type": "file",
+      "x": 570,
+      "y": 50,
+      "width": 400,
+      "height": 180,
+      "file": "10_Knowledge/Size bottoms-up SOM and qualify segments with ADAMS.md"
+    },
+    {
+      "id": "6a104896e87241b1",
+      "type": "file",
+      "x": 570,
+      "y": 280,
+      "width": 400,
+      "height": 180,
+      "file": "10_Knowledge/Map value propositions across B2C triggers and B2B buying centers.md"
+    },
+    {
+      "id": "85145531aa2608df",
+      "type": "file",
+      "x": 1110,
+      "y": 50,
+      "width": 440,
+      "height": 170,
+      "file": "10_Knowledge/Control gross-to-net price waterfalls and elasticity volume hurdles.md"
+    },
+    {
+      "id": "58f604e20fe437c9",
+      "type": "file",
+      "x": 1110,
+      "y": 260,
+      "width": 440,
+      "height": 170,
+      "file": "10_Knowledge/Design route-to-market channels and prevent channel conflict.md"
+    },
+    {
+      "id": "59776b4fae62593f",
+      "type": "file",
+      "x": 1110,
+      "y": 470,
+      "width": 440,
+      "height": 170,
+      "file": "20_Playbooks_and_Tools/Hand over commercial GTM terms into Order-to-Cash operations.md",
+      "color": "1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "ccd025edeecba317",
+      "fromNode": "831ebd0bfe39fb1e",
+      "fromSide": "bottom",
+      "toNode": "3c065197339e1338",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "constrains"
+    },
+    {
+      "id": "17afd69d0aac3239",
+      "fromNode": "3c065197339e1338",
+      "fromSide": "right",
+      "toNode": "c56cc667a101a7bc",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "produces"
+    },
+    {
+      "id": "1f782151dcc569ad",
+      "fromNode": "c56cc667a101a7bc",
+      "fromSide": "bottom",
+      "toNode": "6a104896e87241b1",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "produces"
+    },
+    {
+      "id": "b5c71d31e894a0e3",
+      "fromNode": "6a104896e87241b1",
+      "fromSide": "right",
+      "toNode": "85145531aa2608df",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "produces"
+    },
+    {
+      "id": "81a96325521c2684",
+      "fromNode": "3c065197339e1338",
+      "fromSide": "right",
+      "toNode": "85145531aa2608df",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "CR3 price-war constraint"
+    },
+    {
+      "id": "7b7d59cba66ea14e",
+      "fromNode": "85145531aa2608df",
+      "fromSide": "bottom",
+      "toNode": "58f604e20fe437c9",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "pocket margin floor"
+    },
+    {
+      "id": "cd5dfd07479a33b8",
+      "fromNode": "58f604e20fe437c9",
+      "fromSide": "bottom",
+      "toNode": "59776b4fae62593f",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "O2C handover"
+    }
+  ]
+}

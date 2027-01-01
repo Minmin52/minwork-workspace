@@ -1,0 +1,105 @@
+﻿source,output,spreadsheet_companions,authored,source_comparison,render,page_count,every_page_visual_review,unresolved_issues,next_action
+00_course/course_guide.md,00_course/course_guide.docx,,yes,pass,rendered,7,pass,,complete
+00_course/coverage_matrix.md,00_course/coverage_matrix.docx,,yes,pass,rendered,43,pass,,complete
+00_course/eight_week_schedule.md,00_course/eight_week_schedule.docx,,yes,pass,rendered,2,pass,,complete
+00_course/lesson_index.md,00_course/lesson_index.docx,,yes,pass,rendered,3,pass,,complete
+01_diagnostic/diagnostic.md,01_diagnostic/diagnostic.docx,01_diagnostic/diagnostic_Activities_Learner.xlsx,yes,pass,rendered,4,pass,,complete
+01_diagnostic/diagnostic_change_log_model.csv,01_diagnostic/diagnostic_change_log_model.csv,,yes,byte-identical supporting copy,not applicable,0,not applicable,,complete
+01_diagnostic/diagnostic_solutions.md,01_diagnostic/diagnostic_solutions.docx,01_diagnostic/diagnostic_Activities_Solutions.xlsx,yes,pass,rendered,4,pass,,complete
+01_diagnostic/diagnostic_transactions_model.csv,01_diagnostic/diagnostic_transactions_model.csv,,yes,byte-identical supporting copy,not applicable,0,not applicable,,complete
+02_R0/L01_lesson.md,02_R0/L01_lesson.docx,02_R0/L01_Activities_Learner.xlsx,yes,pass,rendered,7,pass,,complete
+02_R0/L01_solutions.md,02_R0/L01_solutions.docx,02_R0/L01_Activities_Solutions.xlsx,yes,pass,rendered,3,pass,,complete
+02_R0/L02_lesson.md,02_R0/L02_lesson.docx,02_R0/L02_Activities_Learner.xlsx,yes,pass,rendered,8,pass,,complete
+02_R0/L02_solutions.md,02_R0/L02_solutions.docx,02_R0/L02_Activities_Solutions.xlsx,yes,pass,rendered,6,pass,,complete
+02_R0/L03_lesson.md,02_R0/L03_lesson.docx,02_R0/L03_Activities_Learner.xlsx,yes,pass,rendered,10,pass,,complete
+02_R0/L03_solutions.md,02_R0/L03_solutions.docx,02_R0/L03_Activities_Solutions.xlsx,yes,pass,rendered,4,pass,,complete
+02_R0/L04_change_log_model.csv,02_R0/L04_change_log_model.csv,,yes,byte-identical supporting copy,not applicable,0,not applicable,,complete
+02_R0/L04_lesson.md,02_R0/L04_lesson.docx,02_R0/L04_Activities_Learner.xlsx,yes,pass,rendered,8,pass,,complete
+02_R0/L04_solutions.md,02_R0/L04_solutions.docx,02_R0/L04_Activities_Solutions.xlsx,yes,pass,rendered,6,pass,,complete
+02_R0/L04_transactions_model.csv,02_R0/L04_transactions_model.csv,,yes,byte-identical supporting copy,not applicable,0,not applicable,,complete
+03_R1/L05_lesson.md,03_R1/L05_lesson.docx,,yes,pass,rendered,7,pass,,complete
+03_R1/L05_solutions.md,03_R1/L05_solutions.docx,,yes,pass,rendered,5,pass,,complete
+03_R1/L06_lesson.md,03_R1/L06_lesson.docx,,yes,pass,rendered,7,pass,,complete
+03_R1/L06_solutions.md,03_R1/L06_solutions.docx,,yes,pass,rendered,6,pass,,complete
+03_R1/L07_lesson.md,03_R1/L07_lesson.docx,03_R1/L07_Activities_Learner.xlsx,yes,pass,rendered,7,pass,,complete
+03_R1/L07_solutions.md,03_R1/L07_solutions.docx,03_R1/L07_Activities_Solutions.xlsx,yes,pass,rendered,5,pass,,complete
+03_R1/L08_lesson.md,03_R1/L08_lesson.docx,03_R1/L08_Activities_Learner.xlsx,yes,pass,rendered,6,pass,,complete
+03_R1/L08_solutions.md,03_R1/L08_solutions.docx,03_R1/L08_Activities_Solutions.xlsx,yes,pass,rendered,4,pass,,complete
+03_R1/L09_lesson.md,03_R1/L09_lesson.docx,,yes,pass,rendered,7,pass,,complete
+03_R1/L09_solutions.md,03_R1/L09_solutions.docx,,yes,pass,rendered,4,pass,,complete
+03_R1/L10_lesson.md,03_R1/L10_lesson.docx,03_R1/L10_Activities_Learner.xlsx,yes,pass,rendered,8,pass,,complete
+03_R1/L10_solutions.md,03_R1/L10_solutions.docx,03_R1/L10_Activities_Solutions.xlsx,yes,pass,rendered,7,pass,,complete
+04_R2/L11_lesson.md,04_R2/L11_lesson.docx,,yes,pass,rendered,7,pass,,complete
+04_R2/L11_solutions.md,04_R2/L11_solutions.docx,,yes,pass,rendered,6,pass,,complete
+04_R2/L12_lesson.md,04_R2/L12_lesson.docx,,yes,pass,rendered,7,pass,,complete
+04_R2/L12_solutions.md,04_R2/L12_solutions.docx,,yes,pass,rendered,6,pass,,complete
+04_R2/L13_lesson.md,04_R2/L13_lesson.docx,,yes,pass,rendered,7,pass,,complete
+04_R2/L13_solutions.md,04_R2/L13_solutions.docx,,yes,pass,rendered,5,pass,,complete
+04_R2/L14_lesson.md,04_R2/L14_lesson.docx,04_R2/L14_Activities_Learner.xlsx,yes,pass,rendered,8,pass,,complete
+04_R2/L14_solutions.md,04_R2/L14_solutions.docx,04_R2/L14_Activities_Solutions.xlsx,yes,pass,rendered,7,pass,,complete
+04_R2/L15_lesson.md,04_R2/L15_lesson.docx,04_R2/L15_Activities_Learner.xlsx,yes,pass,rendered,10,pass,,complete
+04_R2/L15_solutions.md,04_R2/L15_solutions.docx,04_R2/L15_Activities_Solutions.xlsx,yes,pass,rendered,13,pass,,complete
+04_R2/L16_lesson.md,04_R2/L16_lesson.docx,04_R2/L16_Activities_Learner.xlsx,yes,pass,rendered,10,pass,,complete
+04_R2/L16_solutions.md,04_R2/L16_solutions.docx,04_R2/L16_Activities_Solutions.xlsx,yes,pass,rendered,11,pass,,complete
+05_shared/acceptance_evidence.md,05_shared/acceptance_evidence.docx,,yes,pass,rendered,2,pass,,complete
+05_shared/case_brief.md,05_shared/case_brief.docx,,yes,pass,rendered,5,pass,,complete
+05_shared/policy_and_frameworks.md,05_shared/policy_and_frameworks.docx,,yes,pass,rendered,6,pass,,complete
+05_shared/quote_correspondence.md,05_shared/quote_correspondence.docx,,yes,pass,rendered,2,pass,,complete
+06_datasets/annex_cleaning_observations.csv,06_datasets/annex_cleaning_observations.csv,,yes,byte-identical supporting copy,not applicable,0,not applicable,,complete
+06_datasets/annex_closure_calendar.csv,06_datasets/annex_closure_calendar.csv,,yes,byte-identical supporting copy,not applicable,0,not applicable,,complete
+06_datasets/annex_evidence_dictionary.md,06_datasets/annex_evidence_dictionary.docx,,yes,pass,rendered,1,pass,,complete
+06_datasets/data_dictionary.md,06_datasets/data_dictionary.docx,,yes,pass,rendered,3,pass,,complete
+06_datasets/dataset_catalog.md,06_datasets/dataset_catalog.docx,,yes,pass,rendered,2,pass,,complete
+06_datasets/diagnostic_transactions_raw.csv,06_datasets/diagnostic_transactions_raw.csv,,yes,byte-identical supporting copy,not applicable,0,not applicable,,complete
+06_datasets/fx_rates.csv,06_datasets/fx_rates.csv,,yes,byte-identical supporting copy,not applicable,0,not applicable,,complete
+06_datasets/item_master.csv,06_datasets/item_master.csv,,yes,byte-identical supporting copy,not applicable,0,not applicable,,complete
+06_datasets/practice_quotes.csv,06_datasets/practice_quotes.csv,,yes,byte-identical supporting copy,not applicable,0,not applicable,,complete
+06_datasets/practice_transactions_raw.csv,06_datasets/practice_transactions_raw.csv,,yes,byte-identical supporting copy,not applicable,0,not applicable,,complete
+06_datasets/supplier_master.csv,06_datasets/supplier_master.csv,,yes,byte-identical supporting copy,not applicable,0,not applicable,,complete
+06_datasets/transaction_source_notes.md,06_datasets/transaction_source_notes.docx,,yes,pass,rendered,4,pass,,complete
+07_templates/T01_quotes_and_data_quality.md,07_templates/T01_quotes_and_data_quality.docx,07_templates/T01_quotes_and_data_quality_Learner.xlsx; 07_templates/T01_quotes_and_data_quality_Solutions.xlsx,yes,pass,rendered,9,pass,,complete
+07_templates/T02_clarification.md,07_templates/T02_clarification.docx,,yes,pass,rendered,5,pass,,complete
+07_templates/T03_process_raci_authority.md,07_templates/T03_process_raci_authority.docx,,yes,pass,rendered,5,pass,,complete
+07_templates/T04_request_and_order.md,07_templates/T04_request_and_order.docx,,yes,pass,rendered,5,pass,,complete
+07_templates/T05_receipt_acceptance_invoice.md,07_templates/T05_receipt_acceptance_invoice.docx,,yes,pass,rendered,4,pass,,complete
+07_templates/T06_exception_decision_risk_change.md,07_templates/T06_exception_decision_risk_change.docx,,yes,pass,rendered,5,pass,,complete
+07_templates/T07_need_and_stakeholders.md,07_templates/T07_need_and_stakeholders.docx,,yes,pass,rendered,5,pass,,complete
+07_templates/T08_specification_and_sow.md,07_templates/T08_specification_and_sow.docx,,yes,pass,rendered,7,pass,,complete
+07_templates/T09_acceptance_kpi_timeline.md,07_templates/T09_acceptance_kpi_timeline.docx,,yes,pass,rendered,7,pass,,complete
+07_templates/T10_feedback_revision.md,07_templates/T10_feedback_revision.docx,,yes,pass,rendered,5,pass,,complete
+07_templates/template_library.md,07_templates/template_library.docx,,yes,pass,rendered,2,pass,,complete
+08_G1/G1_assessment.md,08_G1/G1_assessment.docx,08_G1/G1_Activities_Learner.xlsx,yes,pass,rendered,4,pass,,complete
+08_G1/G1_inputs.md,08_G1/G1_inputs.docx,08_G1/G1_Activities_Learner.xlsx,yes,pass,rendered,3,pass,,complete
+08_G1/G1_solutions.md,08_G1/G1_solutions.docx,08_G1/G1_Activities_Solutions.xlsx,yes,pass,rendered,5,pass,,complete
+08_G1/reassessment.md,08_G1/reassessment.docx,08_G1/reassessment_Activities_Learner.xlsx,yes,pass,rendered,4,pass,,complete
+08_G1/reassessment_inputs.md,08_G1/reassessment_inputs.docx,08_G1/reassessment_Activities_Learner.xlsx,yes,pass,rendered,3,pass,,complete
+08_G1/reassessment_solutions.md,08_G1/reassessment_solutions.docx,08_G1/reassessment_Activities_Solutions.xlsx,yes,pass,rendered,5,pass,,complete
+08_G1/rubric_and_remediation.md,08_G1/rubric_and_remediation.docx,08_G1/G1_Activities_Learner.xlsx; 08_G1/G1_Activities_Solutions.xlsx,yes,pass,rendered,6,pass,,complete
+09_quality/assessment_actual_review.md,09_quality/assessment_actual_review.docx,,yes,pass,rendered,10,pass,,complete
+09_quality/assessment_copyedit_checks.md,09_quality/assessment_copyedit_checks.docx,,yes,pass,rendered,2,pass,,complete
+09_quality/assessment_design_review.md,09_quality/assessment_design_review.docx,,yes,pass,rendered,5,pass,,complete
+09_quality/automated_checks.json,09_quality/automated_checks.json,,yes,byte-identical supporting copy,not applicable,0,not applicable,,complete
+09_quality/build_r0_datasets.py,09_quality/build_r0_datasets.py,,yes,byte-identical supporting copy,not applicable,0,not applicable,,complete
+09_quality/completion_audit.md,09_quality/completion_audit.docx,,yes,pass,rendered,7,pass,,complete
+09_quality/coverage_independent_review.md,09_quality/coverage_independent_review.docx,,yes,pass,rendered,13,pass,,complete
+09_quality/design_decisions.md,09_quality/design_decisions.docx,,yes,pass,rendered,1,pass,,complete
+09_quality/final_r2_independent_review.md,09_quality/final_r2_independent_review.docx,,yes,pass,rendered,23,pass,,complete
+09_quality/planning_review.md,09_quality/planning_review.docx,,yes,pass,rendered,8,pass,,complete
+09_quality/progress_tracker.md,09_quality/progress_tracker.docx,09_quality/progress_tracker.xlsx,yes,pass,rendered,8,pass,,complete
+09_quality/quality_report.md,09_quality/quality_report.docx,,yes,pass,rendered,5,pass,,complete
+09_quality/r0_independent_review.md,09_quality/r0_independent_review.docx,,yes,pass,rendered,8,pass,,complete
+09_quality/r0_package_checks.md,09_quality/r0_package_checks.docx,,yes,pass,rendered,3,pass,,complete
+09_quality/r1_independent_review.md,09_quality/r1_independent_review.docx,,yes,pass,rendered,12,pass,,complete
+09_quality/r1_package_checks.md,09_quality/r1_package_checks.docx,,yes,pass,rendered,3,pass,,complete
+09_quality/r2_independent_review.md,09_quality/r2_independent_review.docx,,yes,pass,rendered,6,pass,,complete
+09_quality/r2_package_checks.md,09_quality/r2_package_checks.docx,,yes,pass,rendered,4,pass,,complete
+09_quality/research_r0.md,09_quality/research_r0.docx,,yes,pass,rendered,8,pass,,complete
+09_quality/research_r1.md,09_quality/research_r1.docx,,yes,pass,rendered,9,pass,,complete
+09_quality/research_r2.md,09_quality/research_r2.docx,,yes,pass,rendered,8,pass,,complete
+09_quality/shared_input_review.md,09_quality/shared_input_review.docx,,yes,pass,rendered,4,pass,,complete
+09_quality/source_register.md,09_quality/source_register.docx,,yes,pass,rendered,1,pass,,complete
+09_quality/source_register_final_check.md,09_quality/source_register_final_check.docx,,yes,pass,rendered,3,pass,,complete
+09_quality/template_independent_review.md,09_quality/template_independent_review.docx,,yes,pass,rendered,7,pass,,complete
+09_quality/template_package_checks.md,09_quality/template_package_checks.docx,,yes,pass,rendered,1,pass,,complete
+README.md,README.docx,,yes,pass,rendered,2,pass,,complete
+file_index.md,file_index.docx,,yes,pass,rendered,11,pass,,complete

@@ -1,0 +1,25 @@
+filters:
+  and:
+    - 'file.inFolder("40_Playbooks")'
+    - 'file.ext == "md"'
+properties:
+  note.id:
+    displayName: "Record ID"
+  note.domain:
+    displayName: "Domain"
+  note.type:
+    displayName: "Type"
+  note.module:
+    displayName: "Module"
+views:
+  - type: table
+    name: "Cross-Domain Knowledge & Playbooks"
+    sort:
+      - property: domain
+        direction: ASC
+    order:
+      - file.name
+      - id
+      - domain
+      - type
+      - module

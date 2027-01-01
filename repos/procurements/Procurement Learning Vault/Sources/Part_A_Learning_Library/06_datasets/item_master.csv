@@ -1,0 +1,4 @@
+item_id,description,purchase_uom,base_uom,base_per_purchase,simulation
+PC,Training computer,EACH,EACH,1,SIMULATED
+KB,Keyboard pack,PACK5,EACH,5,SIMULATED
+CLN,Ordinary office cleaning,MONTH,MONTH,1,SIMULATED

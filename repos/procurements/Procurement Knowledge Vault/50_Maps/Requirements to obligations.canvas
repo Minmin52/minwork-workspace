@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"card05","type":"file","file":"10_Knowledge/Score, moderate, and document supplier evaluation.md","x":660,"y":530,"width":500,"height":96,"color":"5"},
+		{"id":"card07","type":"file","file":"10_Knowledge/Create an obligation and dependency register.md","x":-520,"y":480,"width":450,"height":110,"color":"5"},
+		{"id":"card01","type":"file","file":"10_Knowledge/Clarify the need before selecting the solution.md","x":-440,"y":96,"width":410,"height":119,"color":"4"},
+		{"id":"card02","type":"file","file":"10_Knowledge/Specify complete goods and the acceptance test.md","x":160,"y":-60,"width":440,"height":96,"color":"4"},
+		{"id":"card04","type":"file","file":"10_Knowledge/Freeze a traceable RFx and evaluation method.md","x":820,"y":120,"width":420,"height":100,"color":"4"},
+		{"id":"card03","type":"file","file":"10_Knowledge/Write a service scope that can be accepted.md","x":180,"y":280,"width":400,"height":95,"color":"4"},
+		{"id":"card06","type":"file","file":"10_Knowledge/Trace requirements through offers, minutes, and contract terms.md","x":50,"y":780,"width":530,"height":96,"color":"5"}
+	],
+	"edges":[
+		{"id":"edge01","fromNode":"card01","fromSide":"right","toNode":"card02","toSide":"left","label":"goods scope"},
+		{"id":"edge02","fromNode":"card01","fromSide":"right","toNode":"card03","toSide":"left","label":"service scope"},
+		{"id":"edge03","fromNode":"card02","fromSide":"right","toNode":"card04","toSide":"left","label":"criteria"},
+		{"id":"edge04","fromNode":"card03","fromSide":"right","toNode":"card04","toSide":"left","label":"criteria"},
+		{"id":"edge05","fromNode":"card04","fromSide":"bottom","toNode":"card05","toSide":"top","label":"evaluate"},
+		{"id":"edge06","fromNode":"card05","fromSide":"left","toNode":"card06","toSide":"right","label":"reconcile"},
+		{"id":"edge07","fromNode":"card06","fromSide":"left","toNode":"card07","toSide":"right","label":"register"}
+	]
+}

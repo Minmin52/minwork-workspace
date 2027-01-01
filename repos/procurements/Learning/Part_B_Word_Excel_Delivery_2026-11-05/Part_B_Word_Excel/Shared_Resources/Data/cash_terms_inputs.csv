@@ -1,0 +1,4 @@
+option_id,default_deposit_fraction,default_balance_days,requested_deposit_fraction,requested_balance_days,default_status,requested_status,tax_fraction
+TCO-A,0,30,0,30,"SIMULATED P-01 terms, not an actual order",UNAPPROVED comparison only; exception evidence required,0.10
+TCO-B,0,30,0.2,30,"SIMULATED P-01 terms, not an actual order",UNAPPROVED comparison only; exception evidence required,0.10
+TCO-C,0,30,0,60,"SIMULATED P-01 terms, not an actual order",UNAPPROVED comparison only; exception evidence required,0.10

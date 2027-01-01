@@ -1,0 +1,154 @@
+{
+  "status": "B24_G2_AND_REASSESSMENT_ACCEPTED",
+  "date": "2026-10-30",
+  "checked_utc": "2026-10-29T17:05:15.609184+00:00",
+  "scope": "Complete B24 learner/key, fresh G2 main and proportionate services transfer, observable rubric, assessor keys, feedback/remediation, equivalent fresh reassessment, six raw datasets and four tested assessment workbooks. Final library administration, audit publication and delivery remain separate.",
+  "accepted_lesson_ids": [
+    "B24"
+  ],
+  "core_hours": 5,
+  "lesson_files": [
+    {
+      "file": "03_R5/B24_lesson.md",
+      "sha256": "5742baad6fe397b3dccdb6214e8807f94990411db07a6300c6df32ff896928f0",
+      "content_accepted": true
+    },
+    {
+      "file": "03_R5/B24_solutions.md",
+      "sha256": "a77f171b432fab9abfa95f679560ed69eede515ca87153ad238f5b07b2a279f8",
+      "content_accepted": true
+    }
+  ],
+  "workbook_files": [
+    {
+      "file": "07_workbooks/G2_Evaluation_Learner.xlsx",
+      "sha256": "c76547b96eeb751fc6ffb714b03f02f48c3362421ded415293ee2e16d0ac1a3a",
+      "formulas": 398,
+      "sheets": 10,
+      "native_checked_hash_matches": true
+    },
+    {
+      "file": "07_workbooks/G2_Evaluation_Model.xlsx",
+      "sha256": "18ac3e673cc615302bd7c5da8dee7bda29a5c629abcaedab73828c99d21b9f91",
+      "formulas": 398,
+      "sheets": 10,
+      "native_checked_hash_matches": true
+    },
+    {
+      "file": "07_workbooks/G2_Reassessment_Learner.xlsx",
+      "sha256": "99703c6979fb657cc9156be999b0c45c4ad1c66daf1f90a66d9f442c4cf57f56",
+      "formulas": 398,
+      "sheets": 10,
+      "native_checked_hash_matches": true
+    },
+    {
+      "file": "07_workbooks/G2_Reassessment_Model.xlsx",
+      "sha256": "ab2b5547eb2c5d3b7e64becf9788608790f0b817c1130689fa74cad2ad1c51bc",
+      "formulas": 398,
+      "sheets": 10,
+      "native_checked_hash_matches": true
+    }
+  ],
+  "reviewed_material_manifest": [
+    {
+      "file": "04_G2/G2_learner.md",
+      "sha256": "ebeec1cbbe15a031da0254c760e27d3bd6837d7f5ca46135d5c25c5ad64fca9d",
+      "content_accepted": true
+    },
+    {
+      "file": "04_G2/G2_inputs.md",
+      "sha256": "19e423729e1bd6f62c547a91feeead2583b33b5385044c320ce9f440149c0e75",
+      "content_accepted": true
+    },
+    {
+      "file": "04_G2/G2_solutions_assessor.md",
+      "sha256": "3c10d0a4906e54c1ba15734019181ef3dc85d7b49ba73991a0944e808a850b5f",
+      "content_accepted": true
+    },
+    {
+      "file": "04_G2/G2_rubric.md",
+      "sha256": "af77c1bc862701ddedf9be62b9282ed3cf9f76837d6e30b95ccbf6a8f9556ce4",
+      "content_accepted": true
+    },
+    {
+      "file": "04_G2/G2_remediation.md",
+      "sha256": "1f39cb35c9f5275f842b3152d2468accb066cf09b70a3b6eaeb29984ae9a30a5",
+      "content_accepted": true
+    },
+    {
+      "file": "04_G2/G2_reassessment_learner.md",
+      "sha256": "8c6a0128489da11528faf1b9932d431f36e7faa80fc8e60e37acac56964cf377",
+      "content_accepted": true
+    },
+    {
+      "file": "04_G2/G2_reassessment_inputs.md",
+      "sha256": "b27379d328202ac9b1df8d7f3e88af212939d2f2f47274febec2992cf465c329",
+      "content_accepted": true
+    },
+    {
+      "file": "04_G2/G2_reassessment_solutions_assessor.md",
+      "sha256": "825ab2525daa03db97990b0a5878a243a43dd755e22f08db418a385b3f18c75f",
+      "content_accepted": true
+    },
+    {
+      "file": "06_datasets/g2_goods_offer_inputs.csv",
+      "sha256": "1cf9fd4fed5433f22ca7cf244b9b3f724895070ae2576a9384122a0d43abe903",
+      "content_accepted": true
+    },
+    {
+      "file": "06_datasets/g2_reassessment_goods_offer_inputs.csv",
+      "sha256": "af6a2eaf0b1f2f85c78950cb34cd64cfdd583733c516ddc56785f3cffa2ceec7",
+      "content_accepted": true
+    },
+    {
+      "file": "06_datasets/g2_reassessment_services_offer_inputs.csv",
+      "sha256": "80be29cf2d834051bbb2415da2bf78acc564c0eb6d778f2adc20c88027cb35a5",
+      "content_accepted": true
+    },
+    {
+      "file": "06_datasets/g2_reassessment_tco_assumptions.csv",
+      "sha256": "c166a63fde333acb2cc987b42326848f1184f2079a934b6257da7dd86835907d",
+      "content_accepted": true
+    },
+    {
+      "file": "06_datasets/g2_services_offer_inputs.csv",
+      "sha256": "9b509d8b28b027c3cc57fe44f4ce5565c284f013168117e4cc3c4cffb47d712a",
+      "content_accepted": true
+    },
+    {
+      "file": "06_datasets/g2_tco_assumptions.csv",
+      "sha256": "8a429878fb940f122a9d280d02123321a9460cec4ba195ca800dbc8c6747d5d4",
+      "content_accepted": true
+    }
+  ],
+  "formula_count": 1592,
+  "sheet_count": 40,
+  "native_baseline_assertions": 880,
+  "original_source_data_fields_compared": 1448,
+  "source_headers_compared": 248,
+  "distinct_boundary_scenarios": 49,
+  "boundary_assertions": 148,
+  "visual_unique_views": 160,
+  "full_goal_complete": false,
+  "content_review": [
+    "All8assessmentMD/6CSV independently fully read;179independentcalculationchecks/32hashchecks retained in original review.",
+    "All6finalbounddocuments independently fully read again; exactcurrenthashes/ranges/sourcechains/timing/diagnosticclarification confirmed.",
+    "Root reread final B24 pair and exact binding changes before this acceptance."
+  ],
+  "review_evidence": [
+    "g2_independent_content_review_draft.json",
+    "g2_document_release.json",
+    "g2_final_binding_post_review.json",
+    "g2_final_document_binding.json",
+    "b24_crcrlf_repair.json",
+    "workbook_report_g2.json",
+    "g2_visual/root_review.json"
+  ],
+  "limits": [
+    "Native LibreOffice Calc26.2.6.3 verified formulas/caches; Excel Desktop was not directly opened.",
+    "Representative rows and wide sections of every worksheet were actually viewed, not every cell.",
+    "Course and assessment timing are estimates without a learner pilot.",
+    "All supplier records and approvals are simulated; no actual communication, award, payment, learner pass or competence is established.",
+    "Self-assessment is not independent practitioner review."
+  ]
+}

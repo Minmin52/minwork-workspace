@@ -1,0 +1,157 @@
+{
+  "status": "R3_ACCEPTED",
+  "date": "2026-10-28",
+  "checked_utc": "2026-10-28T06:06:05.758166+00:00",
+  "accepted_lesson_ids": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08"
+  ],
+  "scope": "R3 only; all24-lesson Part B goal remains incomplete",
+  "lesson_files": [
+    {
+      "file": "01_R3/B01_lesson.md",
+      "sha256": "b7b68291c24c5f8ee02f09e162756abb4bf2b38292c12020011ad6f45ef21aa9",
+      "content_accepted": true
+    },
+    {
+      "file": "01_R3/B01_solutions.md",
+      "sha256": "5a3c1a36b4a05bc86e653606b646a63ae6f5916f9b4e6de7c744f0083e090842",
+      "content_accepted": true
+    },
+    {
+      "file": "01_R3/B02_lesson.md",
+      "sha256": "8649ed83a1a2960069a7444b0c628a3a00a968e5ce7af38fef58c5f9e4748f9e",
+      "content_accepted": true
+    },
+    {
+      "file": "01_R3/B02_solutions.md",
+      "sha256": "ad1206113c1f4d7b401282bd4098209500ea1bda5003e601c9f684768a88bc6f",
+      "content_accepted": true
+    },
+    {
+      "file": "01_R3/B03_lesson.md",
+      "sha256": "c335629a1bacff911e9dfb454cb72abba93af39f4141b9db2021ce57776a273a",
+      "content_accepted": true
+    },
+    {
+      "file": "01_R3/B03_solutions.md",
+      "sha256": "48987e62aabe4944504c62f4067869a202a699ba4e5f589b12bc54b921854739",
+      "content_accepted": true
+    },
+    {
+      "file": "01_R3/B04_lesson.md",
+      "sha256": "d5f43cab096b43583708490e8e0855bedbc6dd1b26e4ff81dce29d11568b4ae9",
+      "content_accepted": true
+    },
+    {
+      "file": "01_R3/B04_solutions.md",
+      "sha256": "6937f7c2a0dd7e1a37a332d6b0b6c29930354b651f39be3cc1357eff0d741399",
+      "content_accepted": true
+    },
+    {
+      "file": "01_R3/B05_lesson.md",
+      "sha256": "8c5aedd7d08154b109366f542a1e9c8685008303d0d2a8a80eebe6cf392deca3",
+      "content_accepted": true
+    },
+    {
+      "file": "01_R3/B05_solutions.md",
+      "sha256": "eac8e2861f7573ce1a10a38a2b8a58cbaef069d52e08fdb603cdae895b02030d",
+      "content_accepted": true
+    },
+    {
+      "file": "01_R3/B06_lesson.md",
+      "sha256": "6454bb7b49ba741f1f41d74f687952512dc23ffd98d868a4532ecc0e38854c40",
+      "content_accepted": true
+    },
+    {
+      "file": "01_R3/B06_solutions.md",
+      "sha256": "5fd19c4f6f40886558b10b6fa1ea0e8ae11ad187ac9f2c989f2cc527cecf24a3",
+      "content_accepted": true
+    },
+    {
+      "file": "01_R3/B07_lesson.md",
+      "sha256": "58f61fd37c01a6737290f2dd4bc47f786e3873bd7ca19c29cab0595962de0ab1",
+      "content_accepted": true
+    },
+    {
+      "file": "01_R3/B07_solutions.md",
+      "sha256": "1b62096884e87e7383500f4e71977cb54af58e6415d03f01e8d21b7c604e9864",
+      "content_accepted": true
+    },
+    {
+      "file": "01_R3/B08_lesson.md",
+      "sha256": "9041baa903d251e31294ca2f8f25a44ce669d0f9bba79b22238872faeb3daad6",
+      "content_accepted": true
+    },
+    {
+      "file": "01_R3/B08_solutions.md",
+      "sha256": "df40a6ba9f676f862d3404314952146cdba58ea97bf1bdefbae100b0e9f8c153",
+      "content_accepted": true
+    }
+  ],
+  "workbook_files": [
+    {
+      "file": "07_workbooks/R3_Benefits_Learner.xlsx",
+      "sha256": "a005c65a48329f57d42647e1e584ba469d5b24f557d99e06d713a025e88d3855",
+      "formulas": 17,
+      "native_checked_hash_matches": true
+    },
+    {
+      "file": "07_workbooks/R3_Benefits_Model.xlsx",
+      "sha256": "1c51569dbd2811cf2b3cfc1decb547728891f0431b8d3536360392881e9571b2",
+      "formulas": 24,
+      "native_checked_hash_matches": true
+    },
+    {
+      "file": "07_workbooks/R3_Spend_Learner.xlsx",
+      "sha256": "1ec6b22eff48d939c76459dc4f57485f0a92dd522aa14679ae2e2760d8441793",
+      "formulas": 132,
+      "native_checked_hash_matches": true
+    },
+    {
+      "file": "07_workbooks/R3_Spend_Model.xlsx",
+      "sha256": "166a98da80efbf213e8e470c6efc7b9972b7689403a07c67c8d5c9f7553e1d47",
+      "formulas": 2205,
+      "native_checked_hash_matches": true
+    },
+    {
+      "file": "07_workbooks/R3_TCO_Learner.xlsx",
+      "sha256": "3e298a1447d49feced678d7188c249a2298874a3527e3228f5bb06ac9170d156",
+      "formulas": 151,
+      "native_checked_hash_matches": true
+    },
+    {
+      "file": "07_workbooks/R3_TCO_Model.xlsx",
+      "sha256": "ddd1b183a8febc1b80583b14f61d7033c7491a5ba72980bc3dbe414266203ae2",
+      "formulas": 291,
+      "native_checked_hash_matches": true
+    }
+  ],
+  "raw_csv_sha256": "55ce782c15dfe6d1cae1671f1645d49c15a4483295359187d1e91975cc28ef81",
+  "native_totals": {
+    "workbooks": 6,
+    "sheets": 28,
+    "formulas": 2820,
+    "formula_errors": 0,
+    "hidden_sheets": 0,
+    "native_expected_cells_compared": 4807,
+    "raw_source_cells_compared": 4200,
+    "distinct_dynamic_scenarios": 19,
+    "learner_completion_checks": 2,
+    "png_views": 40,
+    "sheets_with_png_views": 28
+  },
+  "root_visual_sample": "Six primary learner/model views inspected; author inspected representative views of every28 worksheet across40 PNGs",
+  "limitations": [
+    "Microsoft Excel desktop was not directly opened; formula execution and saved caches were verified in native LibreOffice Calc.",
+    "Artifact renderer failed once; PNG QA uses native Calc HTML rather than a direct Excel window capture.",
+    "All commercial, spend and future Finance inputs are simulated teaching evidence. Model results are not an award, approval, actual payment or real saving."
+  ],
+  "full_goal_complete": false
+}

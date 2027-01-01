@@ -1,0 +1,52 @@
+filters:
+  and:
+    - or:
+        - 'type == "tool"'
+        - 'type == "playbook"'
+    - '!file.inFolder("90_Templates")'
+properties:
+  note.id:
+    displayName: "ID"
+  note.type:
+    displayName: "Type"
+  note.module:
+    displayName: "Module"
+  note.evidence_id:
+    displayName: "Deliverable"
+  note.kpi_ids:
+    displayName: "KPIs"
+  note.domain:
+    displayName: "Domain"
+  note.review_status:
+    displayName: "Status"
+views:
+  - type: table
+    name: "All Tools & Playbooks"
+    order:
+      - file.name
+      - id
+      - type
+      - module
+      - evidence_id
+      - kpi_ids
+      - domain
+      - review_status
+    sort:
+      - property: module
+        direction: ASC
+      - property: id
+        direction: ASC
+  - type: table
+    name: "By Module"
+    groupBy:
+      property: module
+      direction: ASC
+    order:
+      - file.name
+      - id
+      - type
+      - evidence_id
+      - domain
+    sort:
+      - property: file.name
+        direction: ASC

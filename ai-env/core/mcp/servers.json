@@ -1,0 +1,48 @@
+{
+  "$schema_note": "Canonical MCP server definitions shared across Antigravity (JSON) and Codex CLI (TOML). Set enabled=true to activate a server. Use ${SECRET_NAME} placeholders resolved from secrets/secrets.enc.yaml in memory.",
+  "servers": {
+    "markitdown": {
+      "enabled": true,
+      "targets": ["antigravity", "codex"],
+      "transport": "stdio",
+      "command": "D:\\Antigravity\\tools\\bin\\markitdown-mcp.exe",
+      "args": [],
+      "env": {}
+    },
+    "workspace-harness": {
+      "enabled": true,
+      "targets": ["antigravity", "codex"],
+      "transport": "stdio",
+      "command": "D:\\Antigravity\\tools\\uv-tools\\graphifyy\\Scripts\\python.exe",
+      "args": ["-B", "-X", "utf8", "D:\\Workspace\\ai-env\\harness\\mcp_server.py"],
+      "env": {}
+    },
+    "filesystem-workspace": {
+      "enabled": false,
+      "targets": ["antigravity", "codex"],
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "D:\\Workspace"],
+      "env": {}
+    },
+    "github-example": {
+      "enabled": false,
+      "targets": ["antigravity", "codex"],
+      "transport": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}"
+      }
+    },
+    "remote-http-example": {
+      "enabled": false,
+      "targets": ["antigravity", "codex"],
+      "transport": "http",
+      "url": "https://example.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${EXAMPLE_MCP_TOKEN}"
+      }
+    }
+  }
+}

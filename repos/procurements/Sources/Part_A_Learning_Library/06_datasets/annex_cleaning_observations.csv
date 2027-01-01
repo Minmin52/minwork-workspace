@@ -1,0 +1,21 @@
+record_id,simulation,site_id,scheduled_visit,completed_visit,first_inspection_performed,first_inspection_pass,ordinary_rework_required,rework_due_met,evidence_id,note
+NS-OBS-01,SIMULATED,NS-27,1,1,1,1,0,,NS-E-01,checklist passed
+NS-OBS-02,SIMULATED,NS-27,1,1,1,1,0,,NS-E-02,checklist passed
+NS-OBS-03,SIMULATED,NS-27,1,1,1,1,0,,NS-E-03,checklist passed
+NS-OBS-04,SIMULATED,NS-27,1,1,1,0,1,1,NS-E-04,restroom checklist failed; timely rework
+NS-OBS-05,SIMULATED,NS-27,1,1,1,1,0,,NS-E-05,checklist passed
+NS-OBS-06,SIMULATED,NS-27,1,1,1,1,0,,NS-E-06,checklist passed
+NS-OBS-07,SIMULATED,NS-27,1,1,1,1,0,,NS-E-07,checklist passed
+NS-OBS-08,SIMULATED,NS-27,1,1,1,1,0,,NS-E-08,checklist passed
+NS-OBS-09,SIMULATED,NS-27,1,1,1,1,0,,NS-E-09,checklist passed
+NS-OBS-10,SIMULATED,NS-27,1,1,1,1,0,,NS-E-10,checklist passed
+NS-OBS-11,SIMULATED,NS-27,1,1,1,0,1,1,NS-E-11,restroom checklist failed; timely rework
+NS-OBS-12,SIMULATED,NS-27,1,1,1,1,0,,NS-E-12,checklist passed
+NS-OBS-13,SIMULATED,NS-27,1,1,1,1,0,,NS-E-13,checklist passed
+NS-OBS-14,SIMULATED,NS-27,1,1,1,1,0,,NS-E-14,checklist passed
+NS-OBS-15,SIMULATED,NS-27,1,1,1,1,0,,NS-E-15,checklist passed
+NS-OBS-16,SIMULATED,NS-27,1,1,1,1,0,,NS-E-16,checklist passed
+NS-OBS-17,SIMULATED,NS-27,1,1,1,1,0,,NS-E-17,checklist passed
+NS-OBS-18,SIMULATED,NS-27,1,1,1,0,1,0,NS-E-18,restroom checklist failed; late rework
+NS-OBS-19,SIMULATED,NS-27,1,1,1,1,0,,NS-E-19,checklist passed
+NS-OBS-20,SIMULATED,NS-27,1,1,1,1,0,,NS-E-20,checklist passed

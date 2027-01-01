@@ -1,0 +1,108 @@
+---
+title: "Workbooks, Data, and Office Editions"
+type: "navigation"
+created: "2026-11-18"
+tags: ["procurement"]
+---
+
+# Workbooks, Data, and Office Editions
+
+[[START_HERE.md|Start here]] · [[10_Curriculum/Lesson Catalog.md|Choose a lesson]]
+
+The vault includes **81 Excel workbooks**, **208 Word documents**, CSV datasets, and the existing download packages. Their folder structure is retained to preserve dependencies.
+
+## Choose the right package
+
+- [[Learning/Part_A_Word_Excel/00_Word_Excel_File_Index.docx|Part A - Word/Excel file index]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/00_Start_Here.docx|Part B - Word/Excel Start Here]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/README.md|Part B source workbook index]]
+- [[Sources/Part_A_Learning_Library/06_datasets/dataset_catalog.md|Part A dataset catalog]]
+- [[Sources/Part_C_Learning_Library/00_course/Learner_Index.md|Part C - lesson inputs and tools]]
+
+Follow the lesson to choose the Learner or blank tool first. Model files and solutions are for comparison after saving your attempt. Markdown sources and Office editions retain the separate roles described in their original READMEs.
+
+Word and Excel files are attachments. Open them in the corresponding application. If Obsidian does not preview a format, use the file menu's Open in default app command, or open the vault folder in File Explorer. Save a working copy before entering your own data.
+
+## All workbooks
+
+- [[Learning/Part_A_Word_Excel/01_diagnostic/diagnostic_Activities_Learner.xlsx|Learning/Part_A_Word_Excel/01_diagnostic/diagnostic_Activities_Learner.xlsx]]
+- [[Learning/Part_A_Word_Excel/01_diagnostic/diagnostic_Activities_Solutions.xlsx|Learning/Part_A_Word_Excel/01_diagnostic/diagnostic_Activities_Solutions.xlsx]]
+- [[Learning/Part_A_Word_Excel/02_R0/L01_Activities_Learner.xlsx|Learning/Part_A_Word_Excel/02_R0/L01_Activities_Learner.xlsx]]
+- [[Learning/Part_A_Word_Excel/02_R0/L01_Activities_Solutions.xlsx|Learning/Part_A_Word_Excel/02_R0/L01_Activities_Solutions.xlsx]]
+- [[Learning/Part_A_Word_Excel/02_R0/L02_Activities_Learner.xlsx|Learning/Part_A_Word_Excel/02_R0/L02_Activities_Learner.xlsx]]
+- [[Learning/Part_A_Word_Excel/02_R0/L02_Activities_Solutions.xlsx|Learning/Part_A_Word_Excel/02_R0/L02_Activities_Solutions.xlsx]]
+- [[Learning/Part_A_Word_Excel/02_R0/L03_Activities_Learner.xlsx|Learning/Part_A_Word_Excel/02_R0/L03_Activities_Learner.xlsx]]
+- [[Learning/Part_A_Word_Excel/02_R0/L03_Activities_Solutions.xlsx|Learning/Part_A_Word_Excel/02_R0/L03_Activities_Solutions.xlsx]]
+- [[Learning/Part_A_Word_Excel/02_R0/L04_Activities_Learner.xlsx|Learning/Part_A_Word_Excel/02_R0/L04_Activities_Learner.xlsx]]
+- [[Learning/Part_A_Word_Excel/02_R0/L04_Activities_Solutions.xlsx|Learning/Part_A_Word_Excel/02_R0/L04_Activities_Solutions.xlsx]]
+- [[Learning/Part_A_Word_Excel/03_R1/L07_Activities_Learner.xlsx|Learning/Part_A_Word_Excel/03_R1/L07_Activities_Learner.xlsx]]
+- [[Learning/Part_A_Word_Excel/03_R1/L07_Activities_Solutions.xlsx|Learning/Part_A_Word_Excel/03_R1/L07_Activities_Solutions.xlsx]]
+- [[Learning/Part_A_Word_Excel/03_R1/L08_Activities_Learner.xlsx|Learning/Part_A_Word_Excel/03_R1/L08_Activities_Learner.xlsx]]
+- [[Learning/Part_A_Word_Excel/03_R1/L08_Activities_Solutions.xlsx|Learning/Part_A_Word_Excel/03_R1/L08_Activities_Solutions.xlsx]]
+- [[Learning/Part_A_Word_Excel/03_R1/L10_Activities_Learner.xlsx|Learning/Part_A_Word_Excel/03_R1/L10_Activities_Learner.xlsx]]
+- [[Learning/Part_A_Word_Excel/03_R1/L10_Activities_Solutions.xlsx|Learning/Part_A_Word_Excel/03_R1/L10_Activities_Solutions.xlsx]]
+- [[Learning/Part_A_Word_Excel/04_R2/L14_Activities_Learner.xlsx|Learning/Part_A_Word_Excel/04_R2/L14_Activities_Learner.xlsx]]
+- [[Learning/Part_A_Word_Excel/04_R2/L14_Activities_Solutions.xlsx|Learning/Part_A_Word_Excel/04_R2/L14_Activities_Solutions.xlsx]]
+- [[Learning/Part_A_Word_Excel/04_R2/L15_Activities_Learner.xlsx|Learning/Part_A_Word_Excel/04_R2/L15_Activities_Learner.xlsx]]
+- [[Learning/Part_A_Word_Excel/04_R2/L15_Activities_Solutions.xlsx|Learning/Part_A_Word_Excel/04_R2/L15_Activities_Solutions.xlsx]]
+- [[Learning/Part_A_Word_Excel/04_R2/L16_Activities_Learner.xlsx|Learning/Part_A_Word_Excel/04_R2/L16_Activities_Learner.xlsx]]
+- [[Learning/Part_A_Word_Excel/04_R2/L16_Activities_Solutions.xlsx|Learning/Part_A_Word_Excel/04_R2/L16_Activities_Solutions.xlsx]]
+- [[Learning/Part_A_Word_Excel/07_templates/T01_quotes_and_data_quality_Learner.xlsx|Learning/Part_A_Word_Excel/07_templates/T01_quotes_and_data_quality_Learner.xlsx]]
+- [[Learning/Part_A_Word_Excel/07_templates/T01_quotes_and_data_quality_Solutions.xlsx|Learning/Part_A_Word_Excel/07_templates/T01_quotes_and_data_quality_Solutions.xlsx]]
+- [[Learning/Part_A_Word_Excel/08_G1/G1_Activities_Learner.xlsx|Learning/Part_A_Word_Excel/08_G1/G1_Activities_Learner.xlsx]]
+- [[Learning/Part_A_Word_Excel/08_G1/G1_Activities_Solutions.xlsx|Learning/Part_A_Word_Excel/08_G1/G1_Activities_Solutions.xlsx]]
+- [[Learning/Part_A_Word_Excel/08_G1/reassessment_Activities_Learner.xlsx|Learning/Part_A_Word_Excel/08_G1/reassessment_Activities_Learner.xlsx]]
+- [[Learning/Part_A_Word_Excel/08_G1/reassessment_Activities_Solutions.xlsx|Learning/Part_A_Word_Excel/08_G1/reassessment_Activities_Solutions.xlsx]]
+- [[Learning/Part_A_Word_Excel/09_quality/progress_tracker.xlsx|Learning/Part_A_Word_Excel/09_quality/progress_tracker.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/G2/Workbooks/G2_Evaluation_Learner.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/G2/Workbooks/G2_Evaluation_Learner.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/G2/Workbooks/G2_Evaluation_Model.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/G2/Workbooks/G2_Evaluation_Model.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/G2/Workbooks/G2_Reassessment_Learner.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/G2/Workbooks/G2_Reassessment_Learner.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/G2/Workbooks/G2_Reassessment_Model.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/G2/Workbooks/G2_Reassessment_Model.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_Benefits_Learner.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_Benefits_Learner.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_Benefits_Model.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_Benefits_Model.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_Operational_Templates_Learner.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_Operational_Templates_Learner.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_Operational_Templates_Solutions.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_Operational_Templates_Solutions.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_Spend_Learner.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_Spend_Learner.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_Spend_Model.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_Spend_Model.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_TCO_Learner.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_TCO_Learner.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_TCO_Model.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R3/Workbooks/R3_TCO_Model.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R4/Workbooks/R4_Due_Diligence_Learner.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R4/Workbooks/R4_Due_Diligence_Learner.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R4/Workbooks/R4_Due_Diligence_Model.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R4/Workbooks/R4_Due_Diligence_Model.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R4/Workbooks/R4_Operational_Templates_Learner.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R4/Workbooks/R4_Operational_Templates_Learner.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R4/Workbooks/R4_Operational_Templates_Solutions.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R4/Workbooks/R4_Operational_Templates_Solutions.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R4/Workbooks/R4_Sourcing_Controls_Learner.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R4/Workbooks/R4_Sourcing_Controls_Learner.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R4/Workbooks/R4_Sourcing_Controls_Model.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R4/Workbooks/R4_Sourcing_Controls_Model.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R5/Workbooks/R5_Goods_Evaluation_Learner.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R5/Workbooks/R5_Goods_Evaluation_Learner.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R5/Workbooks/R5_Goods_Evaluation_Model.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R5/Workbooks/R5_Goods_Evaluation_Model.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R5/Workbooks/R5_Operational_Templates_Learner.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R5/Workbooks/R5_Operational_Templates_Learner.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R5/Workbooks/R5_Operational_Templates_Solutions.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R5/Workbooks/R5_Operational_Templates_Solutions.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R5/Workbooks/R5_Services_Evaluation_Learner.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R5/Workbooks/R5_Services_Evaluation_Learner.xlsx]]
+- [[Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R5/Workbooks/R5_Services_Evaluation_Model.xlsx|Learning/Part_B_Word_Excel_Delivery_2026-11-05/Part_B_Word_Excel/R5/Workbooks/R5_Services_Evaluation_Model.xlsx]]
+- [[Sources/01_Shared/Templates/G3_Assessment_Learner.xlsx|Sources/01_Shared/Templates/G3_Assessment_Learner.xlsx]]
+- [[Sources/01_Shared/Templates/G3_Reassessment_Learner.xlsx|Sources/01_Shared/Templates/G3_Reassessment_Learner.xlsx]]
+- [[Sources/01_Shared/Templates/R6_Package_Learner.xlsx|Sources/01_Shared/Templates/R6_Package_Learner.xlsx]]
+- [[Sources/01_Shared/Templates/R7_Implementation_Learner.xlsx|Sources/01_Shared/Templates/R7_Implementation_Learner.xlsx]]
+- [[Sources/01_Shared/Templates/R8_Transaction_Learner.xlsx|Sources/01_Shared/Templates/R8_Transaction_Learner.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/G2_Evaluation_Learner.xlsx|Sources/Part_B_Learning_Library/07_workbooks/G2_Evaluation_Learner.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/G2_Evaluation_Model.xlsx|Sources/Part_B_Learning_Library/07_workbooks/G2_Evaluation_Model.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/G2_Reassessment_Learner.xlsx|Sources/Part_B_Learning_Library/07_workbooks/G2_Reassessment_Learner.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/G2_Reassessment_Model.xlsx|Sources/Part_B_Learning_Library/07_workbooks/G2_Reassessment_Model.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/R3_Benefits_Learner.xlsx|Sources/Part_B_Learning_Library/07_workbooks/R3_Benefits_Learner.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/R3_Benefits_Model.xlsx|Sources/Part_B_Learning_Library/07_workbooks/R3_Benefits_Model.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/R3_Spend_Learner.xlsx|Sources/Part_B_Learning_Library/07_workbooks/R3_Spend_Learner.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/R3_Spend_Model.xlsx|Sources/Part_B_Learning_Library/07_workbooks/R3_Spend_Model.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/R3_TCO_Learner.xlsx|Sources/Part_B_Learning_Library/07_workbooks/R3_TCO_Learner.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/R3_TCO_Model.xlsx|Sources/Part_B_Learning_Library/07_workbooks/R3_TCO_Model.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/R4_Due_Diligence_Learner.xlsx|Sources/Part_B_Learning_Library/07_workbooks/R4_Due_Diligence_Learner.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/R4_Due_Diligence_Model.xlsx|Sources/Part_B_Learning_Library/07_workbooks/R4_Due_Diligence_Model.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/R4_Sourcing_Controls_Learner.xlsx|Sources/Part_B_Learning_Library/07_workbooks/R4_Sourcing_Controls_Learner.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/R4_Sourcing_Controls_Model.xlsx|Sources/Part_B_Learning_Library/07_workbooks/R4_Sourcing_Controls_Model.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/R5_Goods_Evaluation_Learner.xlsx|Sources/Part_B_Learning_Library/07_workbooks/R5_Goods_Evaluation_Learner.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/R5_Goods_Evaluation_Model.xlsx|Sources/Part_B_Learning_Library/07_workbooks/R5_Goods_Evaluation_Model.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/R5_Services_Evaluation_Learner.xlsx|Sources/Part_B_Learning_Library/07_workbooks/R5_Services_Evaluation_Learner.xlsx]]
+- [[Sources/Part_B_Learning_Library/07_workbooks/R5_Services_Evaluation_Model.xlsx|Sources/Part_B_Learning_Library/07_workbooks/R5_Services_Evaluation_Model.xlsx]]
+- [[Sources/Part_C_Learning_Library/01_R6/C06_Package_Defense_and_Handover/90_Solutions/R6_Package_Model.xlsx|Sources/Part_C_Learning_Library/01_R6/C06_Package_Defense_and_Handover/90_Solutions/R6_Package_Model.xlsx]]
+- [[Sources/Part_C_Learning_Library/02_R7/C14_Implementation_Rehearsal/90_Solutions/R7_Implementation_Model.xlsx|Sources/Part_C_Learning_Library/02_R7/C14_Implementation_Rehearsal/90_Solutions/R7_Implementation_Model.xlsx]]
+- [[Sources/Part_C_Learning_Library/03_R8/C18_Duplicates_Credits_and_Bank_Changes/90_Solutions/R8_Transaction_Model.xlsx|Sources/Part_C_Learning_Library/03_R8/C18_Duplicates_Credits_and_Bank_Changes/90_Solutions/R8_Transaction_Model.xlsx]]
+- [[Sources/Part_C_Learning_Library/04_G3/01_Assessment/90_Solutions/G3_Assessment_Model.xlsx|Sources/Part_C_Learning_Library/04_G3/01_Assessment/90_Solutions/G3_Assessment_Model.xlsx]]
+- [[Sources/Part_C_Learning_Library/04_G3/02_Reassessment/90_Solutions/G3_Reassessment_Model.xlsx|Sources/Part_C_Learning_Library/04_G3/02_Reassessment/90_Solutions/G3_Reassessment_Model.xlsx]]

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "name": "business-library",
+  "profile": "sme-hub",
+  "agents_file": "AGENTS.md",
+  "agents_max_lines": 100,
+  "handoff_file": ".agents/HANDOFF.md",
+  "handoff_max_bytes": 2048,
+  "goal_file": "GOAL.md",
+  "vault_dir": "Business Library",
+  "vault_name": "Business Library",
+  "ste_lint_files": ["AGENTS.md", "GOAL.md", "START_HERE.md"],
+  "link_check_files": ["AGENTS.md", "START_HERE.md", "Business Library/START_HERE.md"],
+  "bases_dirs": ["Business Library/70_Bases"],
+  "canvas_dirs": ["Business Library/80_Canvases"],
+  "upstream_handshakes": ["markets", "sales", "procurements", "finance"]
+}

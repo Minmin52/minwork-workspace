@@ -1,0 +1,94 @@
+filters: kind == "study-module"
+properties:
+  file.name:
+    displayName: Practice module
+  note.route:
+    displayName: Learning route
+  note.level:
+    displayName: Teaching range
+  note.variant:
+    displayName: Test variant
+views:
+  - type: table
+    name: All modules
+    order:
+      - file.name
+      - route
+      - level
+      - variant
+      - sequence
+    sort:
+      - property: route
+        direction: ASC
+      - property: sequence
+        direction: ASC
+  - type: table
+    name: General English
+    filters: route == "General English Practice Route"
+    order:
+      - file.name
+      - route
+      - level
+      - variant
+      - sequence
+    sort:
+      - property: route
+        direction: ASC
+      - property: sequence
+        direction: ASC
+  - type: table
+    name: IELTS
+    filters: route == "IELTS Practice Route"
+    order:
+      - file.name
+      - route
+      - level
+      - variant
+      - sequence
+    sort:
+      - property: route
+        direction: ASC
+      - property: sequence
+        direction: ASC
+  - type: table
+    name: English for Work
+    filters: route == "English for Work Practice Route"
+    order:
+      - file.name
+      - route
+      - level
+      - variant
+      - sequence
+    sort:
+      - property: route
+        direction: ASC
+      - property: sequence
+        direction: ASC
+  - type: table
+    name: Academic English
+    filters: route == "Academic English Practice Route"
+    order:
+      - file.name
+      - route
+      - level
+      - variant
+      - sequence
+    sort:
+      - property: route
+        direction: ASC
+      - property: sequence
+        direction: ASC
+  - type: table
+    name: TOEIC
+    filters: route == "TOEIC Supplement Route"
+    order:
+      - file.name
+      - route
+      - level
+      - variant
+      - sequence
+    sort:
+      - property: route
+        direction: ASC
+      - property: sequence
+        direction: ASC

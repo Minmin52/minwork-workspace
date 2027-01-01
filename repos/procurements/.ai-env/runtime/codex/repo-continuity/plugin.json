@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "repo-continuity",
+  "version": "0.2.1",
+  "description": "Inspect the current Git repository and resume work from a handoff note when switching machines or coding agents."
+}

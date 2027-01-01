@@ -1,0 +1,25 @@
+filters:
+  and:
+    - 'file.inFolder("60_Sources")'
+    - 'file.ext == "md"'
+properties:
+  note.id:
+    displayName: "Source ID"
+  note.domain:
+    displayName: "Domain"
+  note.publisher:
+    displayName: "Publisher"
+  note.eligibility:
+    displayName: "Eligibility"
+views:
+  - type: table
+    name: "All Verified Sources"
+    sort:
+      - property: domain
+        direction: ASC
+    order:
+      - file.name
+      - id
+      - domain
+      - publisher
+      - eligibility

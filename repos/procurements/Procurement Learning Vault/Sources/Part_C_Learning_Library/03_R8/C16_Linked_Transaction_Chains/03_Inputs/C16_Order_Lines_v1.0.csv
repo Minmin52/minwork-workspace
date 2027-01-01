@@ -1,0 +1,4 @@
+﻿branch_id,record_id,version,line,supplier_id,contract_id,PR_id,case_id,description,quantity,purchase_unit,unit_net,currency,tax_rate,extra_freight,period_start,period_end,required_date,simulation
+C16-BASE,PO-C-NG-01,2,10,SIM-G103,C-CON-NG-01,PR-C-NG-01,NG-27,Complete required kit all-in delivered,20,EACH,525.00,EUR,0.10,0.00,,,2027-01-06 08:00,SIMULATED
+C16-BASE,PO-C-NS-01,1,10,SIM-S201,C-CON-NS-01,PR-C-NS-01,NS-27,Monthly full ordinary cleaning outcome,12,MONTH,1137.50,USD,0.10,0.00,2027-02-01,2028-01-31,,SIMULATED
+C16-BASE,PO-C-NS-01,1,20,SIM-S201,C-CON-NS-01,PR-C-NS-01,NS-27,Mobilization once with first accepted-service month,1,ONE-OFF,150.00,USD,0.10,0.00,2027-02-01,2027-02-28,,SIMULATED

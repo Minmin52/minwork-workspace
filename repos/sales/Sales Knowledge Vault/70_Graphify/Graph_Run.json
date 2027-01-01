@@ -1,0 +1,12 @@
+{
+  "revision": "2026-12-30.f4f7269ce14d",
+  "graphify_version": "installed",
+  "nodes": 27,
+  "edges": 58,
+  "communities": 5,
+  "curated_notes": 12,
+  "registered_sources": 15,
+  "construction": "Curated canonical Node_Map.csv & Relation_Review.csv + native Graphify directed build",
+  "graph_sha256": "f4f7269ce14d522d4afb7adc43d5eee3aa7852d9e4c17af3c5fc9b4ece60609a",
+  "input_sha256": "7577a9b993616ed11e45bd7636b4f4dea6baa27925fe1feda101076c77c441a2"
+}

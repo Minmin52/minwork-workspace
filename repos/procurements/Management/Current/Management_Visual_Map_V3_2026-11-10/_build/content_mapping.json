@@ -1,0 +1,92 @@
+[
+  {
+    "id": "M01",
+    "weeks": [
+      1,
+      1
+    ],
+    "hours": 12,
+    "output": "E01 Financial Readout"
+  },
+  {
+    "id": "M02",
+    "weeks": [
+      2,
+      4
+    ],
+    "hours": 36,
+    "output": "E02 Reconciled AR Pack"
+  },
+  {
+    "id": "M03",
+    "weeks": [
+      5,
+      6
+    ],
+    "hours": 24,
+    "output": "E03 Cash Decision Pack"
+  },
+  {
+    "id": "M04",
+    "weeks": [
+      7,
+      9
+    ],
+    "hours": 36,
+    "output": "E04 Budget Review Pack"
+  },
+  {
+    "id": "M05",
+    "weeks": [
+      10,
+      12
+    ],
+    "hours": 36,
+    "output": "E05 Integrated Operating Plan"
+  },
+  {
+    "id": "M06",
+    "weeks": [
+      13,
+      18
+    ],
+    "hours": 72,
+    "output": "E06 Product Decision Pack"
+  },
+  {
+    "id": "M07",
+    "weeks": [
+      19,
+      21
+    ],
+    "hours": 36,
+    "output": "E07 Team Management Pack"
+  },
+  {
+    "id": "M08",
+    "weeks": [
+      22,
+      24
+    ],
+    "hours": 36,
+    "output": "E08 Controlled Workflow"
+  },
+  {
+    "id": "M09",
+    "weeks": [
+      25,
+      26
+    ],
+    "hours": 24,
+    "output": "E09 Tested Assistant"
+  },
+  {
+    "id": "M10",
+    "weeks": [
+      27,
+      28
+    ],
+    "hours": 24,
+    "output": "E10 Manager Evidence Pack"
+  }
+]

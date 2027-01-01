@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "coach-office-kit",
+  "version": "0.2.0",
+  "description": "Build and verify Editorial-styled PowerPoint (.pptx), Word (.docx), and live-formula Excel (.xlsx) teaching deliverables with learner/coach edition separation."
+}

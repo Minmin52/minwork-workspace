@@ -1,0 +1,4 @@
+﻿option_id,stage,net_supplier_payment_usd,recoverable_tax_cash_usd,gross_cash_outflow_usd,term_basis,conditional_comparison_file
+TCO-A,30 calendar days after receipt of valid undisputed invoice; acceptance separately required for payment eligibility,12600.00,1260.00,13860.00,SIMULATED P-01 default; no acceptance-date clock reset; not an authorized order or actual payment,goods_acquisition_cash_schedule.csv
+TCO-B,30 calendar days after receipt of valid undisputed invoice; acceptance separately required for payment eligibility,13850.00,1385.00,15235.00,SIMULATED P-01 default; no acceptance-date clock reset; not an authorized order or actual payment,goods_acquisition_cash_schedule.csv
+TCO-C,30 calendar days after receipt of valid undisputed invoice; acceptance separately required for payment eligibility,11330.00,1133.00,12463.00,SIMULATED P-01 default; no acceptance-date clock reset; not an authorized order or actual payment,goods_acquisition_cash_schedule.csv

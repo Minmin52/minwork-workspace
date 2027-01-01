@@ -1,0 +1,65 @@
+source_record,target_record,relation,source_id,source_version,locator,case_id,provenance,review_status,scope_reason
+KS-TERR-COV,KS-PIPE-VEL,produces,P-SLS-01,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-TERR-COV produces input for KS-PIPE-VEL.
+KS-TERR-COV,P-SLS-01,supported_by,P-SLS-01,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-TERR-COV cites P-SLS-01.
+KS-TERR-COV,P-SLS-02,supported_by,P-SLS-02,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-TERR-COV cites P-SLS-02.
+KS-TERR-COV,S-SLS-ROADMAP,supported_by,S-SLS-ROADMAP,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-TERR-COV cites S-SLS-ROADMAP.
+KS-TERR-COV,KS-PIPE-VEL,enables_prerequisite,P-SLS-03,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-TERR-COV precedes KS-PIPE-VEL.
+KS-PIPE-VEL,KS-B2B-DEAL,produces,P-SLS-03,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-PIPE-VEL produces input for KS-B2B-DEAL.
+KS-PIPE-VEL,P-SLS-03,supported_by,P-SLS-03,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-PIPE-VEL cites P-SLS-03.
+KS-PIPE-VEL,S-SLS-METRICS,supported_by,S-SLS-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-PIPE-VEL cites S-SLS-METRICS.
+KS-PIPE-VEL,KS-B2B-DEAL,enables_prerequisite,P-SLS-03,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-PIPE-VEL precedes KS-B2B-DEAL.
+KS-B2B-DEAL,PS-G2-DEPOSIT-DEAL,produces,P-SLS-03,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-B2B-DEAL produces input for PS-G2-DEPOSIT-DEAL.
+KS-B2B-DEAL,P-SLS-03,supported_by,P-SLS-03,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-B2B-DEAL cites P-SLS-03.
+KS-B2B-DEAL,P-SLS-04,supported_by,P-SLS-04,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-B2B-DEAL cites P-SLS-04.
+KS-B2B-DEAL,S-SLS-METRICS,supported_by,S-SLS-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-B2B-DEAL cites S-SLS-METRICS.
+KS-PIPE-VEL,KS-KAM-PROMO,enables_prerequisite,P-SLS-05,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-PIPE-VEL precedes KS-KAM-PROMO.
+KS-KAM-PROMO,KS-COMP-GOV,produces,P-SLS-05,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-KAM-PROMO produces input for KS-COMP-GOV.
+KS-KAM-PROMO,P-SLS-05,supported_by,P-SLS-05,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-KAM-PROMO cites P-SLS-05.
+KS-KAM-PROMO,P-SLS-06,supported_by,P-SLS-06,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-KAM-PROMO cites P-SLS-06.
+KS-KAM-PROMO,P-SLS-10,supported_by,P-SLS-10,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-KAM-PROMO cites P-SLS-10.
+KS-KAM-PROMO,S-SLS-METRICS,supported_by,S-SLS-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-KAM-PROMO cites S-SLS-METRICS.
+KS-KAM-PROMO,KS-COMP-GOV,enables_prerequisite,P-SLS-02,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-KAM-PROMO precedes KS-COMP-GOV.
+KS-COMP-GOV,PS-COMP-CLAWBACK,produces,P-SLS-02,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-COMP-GOV produces input for PS-COMP-CLAWBACK.
+KS-COMP-GOV,P-SLS-02,supported_by,P-SLS-02,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-COMP-GOV cites P-SLS-02.
+KS-COMP-GOV,P-SLS-07,supported_by,P-SLS-07,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-COMP-GOV cites P-SLS-07.
+KS-COMP-GOV,S-SLS-METRICS,supported_by,S-SLS-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-COMP-GOV cites S-SLS-METRICS.
+KS-COMP-GOV,KS-NRR-SNOP,enables_prerequisite,P-SLS-08,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-COMP-GOV precedes KS-NRR-SNOP.
+KS-NRR-SNOP,PS-G3-O2C-FIN-HANDOVER,produces,P-SLS-08,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-NRR-SNOP produces input for PS-G3-O2C-FIN-HANDOVER.
+KS-NRR-SNOP,P-SLS-08,supported_by,P-SLS-08,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-NRR-SNOP cites P-SLS-08.
+KS-NRR-SNOP,P-SLS-09,supported_by,P-SLS-09,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-NRR-SNOP cites P-SLS-09.
+KS-NRR-SNOP,S-SLS-METRICS,supported_by,S-SLS-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-NRR-SNOP cites S-SLS-METRICS.
+KS-TERR-COV,PS-G1-PIPE-GATE,enables_prerequisite,P-SLS-02,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-TERR-COV precedes PS-G1-PIPE-GATE.
+KS-PIPE-VEL,PS-G1-PIPE-GATE,enables_prerequisite,P-SLS-02,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-PIPE-VEL precedes PS-G1-PIPE-GATE.
+PS-G1-PIPE-GATE,CS-VN-DAIRY-SALES,produces,P-SLS-02,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-G1-PIPE-GATE produces input for CS-VN-DAIRY-SALES.
+PS-G1-PIPE-GATE,P-SLS-02,supported_by,P-SLS-02,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-G1-PIPE-GATE cites P-SLS-02.
+PS-G1-PIPE-GATE,P-SLS-03,supported_by,P-SLS-03,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-G1-PIPE-GATE cites P-SLS-03.
+PS-G1-PIPE-GATE,S-SLS-METRICS,supported_by,S-SLS-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-G1-PIPE-GATE cites S-SLS-METRICS.
+KS-B2B-DEAL,PS-G2-DEPOSIT-DEAL,enables_prerequisite,P-SLS-03,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-B2B-DEAL precedes PS-G2-DEPOSIT-DEAL.
+PS-G2-DEPOSIT-DEAL,CS-B2B-SVC-SALES,produces,P-SLS-03,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-G2-DEPOSIT-DEAL produces input for CS-B2B-SVC-SALES.
+PS-G2-DEPOSIT-DEAL,P-SLS-03,supported_by,P-SLS-03,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-G2-DEPOSIT-DEAL cites P-SLS-03.
+PS-G2-DEPOSIT-DEAL,P-SLS-04,supported_by,P-SLS-04,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-G2-DEPOSIT-DEAL cites P-SLS-04.
+PS-G2-DEPOSIT-DEAL,S-SLS-METRICS,supported_by,S-SLS-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-G2-DEPOSIT-DEAL cites S-SLS-METRICS.
+KS-COMP-GOV,PS-COMP-CLAWBACK,enables_prerequisite,P-SLS-02,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-COMP-GOV precedes PS-COMP-CLAWBACK.
+PS-COMP-CLAWBACK,CS-VN-DAIRY-SALES,produces,P-SLS-02,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-COMP-CLAWBACK produces input for CS-VN-DAIRY-SALES.
+PS-COMP-CLAWBACK,P-SLS-02,supported_by,P-SLS-02,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-COMP-CLAWBACK cites P-SLS-02.
+PS-COMP-CLAWBACK,P-SLS-07,supported_by,P-SLS-07,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-COMP-CLAWBACK cites P-SLS-07.
+PS-COMP-CLAWBACK,S-SLS-METRICS,supported_by,S-SLS-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-COMP-CLAWBACK cites S-SLS-METRICS.
+KS-NRR-SNOP,PS-G3-O2C-FIN-HANDOVER,enables_prerequisite,P-SLS-08,1.0,YAML+Body,general,EXTRACTED,source_checked,KS-NRR-SNOP precedes PS-G3-O2C-FIN-HANDOVER.
+PS-G3-O2C-FIN-HANDOVER,P-SLS-08,supported_by,P-SLS-08,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-G3-O2C-FIN-HANDOVER cites P-SLS-08.
+PS-G3-O2C-FIN-HANDOVER,P-SLS-09,supported_by,P-SLS-09,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-G3-O2C-FIN-HANDOVER cites P-SLS-09.
+PS-G3-O2C-FIN-HANDOVER,S-SLS-ROADMAP,supported_by,S-SLS-ROADMAP,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-G3-O2C-FIN-HANDOVER cites S-SLS-ROADMAP.
+PS-G3-O2C-FIN-HANDOVER,S-SLS-METRICS,supported_by,S-SLS-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,PS-G3-O2C-FIN-HANDOVER cites S-SLS-METRICS.
+KS-COMP-GOV,CS-VN-DAIRY-SALES,enables_prerequisite,P-SLS-02,1.0,YAML+Body,CASE-VN-DAIRY-SALES-01,EXTRACTED,source_checked,KS-COMP-GOV precedes CS-VN-DAIRY-SALES.
+CS-VN-DAIRY-SALES,PS-G3-O2C-FIN-HANDOVER,produces,P-SLS-02,1.0,YAML+Body,CASE-VN-DAIRY-SALES-01,EXTRACTED,source_checked,CS-VN-DAIRY-SALES produces input for PS-G3-O2C-FIN-HANDOVER.
+CS-VN-DAIRY-SALES,P-SLS-02,supported_by,P-SLS-02,1.0,YAML+Body,CASE-VN-DAIRY-SALES-01,EXTRACTED,source_checked,CS-VN-DAIRY-SALES cites P-SLS-02.
+CS-VN-DAIRY-SALES,P-SLS-06,supported_by,P-SLS-06,1.0,YAML+Body,CASE-VN-DAIRY-SALES-01,EXTRACTED,source_checked,CS-VN-DAIRY-SALES cites P-SLS-06.
+CS-VN-DAIRY-SALES,P-SLS-07,supported_by,P-SLS-07,1.0,YAML+Body,CASE-VN-DAIRY-SALES-01,EXTRACTED,source_checked,CS-VN-DAIRY-SALES cites P-SLS-07.
+CS-VN-DAIRY-SALES,S-SLS-VAL,supported_by,S-SLS-VAL,1.0,YAML+Body,CASE-VN-DAIRY-SALES-01,EXTRACTED,source_checked,CS-VN-DAIRY-SALES cites S-SLS-VAL.
+CS-VN-DAIRY-SALES,S-CASE-DAIRY-SALES,supported_by,S-CASE-DAIRY-SALES,1.0,YAML+Body,CASE-VN-DAIRY-SALES-01,EXTRACTED,source_checked,CS-VN-DAIRY-SALES cites S-CASE-DAIRY-SALES.
+KS-B2B-DEAL,CS-B2B-SVC-SALES,enables_prerequisite,P-SLS-03,1.0,YAML+Body,CASE-B2B-SVC-SALES-01,EXTRACTED,source_checked,KS-B2B-DEAL precedes CS-B2B-SVC-SALES.
+CS-B2B-SVC-SALES,PS-G3-O2C-FIN-HANDOVER,produces,P-SLS-03,1.0,YAML+Body,CASE-B2B-SVC-SALES-01,EXTRACTED,source_checked,CS-B2B-SVC-SALES produces input for PS-G3-O2C-FIN-HANDOVER.
+CS-B2B-SVC-SALES,P-SLS-03,supported_by,P-SLS-03,1.0,YAML+Body,CASE-B2B-SVC-SALES-01,EXTRACTED,source_checked,CS-B2B-SVC-SALES cites P-SLS-03.
+CS-B2B-SVC-SALES,P-SLS-04,supported_by,P-SLS-04,1.0,YAML+Body,CASE-B2B-SVC-SALES-01,EXTRACTED,source_checked,CS-B2B-SVC-SALES cites P-SLS-04.
+CS-B2B-SVC-SALES,P-SLS-08,supported_by,P-SLS-08,1.0,YAML+Body,CASE-B2B-SVC-SALES-01,EXTRACTED,source_checked,CS-B2B-SVC-SALES cites P-SLS-08.
+CS-B2B-SVC-SALES,S-SLS-VAL,supported_by,S-SLS-VAL,1.0,YAML+Body,CASE-B2B-SVC-SALES-01,EXTRACTED,source_checked,CS-B2B-SVC-SALES cites S-SLS-VAL.
+CS-B2B-SVC-SALES,S-CASE-B2B-SVC-SALES,supported_by,S-CASE-B2B-SVC-SALES,1.0,YAML+Body,CASE-B2B-SVC-SALES-01,EXTRACTED,source_checked,CS-B2B-SVC-SALES cites S-CASE-B2B-SVC-SALES.

@@ -1,0 +1,8 @@
+﻿branch,record_id,supplier_id,component,three_year_total_USD,boundary_note
+G3-A1-01,A1-TCO-01,SIM-G103,Energy,2160,Cash forecast; workload/price estimate
+G3-A1-01,A1-TCO-01,SIM-G103,Preventive maintenance,480,Cash forecast; excludes included hardware repair/transport
+G3-A1-01,A1-TCO-01,SIM-G103,Contingent recovery,1320,Uncertain cash estimate; not measured failure probability or included loaner
+G3-A1-01,A1-TCO-01,SIM-G103,Existing-team capacity,800,"16 hours×USD 50; economic only, no additional salary cash"
+G3-A1-01,A1-TCO-01,SIM-G103,Disposal,500,Future buyer estimate; not contract for disposal
+G3-A1-01,A1-TCO-01,SIM-G103,Uncertain terminal receipt,-960,Subtracted once; no guaranteed resale
+G3-A1-01,A1-ALT-G01,SIM-G101,Aggregate same-horizon other economic costs,3500,New branch full horizon estimate; includes 800 capacity; no extra supplier obligation

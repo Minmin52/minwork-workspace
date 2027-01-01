@@ -1,0 +1,113 @@
+{
+  "root": "D:\\Workspace\\repos\\procurements\\Procurement Learning Vault",
+  "passed": true,
+  "failures": [],
+  "text_language_hits": [],
+  "notes": 512,
+  "links_checked": 3937,
+  "missing_links": [],
+  "missing_headings": [],
+  "lessons": 60,
+  "design_hours": 300.0,
+  "part_counts": {
+    "B": 24,
+    "C": 20,
+    "A": 16
+  },
+  "learner_states_preserved": true,
+  "gate_states": {
+    "G1": "UNASSESSED",
+    "G2": "UNASSESSED",
+    "G3": "UNASSESSED"
+  },
+  "office_files_unchanged": 289,
+  "office_files_changed": [],
+  "original_english_source_markdown_unchanged": 388,
+  "source_drift": [],
+  "concepts_matching_glossary": 24,
+  "zip_member_changes": [
+    {
+      "file": "Learning/Part_A_Word_Excel_Downloads/Course_Cases_Templates_Quality.zip",
+      "member": "Procurement_Part_A_Word_Excel/10_conversion_qa/Historical_Source_Format_Statements.csv"
+    },
+    {
+      "file": "Learning/Part_A_Word_Excel_Downloads/Course_Cases_Templates_Quality.zip",
+      "member": "Procurement_Part_A_Word_Excel/10_conversion_qa/Table_Classification.csv"
+    },
+    {
+      "file": "Learning/Part_A_Word_Excel_Downloads/Procurement_Part_A_Word_Excel_Complete.zip",
+      "member": "Procurement_Part_A_Word_Excel/10_conversion_qa/Historical_Source_Format_Statements.csv"
+    },
+    {
+      "file": "Learning/Part_A_Word_Excel_Downloads/Procurement_Part_A_Word_Excel_Complete.zip",
+      "member": "Procurement_Part_A_Word_Excel/10_conversion_qa/Table_Classification.csv"
+    }
+  ],
+  "archive_language_hits": [],
+  "pdf_pages": 11,
+  "pdf_source_links": 15,
+  "base_views": [
+    "Overview",
+    "In Progress",
+    "Due for Review",
+    "By Part"
+  ],
+  "canvas_nodes": 16,
+  "canvas_edges": 11,
+  "checked_at": "2026-11-18T17:18:01.500872+07:00",
+  "native_base_views": {
+    "Overview": 60,
+    "In Progress": 0,
+    "Due for Review": 0,
+    "By Part": 60
+  },
+  "native_design_hours": 300.0,
+  "native_study_states": {
+    "not-started": 60
+  },
+  "content_rules": {
+    "Part A diagnostic outside core hours": true,
+    "B01 readiness included": true,
+    "C01 readiness included": true,
+    "G1 120-minute assessment": true,
+    "G2 continuous 180-minute attempt": true,
+    "G2 Stage A saved before workbook": true,
+    "G2 first-input time recorded": true,
+    "Broader roadmap scope distinguished": true,
+    "No supplied D/E library implied": true,
+    "Simulated case evidence distinguished": true
+  },
+  "original_files_outside_vault_unchanged": 868,
+  "historical_evidence_preserved": [
+    {
+      "file": "99_Vault/CLI_Verification_2026-11-18/obsidian_base_all_native.json",
+      "original_preserved": true
+    },
+    {
+      "file": "99_Vault/CLI_Verification_2026-11-18/verification.json",
+      "original_preserved": true
+    },
+    {
+      "file": "99_Vault/CLI_Verification_2026-11-18/obsidian_progress_loaded_cli.png",
+      "original_preserved": true
+    },
+    {
+      "file": "99_Vault/CLI_Verification_2026-11-18/obsidian_canvas_cli.png",
+      "original_preserved": true
+    },
+    {
+      "file": "99_Vault/CLI_Verification_2026-11-18/obsidian_home_cli.png",
+      "original_preserved": true
+    },
+    {
+      "file": "99_Vault/Window_Visibility_Fix_2026-11-18.png",
+      "original_preserved": true
+    }
+  ],
+  "native_visual_screenshots_reviewed": true,
+  "pdf_all_11_rendered_pages_reviewed": true,
+  "window_visible": true,
+  "window_minimized": false,
+  "native_unresolved_link_count": 0,
+  "native_console_errors_captured": 0
+}

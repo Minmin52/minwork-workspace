@@ -1,0 +1,18 @@
+{
+  "types": {
+    "created": "date",
+    "started": "date",
+    "finished": "date",
+    "next_review": "date",
+    "last_review": "date",
+    "assessment_date": "date",
+    "planned_hours": "number",
+    "actual_minutes": "number",
+    "order": "number",
+    "score": "number",
+    "evidence": "multitext",
+    "tags": "tags",
+    "aliases": "aliases",
+    "simulation": "checkbox"
+  }
+}

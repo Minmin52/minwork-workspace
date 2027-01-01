@@ -1,0 +1,16 @@
+source_record,target_record,relation,source_id,locator,case_id,provenance,review_status,scope_reason
+INT-REPLENISH-FEFO,INT-TCO-MOQ,constrains,S-EXT-MIT-INV,L44-L53,CASE-VN-DAIRY-01,EXTRACTED,source_checked_for_scope,Protection period and shelf-life cap limit usable MOQ before spoilage reverses unit cost.
+INT-TCO-MOQ,INT-BUDGET-BRIDGE,produces,S-EXT-OPENSTAX-COST,L70-L115,CASE-VN-DAIRY-01,EXTRACTED,source_checked_for_scope,Standard unit purchase rate feeds the flexed budget benchmark and purchase price variance.
+INT-TCO-MOQ,INT-P2P-O2C,produces,S-MGMT-VAL-CSV,L1-L15,CASE-VN-DAIRY-01,EXTRACTED,source_checked_for_scope,Batch purchase commitment and spoilage volume set inventory days and payable cash outflows.
+INT-REPLENISH-FEFO,INT-P2P-O2C,produces,S-MGMT-V3-PDF,L1260-L1350,CASE-VN-DAIRY-01,EXTRACTED,source_checked_for_scope,Replenishment cycle stock directly determines Days Inventory Outstanding in CCC.
+INT-P2P-O2C,INT-CASH-PEAK,produces,S-EXT-ACCA-WC,L539-L558,CASE-VN-DAIRY-01,EXTRACTED,source_checked_for_scope,Gap between DPO and DSO drives cumulative cash trough across overlapping batches.
+INT-P2P-O2C,INT-BUDGET-BRIDGE,constrains,S-EXT-ACCA-FLEX,L445-L475,CASE-VN-DAIRY-01,EXTRACTED,source_checked_for_scope,Shared period cutoff aligns profit variance lines with working capital movements.
+INT-REPLENISH-FEFO,INT-P2P-HOLD,constrains,S-EXT-FAO-FEFO,L46-L79,CASE-VN-DAIRY-01,EXTRACTED,source_checked_for_scope,Cold-chain temperature and expiry rules decide which arrived cartons pass quality acceptance.
+INT-P2P-HOLD,INT-CASH-PEAK,constrains,S-PROC-C17,L1-L40,CASE-VN-DAIRY-01,EXTRACTED,source_checked_for_scope,Holding mismatched invoices prevents unauthorized AP outflows and protects Forecast Closing Cash K03.
+INT-TCO-MOQ,MOD-MOQ-GATE,produces,S-PROC-TCO,L1-L40,CASE-VN-DAIRY-01,EXTRACTED,source_checked_for_scope,Usable TCO and K05 scrap calculation define Gate 2 of supplier discount approval.
+INT-REPLENISH-FEFO,MOD-MOQ-GATE,requires,S-PROC-PLAN,L1-L40,CASE-VN-DAIRY-01,EXTRACTED,source_checked_for_scope,Gate 1 tests supplier MOQ against protection period demand and usable shelf-life cap.
+INT-CASH-PEAK,MOD-MOQ-GATE,requires,S-PROC-CASH,L1-L40,CASE-VN-DAIRY-01,EXTRACTED,source_checked_for_scope,Gate 3 checks two-batch peak funding and minimum cash floor before approving shorter terms.
+INT-P2P-HOLD,MOD-COLD-HOLD,produces,S-MGMT-METRICS-CSV,L9-L16,CASE-VN-DAIRY-01,EXTRACTED,source_checked_for_scope,"K08a, K08b, and K08c rules drive the cold-chain receiving hold workflow."
+MOD-MOQ-GATE,CASE-VN-DAIRY-01,produces,S-MGMT-VAL-CSV,L16-L25,CASE-VN-DAIRY-01,EXTRACTED,source_checked_for_scope,Three-gate model rejects Supplier Beta and selects Supplier Alpha in the simulated Vietnam case.
+MOD-COLD-HOLD,CASE-VN-DAIRY-01,produces,S-PROC-C17,L1-L40,CASE-VN-DAIRY-01,EXTRACTED,source_checked_for_scope,"Cold-chain hold blocks 1,000,000 VND overpayment on 40 warm cartons in Batch 2."
+INT-BUDGET-BRIDGE,CASE-VN-DAIRY-01,produces,S-MGMT-VAL-CSV,L1-L15,CASE-VN-DAIRY-01,EXTRACTED,source_checked_for_scope,"Flexed budget exposes 1,800,000 VND adverse purchase price drift hidden by higher sales volume."

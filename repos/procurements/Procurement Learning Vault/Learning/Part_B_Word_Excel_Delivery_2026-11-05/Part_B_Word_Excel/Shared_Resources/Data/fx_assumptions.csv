@@ -1,0 +1,2 @@
+rate_id,source_currency,reporting_currency,usd_per_eur,rate_date,rate_type,application
+FX-HIST-01,EUR,USD,1.10,2026-10-31,SIMULATED fixed analytical translation rate,Corrected analytical EUR subtotal multiplied by 1.10; not booked-rate accounting or an observed market rate

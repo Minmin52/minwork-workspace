@@ -1,0 +1,13 @@
+option_id,year,initial_supplier_commitment_candidate_net_usd,uncommitted_operation_forecast_net_usd,uncommitted_maintenance_forecast_net_usd,contingent_quality_allowance_net_usd,uncommitted_exit_cost_net_usd,uncertain_exit_receipt_net_usd,net_cash_forecast_usd,internal_transition_economic_cost_excluded_from_cash_usd,status
+TCO-A,0,12600.00,0.00,0.00,0.00,0.00,0.00,12600.00,600.00,SIMULATED net forecast; future allowances/exit not committed or actual; gross acquisition cash separately shown
+TCO-A,1,0.00,900.00,700.00,600.00,0.00,0.00,2200.00,0.00,SIMULATED net forecast; future allowances/exit not committed or actual; gross acquisition cash separately shown
+TCO-A,2,0.00,900.00,700.00,600.00,0.00,0.00,2200.00,0.00,SIMULATED net forecast; future allowances/exit not committed or actual; gross acquisition cash separately shown
+TCO-A,3,0.00,900.00,700.00,600.00,500.00,1000.00,1700.00,0.00,SIMULATED net forecast; future allowances/exit not committed or actual; gross acquisition cash separately shown
+TCO-B,0,13850.00,0.00,0.00,0.00,0.00,0.00,13850.00,700.00,SIMULATED net forecast; future allowances/exit not committed or actual; gross acquisition cash separately shown
+TCO-B,1,0.00,600.00,200.00,300.00,0.00,0.00,1100.00,0.00,SIMULATED net forecast; future allowances/exit not committed or actual; gross acquisition cash separately shown
+TCO-B,2,0.00,600.00,200.00,300.00,0.00,0.00,1100.00,0.00,SIMULATED net forecast; future allowances/exit not committed or actual; gross acquisition cash separately shown
+TCO-B,3,0.00,600.00,200.00,300.00,500.00,1800.00,-200.00,0.00,SIMULATED net forecast; future allowances/exit not committed or actual; gross acquisition cash separately shown
+TCO-C,0,11330.00,0.00,0.00,0.00,0.00,0.00,11330.00,3800.00,SIMULATED net forecast; future allowances/exit not committed or actual; gross acquisition cash separately shown
+TCO-C,1,0.00,700.00,160.00,240.00,0.00,0.00,1100.00,0.00,SIMULATED net forecast; future allowances/exit not committed or actual; gross acquisition cash separately shown
+TCO-C,2,0.00,700.00,160.00,240.00,0.00,0.00,1100.00,0.00,SIMULATED net forecast; future allowances/exit not committed or actual; gross acquisition cash separately shown
+TCO-C,3,0.00,700.00,160.00,240.00,500.00,1200.00,400.00,0.00,SIMULATED net forecast; future allowances/exit not committed or actual; gross acquisition cash separately shown

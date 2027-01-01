@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "coach-vector-kit",
+  "version": "0.1.1",
+  "description": "Build, lint, preview, and export editable editorial-grade VectorCraft (.vectorcraft, .svg, 300 PPI .png) visuals for coach-studio with learner/coach layer separation and opt-in live GUI co-editing."
+}

@@ -1,0 +1,41 @@
+{
+  "objective": "Audit V2; research role fit; deliver practical Roadmap V3 and Mindmap V3 with English technical terms.",
+  "profile": {
+    "role": "Operations Manager / Business Operations Manager",
+    "market": "Vietnam",
+    "sector": "Agricultural food / FMCG distribution",
+    "target_staff": [
+      50,
+      200
+    ],
+    "target_revenue_billion_vnd": [
+      50,
+      300
+    ],
+    "management_years": 5,
+    "team_size": [
+      10,
+      20
+    ],
+    "responsibilities": [
+      "P&L",
+      "Budget",
+      "Training",
+      "Process Improvement"
+    ],
+    "excel": "Basic; can understand complex tasks with AI assistance",
+    "english": "Intermediate (self-report)",
+    "education": "Not provided",
+    "evidence_status": "SELF_REPORTED_NOT_ASSESSED"
+  },
+  "hours": 336,
+  "source_policy": "Primary educational and professional sources; employer descriptions distinguished from current vacancies; no labor-market prevalence inference.",
+  "preserve": [
+    "Management_Roadmap_2026-11-09",
+    "Management_Roadmap_V2_Product_Cash_2026-11-09",
+    "Part_A_Learning_Library",
+    "Part_B_Learning_Library",
+    "Part_A_Word_Excel",
+    "Part_B_Word_Excel_Delivery_2026-11-05"
+  ]
+}

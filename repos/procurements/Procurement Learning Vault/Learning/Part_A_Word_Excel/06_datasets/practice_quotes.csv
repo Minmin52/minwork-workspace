@@ -1,0 +1,4 @@
+quote_id,supplier,quote_date,valid_through,quantity_purchase_units,purchase_uom,each_per_purchase_unit,price_per_purchase_unit,currency,discount_pct_goods,delivery_one_time,fx_usd_per_currency_unit,fx_comparison_date,assumed_tax_pct,arrival,warranty_response,simulation
+Q-A,Alder Computing,2026-11-02,2026-11-20,20,EACH,1,720,USD,5,220,1.00,2026-11-02,10,2026-11-16,Provisional scope; Finance tax check,SIMULATED
+Q-B,Beacon Systems,2026-11-02,2026-11-20,4,PACK5,5,3150,EUR,0,100,1.10,2026-11-02,10,2026-11-16,Provisional scope; Finance tax check,SIMULATED
+Q-C,Cove Technology,2026-11-02,2026-11-20,20,EACH,1,665,USD,0,900,1.00,2026-11-02,10,About two weeks; unconfirmed,Missing,SIMULATED

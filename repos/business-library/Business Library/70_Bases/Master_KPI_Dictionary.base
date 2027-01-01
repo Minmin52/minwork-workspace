@@ -1,0 +1,25 @@
+filters:
+  and:
+    - 'file.inFolder("30_KPI_Catalog")'
+    - 'file.ext == "md"'
+properties:
+  note.id:
+    displayName: "KPI ID"
+  note.domain:
+    displayName: "Domain"
+  note.module:
+    displayName: "Module"
+  note.unit:
+    displayName: "Unit"
+views:
+  - type: table
+    name: "Master KPI Dictionary"
+    sort:
+      - property: domain
+        direction: ASC
+    order:
+      - file.name
+      - id
+      - domain
+      - module
+      - unit

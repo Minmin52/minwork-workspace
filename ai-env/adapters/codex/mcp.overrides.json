@@ -1,0 +1,15 @@
+{
+  "$note": "Optional Codex-only MCP server overrides. Merged on top of core/mcp/servers.json for Codex CLI.",
+  "servers": {
+    "agent-desktop": {
+      "enabled": true,
+      "targets": ["codex"],
+      "transport": "stdio",
+      "command": "D:\\Antigravity\\tools\\agent-desktop\\agent-desktop.exe",
+      "args": ["mcp"],
+      "env": {
+        "AGENT_DESKTOP_HOME": "D:\\Antigravity\\cache\\agent-desktop"
+      }
+    }
+  }
+}

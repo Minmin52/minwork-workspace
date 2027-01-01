@@ -1,0 +1,3 @@
+currency,usd_per_currency_unit,comparison_date,source,simulation
+USD,1.00,2026-11-04,FX-DATA-01 teaching rate,SIMULATED
+EUR,1.10,2026-11-04,FX-DATA-01 teaching rate,SIMULATED

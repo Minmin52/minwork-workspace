@@ -1,0 +1,501 @@
+{
+  "hours": 336,
+  "weeks": 28,
+  "modules": [
+    {
+      "id": "M01",
+      "title": "Management Diagnosis & Financial Foundations",
+      "short": "Financial Foundations",
+      "weeks": [
+        1,
+        1
+      ],
+      "hours": 12,
+      "pre": [],
+      "topics": [
+        "Manager scope & evidence",
+        "P&L, Balance Sheet, Cash Flow",
+        "Units, ratios, cutoff",
+        "Profit vs Cash; control totals"
+      ],
+      "out": "E01 Financial Readout",
+      "sources": [
+        "S01",
+        "S29"
+      ],
+      "proc": "L01-L03",
+      "prerequisites": [],
+      "downstream": [
+        "M02",
+        "M03",
+        "M04",
+        "M07",
+        "M10"
+      ],
+      "decisions": "Interpret reports and scope the problem",
+      "section_ids": [
+        "m01"
+      ]
+    },
+    {
+      "id": "M02",
+      "title": "Data Governance & Receivables Control",
+      "short": "Data & Receivables",
+      "weeks": [
+        2,
+        4
+      ],
+      "hours": 36,
+      "pre": [
+        "M01"
+      ],
+      "topics": [
+        "Grain, Keys, Quality, Ownership",
+        "Invoice–Receipt–Allocation",
+        "Aging, Snapshot, Reconciliation",
+        "Excel Tables, Pivot, Power Query"
+      ],
+      "out": "E02 Reconciled AR Pack",
+      "sources": [
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "proc": "L04; B01-B03",
+      "prerequisites": [
+        "M01"
+      ],
+      "downstream": [
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10"
+      ],
+      "decisions": "Which balances/issues can be trusted and acted on",
+      "section_ids": [
+        "m02-data",
+        "m02-ar",
+        "m02-reconcile",
+        "case-ar"
+      ]
+    },
+    {
+      "id": "M03",
+      "title": "Cash Flow & Working Capital Management",
+      "short": "Cash Flow & Working Capital",
+      "weeks": [
+        5,
+        6
+      ],
+      "hours": 24,
+      "pre": [
+        "M01",
+        "M02"
+      ],
+      "topics": [
+        "13-week Rolling Cash Forecast",
+        "AR, AP, PO, payroll, tax, debt",
+        "Scenario, Minimum Cash, funding",
+        "DSO/DIO/DPO with valid bases"
+      ],
+      "out": "E03 Cash Decision Pack",
+      "sources": [
+        "S02",
+        "S03"
+      ],
+      "proc": "L03; B07",
+      "prerequisites": [
+        "M01",
+        "M02"
+      ],
+      "downstream": [
+        "M04",
+        "M05",
+        "M06",
+        "M08",
+        "M09",
+        "M10"
+      ],
+      "decisions": "When cash runs short and which action is feasible",
+      "section_ids": [
+        "m03",
+        "m03-wc"
+      ]
+    },
+    {
+      "id": "M04",
+      "title": "Unit Economics & Budget Control",
+      "short": "Economics & Budget Control",
+      "weeks": [
+        7,
+        9
+      ],
+      "hours": 36,
+      "pre": [
+        "M01",
+        "M02",
+        "M03"
+      ],
+      "topics": [
+        "SKU/Channel Contribution",
+        "Relevant Cost; Cost-to-Serve",
+        "Budget, Flexed Budget, Actual",
+        "Price/Volume/Mix; action bridge"
+      ],
+      "out": "E04 Budget Review Pack",
+      "sources": [
+        "S04",
+        "S05",
+        "S14",
+        "S33",
+        "S37"
+      ],
+      "proc": "B04-B08",
+      "prerequisites": [
+        "M01",
+        "M02",
+        "M03"
+      ],
+      "downstream": [
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10"
+      ],
+      "decisions": "Which drivers change profit/cost and budget outcome",
+      "section_ids": [
+        "m04-economics",
+        "m04-budget",
+        "case-budget"
+      ]
+    },
+    {
+      "id": "M05",
+      "title": "Demand, Inventory, Capacity & Service",
+      "short": "Inventory, Capacity & Service",
+      "weeks": [
+        10,
+        12
+      ],
+      "hours": 36,
+      "pre": [
+        "M02",
+        "M03",
+        "M04"
+      ],
+      "topics": [
+        "Lot, FEFO, Quality Hold, Recall",
+        "Forecast, Review Period, MOQ",
+        "Inventory Position; cash limits",
+        "Capacity, bottleneck, OTIF, claims"
+      ],
+      "out": "E05 Integrated Operating Plan",
+      "sources": [
+        "S13",
+        "S15",
+        "S16",
+        "S34",
+        "S35",
+        "S36"
+      ],
+      "proc": "L14-L15; B10/B12/B15",
+      "prerequisites": [
+        "M02",
+        "M03",
+        "M04"
+      ],
+      "downstream": [
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10"
+      ],
+      "decisions": "What to buy/hold/deliver with available people/cash",
+      "section_ids": [
+        "m05-stock",
+        "m05-demand",
+        "m05-capacity",
+        "case-replenishment"
+      ]
+    },
+    {
+      "id": "M06",
+      "title": "Product & Category Management",
+      "short": "Product & Category Management",
+      "weeks": [
+        13,
+        18
+      ],
+      "hours": 72,
+      "pre": [
+        "M02",
+        "M03",
+        "M04",
+        "M05"
+      ],
+      "topics": [
+        "SP01 Assortment Review",
+        "SP02 Customer Need & Proposition",
+        "SP03 Economics & Peak Funding",
+        "SP04–SP06 Pilot, Review, Decision"
+      ],
+      "out": "E06 Product Decision Pack",
+      "sources": [
+        "S05",
+        "S17",
+        "S19",
+        "S20",
+        "S25",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "proc": "L11-L15; B03-B23",
+      "prerequisites": [
+        "M02",
+        "M03",
+        "M04",
+        "M05"
+      ],
+      "downstream": [
+        "M08",
+        "M10"
+      ],
+      "decisions": "Which assortment/pack to keep/test/scale/stop",
+      "section_ids": [
+        "m06",
+        "sp01",
+        "sp02",
+        "sp03-economics",
+        "sp03-cash",
+        "case-product-one",
+        "case-product-growth",
+        "sp04",
+        "sp05",
+        "sp06",
+        "product-data"
+      ]
+    },
+    {
+      "id": "M07",
+      "title": "People & Cross-functional Management",
+      "short": "People & Stakeholder Management",
+      "weeks": [
+        19,
+        21
+      ],
+      "hours": 36,
+      "pre": [
+        "M01",
+        "M02",
+        "M04",
+        "M05"
+      ],
+      "topics": [
+        "Goals, Delegation, Decision Rights",
+        "Coaching, Feedback, Performance",
+        "Skills Matrix; Onboarding; backup",
+        "Sales–Finance–Ops alignment"
+      ],
+      "out": "E07 Team Management Pack",
+      "sources": [
+        "S29",
+        "S30",
+        "S31",
+        "S32"
+      ],
+      "proc": "L06; L11; B08/B23",
+      "prerequisites": [
+        "M01",
+        "M02",
+        "M04",
+        "M05"
+      ],
+      "downstream": [
+        "M08",
+        "M10"
+      ],
+      "decisions": "Who owns the work and how to develop/review",
+      "section_ids": [
+        "m07-people",
+        "m07-coaching",
+        "m07-stakeholders"
+      ]
+    },
+    {
+      "id": "M08",
+      "title": "Operating System, Controls & Improvement",
+      "short": "Operating System & Improvement",
+      "weeks": [
+        22,
+        24
+      ],
+      "hours": 36,
+      "pre": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07"
+      ],
+      "topics": [
+        "SOP, RACI, Control, Exception",
+        "KPI, WBR, MBR, Decision Log",
+        "PDCA, Root Cause, Change Project",
+        "Supplier Review; Risk; Continuity"
+      ],
+      "out": "E08 Controlled Workflow",
+      "sources": [
+        "S13",
+        "S17",
+        "S18",
+        "S21",
+        "S30",
+        "S36",
+        "S38"
+      ],
+      "proc": "L05-L10; B12-B16/B23",
+      "prerequisites": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07"
+      ],
+      "downstream": [
+        "M09",
+        "M10"
+      ],
+      "decisions": "How to repeat/control/improve and respond to exceptions",
+      "section_ids": [
+        "m08-sop",
+        "m08-improve",
+        "m08-cadence-risk"
+      ]
+    },
+    {
+      "id": "M09",
+      "title": "Data Tools & Applied AI",
+      "short": "Systems, Automation & AI",
+      "weeks": [
+        25,
+        26
+      ],
+      "hours": 24,
+      "pre": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M08"
+      ],
+      "topics": [
+        "Excel control & ERP literacy",
+        "Trigger–Condition–Action",
+        "Grounded AI; test set; approval",
+        "Logging, duplicate guard, recovery"
+      ],
+      "out": "E09 Tested Assistant",
+      "sources": [
+        "S07",
+        "S08",
+        "S10",
+        "S21",
+        "S22"
+      ],
+      "proc": "L04/L09-L10; proposed R11",
+      "prerequisites": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M08"
+      ],
+      "downstream": [
+        "M10"
+      ],
+      "decisions": "Which manual task can be assisted reliably",
+      "section_ids": [
+        "m09-tools",
+        "m09-ai"
+      ]
+    },
+    {
+      "id": "M10",
+      "title": "Strategy Execution & Manager Portfolio",
+      "short": "Execution & Manager Portfolio",
+      "weeks": [
+        27,
+        28
+      ],
+      "hours": 24,
+      "pre": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09"
+      ],
+      "topics": [
+        "90-day Plan & Business Case",
+        "Evidence, trade-offs, follow-up",
+        "JD Match; Case Interview; English",
+        "Portfolio & team handover"
+      ],
+      "out": "E10 Manager Evidence Pack",
+      "sources": [
+        "S29",
+        "S30",
+        "S39",
+        "S40",
+        "S42",
+        "S43",
+        "S44"
+      ],
+      "proc": "B08/B23; proposed R12",
+      "prerequisites": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09"
+      ],
+      "downstream": [],
+      "decisions": "Which priorities/role applications are supported by evidence",
+      "section_ids": [
+        "m10-strategy",
+        "m10-portfolio"
+      ]
+    }
+  ],
+  "product_steps": [
+    "SP01",
+    "SP02",
+    "SP03",
+    "SP04",
+    "SP05",
+    "SP06"
+  ],
+  "note": "Cross-links and work habits repeat across modules; no extra hours added for expanded mindmap branches."
+}

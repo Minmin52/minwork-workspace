@@ -1,0 +1,134 @@
+{
+  "revision": "2026-12-22.85e7695ba015",
+  "date": "2026-12-22",
+  "counts": {
+    "knowledge": 82,
+    "playbooks_and_tools": 22,
+    "cases": 17,
+    "sources": 116,
+    "bases": 7,
+    "canvases": 6,
+    "curated_graph_nodes": 222,
+    "curated_graph_edges": 413,
+    "curated_graph_communities": 14,
+    "relation_review_rows": 133
+  },
+  "protected_originals_clean": true,
+  "key_deliverables": [
+    {
+      "path": "Procurement Knowledge Vault/00_Indexes/Knowledge_Index.jsonl",
+      "bytes": 122141,
+      "sha256": "83ea02d5ee02de754fed0d3705138adcc3e5a6d7308795e60c81e16fcaaa63ad"
+    },
+    {
+      "path": "Procurement Knowledge Vault/00_Indexes/Source_Index.jsonl",
+      "bytes": 280728,
+      "sha256": "977ae1389a58730e0532f599bd571802326af5d199db790072741c2384fdb718"
+    },
+    {
+      "path": "Procurement Knowledge Vault/00_Indexes/Source_Index.csv",
+      "bytes": 62767,
+      "sha256": "df4580f1b0f8f8c40c93fe6cb9c1bca645b22956949e45f6c0c929105afefdb2"
+    },
+    {
+      "path": "Procurement Knowledge Vault/00_Indexes/Remote Lookup.md",
+      "bytes": 35063,
+      "sha256": "2c54f0da66a6d1df3c930ea9cfe1cf05f2aa5a756d41223995d37b6fb64c069e"
+    },
+    {
+      "path": "Procurement Knowledge Vault/00_Indexes/lookup.py",
+      "bytes": 15510,
+      "sha256": "0b8de51baceda7d26ce35321e55104877bf8231d4acc77c580d43e53257d88b1"
+    },
+    {
+      "path": "Procurement Knowledge Vault/70_Graphify/Node_Map.csv",
+      "bytes": 40286,
+      "sha256": "ff629a1b791b262abe78926848ae3a12af78e39a74d6284e66cfd18d5406d860"
+    },
+    {
+      "path": "Procurement Knowledge Vault/70_Graphify/Relation_Review.csv",
+      "bytes": 27781,
+      "sha256": "1380fcfee3faab4316ebd31da5de70031127840873348e70a195907d4cfbde77"
+    },
+    {
+      "path": "Procurement Knowledge Vault/70_Graphify/Graph_Input.json",
+      "bytes": 338977,
+      "sha256": "bc6a00f93b00399eca6bfa282e6d5a4c1b888000b065cc717f43f66c0f3dbf85"
+    },
+    {
+      "path": "Procurement Knowledge Vault/70_Graphify/Graph_Run.json",
+      "bytes": 750,
+      "sha256": "8d8b993d2cc656ec31861f0f0ac114805b31a7ca9cc5ef7d8f48cd506409023c"
+    },
+    {
+      "path": "Procurement Knowledge Vault/70_Graphify/Graphify.md",
+      "bytes": 4062,
+      "sha256": "6b1e9b881d4d942457107952814a8c82ae02b9480cb72dfba47a4fa8fad9fddc"
+    },
+    {
+      "path": "Procurement Knowledge Vault/70_Graphify/graphify-out/graph.json",
+      "bytes": 309205,
+      "sha256": "85e7695ba0154ff59afb7b0dade04d9aaac4a05f2759fe95e8afb3fc9ba4e278"
+    },
+    {
+      "path": "Procurement Knowledge Vault/70_Graphify/graphify-out/GRAPH_REPORT.md",
+      "bytes": 11424,
+      "sha256": "5b68cf6719fc25689431d85ae0cae7adfcf5caa1a035fe028c47fcd6f9675eea"
+    },
+    {
+      "path": "Procurement Knowledge Vault/50_Maps/Procurement Knowledge Map.canvas",
+      "bytes": 57471,
+      "sha256": "8ce51a59122a8d99343e168c12f1b156b127cad8d36630126cc79d0c8557bffc"
+    },
+    {
+      "path": "Procurement Knowledge Vault/50_Maps/P2P to O2C Cash and Perishable Inventory.canvas",
+      "bytes": 5225,
+      "sha256": "0e21ee67d700a77409846a1522f95a227f7ea15dc4559fbc965f2f2773312eb1"
+    },
+    {
+      "path": "Procurement Knowledge Vault/50_Maps/Operations Cadence and Part D Bridge.canvas",
+      "bytes": 5321,
+      "sha256": "a5af3a764b3f0f17066f72c21613ea955958c8a65100af335302ee9c6da1866a"
+    },
+    {
+      "path": "Procurement Knowledge Vault/60_Bases/Management_and_KPIs.base",
+      "bytes": 1361,
+      "sha256": "87a125818823200679c9c20de61d913b727e79cccfde97128b70b5e2fd1d20d3"
+    },
+    {
+      "path": "Procurement Knowledge Vault/60_Bases/P2P_to_O2C_Bridges.base",
+      "bytes": 1275,
+      "sha256": "922a0fef6cb1baf421b4347f12718cd400fa668f22f115134232f49ad014339e"
+    },
+    {
+      "path": "Procurement Knowledge Vault/99_Maintenance/Revision.json",
+      "bytes": 270,
+      "sha256": "6c60c76097de2701eb0f15524730c6e5863c3d5b61dde15170e973eab16841c8"
+    },
+    {
+      "path": "Procurement Knowledge Vault/99_Maintenance/Coverage_Map.csv",
+      "bytes": 25531,
+      "sha256": "2c4e3ce9435d5a660fb3c557885a898ffa9661172a7a195cf56ab49a8c9a16a0"
+    },
+    {
+      "path": "Procurement Knowledge Vault/99_Maintenance/Static Verification.json",
+      "bytes": 1847,
+      "sha256": "816b2b100a25f4591e90278d822409616c6e84908e211bc844dfe0f6172ccd9b"
+    },
+    {
+      "path": "Procurement Knowledge Vault/99_Maintenance/Native Obsidian Readback.json",
+      "bytes": 3667,
+      "sha256": "556e3283395e37f3f5707727021b5d6134e395a2985ce9f47c169f09b488663d"
+    },
+    {
+      "path": "Procurement Knowledge Vault/99_Maintenance/Verification.md",
+      "bytes": 6359,
+      "sha256": "d61cc374e4ac4509c02765b173b52c26adc0eb3b54e52c9d1dd44ef6ce17ba7b"
+    },
+    {
+      "path": "Records/Management_Knowledge_Audit_and_Expansion_Plan_2026-12-22.md",
+      "bytes": 16222,
+      "sha256": "ca66c5d3a4ed590fd363718aee9d95b2e2d5a61e96dff80bc88ae80968a7fad7"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "status": "UPDATED_ROADMAP_AND_MINDMAP_VERIFIED",
+  "version": "2.0",
+  "roadmap_pages": 42,
+  "mindmap_pages": 2,
+  "sections": 42,
+  "section_pages": {
+    "start": 1,
+    "logic": 2,
+    "weeks-1": 3,
+    "weeks-2": 4,
+    "weeks-3": 5,
+    "first30": 6,
+    "m01": 7,
+    "m02-data": 8,
+    "m02-ar": 9,
+    "m03": 10,
+    "m04": 11,
+    "m05": 12,
+    "m06": 13,
+    "sp01": 14,
+    "sp02": 15,
+    "sp03-profit": 16,
+    "sp03-cash": 17,
+    "product-cash-example": 18,
+    "product-growth-example": 19,
+    "sp04": 20,
+    "sp05": 21,
+    "sp06": 22,
+    "product-data": 23,
+    "product-templates": 24,
+    "m07": 25,
+    "m08": 26,
+    "ar-example": 27,
+    "comparison": 28,
+    "data-extensions": 29,
+    "metrics": 30,
+    "procurement": 31,
+    "glossary": 32,
+    "tools": 33,
+    "review": 34,
+    "recheck": 35,
+    "recheck-links": 36,
+    "extensions": 37,
+    "sources-1": 38,
+    "sources-2": 39,
+    "sources-3": 40,
+    "sources-4": 41,
+    "sources-5": 42
+  },
+  "spills": [],
+  "modules": 8,
+  "product_modules": 6,
+  "hours": 240,
+  "hours_added": 48,
+  "sources": 28,
+  "arithmetic_checks": {
+    "single_trial_result": true,
+    "single_trial_peak": true,
+    "two_trial_result": true,
+    "two_trial_peak": true,
+    "funding_gap_from_30": true,
+    "inventory_quantity": true,
+    "receivable_term_1": true,
+    "receivable_term_2": true,
+    "no_repeat_setup_charge": true,
+    "hours_20_weeks": true,
+    "combined_procurement_hours": true
+  },
+  "replacement_characters": 0,
+  "completed_at_utc": "2026-11-09T13:13:21.768437+00:00",
+  "visual_review": {
+    "method": "Poppler PNGs, author visual review of all pages; changed final PNGs re-inspected and unchanged renders matched by SHA-256",
+    "roadmap_pages": 42,
+    "mindmap_pages": 2,
+    "known_layout_defects": 0,
+    "changed_final_renders_reinspected": [
+      "roadmap-02.png",
+      "roadmap-14.png",
+      "roadmap-17.png",
+      "mindmap-2.png"
+    ]
+  },
+  "source_review": {
+    "source_count": 28,
+    "new_sources": [
+      "S25",
+      "S26",
+      "S27",
+      "S28"
+    ],
+    "basis": "Primary issuer/publisher pages, selected sections",
+    "curriculum_and_hours": "Proposed learning design; no learner timing pilot or actual product trial claimed"
+  },
+  "source_integrity": {
+    "original_procurement_files_checked": 615,
+    "changed_original_files": [],
+    "v1_manifest_payloads_verified": 9,
+    "v1_renderer_copy_hash_match": true
+  },
+  "portable_links": [
+    {
+      "from": "README.md",
+      "target": "Roadmap_Quan_Ly_V2_20_Tuan.pdf"
+    },
+    {
+      "from": "README.md",
+      "target": "Mindmap_Quan_Ly_V2.pdf"
+    },
+    {
+      "from": "README.md",
+      "target": "Roadmap_Quan_Ly_V2.md"
+    },
+    {
+      "from": "README.md",
+      "target": "Mindmap_Quan_Ly_V2.md"
+    },
+    {
+      "from": "README.md",
+      "target": "Nguon_Hoc_V2.csv"
+    },
+    {
+      "from": "README.md",
+      "target": "Vi_Du_1_Lo.csv"
+    },
+    {
+      "from": "README.md",
+      "target": "Vi_Du_2_Lo.csv"
+    },
+    {
+      "from": "Roadmap_Quan_Ly_V2.md",
+      "target": "../Part_A_Learning_Library/00_course/lesson_index.md"
+    },
+    {
+      "from": "Roadmap_Quan_Ly_V2.md",
+      "target": "../Part_B_Learning_Library/00_course/learner_index.md"
+    },
+    {
+      "from": "Roadmap_Quan_Ly_V2.md",
+      "target": "../Part_B_Learning_Library/07_workbooks/README.md"
+    },
+    {
+      "from": "Mindmap_Quan_Ly_V2.md",
+      "target": "Mindmap_Quan_Ly_V2.pdf"
+    },
+    {
+      "from": "Mindmap_Quan_Ly_V2.md",
+      "target": "Mindmap_V2_Tong_Quan.svg"
+    },
+    {
+      "from": "Mindmap_Quan_Ly_V2.md",
+      "target": "Mindmap_V2_San_Pham_Dong_Tien.svg"
+    }
+  ],
+  "pdf_bookmarks": 42,
+  "source_urls_embedded": 28,
+  "review_scope": [
+    "Existing assortment and new SKU/pack/channel definitions",
+    "Per-unit, whole-batch and company economics distinctions",
+    "Cash peak deficit and overlapping cycles",
+    "Stock remaining versus spoilage, receivables versus cash",
+    "Direct and allocated SKU cash, no multi-line double-counting",
+    "Procurement, quality, authority and exit obligations",
+    "Learning weeks versus observation windows",
+    "Hours, dependencies, formulas, PDF/CSV agreement"
+  ],
+  "limitations": [
+    "All worked financial data simulated.",
+    "No company financial statements audited and no real customer/supplier contacted.",
+    "Source, calculation and layout checks are author review; no independent reviewer claimed.",
+    "Mounted drive file bytes verified; remote Google Drive synchronization not independently observed.",
+    "No Excel Desktop workbook or live workflow created."
+  ]
+}

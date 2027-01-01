@@ -1,0 +1,28 @@
+node_id,record_id,title,path,case_id,source_id,source_version,source_location
+kf_accrual_rev,KF-ACCRUAL-REV,"KF-ACCRUAL-REV · Reconcile Accrual Revenue, VAS 511/521, and Three Statements",10_Knowledge/Reconcile accrual revenue VAS 511 521 and three statements.md,,P-FIN-01,1.0,L1-L40
+kf_cost_ias2,KF-COST-IAS2,KF-COST-IAS2 · Apply IAS 2 Costing and Overhead Allocation Rules,10_Knowledge/Apply IAS 2 costing and overhead allocation rules.md,,P-FIN-04,1.0,L1-L40
+kf_fpa_var,KF-FPA-VAR,KF-FPA-VAR · Build Flexed FP&A Budgets and Variance Bridges,10_Knowledge/Build flexed FP&A budgets and variance bridges.md,,P-FIN-05,1.0,L1-L40
+kf_ccc_liq,KF-CCC-LIQ,"KF-CCC-LIQ · Manage Treasury, CCC, Liquidity, and Debt Covenants",10_Knowledge/Manage treasury CCC liquidity and debt covenants.md,,P-FIN-06,1.0,L1-L40
+kf_capex_npv,KF-CAPEX-NPV,"KF-CAPEX-NPV · Appraise CapEx with WACC, NPV, and IRR",10_Knowledge/Appraise CapEx with WACC NPV and IRR.md,,P-FIN-07,1.0,L1-L40
+kf_coso_tax,KF-COSO-TAX,"KF-COSO-TAX · Enforce COSO Controls, Vietnam CIT, and Decree 70 E-Invoices",10_Knowledge/Enforce COSO controls Vietnam CIT and Decree 70 e-invoices.md,,P-FIN-09,1.0,L1-L40
+pf_g1_close,PF-G1-CLOSE,PF-G1-CLOSE · Run Gate G1 Revenue Bridge and Monthly Close Check,20_Playbooks_and_Tools/Run Gate G1 revenue bridge and monthly close check.md,,P-FIN-01,1.0,L1-L40
+pf_g2_cash_stress,PF-G2-CASH-STRESS,PF-G2-CASH-STRESS · Run Gate G2 CCC and B2B Deposit Liquidity Stress Test,20_Playbooks_and_Tools/Run Gate G2 CCC and B2B deposit liquidity stress test.md,,P-FIN-06,1.0,L1-L40
+pf_g3_capex,PF-G3-CAPEX,PF-G3-CAPEX · Run Gate G3 CapEx and Tax Readiness Review,20_Playbooks_and_Tools/Run Gate G3 CapEx and tax readiness review.md,,P-FIN-07,1.0,L1-L40
+pf_tax_einvoice,PF-TAX-EINVOICE,PF-TAX-EINVOICE · Run Decree 70 E-Invoice and CIT Reconciliation,20_Playbooks_and_Tools/Run Decree 70 e-invoice and CIT reconciliation.md,,P-FIN-09,1.0,L1-L40
+cf_vn_dairy_fin,CF-VN-DAIRY-FIN,"CF-VN-DAIRY-FIN · Vietnam Chilled Dairy P&L, Tax Bridge, and Cold-Room CapEx Case",30_Cases/Vietnam chilled dairy P&L tax bridge and cold-room CapEx case.md,CASE-VN-DAIRY-FIN-01,P-FIN-04,1.0,L1-L40
+cf_b2b_svc_fin,CF-B2B-SVC-FIN,CF-B2B-SVC-FIN · B2B Cold-Chain QA Service Accrual vs Cash and Interest Case,30_Cases/B2B cold-chain QA service accrual vs cash and interest case.md,CASE-B2B-SVC-FIN-01,P-FIN-03,1.0,L1-L40
+p_fin_01,P-FIN-01,P-FIN-01 · Beginners' Guide to Financial Statements,40_Sources/P-FIN-01.md,,P-FIN-01,2024-01-01,L1-L25
+p_fin_02,P-FIN-02,"P-FIN-02 · Principles of Financial Accounting - 3.1 Principles, Assumptions, and Concepts",40_Sources/P-FIN-02.md,,P-FIN-02,2019-04-11,L1-L25
+p_fin_03,P-FIN-03,P-FIN-03 · Principles of Financial Accounting - 9.1 Revenue Recognition Principle & 16.1 Statement of Cash Flows,40_Sources/P-FIN-03.md,,P-FIN-03,2019-04-11,L1-L25
+p_fin_04,P-FIN-04,P-FIN-04 · IFRS 15 Revenue from Contracts with Customers and IAS 2 Inventories,40_Sources/P-FIN-04.md,,P-FIN-04,2024-01-01,L1-L25
+p_fin_05,P-FIN-05,P-FIN-05 · Principles of Managerial Accounting - 7.1 Budgets and 8.4 Overhead Variances,40_Sources/P-FIN-05.md,,P-FIN-05,2019-04-11,L1-L25
+p_fin_06,P-FIN-06,P-FIN-06 · Principles of Finance - 19.1 What Is Working Capital?,40_Sources/P-FIN-06.md,,P-FIN-06,2022-03-24,L1-L25
+p_fin_07,P-FIN-07,P-FIN-07 · Principles of Finance - 17.3 Calculating the Weighted Average Cost of Capital,40_Sources/P-FIN-07.md,,P-FIN-07,2022-03-24,L1-L25
+p_fin_08,P-FIN-08,P-FIN-08 · Principles of Managerial Accounting - 11.4 Discounted Cash Flow Models,40_Sources/P-FIN-08.md,,P-FIN-08,2019-04-11,L1-L25
+p_fin_09,P-FIN-09,P-FIN-09 · Internal Control - Integrated Framework,40_Sources/P-FIN-09.md,,P-FIN-09,2013-05-14,L1-L25
+p_fin_10,P-FIN-10,"P-FIN-10 · VAS Circular 200/2014 & 133/2016 (Account 511/521), CIT 20%, and E-Invoice Decree 123/2020 amended by 70/2025/ND-CP",40_Sources/P-FIN-10.md,,P-FIN-10,2025-03-20,L1-L25
+s_fin_roadmap,S-FIN-ROADMAP,"S-FIN-ROADMAP · Corporate Finance, Managerial Accounting, and Tax Roadmap V1",40_Sources/S-FIN-ROADMAP.md,,S-FIN-ROADMAP,1.0,L1-L25
+s_fin_metrics,S-FIN-METRICS,S-FIN-METRICS · Finance Metric Dictionary V1 (FN-K01 to FN-K12),40_Sources/S-FIN-METRICS.md,,S-FIN-METRICS,1.0,L1-L25
+s_fin_val,S-FIN-VAL,S-FIN-VAL · Finance Simulated Validation Cases V1 (FN-VAL01 to FN-VAL10),40_Sources/S-FIN-VAL.md,,S-FIN-VAL,1.0,L1-L25
+s_case_dairy_fin,S-CASE-DAIRY-FIN,S-CASE-DAIRY-FIN · Simulated Vietnam Chilled Dairy Finance Dataset,40_Sources/S-CASE-DAIRY-FIN.md,,S-CASE-DAIRY-FIN,1.0,L1-L25
+s_case_b2b_svc_fin,S-CASE-B2B-SVC-FIN,S-CASE-B2B-SVC-FIN · Simulated B2B Cold-Chain QA Service Finance Dataset,40_Sources/S-CASE-B2B-SVC-FIN.md,,S-CASE-B2B-SVC-FIN,1.0,L1-L25

@@ -1,0 +1,5 @@
+# BEGIN AI-ENV REPO PLUGINS
+[plugins."repo-continuity@ai-env-a6293d45cb85f266"]
+enabled = true
+
+# END AI-ENV REPO PLUGINS

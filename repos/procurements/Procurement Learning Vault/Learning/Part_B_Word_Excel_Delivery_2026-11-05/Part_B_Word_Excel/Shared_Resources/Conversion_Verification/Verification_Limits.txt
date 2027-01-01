@@ -1,0 +1,7 @@
+Native calculation and refresh evidence uses LibreOffice Calc26.2.6.3. Excel Desktop was not opened.
+Prior independent scenario/weight/gate/invalid-input tests are reused under current exact-preservation proof, with source hashes embedded in prior PASS reports. They are not described as new tests.
+All records are simulated learning evidence; QA establishes no learner pass, supplier verification, approval, commitment, payment, realized saving or competence.
+Conversion preserves historical source citations and access dates; external claims were not newly researched or verified in this conversion.
+Word rendering uses the available LibreOffice engine. Microsoft Word Desktop was not opened.
+
+Source_Quality reports are preserved historical source materials. They describe the original library and must not be confused with the current conversion checks in this folder. Internal evidence hashes identify production records retained in the task workspace; rendered QA images are not included in this learning package.

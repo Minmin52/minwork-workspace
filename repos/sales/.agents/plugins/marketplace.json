@@ -1,0 +1,17 @@
+{
+  "name": "ai-env-f4393b6294ba09ec",
+  "plugins": [
+    {
+      "name": "repo-continuity",
+      "source": {
+        "path": "./.ai-env/runtime/codex/repo-continuity",
+        "source": "local"
+      },
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

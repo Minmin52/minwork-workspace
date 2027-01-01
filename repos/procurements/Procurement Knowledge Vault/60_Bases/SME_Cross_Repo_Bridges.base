@@ -1,0 +1,22 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'note.bridge_ids'
+properties:
+  note.id:
+    displayName: "Record ID"
+  note.domain:
+    displayName: "Domain"
+  note.bridge_ids:
+    displayName: "Cross-Repo Bridges"
+views:
+  - type: table
+    name: "SME Cross-Repo Bridges"
+    sort:
+      - property: domain
+        direction: ASC
+    order:
+      - file.name
+      - id
+      - domain
+      - bridge_ids

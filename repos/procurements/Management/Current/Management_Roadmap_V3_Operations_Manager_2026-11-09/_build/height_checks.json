@@ -1,0 +1,332 @@
+[
+  {
+    "id": "start",
+    "estimated_height": 431.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "profile",
+    "estimated_height": 516.7,
+    "frame_height": 742.9
+  },
+  {
+    "id": "audit-1",
+    "estimated_height": 461.3,
+    "frame_height": 742.9
+  },
+  {
+    "id": "audit-2",
+    "estimated_height": 501.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "audit-3",
+    "estimated_height": 487.7,
+    "frame_height": 742.9
+  },
+  {
+    "id": "role-evidence",
+    "estimated_height": 506.6,
+    "frame_height": 742.9
+  },
+  {
+    "id": "job-sample",
+    "estimated_height": 438.6,
+    "frame_height": 742.9
+  },
+  {
+    "id": "readiness",
+    "estimated_height": 524.6,
+    "frame_height": 742.9
+  },
+  {
+    "id": "logic",
+    "estimated_height": 440.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "weeks-1",
+    "estimated_height": 497.7,
+    "frame_height": 742.9
+  },
+  {
+    "id": "weeks-2",
+    "estimated_height": 487.6,
+    "frame_height": 742.9
+  },
+  {
+    "id": "weeks-3",
+    "estimated_height": 527.8,
+    "frame_height": 742.9
+  },
+  {
+    "id": "first30",
+    "estimated_height": 495.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m01",
+    "estimated_height": 459.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m02-data",
+    "estimated_height": 488.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m02-ar",
+    "estimated_height": 575.1,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m02-reconcile",
+    "estimated_height": 500.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "case-ar",
+    "estimated_height": 491.3,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m03",
+    "estimated_height": 502.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m03-wc",
+    "estimated_height": 439.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m04-economics",
+    "estimated_height": 460.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m04-budget",
+    "estimated_height": 498.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "case-budget",
+    "estimated_height": 491.7,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m05-stock",
+    "estimated_height": 454.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m05-demand",
+    "estimated_height": 419.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m05-capacity",
+    "estimated_height": 453.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "case-replenishment",
+    "estimated_height": 421.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m06",
+    "estimated_height": 519.9,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sp01",
+    "estimated_height": 486.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sp02",
+    "estimated_height": 431.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sp03-economics",
+    "estimated_height": 504.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sp03-cash",
+    "estimated_height": 459.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "case-product-one",
+    "estimated_height": 430.9,
+    "frame_height": 742.9
+  },
+  {
+    "id": "case-product-growth",
+    "estimated_height": 493.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sp04",
+    "estimated_height": 488.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sp05",
+    "estimated_height": 523.8,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sp06",
+    "estimated_height": 459.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "product-data",
+    "estimated_height": 499.9,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m07-people",
+    "estimated_height": 410.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m07-coaching",
+    "estimated_height": 459.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m07-stakeholders",
+    "estimated_height": 453.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m08-sop",
+    "estimated_height": 416.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m08-improve",
+    "estimated_height": 473.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m08-cadence-risk",
+    "estimated_height": 447.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m09-tools",
+    "estimated_height": 410.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m09-ai",
+    "estimated_height": 467.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m10-strategy",
+    "estimated_height": 439.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "m10-portfolio",
+    "estimated_height": 554.3,
+    "frame_height": 742.9
+  },
+  {
+    "id": "metrics-1",
+    "estimated_height": 495.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "metrics-2",
+    "estimated_height": 504.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "procurement-map",
+    "estimated_height": 494.1,
+    "frame_height": 742.9
+  },
+  {
+    "id": "procurement-scope",
+    "estimated_height": 479.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "tools-path",
+    "estimated_height": 525.4,
+    "frame_height": 742.9
+  },
+  {
+    "id": "transfer",
+    "estimated_height": 478.3,
+    "frame_height": 742.9
+  },
+  {
+    "id": "assessment",
+    "estimated_height": 447.0,
+    "frame_height": 742.9
+  },
+  {
+    "id": "glossary-finance",
+    "estimated_height": 587.9,
+    "frame_height": 742.9
+  },
+  {
+    "id": "glossary-ops",
+    "estimated_height": 593.1,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sources-1",
+    "estimated_height": 394.2,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sources-2",
+    "estimated_height": 367.6,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sources-3",
+    "estimated_height": 380.9,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sources-4",
+    "estimated_height": 407.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sources-5",
+    "estimated_height": 420.8,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sources-6",
+    "estimated_height": 407.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sources-7",
+    "estimated_height": 407.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sources-8",
+    "estimated_height": 407.5,
+    "frame_height": 742.9
+  },
+  {
+    "id": "sources-9",
+    "estimated_height": 360.2,
+    "frame_height": 742.9
+  }
+]

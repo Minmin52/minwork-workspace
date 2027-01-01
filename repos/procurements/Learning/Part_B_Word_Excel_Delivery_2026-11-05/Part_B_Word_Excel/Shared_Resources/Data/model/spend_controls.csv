@@ -1,0 +1,3 @@
+currency,raw_row_count,raw_control_total,duplicate_row_count,duplicate_exclusion,hold_row_count,hold_exclusion,amount_correction,analytical_row_count,analytical_native_total,fx_usd_per_native,analytical_reporting_usd,bridge_difference
+USD,64,26191.00,1,282.00,1,875.00,-90.00,62,24944.00,1.00,24944.00,0.00
+EUR,36,12734.00,2,1395.00,1,730.00,0.00,33,10609.00,1.10,11669.90,0.00

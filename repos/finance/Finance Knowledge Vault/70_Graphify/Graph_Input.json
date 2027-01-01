@@ -1,0 +1,588 @@
+{
+  "nodes": [
+    {
+      "id": "kf_accrual_rev",
+      "label": "KF-ACCRUAL-REV \u00b7 Reconcile Accrual Revenue, VAS 511/521, and Three Statements",
+      "source_file": "10_Knowledge/Reconcile accrual revenue VAS 511 521 and three statements.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "kf_cost_ias2",
+      "label": "KF-COST-IAS2 \u00b7 Apply IAS 2 Costing and Overhead Allocation Rules",
+      "source_file": "10_Knowledge/Apply IAS 2 costing and overhead allocation rules.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "kf_fpa_var",
+      "label": "KF-FPA-VAR \u00b7 Build Flexed FP&A Budgets and Variance Bridges",
+      "source_file": "10_Knowledge/Build flexed FP&A budgets and variance bridges.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "kf_ccc_liq",
+      "label": "KF-CCC-LIQ \u00b7 Manage Treasury, CCC, Liquidity, and Debt Covenants",
+      "source_file": "10_Knowledge/Manage treasury CCC liquidity and debt covenants.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "kf_capex_npv",
+      "label": "KF-CAPEX-NPV \u00b7 Appraise CapEx with WACC, NPV, and IRR",
+      "source_file": "10_Knowledge/Appraise CapEx with WACC NPV and IRR.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "kf_coso_tax",
+      "label": "KF-COSO-TAX \u00b7 Enforce COSO Controls, Vietnam CIT, and Decree 70 E-Invoices",
+      "source_file": "10_Knowledge/Enforce COSO controls Vietnam CIT and Decree 70 e-invoices.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "pf_g1_close",
+      "label": "PF-G1-CLOSE \u00b7 Run Gate G1 Revenue Bridge and Monthly Close Check",
+      "source_file": "20_Playbooks_and_Tools/Run Gate G1 revenue bridge and monthly close check.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "pf_g2_cash_stress",
+      "label": "PF-G2-CASH-STRESS \u00b7 Run Gate G2 CCC and B2B Deposit Liquidity Stress Test",
+      "source_file": "20_Playbooks_and_Tools/Run Gate G2 CCC and B2B deposit liquidity stress test.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "pf_g3_capex",
+      "label": "PF-G3-CAPEX \u00b7 Run Gate G3 CapEx and Tax Readiness Review",
+      "source_file": "20_Playbooks_and_Tools/Run Gate G3 CapEx and tax readiness review.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "pf_tax_einvoice",
+      "label": "PF-TAX-EINVOICE \u00b7 Run Decree 70 E-Invoice and CIT Reconciliation",
+      "source_file": "20_Playbooks_and_Tools/Run Decree 70 e-invoice and CIT reconciliation.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "cf_vn_dairy_fin",
+      "label": "CF-VN-DAIRY-FIN \u00b7 Vietnam Chilled Dairy P&L, Tax Bridge, and Cold-Room CapEx Case",
+      "source_file": "30_Cases/Vietnam chilled dairy P&L tax bridge and cold-room CapEx case.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "cf_b2b_svc_fin",
+      "label": "CF-B2B-SVC-FIN \u00b7 B2B Cold-Chain QA Service Accrual vs Cash and Interest Case",
+      "source_file": "30_Cases/B2B cold-chain QA service accrual vs cash and interest case.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_fin_01",
+      "label": "P-FIN-01 \u00b7 Beginners' Guide to Financial Statements",
+      "source_file": "40_Sources/P-FIN-01.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_fin_02",
+      "label": "P-FIN-02 \u00b7 Principles of Financial Accounting - 3.1 Principles, Assumptions, and Concepts",
+      "source_file": "40_Sources/P-FIN-02.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_fin_03",
+      "label": "P-FIN-03 \u00b7 Principles of Financial Accounting - 9.1 Revenue Recognition Principle & 16.1 Statement of Cash Flows",
+      "source_file": "40_Sources/P-FIN-03.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_fin_04",
+      "label": "P-FIN-04 \u00b7 IFRS 15 Revenue from Contracts with Customers and IAS 2 Inventories",
+      "source_file": "40_Sources/P-FIN-04.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_fin_05",
+      "label": "P-FIN-05 \u00b7 Principles of Managerial Accounting - 7.1 Budgets and 8.4 Overhead Variances",
+      "source_file": "40_Sources/P-FIN-05.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_fin_06",
+      "label": "P-FIN-06 \u00b7 Principles of Finance - 19.1 What Is Working Capital?",
+      "source_file": "40_Sources/P-FIN-06.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_fin_07",
+      "label": "P-FIN-07 \u00b7 Principles of Finance - 17.3 Calculating the Weighted Average Cost of Capital",
+      "source_file": "40_Sources/P-FIN-07.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_fin_08",
+      "label": "P-FIN-08 \u00b7 Principles of Managerial Accounting - 11.4 Discounted Cash Flow Models",
+      "source_file": "40_Sources/P-FIN-08.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_fin_09",
+      "label": "P-FIN-09 \u00b7 Internal Control - Integrated Framework",
+      "source_file": "40_Sources/P-FIN-09.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_fin_10",
+      "label": "P-FIN-10 \u00b7 VAS Circular 200/2014 & 133/2016 (Account 511/521), CIT 20%, and E-Invoice Decree 123/2020 amended by 70/2025/ND-CP",
+      "source_file": "40_Sources/P-FIN-10.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "s_fin_roadmap",
+      "label": "S-FIN-ROADMAP \u00b7 Corporate Finance, Managerial Accounting, and Tax Roadmap V1",
+      "source_file": "40_Sources/S-FIN-ROADMAP.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "s_fin_metrics",
+      "label": "S-FIN-METRICS \u00b7 Finance Metric Dictionary V1 (FN-K01 to FN-K12)",
+      "source_file": "40_Sources/S-FIN-METRICS.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "s_fin_val",
+      "label": "S-FIN-VAL \u00b7 Finance Simulated Validation Cases V1 (FN-VAL01 to FN-VAL10)",
+      "source_file": "40_Sources/S-FIN-VAL.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "s_case_dairy_fin",
+      "label": "S-CASE-DAIRY-FIN \u00b7 Simulated Vietnam Chilled Dairy Finance Dataset",
+      "source_file": "40_Sources/S-CASE-DAIRY-FIN.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "s_case_b2b_svc_fin",
+      "label": "S-CASE-B2B-SVC-FIN \u00b7 Simulated B2B Cold-Chain QA Service Finance Dataset",
+      "source_file": "40_Sources/S-CASE-B2B-SVC-FIN.md",
+      "file_type": "markdown"
+    }
+  ],
+  "links": [
+    {
+      "source": "kf_accrual_rev",
+      "target": "kf_cost_ias2",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_accrual_rev",
+      "target": "p_fin_01",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_accrual_rev",
+      "target": "p_fin_02",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_accrual_rev",
+      "target": "p_fin_03",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_accrual_rev",
+      "target": "p_fin_04",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_accrual_rev",
+      "target": "p_fin_10",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_accrual_rev",
+      "target": "kf_cost_ias2",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_cost_ias2",
+      "target": "kf_fpa_var",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_cost_ias2",
+      "target": "p_fin_04",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_cost_ias2",
+      "target": "s_fin_metrics",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_cost_ias2",
+      "target": "kf_fpa_var",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_fpa_var",
+      "target": "kf_ccc_liq",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_fpa_var",
+      "target": "p_fin_05",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_fpa_var",
+      "target": "s_fin_metrics",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_fpa_var",
+      "target": "kf_ccc_liq",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_ccc_liq",
+      "target": "kf_capex_npv",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_ccc_liq",
+      "target": "p_fin_06",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_ccc_liq",
+      "target": "s_fin_metrics",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_ccc_liq",
+      "target": "kf_capex_npv",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_capex_npv",
+      "target": "pf_g3_capex",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_capex_npv",
+      "target": "p_fin_07",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_capex_npv",
+      "target": "p_fin_08",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_capex_npv",
+      "target": "s_fin_metrics",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_accrual_rev",
+      "target": "kf_coso_tax",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_coso_tax",
+      "target": "pf_tax_einvoice",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_coso_tax",
+      "target": "p_fin_09",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_coso_tax",
+      "target": "p_fin_10",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_coso_tax",
+      "target": "s_fin_metrics",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_accrual_rev",
+      "target": "pf_g1_close",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "pf_g1_close",
+      "target": "cf_vn_dairy_fin",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "pf_g1_close",
+      "target": "p_fin_01",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "pf_g1_close",
+      "target": "p_fin_02",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "pf_g1_close",
+      "target": "p_fin_10",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_ccc_liq",
+      "target": "pf_g2_cash_stress",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "pf_g2_cash_stress",
+      "target": "cf_b2b_svc_fin",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "pf_g2_cash_stress",
+      "target": "p_fin_06",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "pf_g2_cash_stress",
+      "target": "s_fin_metrics",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_capex_npv",
+      "target": "pf_g3_capex",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "pf_g3_capex",
+      "target": "cf_vn_dairy_fin",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "pf_g3_capex",
+      "target": "p_fin_07",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "pf_g3_capex",
+      "target": "p_fin_08",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_coso_tax",
+      "target": "pf_tax_einvoice",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "pf_tax_einvoice",
+      "target": "p_fin_09",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "pf_tax_einvoice",
+      "target": "p_fin_10",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_accrual_rev",
+      "target": "cf_vn_dairy_fin",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_capex_npv",
+      "target": "cf_vn_dairy_fin",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cf_vn_dairy_fin",
+      "target": "pf_tax_einvoice",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cf_vn_dairy_fin",
+      "target": "p_fin_04",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cf_vn_dairy_fin",
+      "target": "p_fin_06",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cf_vn_dairy_fin",
+      "target": "p_fin_08",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cf_vn_dairy_fin",
+      "target": "p_fin_10",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cf_vn_dairy_fin",
+      "target": "s_fin_val",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cf_vn_dairy_fin",
+      "target": "s_case_dairy_fin",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "kf_ccc_liq",
+      "target": "cf_b2b_svc_fin",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cf_b2b_svc_fin",
+      "target": "pf_g2_cash_stress",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cf_b2b_svc_fin",
+      "target": "p_fin_03",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cf_b2b_svc_fin",
+      "target": "p_fin_04",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cf_b2b_svc_fin",
+      "target": "p_fin_06",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cf_b2b_svc_fin",
+      "target": "s_fin_val",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cf_b2b_svc_fin",
+      "target": "s_case_b2b_svc_fin",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    }
+  ]
+}

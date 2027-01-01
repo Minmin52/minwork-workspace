@@ -1,0 +1,7 @@
+data_label,case_id,month,stage_or_role,meddpicc_dimension,baseline_receipt_vnd,deposit_plan_receipt_vnd,delivery_outflow_vnd,baseline_cum_cash_vnd,deposit_plan_cum_cash_vnd,notes
+[SIMULATED],CASE-B2B-SVC-SALES-01,1,Initiator_and_User (Cold-Chain QA Lead),Metrics & Identify Pain,0,180000000,70000000,-70000000,110000000,30% upfront mobilization deposit collected at signing
+[SIMULATED],CASE-B2B-SVC-SALES-01,2,Technical_Influencer (Plant Engineering Head),Decision Criteria,0,0,70000000,-140000000,40000000,Sensor calibration delivery
+[SIMULATED],CASE-B2B-SVC-SALES-01,3,Buyer_and_Gatekeeper (Procurement Specialist),Paper Process,0,0,70000000,-210000000,-30000000,Audit protocol sign-off
+[SIMULATED],CASE-B2B-SVC-SALES-01,4,Decider (Operations Director),Economic Buyer,0,0,70000000,-280000000,-100000000,Peak cash trough cut by 180M VND
+[SIMULATED],CASE-B2B-SVC-SALES-01,5,Financial_Influencer (Finance Controller),Decision Process,400000000,220000000,70000000,50000000,50000000,Remaining milestone settles Month 1-4 balance
+[SIMULATED],CASE-B2B-SVC-SALES-01,6,Decider (Operations Director),Champion & Renewal,200000000,200000000,70000000,180000000,180000000,Total contract receipts 600M and net profit 180M unchanged

@@ -1,0 +1,57 @@
+filters: file.inFolder("10_Knowledge")
+properties:
+  note.id:
+    displayName: "ID"
+  note.domain:
+    displayName: "Domain"
+  note.module:
+    displayName: "Module"
+  note.kpi_ids:
+    displayName: "KPIs"
+  note.review_status:
+    displayName: "Status"
+  note.last_verified:
+    displayName: "Verified"
+views:
+  - type: table
+    name: "All Topics"
+    order:
+      - file.name
+      - id
+      - module
+      - domain
+      - kpi_ids
+      - review_status
+      - last_verified
+    sort:
+      - property: module
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "By Domain"
+    groupBy:
+      property: domain
+      direction: ASC
+    order:
+      - file.name
+      - id
+      - module
+      - review_status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: "By Module"
+    groupBy:
+      property: module
+      direction: ASC
+    order:
+      - file.name
+      - id
+      - domain
+      - kpi_ids
+      - review_status
+    sort:
+      - property: id
+        direction: ASC

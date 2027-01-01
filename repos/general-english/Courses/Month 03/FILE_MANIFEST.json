@@ -1,0 +1,392 @@
+[
+  {
+    "path": "01 Roadmap/261021_GeneralEnglish_A1-A2_M03_RoadmapDetailed_v1.docx",
+    "bytes": 45715,
+    "sha256": "50b63d2a84de57887e8f6d4cf1d95ca36696f6df9c447cfc9cee1cae1c06f537"
+  },
+  {
+    "path": "01 Roadmap/261021_GeneralEnglish_A1-A2_M03_RoadmapDetailed_v1.pdf",
+    "bytes": 175249,
+    "sha256": "901e78955630c32283795f35c79e21eb4af760aab1883e037f128a7166c689d6"
+  },
+  {
+    "path": "01 Roadmap/261021_GeneralEnglish_A1-A2_M03_RoadmapVisual_Editable_v1.svg",
+    "bytes": 16730,
+    "sha256": "05d55d69f1d5246cc339140ad3f17b2902e59697570d3a5682e5ff31675866b1"
+  },
+  {
+    "path": "01 Roadmap/261021_GeneralEnglish_A1-A2_M03_RoadmapVisual_Editable_v1.xlsx",
+    "bytes": 7388,
+    "sha256": "ddb845a0a42010cf07bfeceb0e3cf87e8ae6ac4a3693d57a834d47fb06839b84"
+  },
+  {
+    "path": "01 Roadmap/261021_GeneralEnglish_A1-A2_M03_RoadmapVisual_v1.pdf",
+    "bytes": 124884,
+    "sha256": "8fe50e4d94e5056e63778eacc62b8c0c0e3311a0c46534ce2cd1e4b0b38a6979"
+  },
+  {
+    "path": "01 Roadmap/261021_GeneralEnglish_A1-A2_M03_RoadmapVisual_v1.png",
+    "bytes": 438541,
+    "sha256": "02537d321ebb622910f393ac22420ef47f236de5228210a5a9ff19bd9f6c0f81"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L01_GettingAround_Student_v1.docx",
+    "bytes": 42361,
+    "sha256": "dff6afeb8d2b78c2c0d82cd8fde3136fe8b24e32ca216a941fbd94026e61e9d0"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L01_GettingAround_Student_v1.pdf",
+    "bytes": 144113,
+    "sha256": "cd162681d16e8dcdce1e2fbed8e0dc6bea27ce49c80fdc9694adaf5d843b47fd"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L02_ChoosingPlaces_Student_v1.docx",
+    "bytes": 42459,
+    "sha256": "98baa8869997d6bd84dda834bbff3c4e35372b6a26d4ca847279d631a74c34c8"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L02_ChoosingPlaces_Student_v1.pdf",
+    "bytes": 143772,
+    "sha256": "3b340fa858861632f7addba3de8d1aa78fd8b00437ebbe170aea41cb5ec2bb2c"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L03_MakingArrangements_Student_v1.docx",
+    "bytes": 42582,
+    "sha256": "0cb889fa231c84297f94e3f43c5610d3ea7e010ed611273c99d005ea9c0a93df"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L03_MakingArrangements_Student_v1.pdf",
+    "bytes": 143936,
+    "sha256": "9669bffbb1157db6b30ab1e82b1076e1089bdd16e39e89a4ddb8af0c533fa7f0"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L04_UnexpectedEvents_Student_v1.docx",
+    "bytes": 42435,
+    "sha256": "5d4477c530b6e06b5abb4a7ea4874ddf2d995a1d46dc5752193b0a0632d01b02"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L04_UnexpectedEvents_Student_v1.pdf",
+    "bytes": 143705,
+    "sha256": "036fa06e33fe290451895c23a5071f90d5d3c899380ca692d0aefa822427fb1b"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L05_EverydayProblems_Student_v1.docx",
+    "bytes": 42318,
+    "sha256": "16f75d410267ae36054866595decddab1c489d3140d8869546514b13373ce3a1"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L05_EverydayProblems_Student_v1.pdf",
+    "bytes": 130670,
+    "sha256": "f63fe558b0d8bf625d10a75165c598537711d338a19fb2f67a7554b05d947c0d"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L06_LifeUpToNow_Student_v1.docx",
+    "bytes": 42297,
+    "sha256": "62ec4e81cdc377f9e7069407f8d559d8042cc9b018e5fbc9a0f2fca50b84a267"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L06_LifeUpToNow_Student_v1.pdf",
+    "bytes": 131707,
+    "sha256": "8b604386af5e7c446c80937b73bbce431b1dc3fe9597246398d913d38880f002"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L07_BackupPlans_Student_v1.docx",
+    "bytes": 42456,
+    "sha256": "e9c441ecee27e15850b79fa09206e8f51d59bdccf5cd9164d50fc0ff71e7612b"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L07_BackupPlans_Student_v1.pdf",
+    "bytes": 131468,
+    "sha256": "0df46604a443b90dca3d039df13ec49d3cbc2b89d107cd20ae02635fed7486ea"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L08_PlanningAVisit_Student_v1.docx",
+    "bytes": 42519,
+    "sha256": "c9550e2d405148f7609f4b2964b39c190b8e50de3986558bc8284595efe30077"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L08_PlanningAVisit_Student_v1.pdf",
+    "bytes": 130596,
+    "sha256": "e8e20ff7291189e6a6cd8f3f5154df736831e6645493b627bc133c3e28bb68ad"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L09_IndependentReview_Student_v1.docx",
+    "bytes": 42785,
+    "sha256": "0ff332dcbe599b9ef1f6cfcfec33089a3af4ea25460b5e70a839cc4da1ab3c92"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L09_IndependentReview_Student_v1.pdf",
+    "bytes": 132116,
+    "sha256": "76e191a3ce223b9e33acfdc83d1d3915c9c67f3a1195cab0323c56e86be81877"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L10_CumulativeTest_Student_v1.docx",
+    "bytes": 41507,
+    "sha256": "af09bc25924c49cf243afcd23704c2d4a79f827d8b6b85927ecc2eda63e8337f"
+  },
+  {
+    "path": "02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L10_CumulativeTest_Student_v1.pdf",
+    "bytes": 134618,
+    "sha256": "e0a042ba0ec88fbd3b3a240c18a604fe506ac242d3e58495ad9f59fead55ec07"
+  },
+  {
+    "path": "03 Vocabulary Packs/261021_GeneralEnglish_A1-A2_M03_W01_Vocabulary_Student_v1.docx",
+    "bytes": 42937,
+    "sha256": "bf0e5c596efdfd8f3b12b679a4e9fd889c685c99ca175e6740e06b7cca34fee8"
+  },
+  {
+    "path": "03 Vocabulary Packs/261021_GeneralEnglish_A1-A2_M03_W01_Vocabulary_Student_v1.pdf",
+    "bytes": 168975,
+    "sha256": "246a22ea32078744e88d4cbd6e52a982e0e72c2122db5199b4cc127a63e27e85"
+  },
+  {
+    "path": "03 Vocabulary Packs/261021_GeneralEnglish_A1-A2_M03_W02_Vocabulary_Student_v1.docx",
+    "bytes": 42155,
+    "sha256": "9fbb5a05a8cddab407e054ca063774ea58477ef9e96f5ca6f330e75a2e824605"
+  },
+  {
+    "path": "03 Vocabulary Packs/261021_GeneralEnglish_A1-A2_M03_W02_Vocabulary_Student_v1.pdf",
+    "bytes": 160226,
+    "sha256": "da330a631afb6fbc3037edec31b7cec6133675d7f5668d6259715496172dbc78"
+  },
+  {
+    "path": "03 Vocabulary Packs/261021_GeneralEnglish_A1-A2_M03_W03_Vocabulary_Student_v1.docx",
+    "bytes": 42779,
+    "sha256": "da82686f3b24d1d3f600e1eac7e767469cec0fbc180cea27e0ae08cad8593be4"
+  },
+  {
+    "path": "03 Vocabulary Packs/261021_GeneralEnglish_A1-A2_M03_W03_Vocabulary_Student_v1.pdf",
+    "bytes": 165196,
+    "sha256": "7228d87ae50f7646d65cf7d5ab37c42aa4673c7348760e803e6f2f6cbcb4d815"
+  },
+  {
+    "path": "03 Vocabulary Packs/261021_GeneralEnglish_A1-A2_M03_W04_Vocabulary_Student_v1.docx",
+    "bytes": 42718,
+    "sha256": "d82b1f65a539b1639c668cab5c691b527ba9790eabe8d2f46730e5f60694a1d3"
+  },
+  {
+    "path": "03 Vocabulary Packs/261021_GeneralEnglish_A1-A2_M03_W04_Vocabulary_Student_v1.pdf",
+    "bytes": 162909,
+    "sha256": "8e7dc35a61a40efd1f75568f29d2349bfba5be84bc0309b58ab1d4629dd73801"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L01_GettingAround_TeacherKey_v1.docx",
+    "bytes": 40110,
+    "sha256": "ce487df9b8e1bec51b882836fc968fe976c1dfe6a2b9c4bb6c8c78ae75a3283c"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L01_GettingAround_TeacherKey_v1.pdf",
+    "bytes": 104969,
+    "sha256": "ee900acedd617bc81240294fadc60312c09c7704078dce7df323ecb0c85cface"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L02_ChoosingPlaces_TeacherKey_v1.docx",
+    "bytes": 40187,
+    "sha256": "7bfb3bfb778ef6f0ff63549102277a1c61acb173ff1080714c44fdbf22f700db"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L02_ChoosingPlaces_TeacherKey_v1.pdf",
+    "bytes": 104381,
+    "sha256": "8c4d37971d96c98527be52599b779ae615440713cbdda51924b4c6ce25f3fc51"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L03_MakingArrangements_TeacherKey_v1.docx",
+    "bytes": 40163,
+    "sha256": "cff833ae744321664497275269ee9e03c3e7a27b65f6fb6109fd16bcb95e0f7f"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L03_MakingArrangements_TeacherKey_v1.pdf",
+    "bytes": 104282,
+    "sha256": "0356a374b05eb96c9358eadd815a6998704b889f63bb8da36037fc755faa583d"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L04_UnexpectedEvents_TeacherKey_v1.docx",
+    "bytes": 40148,
+    "sha256": "94b331fab9c8b0ed767a41ab286d9fe3315fb40f8b45555a2cdc05c65df80ec5"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L04_UnexpectedEvents_TeacherKey_v1.pdf",
+    "bytes": 104882,
+    "sha256": "4e176cfb51b98941f16c6409a87dba3b805692187a46e94e7bb0e96c56415045"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L05_EverydayProblems_TeacherKey_v1.docx",
+    "bytes": 40979,
+    "sha256": "941171b7fcefaa5143e3c7faa0774c3509a6d6c01fffd90df53ce49c9f85eac9"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L05_EverydayProblems_TeacherKey_v1.pdf",
+    "bytes": 114845,
+    "sha256": "5be516799f956d3d0d14e8a2ceac8145e4546f2596133b3fbc875d8351ade83c"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L06_LifeUpToNow_TeacherKey_v1.docx",
+    "bytes": 41053,
+    "sha256": "acb3c9dec90011622e7944809a28b43b754f76c01d90c9b84e3905c1d4f97155"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L06_LifeUpToNow_TeacherKey_v1.pdf",
+    "bytes": 114077,
+    "sha256": "48e1d2afb2a0d805c612536046923e01bc10012fad680701b199704a3b8e4a85"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L07_BackupPlans_TeacherKey_v1.docx",
+    "bytes": 40981,
+    "sha256": "00fe28a5476b95ca1a09c7359d1c013fd48eabf752dcf31d567497e25c0f32ab"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L07_BackupPlans_TeacherKey_v1.pdf",
+    "bytes": 114744,
+    "sha256": "ce25c139bdb06ec713577c029398b300e41843736ce05b681f308f75e7080e6e"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L08_PlanningAVisit_TeacherKey_v1.docx",
+    "bytes": 41214,
+    "sha256": "e5a3b22083bfcd136905600e0c028689dc60df4f0e6c4dde56e1ce85f99ae48d"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L08_PlanningAVisit_TeacherKey_v1.pdf",
+    "bytes": 114894,
+    "sha256": "80e1cbf264ab6a674a09f4cf0f229eadcc26d42d1c0656c2e3db1eab9c437ba8"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L09_IndependentReview_TeacherKey_v1.docx",
+    "bytes": 41385,
+    "sha256": "68b6b04fe0c2add2fcdc44b0785fcfdf2cdf8d35ce0f8aac20d5ad660e68a88b"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L09_IndependentReview_TeacherKey_v1.pdf",
+    "bytes": 115562,
+    "sha256": "df76046120559c4a77512e2a4d3a2a001d17d89d9426c289342035c016921800"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L10_CumulativeTest_TeacherKey_v1.docx",
+    "bytes": 46354,
+    "sha256": "0783de6e0bd905eadff20ce7f5899b281c72c9a9e3ea90308fa258ed963441f1"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_L10_CumulativeTest_TeacherKey_v1.pdf",
+    "bytes": 217622,
+    "sha256": "8b768a9d2228b97b982796e169b64661e41fe47ca8372f52ebd11eb8be0de918"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_W01_Vocabulary_TeacherKey_v1.docx",
+    "bytes": 40004,
+    "sha256": "9afbc471be6355a7d4800d53a4ba6875cf3ff6762d4e6ee4fd3ad927d1cd79aa"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_W01_Vocabulary_TeacherKey_v1.pdf",
+    "bytes": 108667,
+    "sha256": "145267e36d8bdcf411070a0b11066fc8bc5d554c16e6b92433f68e7cc2bf6692"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_W02_Vocabulary_TeacherKey_v1.docx",
+    "bytes": 40057,
+    "sha256": "690dcb6afe538f9b81247253cd7636760c1ab38de527e929512e7f2b3c428674"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_W02_Vocabulary_TeacherKey_v1.pdf",
+    "bytes": 109970,
+    "sha256": "97a3c1a8d15cdaab66fe2a14f92c3e54095846671d725ee5723beb8fc309d236"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_W03_Vocabulary_TeacherKey_v1.docx",
+    "bytes": 40096,
+    "sha256": "3826d52a73040adc3536518410b1ba5137424ee53caafa5e477ed477e5a2ac0b"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_W03_Vocabulary_TeacherKey_v1.pdf",
+    "bytes": 108935,
+    "sha256": "dac3cd429e84b9caed5c1be78d16b4f7229e60879d86054cefa6c35b34f26301"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_W04_Vocabulary_TeacherKey_v1.docx",
+    "bytes": 39903,
+    "sha256": "1508993e3282e10e275de4c03e54c0629ad5fac932834bee225bc1e5eb32a99f"
+  },
+  {
+    "path": "04 Answer Keys/261021_GeneralEnglish_A1-A2_M03_W04_Vocabulary_TeacherKey_v1.pdf",
+    "bytes": 109578,
+    "sha256": "7e8339136baa8a74d1e613675baf54bc544cf5ef65fb53f97a72308e7faf329d"
+  },
+  {
+    "path": "05 Sources/261021_GeneralEnglish_A1-A2_M03_ListeningSources_v1.docx",
+    "bytes": 41614,
+    "sha256": "4abc28ca2eae8228082286799a0d06a99ed93aeda6465108ec5a7e6d45dfd915"
+  },
+  {
+    "path": "05 Sources/261021_GeneralEnglish_A1-A2_M03_ListeningSources_v1.pdf",
+    "bytes": 127515,
+    "sha256": "20730beeae7a0da3e96ac83354b6f020c9924888916be482cf9339daf138bde4"
+  },
+  {
+    "path": "05 Sources/LISTENING_SOURCES.json",
+    "bytes": 8130,
+    "sha256": "f29d9f0229a100b65691582d80be8a6006c980279bbc49fcf058c80f1281b25c"
+  },
+  {
+    "path": "05 Sources/QA_CONTENT_REVIEW.md",
+    "bytes": 3899,
+    "sha256": "c26b824d206f6051cc0e6274faf7222e706e0314769d6d55623a81fe7957a71c"
+  },
+  {
+    "path": "05 Sources/QA_FILE_REPORT.json",
+    "bytes": 20326,
+    "sha256": "0c4cdd605f48282af05996241dc6d601da70053d784418c4bceac24945b677ff"
+  },
+  {
+    "path": "05 Sources/QA_LAYOUT_ASSESSMENT_SOURCES.md",
+    "bytes": 4704,
+    "sha256": "64eddeaa2fbb9f48edf02b04c41b0621f73cbd066f206e34e18c564a335b9243"
+  },
+  {
+    "path": "05 Sources/QA_LAYOUT_L01_L04.md",
+    "bytes": 2660,
+    "sha256": "3f93a5e341846a6d1ffa360cd09f73d3b0a5ddd0e7727b0bb1a0aaaf24f5c993"
+  },
+  {
+    "path": "05 Sources/QA_LAYOUT_L05_L09.md",
+    "bytes": 5319,
+    "sha256": "902845c12c9dd1b2cd9cf11204e2c3ac6a0ecc7aa931489f4c2a91ef97af4e64"
+  },
+  {
+    "path": "05 Sources/QA_LAYOUT_ROADMAP.md",
+    "bytes": 1757,
+    "sha256": "3fdf5585fa9fea92bc48253c6c78db43f7c2d9dcf4e563b8e9077db993e63744"
+  },
+  {
+    "path": "05 Sources/QA_LAYOUT_VOCAB.md",
+    "bytes": 4338,
+    "sha256": "ec60e1121e9252f094d24c8a6f37f32b48ac7d714f2315a58509f55ec65e333f"
+  },
+  {
+    "path": "05 Sources/QA_TEXT_PRESERVATION.json",
+    "bytes": 4320,
+    "sha256": "44c7f0dfa9a8562ead6c81971de816b033a2b826c1c37cb96cb4367176788b5d"
+  },
+  {
+    "path": "05 Sources/SOURCE_AUDIT.md",
+    "bytes": 5259,
+    "sha256": "bb2d5613bf4116df2079ad18bd752e7d83ed6826f56a80b8c3ef397519d1af9e"
+  },
+  {
+    "path": "PROGRESS_AND_ASSUMPTIONS.md",
+    "bytes": 2452,
+    "sha256": "ecd16452e89742a3ee6ba717f9b1578161b5bc317361b4ecc1d68bc2dc4f640f"
+  },
+  {
+    "path": "QUALITY_REPORT.md",
+    "bytes": 4126,
+    "sha256": "eafc87e812a1343df786de7b500d225f844bf2d0f514874e5b7cdb6e97483e5d"
+  },
+  {
+    "path": "README.md",
+    "bytes": 11564,
+    "sha256": "378cefa18522006bfc045ee4b86a2f7f29672d276bb96dd806a4f24913932ebd"
+  },
+  {
+    "path": "START_HERE.html",
+    "bytes": 10734,
+    "sha256": "988d20491b3a525935ecd960beb284a4e61efa1087ddd5cafc8bf2328b5f79a6"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI-ENV Repository Harness Contract",
+  "type": "object",
+  "required": ["schema_version", "name", "profile", "agents_file", "handoff_file"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "name": { "type": "string", "minLength": 1 },
+    "profile": {
+      "type": "string",
+      "enum": ["harness-controller", "sme-domain", "sme-hub", "curriculum-vault", "delivery-studio"]
+    },
+    "agents_file": { "type": "string" },
+    "agents_max_lines": { "type": "integer", "default": 100 },
+    "handoff_file": { "type": "string" },
+    "handoff_max_bytes": { "type": "integer", "default": 2048 },
+    "goal_file": { "type": "string" },
+    "vault_dir": { "type": "string" },
+    "vault_name": { "type": "string" },
+    "ste_lint_files": { "type": "array", "items": { "type": "string" } },
+    "link_check_files": { "type": "array", "items": { "type": "string" } },
+    "bases_dirs": { "type": "array", "items": { "type": "string" } },
+    "canvas_dirs": { "type": "array", "items": { "type": "string" } },
+    "upstream_handshakes": { "type": "array", "items": { "type": "string" } },
+    "downstream_handshakes": { "type": "array", "items": { "type": "string" } },
+    "vault_note_count_exact": { "type": "integer" },
+    "audit_script": { "type": "string" },
+    "theme_file": { "type": "string" },
+    "required_scripts": { "type": "array", "items": { "type": "string" } },
+    "read_only_in_harness": { "type": "boolean", "default": true }
+  }
+}

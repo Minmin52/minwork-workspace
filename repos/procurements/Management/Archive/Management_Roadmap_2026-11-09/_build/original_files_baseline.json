@@ -1,0 +1,3077 @@
+[
+  {
+    "Path": "Procurement_Roadmap_V2_Mindmap.pdf",
+    "Length": 119148,
+    "SHA256": "23A644AF428D54810E0ADE1BBA2DEBAA493A31488E685138342BFE3D12E19257"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\file_index.md",
+    "Length": 11228,
+    "SHA256": "4D2AFA134189CED5742937AA03202158301D4AA72AB9C285459B8DF91F170C42"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\README.md",
+    "Length": 2785,
+    "SHA256": "52B367B4CE9E8A970336F936D8230B7C76487B3854CFF0D736EB59ABBC1EC5BB"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\00_course\\course_guide.md",
+    "Length": 15249,
+    "SHA256": "7BDC8961916FE3DDA34E4B4AFFC1A102CCCB44E7C495A1C21190212D6BC070E2"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\00_course\\coverage_matrix.md",
+    "Length": 52951,
+    "SHA256": "E4686E501B8C013E5D89AD9742F33060160421DD099A6CF73D623D39A480BC6E"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\00_course\\eight_week_schedule.md",
+    "Length": 2108,
+    "SHA256": "6670D37BD2715C8BBB1F42C2F77F4A8C191C9219F028E84A6E5B9E81FC6D252C"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\00_course\\lesson_index.md",
+    "Length": 2800,
+    "SHA256": "929BA16612FB8CE2FE32B0025C4217272C1599C21DAB51B9FB0743366BC9D031"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\01_diagnostic\\diagnostic_change_log_model.csv",
+    "Length": 834,
+    "SHA256": "FCDE7127A51DE6171C9E11C384EB0F09A0AB63D4CC7AE2FDC46498419862A072"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\01_diagnostic\\diagnostic_solutions.md",
+    "Length": 8160,
+    "SHA256": "FDA388334FCE2644F8740CA9BE6EF64663C076CAE9FD578C450C52C8FE6EDA66"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\01_diagnostic\\diagnostic_transactions_model.csv",
+    "Length": 3304,
+    "SHA256": "A4AAD869AB7E6A94B91240FDB2B2C11C6C35D775FC78B5C405DEE8D18A7FEDE5"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\01_diagnostic\\diagnostic.md",
+    "Length": 6877,
+    "SHA256": "FD222852016B717B4CCF3F24927A5E96D740948992423AF916EF3358EBEBD68A"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\02_R0\\L01_lesson.md",
+    "Length": 14320,
+    "SHA256": "9F057DE456F76FC88FF03FD846C25DBDDB01CFDC56D9C783B1D14F11BB596DBA"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\02_R0\\L01_solutions.md",
+    "Length": 6964,
+    "SHA256": "A6D5A3B5A389F7205B7AA1A0E0861F8737305E432432D0ECD2243D34F51D9B9A"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\02_R0\\L02_lesson.md",
+    "Length": 15286,
+    "SHA256": "4B908A1BF6E64E74F5FB84701C4C7433BE28D76CBD696980FA25D21E20E1A2C4"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\02_R0\\L02_solutions.md",
+    "Length": 8460,
+    "SHA256": "7CC60A893850F583956A6A4AB9633F08D265617566741FC96E246C81B90536C5"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\02_R0\\L03_lesson.md",
+    "Length": 16548,
+    "SHA256": "DDCB6F7206DC334203FEBFB784BD0060F8AA8A8FEB962A0A4E688A79FF28C69C"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\02_R0\\L03_solutions.md",
+    "Length": 8151,
+    "SHA256": "90F59FB2CE2775FFC2486C7945A3AFA01932075F1CBA140A8A16572A64ACCE96"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\02_R0\\L04_change_log_model.csv",
+    "Length": 1110,
+    "SHA256": "7135ECCED184737BD974714A0F02C3DFFCD0077285B0EB3BB21DAF2598C05358"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\02_R0\\L04_lesson.md",
+    "Length": 17828,
+    "SHA256": "2909DA9446E46E288989A8FCAF7B4833873DC4F79E8D24FAD63E58B572F7C87E"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\02_R0\\L04_solutions.md",
+    "Length": 10855,
+    "SHA256": "6B8A3BDFCC79458E4908CAB61FCE6E14C0997E383C8586CED738A7F85B57197A"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\02_R0\\L04_transactions_model.csv",
+    "Length": 3589,
+    "SHA256": "5423F71FAB1AE6A59B648A07E997021CF6EF520CF8CC418161192EDA57746430"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\03_R1\\L05_lesson.md",
+    "Length": 15462,
+    "SHA256": "5D7767C8F516B65BD6BBFE8820767A806002A24D32FA8084FDF676B55712634E"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\03_R1\\L05_solutions.md",
+    "Length": 9008,
+    "SHA256": "0518EB16516233E088D0DC3C79F4974BBD5E9DA8EE43E32FBD267506F5747F1E"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\03_R1\\L06_lesson.md",
+    "Length": 14242,
+    "SHA256": "137EE5EB159BB345108D290BF9D730C993EECD5CE75F3C1B77D4428BE28C123C"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\03_R1\\L06_solutions.md",
+    "Length": 8860,
+    "SHA256": "0E397AF3D9D07A91AC75D0A04A32FAD9DFFA1E97FE4330CC83C879B5E59E4533"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\03_R1\\L07_lesson.md",
+    "Length": 14382,
+    "SHA256": "A8CFB8BD14A49292B1EF3A34D3B84CFEE4FD2955395C372A41123F6263AC42EC"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\03_R1\\L07_solutions.md",
+    "Length": 9128,
+    "SHA256": "F4C615A8DB6D00C06C9F76842EBCC7B58AA4F752E934BFD44C129A4821A5DC1E"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\03_R1\\L08_lesson.md",
+    "Length": 14196,
+    "SHA256": "AC889C9180E912282F5107AD6B93E99956859E95FE0BC63BCBC23FDA4DFBB939"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\03_R1\\L08_solutions.md",
+    "Length": 7952,
+    "SHA256": "E691E068D35888845083838D1A20CADE1E382833E44B22E32FA4CFD6D5F629B6"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\03_R1\\L09_lesson.md",
+    "Length": 14757,
+    "SHA256": "77E1F89BE1951B2F542A48BAF5BE8C80D3CC9C73BA7AC606A7A29D09806E9390"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\03_R1\\L09_solutions.md",
+    "Length": 8893,
+    "SHA256": "CBA6E6B696B21A7511E61C1D3D078839EC954EC59E71241BFEAEA6A7120C2324"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\03_R1\\L10_lesson.md",
+    "Length": 14920,
+    "SHA256": "448A452278FBBC053AE00F35478698F17BBD7D22C323EB671CBCABA259BD80B7"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\03_R1\\L10_solutions.md",
+    "Length": 13482,
+    "SHA256": "E14A30CDCF933FC29AD587FFB54324C0922FDAC2071842A51DD246731D028BF0"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\04_R2\\L11_lesson.md",
+    "Length": 14763,
+    "SHA256": "955FE6EF049F39B94BAFD03405A27A2D5ECCE7FBD48BD7336BE9D30CC3961941"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\04_R2\\L11_solutions.md",
+    "Length": 11230,
+    "SHA256": "DE8513104A5857FE2940E5448906708801587A1CBE03F11697F062A8632DA46B"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\04_R2\\L12_lesson.md",
+    "Length": 14566,
+    "SHA256": "5A76E125B0722D6276297FED32B187899E6BF96E980ABD4D4AEB82FDAE6F3956"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\04_R2\\L12_solutions.md",
+    "Length": 10502,
+    "SHA256": "212B19607434E2B322E2449BEBBF10E6F1F1AEEC246A743686341F86EE7DEEE8"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\04_R2\\L13_lesson.md",
+    "Length": 14305,
+    "SHA256": "27CDA7B2D50256F7BD1F07B544A74EF71835B0F1FEBBD2E26A3CECB7CB678490"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\04_R2\\L13_solutions.md",
+    "Length": 9744,
+    "SHA256": "656C76EAA0E63D7EBA11EEACF10B1BC850B46BF7B35B4AE9956A5AED7DD337DF"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\04_R2\\L14_lesson.md",
+    "Length": 14791,
+    "SHA256": "5AB96D24FEAB91F69559D496686088AEBC7E2D5AD5ED19099A8DF81D9977647F"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\04_R2\\L14_solutions.md",
+    "Length": 11448,
+    "SHA256": "72312B721F960FD0075A088B0DBD91DABDA398C9A3AEFA63CCEAE85186636F6F"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\04_R2\\L15_lesson.md",
+    "Length": 22091,
+    "SHA256": "2BECC11F6DEB0AB2D855E5F7989A0F21AB09A4E04F4CDD49909FD719C1A55BD2"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\04_R2\\L15_solutions.md",
+    "Length": 23833,
+    "SHA256": "55DED96B22F998BE6652D42657CEFD2EEA5688054AF62ECD5E819A20F305F708"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\04_R2\\L16_lesson.md",
+    "Length": 23623,
+    "SHA256": "587B0995AE4BD1C119B3984CF22E0C90B0E8381C548B8D6CD6A0D8F0177FC64F"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\04_R2\\L16_solutions.md",
+    "Length": 18529,
+    "SHA256": "18F17CA1A81E5B4D9BB4E0A5BA8AB9A389F8618ED6AA7E812436FDE172A33482"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\05_shared\\acceptance_evidence.md",
+    "Length": 3562,
+    "SHA256": "08F78489D259719DFC1190C6637B15B16AAF6B2F0D78D3199B09081BDAB0D9AC"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\05_shared\\case_brief.md",
+    "Length": 12130,
+    "SHA256": "6D77CFC6D36ECA50CE0404B369B69899DBB84B7A3A20FCAAEA9D01C5CADE21B2"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\05_shared\\policy_and_frameworks.md",
+    "Length": 11919,
+    "SHA256": "2D01F00DD544D9FB2725894B9DDFC208599EFEF49C938B2A6FA5B3A19738588A"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\05_shared\\quote_correspondence.md",
+    "Length": 2515,
+    "SHA256": "4949984EF598AF7692BA502390318FCD6FDD740CA49C54DF70B7F9FDA227F9CF"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\06_datasets\\annex_cleaning_observations.csv",
+    "Length": 1501,
+    "SHA256": "12DA94042570E3384B859471567C8E65D6359263E13EA0D074537C0A3CC8C589"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\06_datasets\\annex_closure_calendar.csv",
+    "Length": 637,
+    "SHA256": "0A862E39EDCB3AF06F17981EDD50144F1BBBA8C4B893864ADD17379E67939FD2"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\06_datasets\\annex_evidence_dictionary.md",
+    "Length": 2387,
+    "SHA256": "B5DD2F2F024862ACD57565228FF86D9451F46490461C037E43138F0A49366DCD"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\06_datasets\\data_dictionary.md",
+    "Length": 6006,
+    "SHA256": "79FF4C4D344488E854AD167BC45DA8E7DDFDCFF49593E457E4624F446B75A6B0"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\06_datasets\\dataset_catalog.md",
+    "Length": 3285,
+    "SHA256": "762F2736CD7CF922E2668300F3635254C63CCCE6B028B82D3E227B2AC02E03F1"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\06_datasets\\diagnostic_transactions_raw.csv",
+    "Length": 2050,
+    "SHA256": "AE3DA260C6A465D8CB09E17281819AC5BF3930F0DEF69BE50B02E884587999D4"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\06_datasets\\fx_rates.csv",
+    "Length": 178,
+    "SHA256": "EF95739D906BE9B034BA3BB472301E7614DF29DAF176B47E58A03051024804D0"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\06_datasets\\item_master.csv",
+    "Length": 211,
+    "SHA256": "1BBBC619F0BC8765F8005B86A6B80B84BB52A622F8C14D6FA581D48E7DF5CCDA"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\06_datasets\\practice_quotes.csv",
+    "Length": 692,
+    "SHA256": "CAF1AC45C79D3D814E1B7EB2A20A48D961B13D25ACAF69C1CA638EB1B26CEFCB"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\06_datasets\\practice_transactions_raw.csv",
+    "Length": 2020,
+    "SHA256": "1D66CAD78F45C14539ABA19FC78B8B2F1BCAB488DB7515CC55CBF29B43E9594F"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\06_datasets\\supplier_master.csv",
+    "Length": 136,
+    "SHA256": "63326E36025238B6BB565C4773E0FD7B378B7D1123704D1C01381E9D89BCEA0A"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\06_datasets\\transaction_source_notes.md",
+    "Length": 5295,
+    "SHA256": "564078357E4B026BDC14951A8B98D7FD5B3C23E7EB99B230DA2081372A18D6AA"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\07_templates\\T01_quotes_and_data_quality.md",
+    "Length": 6852,
+    "SHA256": "9A6C9A91A892187B32E6ED220EF2BDAB06B21F67F9938277D1806D8E14C03BAA"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\07_templates\\T02_clarification.md",
+    "Length": 4974,
+    "SHA256": "F9ACEAA49790DD018EE4451CF0D4EB156A2FD70326050CFF68ADE180F2139138"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\07_templates\\T03_process_raci_authority.md",
+    "Length": 6771,
+    "SHA256": "6406E9DBDE886CF2465C6B01DC91A8E01C977D60A2E16BA5E0A800D6A2102090"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\07_templates\\T04_request_and_order.md",
+    "Length": 6691,
+    "SHA256": "D6F7361ED257EF327D18709D00AF59214D6012C3C4AC4A8F3BC6FAC6966B7AB5"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\07_templates\\T05_receipt_acceptance_invoice.md",
+    "Length": 6930,
+    "SHA256": "98272A09C61436258ABD5D071157C7C50D31974BD23B3A340C33A9B4C036FA90"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\07_templates\\T06_exception_decision_risk_change.md",
+    "Length": 6788,
+    "SHA256": "0259352345231FF0125ACC017DE751E1E456423F8B0FA12A2F75269EA07818C7"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\07_templates\\T07_need_and_stakeholders.md",
+    "Length": 6696,
+    "SHA256": "95F78C3612EC85ECB02C615C3A5BED38920584351B4A6E6E5679D0AC2ECB967A"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\07_templates\\T08_specification_and_sow.md",
+    "Length": 8292,
+    "SHA256": "DBB744C047254E709FB344F2813A48CFF00C813C38CC42ED52C5F03C410DD5DC"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\07_templates\\T09_acceptance_kpi_timeline.md",
+    "Length": 8136,
+    "SHA256": "3E0B7B7EC78644CCE1384953AAB176C7A47CC669C0EF266F99079D8CF00E7330"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\07_templates\\T10_feedback_revision.md",
+    "Length": 4982,
+    "SHA256": "7DCD6B1B63864FCD8FAFBA19D03DA0231E6C95BF70BCE63AF4B1B67799B697CA"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\07_templates\\template_library.md",
+    "Length": 3280,
+    "SHA256": "C83085BE6E3413DA41C891223B39C3F3917AF2197DE89B3304B718B05FDF8B92"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\08_G1\\G1_assessment.md",
+    "Length": 4112,
+    "SHA256": "F2435E9D4E0C520950F741A336F81FCB7A1F7C87F854FBA6BF23E0D4F3C0051E"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\08_G1\\G1_inputs.md",
+    "Length": 7467,
+    "SHA256": "F9A413E8361D3FCFBEF0FFC5E632051C6CE2E0E825C33EA611247696BD08CCDD"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\08_G1\\G1_solutions.md",
+    "Length": 10005,
+    "SHA256": "5AEE47E3E2FFB6F28CAE25415B261EB7F0C1C31CC3FADEC4C52333ED95DAC381"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\08_G1\\reassessment_inputs.md",
+    "Length": 7425,
+    "SHA256": "13AE7BFCDA7911D17AA7E16613AB9E1CC5294D7F59A87325033081F388A593B4"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\08_G1\\reassessment_solutions.md",
+    "Length": 9956,
+    "SHA256": "40944B4DA0B22659480F68A77114EC27941154DF66E02DA285B18314A8ADB116"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\08_G1\\reassessment.md",
+    "Length": 4126,
+    "SHA256": "4CD3C3E971BE43E10E89DAEB630070618D04E32BFB7F384354224CDC07B6698B"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\08_G1\\rubric_and_remediation.md",
+    "Length": 9607,
+    "SHA256": "A19E8BBB4ECC2EAF3257AABB65B8FCC9787A29182045FF728CC05D63D51550BE"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\assessment_actual_review.md",
+    "Length": 16227,
+    "SHA256": "9D0EDCF14EA8EAE66D6D3AADF33295BC5E77816FFFA433F831D2296D06CFE6E9"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\assessment_copyedit_checks.md",
+    "Length": 3196,
+    "SHA256": "90D081612C13282A9A0EE2258CF14022FD1A6D05AF7A743E445719376D44B72C"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\assessment_design_review.md",
+    "Length": 8150,
+    "SHA256": "E46D7495EC7B41FFBD4C223E52B4371329AD63B509406BEE20D5CDC54AB39F36"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\automated_checks.json",
+    "Length": 11317,
+    "SHA256": "D32593ABC169EBE0567010E993A581A7C0CB4EB8C5E5B131F8909A6F30AB75D2"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\completion_audit.md",
+    "Length": 12779,
+    "SHA256": "DECEBE467C18C78830BFEE7DB13DC7828C10B712AAAE95F1ADFE88F7610DCDF1"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\coverage_independent_review.md",
+    "Length": 23904,
+    "SHA256": "F2E03570B8551D481C1A833E86D06CFCCECC86F7FBD3513E7E7A94F8E9D92431"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\design_decisions.md",
+    "Length": 2259,
+    "SHA256": "EE4AE6A178161C226642BA3AFF185ED2E62C8CE51E4A2DB96A6377669B13CC01"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\final_r2_independent_review.md",
+    "Length": 37554,
+    "SHA256": "CF291C8E27E7610BC75C5AC67AB7EED87934760CE97C3F05F4E2B211431DE7F1"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\planning_review.md",
+    "Length": 12442,
+    "SHA256": "800985592079A9A663A867369DA544088DEDACF93CB41C5119990D3559ED72DE"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\progress_tracker.md",
+    "Length": 7977,
+    "SHA256": "ED4AA17C554C1B3C63C83FF7C459C81B2ABCC1AC9D8BD3C735F2E90E4CFC6B96"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\quality_report.md",
+    "Length": 8353,
+    "SHA256": "80FC61176CFA07C928D946BF361BB812507D88A1963E1010D9E460CB2BD33570"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\r0_independent_review.md",
+    "Length": 14331,
+    "SHA256": "7048C804884BA8628E9FA30D87D0A41098356EFFE4C6B647FE7767B775B7AAA7"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\r0_package_checks.md",
+    "Length": 6442,
+    "SHA256": "C1667C7DB8CF74CA0C21E5E819BBE4C51D1E465A9D5000808FE0280D1F3952FF"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\r1_independent_review.md",
+    "Length": 25982,
+    "SHA256": "58EDF7D968F546636F6ED3E4865D077EE5087B3A7444DAFF139471D20F6D0407"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\r1_package_checks.md",
+    "Length": 7561,
+    "SHA256": "7D49570DEA27ECFF9938793BCEF7D057804D8E3B8B31A430E88A28E8926461F1"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\r2_independent_review.md",
+    "Length": 9445,
+    "SHA256": "1E9CB78C3C34A9F27F3EC4A49D39B0A9327694E69ADE6D14DD4DB35489D7AD09"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\r2_package_checks.md",
+    "Length": 9873,
+    "SHA256": "6295E409600E6F49A537E3686EA91C89A66B266941C976BC4CFA642187DD9C39"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\research_r0.md",
+    "Length": 15234,
+    "SHA256": "26722A020316D7ED50E53281139E07F0CB9195D61F04D89BB3D173EC87BC9DE3"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\research_r1.md",
+    "Length": 19182,
+    "SHA256": "B397F139FF1ECEBF02830240E89CB8F36E16C0D3D0D350D726B2BB813B0436AD"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\research_r2.md",
+    "Length": 16183,
+    "SHA256": "465020AB9875833477C0EADC006D6574344B90A4DD96B520CF41B5D78F705AB4"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\shared_input_review.md",
+    "Length": 7167,
+    "SHA256": "9C85FC8B0900532793A17AD5D3870A651DE62BFE1B8E920EFCEF7552AA9C332F"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\source_register_final_check.md",
+    "Length": 4942,
+    "SHA256": "9A789DD96FF0ADA8B7F5153D2F2CD73B91C633520D38EE8D9EE0AA69C0ABF974"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\source_register.md",
+    "Length": 1861,
+    "SHA256": "1C930F774487B796E76688A7E0A7FF4AA2110963EAD76BC386CBA1DC946383E2"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\template_independent_review.md",
+    "Length": 11034,
+    "SHA256": "FEFDB0693F9DA054E1342140554F49E4D735576A348316C5BE80CFE4A4DF40D1"
+  },
+  {
+    "Path": "Part_A_Learning_Library\\09_quality\\template_package_checks.md",
+    "Length": 1550,
+    "SHA256": "94958D4687458FDA869299322BA40460577E731868578BF6B5EA741CF44C487E"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\00_Word_Excel_File_Index.docx",
+    "Length": 43527,
+    "SHA256": "6A06F7AE0AD31B0A4CCD14603B6E4027ECC1B91B9EEEAEE4FC12B20ABFB55118"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\file_index.docx",
+    "Length": 45216,
+    "SHA256": "C6069D038AECEA762C14093505F25597B627D0FF26DA2D27619D5188FD830B0C"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\README.docx",
+    "Length": 40370,
+    "SHA256": "B0EC94E72E9D3189F5619897ACD6F4DF7E30C00E18B2355966D254597042C40A"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\00_course\\course_guide.docx",
+    "Length": 48107,
+    "SHA256": "23312525338BA1A03194FD140E248F6FEFFB06D8B3DF8B27B3CA734AC4871B84"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\00_course\\coverage_matrix.docx",
+    "Length": 79883,
+    "SHA256": "F0F323981B77428E58F528E89E167839F253DB4A2F132744A9E2C86EC0C8AF75"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\00_course\\eight_week_schedule.docx",
+    "Length": 40584,
+    "SHA256": "A865BBBE2593C31B6853CE6C6251C8F47F4777F3289FB808715E5D589B0F1585"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\00_course\\lesson_index.docx",
+    "Length": 40996,
+    "SHA256": "6322D37B0043514066E8274134C17E962CDB4FBD645653AD7812545EFD07A9B1"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\01_diagnostic\\diagnostic_Activities_Learner.xlsx",
+    "Length": 29457,
+    "SHA256": "E19B0F3CEE92BA5671F71E2345710028C9F452C7BE4652B38CA000F712672D61"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\01_diagnostic\\diagnostic_Activities_Solutions.xlsx",
+    "Length": 34537,
+    "SHA256": "DF90268EB45BB76C715572EFD5197223D3614D7F124ABCF20E5533611E529C20"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\01_diagnostic\\diagnostic_change_log_model.csv",
+    "Length": 834,
+    "SHA256": "FCDE7127A51DE6171C9E11C384EB0F09A0AB63D4CC7AE2FDC46498419862A072"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\01_diagnostic\\diagnostic_solutions.docx",
+    "Length": 43181,
+    "SHA256": "BCB2CDF4AFE67F7FB26A811F7F5B6590DF90EBBC5DBBE81E026E998DACF0D4AF"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\01_diagnostic\\diagnostic_transactions_model.csv",
+    "Length": 3304,
+    "SHA256": "A4AAD869AB7E6A94B91240FDB2B2C11C6C35D775FC78B5C405DEE8D18A7FEDE5"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\01_diagnostic\\diagnostic.docx",
+    "Length": 43048,
+    "SHA256": "5C3B062C2B7B314162F5863938845F3F365505C9767C4B0F2DF51154588DF275"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L01_Activities_Learner.xlsx",
+    "Length": 11863,
+    "SHA256": "83B8CBD177B1F46771260975E76635071CC81389B3F06B11259418B83479C627"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L01_Activities_Solutions.xlsx",
+    "Length": 13617,
+    "SHA256": "6ABE01C91CFFEC001682974310A9708C1A0D7AE64815E3A1888FC90DB9E0F4ED"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L01_lesson.docx",
+    "Length": 37168,
+    "SHA256": "2BE2B5E263CFD1BEBAEFA908BB69F3A67CE0A591FB1E5F71BB3905D7CF89A20E"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L01_solutions.docx",
+    "Length": 42843,
+    "SHA256": "0B0A3C55DBB497C0D4B36921F9D3B112A879B88CEA31C6FDC9B47CCE849F0952"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L02_Activities_Learner.xlsx",
+    "Length": 18420,
+    "SHA256": "40B6985B4ADCE7160BE8EF8266276EC2759A3EFF44CCA4E1E10535E853656CB3"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L02_Activities_Solutions.xlsx",
+    "Length": 20807,
+    "SHA256": "5EB0ACD59F3F9655CFE9D66FCAABFA90322ACD9587E808BFC05CB94AA0E711C4"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L02_lesson.docx",
+    "Length": 49050,
+    "SHA256": "348BB0B036A41EE251B679578A74949A8C5EB3DF4E6A92177C831055B28AFD31"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L02_solutions.docx",
+    "Length": 44429,
+    "SHA256": "DEAA3455A2C3787E911242534D13C20498E2565FB86BCF23CA953B154745B4C5"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L03_Activities_Learner.xlsx",
+    "Length": 18180,
+    "SHA256": "0C706655566F3458541C3FB41C0C041BD70D8F7AE04F5F5637E218A54E75019B"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L03_Activities_Solutions.xlsx",
+    "Length": 21517,
+    "SHA256": "FC99F869250971C94674EDC71C3C112F4328DF3395E9AE822C551E420D219101"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L03_lesson.docx",
+    "Length": 49559,
+    "SHA256": "C2C00217419DF5FAC68537567F88AB99CAC0448FC01789587785EF7A8C19DCE4"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L03_solutions.docx",
+    "Length": 43446,
+    "SHA256": "3A046E699DF7E35CEE6581BB86F513291E2EC21030C0444C52F6131ABDD5A7EB"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L04_Activities_Learner.xlsx",
+    "Length": 30522,
+    "SHA256": "FE19EC44F6D782126E8F2C1C8F672848E29929822911031C1E356E8D500C3894"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L04_Activities_Solutions.xlsx",
+    "Length": 42299,
+    "SHA256": "622AAF54FDF1F9A4F1A23763ECC83FE9039EDD2F6DF7E99A19B94C790C2F6701"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L04_change_log_model.csv",
+    "Length": 1110,
+    "SHA256": "7135ECCED184737BD974714A0F02C3DFFCD0077285B0EB3BB21DAF2598C05358"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L04_lesson.docx",
+    "Length": 50404,
+    "SHA256": "16785A5DFCDBEB686619852BC6FFB518A4C479366FFB44AAC5386B2BE3B3F656"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L04_solutions.docx",
+    "Length": 47766,
+    "SHA256": "C485CE0EFC84070CD30E0379ACB1CB7529D6C872AE42BE9D9AE651CD428BE870"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\02_R0\\L04_transactions_model.csv",
+    "Length": 3589,
+    "SHA256": "5423F71FAB1AE6A59B648A07E997021CF6EF520CF8CC418161192EDA57746430"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L05_lesson.docx",
+    "Length": 48582,
+    "SHA256": "77988D6D26F240D76BD46F2DD66D762DB7F5887A3696D8E7858CD163B6469B3D"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L05_solutions.docx",
+    "Length": 44685,
+    "SHA256": "7F82DBF8D7093F04C2A82CD7287A38F884EA3F7F60D65D4838D53EC398F8FFEF"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L06_lesson.docx",
+    "Length": 47396,
+    "SHA256": "0417787E2113AF954E1CD94A687960107600C23A3D82851AED8E9C061CAEB4E6"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L06_solutions.docx",
+    "Length": 45891,
+    "SHA256": "6694F7A9DCA155FECFC7B59713E7F79E4A27F820A2BB03D7207E3C4A85F6D1B9"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L07_Activities_Learner.xlsx",
+    "Length": 9591,
+    "SHA256": "3C3A99F14DFE569331FE73AEE4D246EC05910615C21BA838879F3F43C997A5E0"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L07_Activities_Solutions.xlsx",
+    "Length": 10154,
+    "SHA256": "BD65E12BB0CFD6F111C8AAB332A026781C48815F74558ECE0E6F3C1E3073857F"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L07_lesson.docx",
+    "Length": 47094,
+    "SHA256": "98B0A9D0ADF357DDC963F9C28AC8E15116A73CC85F2794A0355AE5EB5EC2BEF3"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L07_solutions.docx",
+    "Length": 44516,
+    "SHA256": "19083AC500ECF5C763AFB9C15F46F2708FAE88F6F79908BC12D7DAF01C1B1A12"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L08_Activities_Learner.xlsx",
+    "Length": 9686,
+    "SHA256": "E4B75E8D3E45816CDFA91A9F28F24A002931A2A7747F068B30AD2841BE6F5BAA"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L08_Activities_Solutions.xlsx",
+    "Length": 10630,
+    "SHA256": "FBB45910C4DB85D5E0F5CD0E46D3B3890F2AAE583EEABFEEA2EEEBE4B0D94233"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L08_lesson.docx",
+    "Length": 47248,
+    "SHA256": "C55192C407F63D6718E0B616F77075A21F993FA5E89EBB7000A24A80FD1F8533"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L08_solutions.docx",
+    "Length": 43461,
+    "SHA256": "E8FA15C02F3A8EFF6A88C99D100BE49ABB211C2ABBF89026714D0FFB1081C915"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L09_lesson.docx",
+    "Length": 47372,
+    "SHA256": "D1E6F166EF0CC23049C122FE8EA4A023DD679A19D60F2B1CD3A0772177F300B0"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L09_solutions.docx",
+    "Length": 43282,
+    "SHA256": "BDF905A749B726A6C8B3CF628B571E15AE1FE58A6F2ED9BDDBBCB16C66F18ECA"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L10_Activities_Learner.xlsx",
+    "Length": 16846,
+    "SHA256": "6808CA3D464D05B63ECFD345386BCE28B2DD1DBEFAC076CD732AB36CEDBBB5EC"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L10_Activities_Solutions.xlsx",
+    "Length": 18366,
+    "SHA256": "85A4160B309B0EC52D4B5CB16448327EFFE4D8BA62A20891EBF07252E74D44E9"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L10_lesson.docx",
+    "Length": 49713,
+    "SHA256": "3ED15A4C0A7FA19FC61322AE975161D37C96D73374226F88C21B99A45DB113C1"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\03_R1\\L10_solutions.docx",
+    "Length": 46872,
+    "SHA256": "70D662121CBEF070551AD19A5496926391F87D1562D5CC29BD5D6B214215AB3C"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L11_lesson.docx",
+    "Length": 48475,
+    "SHA256": "4ED87514C054374A488E5B90F317CF4EF6B98C339028129B3A094AB0F542C6E2"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L11_solutions.docx",
+    "Length": 44624,
+    "SHA256": "AE37821E399C7DB7482631380D2E79A99BF08EF61BACD3697B2D9D34C155C61D"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L12_lesson.docx",
+    "Length": 48141,
+    "SHA256": "6A2F3E53343741D82C128CB5A0B33BF01BAF18490BC3054C5E02DC06C09556AE"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L12_solutions.docx",
+    "Length": 45333,
+    "SHA256": "60E2890EB323311718FE84CEC89BE6121503C41D5782213D94BE2D7984C5E765"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L13_lesson.docx",
+    "Length": 48140,
+    "SHA256": "E6F2B75ED96DA08FA46A4C7AFD297E0FC51A619853A05BB79667464B80D34013"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L13_solutions.docx",
+    "Length": 43747,
+    "SHA256": "9687A27BDDE605D6EDB80B2EBED4FEE30B7D64F85CF3BF652A3D189643F952C6"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L14_Activities_Learner.xlsx",
+    "Length": 18947,
+    "SHA256": "02AB01F551B1AF2DDC054D3E80FD1759E550361DA083412C2E3FE0207372682A"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L14_Activities_Solutions.xlsx",
+    "Length": 19873,
+    "SHA256": "27646B93FC16882917C0E1625F00ECBF82FBCE0108F145F6C26C5282923A1AA6"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L14_lesson.docx",
+    "Length": 49013,
+    "SHA256": "7BC7FA5ACFAADB9772E9895412A9376BC9AE9EE67ADBF56E423785A010298337"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L14_solutions.docx",
+    "Length": 46902,
+    "SHA256": "18B05A112230F59BCFA7C469BF6EFD803361D9C0266D2EA494F00A7DA334FA4F"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L15_Activities_Learner.xlsx",
+    "Length": 19576,
+    "SHA256": "FBDC03705F85019A0F6E5813E240740FDBE4E980CFD3029A3A08CF501A57C91C"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L15_Activities_Solutions.xlsx",
+    "Length": 21191,
+    "SHA256": "877B7647ECBB1638CFE0AD92B1EC8C01337EDA33EBDD13729D00B01CD4FE4ECA"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L15_lesson.docx",
+    "Length": 52083,
+    "SHA256": "DD8C30D22D842C6AAD515C692C78BDE451EAF5DB0407ADBA6DED10BFE3AD97CA"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L15_solutions.docx",
+    "Length": 53677,
+    "SHA256": "A16026A48740E91DBF0EA5F052DC4FC56DF4AFC13ED11FDAF6EBC0A840B21C75"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L16_Activities_Learner.xlsx",
+    "Length": 13721,
+    "SHA256": "3DD4DACAF6C46A866F862F2419461AC2E258122687D64EF0BB67F640AF8DE2B5"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L16_Activities_Solutions.xlsx",
+    "Length": 14893,
+    "SHA256": "D1F41DE6E1F2BEE8701D22CFE3FEE6877AEBB2A7A0754CE58A360E0D90815EC5"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L16_lesson.docx",
+    "Length": 52270,
+    "SHA256": "6FDA7DA66D4314808750DC3AE5977D5CA44A22FC98ED33B680A562E5E9822BE3"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\04_R2\\L16_solutions.docx",
+    "Length": 50610,
+    "SHA256": "EC600C6747E42DAFA1A7D8742D0EF3978F30CB9F626E5A9B3485447211EA8C25"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\05_shared\\acceptance_evidence.docx",
+    "Length": 40578,
+    "SHA256": "44B0A2A04F0BD296498D45F52C3E5EE1097653E714FCB798A657E6FE4945E377"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\05_shared\\case_brief.docx",
+    "Length": 45448,
+    "SHA256": "061AF285BA1EE41658DDAD858453DD5EC82C1ED7BBA6819947C8F9E7D367259A"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\05_shared\\policy_and_frameworks.docx",
+    "Length": 45138,
+    "SHA256": "832BA2234A92B7A218B4DA5E33CFE8DD0D85EC7BFF0911A438AEA3ADED4D2ADA"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\05_shared\\quote_correspondence.docx",
+    "Length": 39926,
+    "SHA256": "4DBDB826A0DE8C63504F685672183E38692E96EE6E3869BA1A728D0FED57870E"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\06_datasets\\annex_cleaning_observations.csv",
+    "Length": 1501,
+    "SHA256": "12DA94042570E3384B859471567C8E65D6359263E13EA0D074537C0A3CC8C589"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\06_datasets\\annex_closure_calendar.csv",
+    "Length": 637,
+    "SHA256": "0A862E39EDCB3AF06F17981EDD50144F1BBBA8C4B893864ADD17379E67939FD2"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\06_datasets\\annex_evidence_dictionary.docx",
+    "Length": 39232,
+    "SHA256": "B7C2AD2B617E7D9BB482F13DE1B78CC76F4745F9A07D6BFE7BB6D2E1B2EC1A6D"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\06_datasets\\data_dictionary.docx",
+    "Length": 42745,
+    "SHA256": "BF3A3D5893756634D9E71580DCCEF1E09A935EE584CD9A146C1067D042993234"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\06_datasets\\dataset_catalog.docx",
+    "Length": 40768,
+    "SHA256": "2F5D879189EA1D8F1DEAB57D18CB4BC80D25BAC8107AFC7585BF5A361A2ED594"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\06_datasets\\diagnostic_transactions_raw.csv",
+    "Length": 2050,
+    "SHA256": "AE3DA260C6A465D8CB09E17281819AC5BF3930F0DEF69BE50B02E884587999D4"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\06_datasets\\fx_rates.csv",
+    "Length": 178,
+    "SHA256": "EF95739D906BE9B034BA3BB472301E7614DF29DAF176B47E58A03051024804D0"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\06_datasets\\item_master.csv",
+    "Length": 211,
+    "SHA256": "1BBBC619F0BC8765F8005B86A6B80B84BB52A622F8C14D6FA581D48E7DF5CCDA"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\06_datasets\\practice_quotes.csv",
+    "Length": 692,
+    "SHA256": "CAF1AC45C79D3D814E1B7EB2A20A48D961B13D25ACAF69C1CA638EB1B26CEFCB"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\06_datasets\\practice_transactions_raw.csv",
+    "Length": 2020,
+    "SHA256": "1D66CAD78F45C14539ABA19FC78B8B2F1BCAB488DB7515CC55CBF29B43E9594F"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\06_datasets\\supplier_master.csv",
+    "Length": 136,
+    "SHA256": "63326E36025238B6BB565C4773E0FD7B378B7D1123704D1C01381E9D89BCEA0A"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\06_datasets\\transaction_source_notes.docx",
+    "Length": 42813,
+    "SHA256": "9942EC11B0D23D18DE4A5E386D52483BFA0598137F1A1AF5B5CA7006BEC02FFE"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\07_templates\\T01_quotes_and_data_quality_Learner.xlsx",
+    "Length": 21522,
+    "SHA256": "C6EDE8E42609204C3364D256F6211BC0FEE8C187E8508171554509BCA1A1F42F"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\07_templates\\T01_quotes_and_data_quality_Solutions.xlsx",
+    "Length": 21534,
+    "SHA256": "028A2D7BA75461CDEC893CE602F4882E9FA339EA6CA6D872B22F0E9435B7251D"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\07_templates\\T01_quotes_and_data_quality.docx",
+    "Length": 45992,
+    "SHA256": "CAC552D420BBD63256B1109F1C5184A5C4629550AC40835DF8DEB96EE4AC5C27"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\07_templates\\T02_clarification.docx",
+    "Length": 42438,
+    "SHA256": "72125F50952C211A347BCB76DA83232860FC1AB28F084A020097FCDE22BB7BFC"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\07_templates\\T03_process_raci_authority.docx",
+    "Length": 46347,
+    "SHA256": "E7690D3DEA96EA51D244580C535C919E732B114962042098FC6CA336CCBFC549"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\07_templates\\T04_request_and_order.docx",
+    "Length": 43449,
+    "SHA256": "79E32B351B6B815A23E1B151614A86B8674A2CF990FE3AADDCB25DEDFDEBF0E5"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\07_templates\\T05_receipt_acceptance_invoice.docx",
+    "Length": 43297,
+    "SHA256": "DD5059E9B5DE85E710492DC257F3F920420773589B961E6D89ED98696900C866"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\07_templates\\T06_exception_decision_risk_change.docx",
+    "Length": 44009,
+    "SHA256": "727E66AFE8B3D77A235A4ADF85D55FF89D326026D0C0FC593577704CA846E747"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\07_templates\\T07_need_and_stakeholders.docx",
+    "Length": 43530,
+    "SHA256": "B9B3A83446C541B4FEDF13556B5B960EA224358B4F4C505206E92B787A228C86"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\07_templates\\T08_specification_and_sow.docx",
+    "Length": 44840,
+    "SHA256": "F737F5FC5B68A1E53F42A32BA7A0C4974331AD8E84C0B0ADF1BCB5BF1A395B2E"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\07_templates\\T09_acceptance_kpi_timeline.docx",
+    "Length": 45492,
+    "SHA256": "6A4D9C9FF84D5BC4E320F6AA710C05C5AD1179BCC15FC2D82C658D2E5B3F7BF3"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\07_templates\\T10_feedback_revision.docx",
+    "Length": 42675,
+    "SHA256": "5F9FBC0CED81719500C349134C7C6B7736168FC0180B2426256CD5EA644BF22B"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\07_templates\\template_library.docx",
+    "Length": 41159,
+    "SHA256": "A2730038653ED8AA39054875882FB435F2E3E36281303604A76255ADB299266B"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\08_G1\\G1_Activities_Learner.xlsx",
+    "Length": 18185,
+    "SHA256": "E5F7C999EBDDE051D8519078C459595839C477DBE5D29FD35D12FADC13F139D4"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\08_G1\\G1_Activities_Solutions.xlsx",
+    "Length": 20241,
+    "SHA256": "6CA9B1183A8E3BBAB7C7AD8521470158FFF8498BBCFB216D6219803D38879A60"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\08_G1\\G1_assessment.docx",
+    "Length": 41560,
+    "SHA256": "829A25E1037947F606A54AEA13A580576F60866524355680A3EA1BCDE49A11DE"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\08_G1\\G1_inputs.docx",
+    "Length": 42452,
+    "SHA256": "422997D1AFA53F0B2E341115EBA626A5B624F289394B96961BA17D6321EC9913"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\08_G1\\G1_solutions.docx",
+    "Length": 44419,
+    "SHA256": "729E0C94E0E09FF3181D7829F56B04A5E9EAF0F2F7C2304357FB89555A220920"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\08_G1\\reassessment_Activities_Learner.xlsx",
+    "Length": 14646,
+    "SHA256": "D001F293C68C79F29AEB9CAA9B85B8B7B36B458251325832884C4A7893C47E8D"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\08_G1\\reassessment_Activities_Solutions.xlsx",
+    "Length": 16153,
+    "SHA256": "F7151EBEF8E50D1E3ABEB4E1CEF651A1B95AA53EC88273AB03A27523BBA5CB35"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\08_G1\\reassessment_inputs.docx",
+    "Length": 42429,
+    "SHA256": "DA5D8FF49485809B6296EB4EE893D5A3E9C95B90D38E5B84D936FC443C4666CE"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\08_G1\\reassessment_solutions.docx",
+    "Length": 44376,
+    "SHA256": "581493CB55BD6695E2EC4AD38C40D522FB1506A641393B1914FFD80792C08C18"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\08_G1\\reassessment.docx",
+    "Length": 41562,
+    "SHA256": "5FEB628C918B43D555D839BE50377F9160D183E24D874FAA3F242347D235AFE7"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\08_G1\\rubric_and_remediation.docx",
+    "Length": 45091,
+    "SHA256": "17266ADFE87926E3C90550FE471828ABFB764BBFFED99F1A652A296DD5C0AA71"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\assessment_actual_review.docx",
+    "Length": 50220,
+    "SHA256": "874D9D78F3144DB0BBFAB00C6309AA206D4DBC5B8255B60D01BB7C908580C7A8"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\assessment_copyedit_checks.docx",
+    "Length": 40113,
+    "SHA256": "83969540B61BA5F19F7C44E4018F28EF47169C8F349AC9F8A015F7DB9C18871B"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\assessment_design_review.docx",
+    "Length": 43084,
+    "SHA256": "94D9866B070EC3FE0D576FA0F854F1E30694873FAF6918E5E4FFFB86B7BFA8F3"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\automated_checks.json",
+    "Length": 11317,
+    "SHA256": "D32593ABC169EBE0567010E993A581A7C0CB4EB8C5E5B131F8909A6F30AB75D2"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\completion_audit.docx",
+    "Length": 47649,
+    "SHA256": "AC607FA6C1D90AFBC1F013B846D3F359647E7542C1F0A88342D98859C0FF64EE"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\coverage_independent_review.docx",
+    "Length": 52319,
+    "SHA256": "DBA3CC8F75555849DC1ADC481926F87590900986896AEBCB37543F4B98B2815D"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\design_decisions.docx",
+    "Length": 39476,
+    "SHA256": "DE61E91E568A3848C8E291770978849ACD4D14066C6A816925706EFDD1A43DB4"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\final_r2_independent_review.docx",
+    "Length": 65430,
+    "SHA256": "EFDD199E5E243905244271F4DA96F9654128AB47AD1F5684EBD3923A0DD29BBD"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\planning_review.docx",
+    "Length": 46810,
+    "SHA256": "1F704640F98D2BC75F1B4942EB6D2DE5115DD91466EBC85CB13CC4FD224EBB8F"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\progress_tracker.docx",
+    "Length": 43675,
+    "SHA256": "A727D3264E6FFAA2868188B0598CD4BBA25EFBBCCAE6CF1ED07FE1304C5F15D5"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\progress_tracker.xlsx",
+    "Length": 6979,
+    "SHA256": "CDB8DC2E57B63D954D60A3CFFA2CE0D0B277A9A6D567D00DAB6F52C811054651"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\quality_report.docx",
+    "Length": 44060,
+    "SHA256": "6183ECB5A38E9EA0004A8CB6899441E3D1064FC0A542082BCD8AFC16DA39229B"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\r0_independent_review.docx",
+    "Length": 48296,
+    "SHA256": "F3064AB851F225ED2D0D8823B252E6835777BB7A30DADC744150461DF49046D9"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\r0_package_checks.docx",
+    "Length": 41944,
+    "SHA256": "9B1809CF95006399CFB58435565BA43EB938EC7407C60B4B4EB1FC0BAA24828D"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\r1_independent_review.docx",
+    "Length": 52201,
+    "SHA256": "BDEBB8D51213D3332ABBD001679EBE7F23E1F9F069F7D55ADE467D34138C5383"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\r1_package_checks.docx",
+    "Length": 42397,
+    "SHA256": "E369AC8ED7D22946EDE349070841B5B04C5615ABA9A2FA7F4F181C9D1202512D"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\r2_independent_review.docx",
+    "Length": 44867,
+    "SHA256": "62A00B61F090191BE5B4D64E49103B5A37F2D12F345995BCE30E1C2A82EE13E4"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\r2_package_checks.docx",
+    "Length": 43364,
+    "SHA256": "8119EFD9A772B9D78AD03038EB6DEE8707ABF9C7FED8A5AA448862286C5717C2"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\research_r0.docx",
+    "Length": 48690,
+    "SHA256": "F8660DB1E2CE203E268AB7B4DAF4A288356F528295ACFF6C3A667839A21E1926"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\research_r1.docx",
+    "Length": 51570,
+    "SHA256": "A8AB9FDA31EE17A6D2817245A7FE71D1BE05901AFCCF1CF68F70BC05F2CDA9EB"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\research_r2.docx",
+    "Length": 48548,
+    "SHA256": "A3D185188E6E7C7159FC1B9575E968B8BA587285DF538BB6BB0F159E2C7F0365"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\shared_input_review.docx",
+    "Length": 42842,
+    "SHA256": "1C49118BD7F0DF126C1A7B2E29E25B824784E723F94E6C35EB078D4BC0C486BA"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\source_register_final_check.docx",
+    "Length": 41581,
+    "SHA256": "097C682008A6852678CA5970A754E0D2D81F077083C1120CEA7C985BCAFE6DB4"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\source_register.docx",
+    "Length": 39289,
+    "SHA256": "27E3BA3C458B8B2F271E0F25011F96E30AF9D1E4BB2F26651746BF62CB7FF26C"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\template_independent_review.docx",
+    "Length": 45539,
+    "SHA256": "1DD6EFDEF5870B430FCB21D33F0785A35B7B6E504BAD8D72CA567429259F7F01"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\09_quality\\template_package_checks.docx",
+    "Length": 39058,
+    "SHA256": "8DAC4B44DF4BDEF7727B692A7BA0ED5F517A182BB25B9E78F377C19DEA02004F"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\10_conversion_qa\\Content_Verification.csv",
+    "Length": 7354,
+    "SHA256": "EFA135868F648D1A3EFF4787EF54C7F3DE837537B90937C6F0CFE46246173BB5"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\10_conversion_qa\\Conversion_Progress.csv",
+    "Length": 12238,
+    "SHA256": "8E5DAA3DC0FDCAE5350F36D4C76004F9BBE10D3540EB8DF726A533C67F93DC2C"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\10_conversion_qa\\Conversion_Progress.docx",
+    "Length": 40167,
+    "SHA256": "49DDC079B7BB378E5796D83F93408441D3806464B450DE5D4AE7EDBD7121B82C"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\10_conversion_qa\\Conversion_Verification_Report.docx",
+    "Length": 40177,
+    "SHA256": "A82FDAAF5DC9B2BF032C27191F6AA0B1EBFD39B6DAEDA7237FE4B820A286D11C"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\10_conversion_qa\\Historical_Source_Format_Statements.csv",
+    "Length": 12225,
+    "SHA256": "97F48D9BF9C9FFECC06B0E9858F8F749F9417738651090EE7DD3409F381C9493"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\10_conversion_qa\\Source_to_Output_Index.csv",
+    "Length": 14791,
+    "SHA256": "62DE34F8E34B1B29485F55A1CF62CBED0F532BD203E861511AECDE7D218F4A27"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\10_conversion_qa\\Table_Classification.csv",
+    "Length": 101096,
+    "SHA256": "1DB6D49E8B751A99B4D5334A359F71AEC146BC9933519E7F99F83F3B5704BDC0"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\10_conversion_qa\\Table_Classification.docx",
+    "Length": 39166,
+    "SHA256": "C88BBB7ECE0EE23E99686D69CA9586A1182A70C6A83C0A2AFFF17098EA04AD64"
+  },
+  {
+    "Path": "Part_A_Word_Excel\\10_conversion_qa\\Workbook_Verification.csv",
+    "Length": 10258,
+    "SHA256": "E613A616CA52E7CB93924227EEF0D47082FD2668F1A73234AD27144ACE2587EA"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\file_index.md",
+    "Length": 22531,
+    "SHA256": "9E02FBB9E8AA84B11BC03390268E6B74D5B199D27F5EA49CC489E0EFAAE738BA"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\README.md",
+    "Length": 2539,
+    "SHA256": "1DC5D73C88CBF3CCBD2AAE8399955C9D3198FA9847E891F56442FCC39B970730"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\00_course\\12_week_schedule.md",
+    "Length": 2831,
+    "SHA256": "E1C8973D5F04BF8C32FF74224B89CB8E19F5B98EB8EB4AA9E7250D3F32D8F978"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\00_course\\course_guide.md",
+    "Length": 8163,
+    "SHA256": "348C4F6EBE13EB8C9F3CCDB22AB8E6CBEA9993DA306FA2D4DF5D871EC5B9D22D"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\00_course\\coverage_matrix.csv",
+    "Length": 37761,
+    "SHA256": "2CB15BAAC26A595A16AEEAD63AA4779701689A54E86DC35BD43763BF5B615A21"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\00_course\\coverage_matrix.md",
+    "Length": 24848,
+    "SHA256": "8A3EA9AC80C2D22B992808EDDEE7000F8A9BA7E36B4AEA1B0D73629BBA55C0EA"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\00_course\\learner_index.md",
+    "Length": 3486,
+    "SHA256": "E0F04E10C0CA09DD7CAC7F46FD9C1DBE1944B85C5F72457BAE4B84339965929B"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\00_course\\Part_C_handover.md",
+    "Length": 5377,
+    "SHA256": "493E2CF09927318A91A18BE2EF56F194266B98C17AA9BD76770FED23EAABDD10"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\00_course\\readiness_check.md",
+    "Length": 5616,
+    "SHA256": "839B1BCEAA96B72256590386B34A527697924E61BF49053E813DA9D85E4B6BDA"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\00_course\\readiness_solutions.md",
+    "Length": 7086,
+    "SHA256": "48A37394B901041F148305690F42729AEB2F0E72ACDFDC27637BD968291673C0"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\00_course\\requirement_clause_audit.csv",
+    "Length": 323065,
+    "SHA256": "1499E4BD407421E3CC9E0C2BDF417F3C8105171CB353068B355DC21FCF8AF027"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\00_course\\solutions_index.md",
+    "Length": 2648,
+    "SHA256": "7995C47DA4D105FF0FFBD4C3F1E887E2CB7BC8DB794279679F8EC1E53AD46F5E"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B01_lesson.md",
+    "Length": 13770,
+    "SHA256": "B7B68291C24C5F8EE02F09E162756ABB4BF2B38292C12020011AD6F45EF21AA9"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B01_solutions.md",
+    "Length": 7864,
+    "SHA256": "5A3C1A36B4A05BC86E653606B646A63AE6F5916F9B4E6DE7C744F0083E090842"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B02_lesson.md",
+    "Length": 14621,
+    "SHA256": "8649ED83A1A2960069A7444B0C628A3A00A968E5CE7AF38FEF58C5F9E4748F9E"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B02_solutions.md",
+    "Length": 6610,
+    "SHA256": "AD1206113C1F4D7B401282BD4098209500EA1BDA5003E601C9F684768A88BC6F"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B03_lesson.md",
+    "Length": 13284,
+    "SHA256": "C335629A1BACFF911E9DFB454CB72ABBA93AF39F4141B9DB2021CE57776A273A"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B03_solutions.md",
+    "Length": 6041,
+    "SHA256": "48987E62AABE4944504C62F4067869A202A699BA4E5F589B12BC54B921854739"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B04_lesson.md",
+    "Length": 13000,
+    "SHA256": "D5F43CAB096B43583708490E8E0855BEDBC6DD1B26E4FF81DCE29D11568B4AE9"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B04_solutions.md",
+    "Length": 5786,
+    "SHA256": "6937F7C2A0DD7E1A37A332D6B0B6C29930354B651F39BE3CC1357EFF0D741399"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B05_lesson.md",
+    "Length": 13541,
+    "SHA256": "8C5AEDD7D08154B109366F542A1E9C8685008303D0D2A8A80EEBE6CF392DECA3"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B05_solutions.md",
+    "Length": 5467,
+    "SHA256": "EAC8E2861F7573CE1A10A38A2B8A58CBAEF069D52E08FDB603CDAE895B02030D"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B06_lesson.md",
+    "Length": 12988,
+    "SHA256": "6454BB7B49BA741F1F41D74F687952512DC23FFD98D868A4532ECC0E38854C40"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B06_solutions.md",
+    "Length": 5533,
+    "SHA256": "5FD19C4F6F40886558B10B6FA1EA0E8AE11AD187AC9F2C989F2CC527CECF24A3"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B07_lesson.md",
+    "Length": 14464,
+    "SHA256": "58F61FD37C01A6737290F2DD4BC47F786E3873BD7CA19C29CAB0595962DE0AB1"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B07_solutions.md",
+    "Length": 6443,
+    "SHA256": "1B62096884E87E7383500F4E71977CB54AF58E6415D03F01E8D21B7C604E9864"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B08_lesson.md",
+    "Length": 17728,
+    "SHA256": "9041BAA903D251E31294CA2F8F25A44CE669D0F9BBA79B22238872FAEB3DAAD6"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\01_R3\\B08_solutions.md",
+    "Length": 9313,
+    "SHA256": "DF40A6BA9F676F862D3404314952146CDBA58EA97BF1BDEFBAE100B0E9F8C153"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B09_lesson.md",
+    "Length": 14280,
+    "SHA256": "87F9F1459CB657B3D4132C4A91EB8D989D1510DCD6950725FDEFF5B9D0F77DFF"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B09_solutions.md",
+    "Length": 12269,
+    "SHA256": "8857A6598EF3CC01EBAA5F39EE3742DB541813D91972DE20AA2715D345816EF9"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B10_lesson.md",
+    "Length": 12561,
+    "SHA256": "9174551191E0A223305C4DD25383182A2EF42B8457849C1DBA3CB8CE95247C22"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B10_solutions.md",
+    "Length": 12102,
+    "SHA256": "B51B4650558568A8FB840472A7AB68FBBCA63ECCBE978CBED4F68AC564253CA0"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B11_lesson.md",
+    "Length": 12685,
+    "SHA256": "93BB7274C3D904CA81E822D1ECF0D452C376FE54A0136077B631E528E56CD784"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B11_solutions.md",
+    "Length": 10918,
+    "SHA256": "7F7AB7D1ED5D474F7C9EB5BEDF45D702297F8B790E4E69E58E9C4BC8A8A2DA3B"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B12_lesson.md",
+    "Length": 13113,
+    "SHA256": "E936D4ED8461F82A5C232D26F8E94BC76A7E3030A68DA1316E71EB3A156B6E41"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B12_solutions.md",
+    "Length": 11715,
+    "SHA256": "60FBF7618ABCE9E240C6656D2213CD55F1BD550299B8735156B0358BBD538513"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B13_lesson.md",
+    "Length": 13612,
+    "SHA256": "91636D4732130B617E328FF4B3EF0FDD4455CB23FA4A93DD34D7D211F0C64074"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B13_solutions.md",
+    "Length": 11867,
+    "SHA256": "838F311F70E886FA9205C04D8441151F0C01080498206355B5484166E38396A3"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B14_lesson.md",
+    "Length": 13259,
+    "SHA256": "6077056F3BEFF0BB3311277FE1CAB0BB11DA95C25BB1074813E66D84EFEBFF9C"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B14_solutions.md",
+    "Length": 15988,
+    "SHA256": "7B37CE1A0A6C6C7873C5D89F23CAE7D5A4960773B60575E416B7FD12D44908FC"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B15_lesson.md",
+    "Length": 13837,
+    "SHA256": "CE72C8F19EEF453AC9F3ADC1361392032F89C4956C78E61E855ADE5E2BB54072"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B15_solutions.md",
+    "Length": 13938,
+    "SHA256": "FCB4D763EB0873F5E9284132E605DB9CD3F1FB415631C57C5113EFE2C12D5F03"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B16_lesson.md",
+    "Length": 15597,
+    "SHA256": "AD9DA721E8CE3BC912787E1C180A210FAD8F7F451A6C50827E4D94FFB7631C83"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\02_R4\\B16_solutions.md",
+    "Length": 19184,
+    "SHA256": "844F298B477530F401689941E7D192A67B292B1490BA6D39B2741B4CCA5E225C"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B17_lesson.md",
+    "Length": 12512,
+    "SHA256": "4D29E71C038402152A52BF524153F1CF23B66860668505DAFE76F07B79413723"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B17_solutions.md",
+    "Length": 9241,
+    "SHA256": "410F9174AC7A8FC666BE799EBA5A5134C61B5F329400441A9CF6742D11E68E69"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B18_lesson.md",
+    "Length": 13220,
+    "SHA256": "763C2CBB68EE3B551C47DF50E34FF8A367E753DEB6759F4FA2537CEC2E3A2748"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B18_solutions.md",
+    "Length": 11560,
+    "SHA256": "280D0C028EC6C98BCEFCA1158F15923EEB6A65FA1F805AE9A48656512867BAE8"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B19_lesson.md",
+    "Length": 12364,
+    "SHA256": "BE54371E5D56278CCD4CE9257C21BA0C83ACF82DD8BF10C9E504DEA6A127C613"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B19_solutions.md",
+    "Length": 10741,
+    "SHA256": "DFD4487D564AB0E759C541157490019BEAB3257611C46A54680BA56A506A3262"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B20_lesson.md",
+    "Length": 12963,
+    "SHA256": "033C6546A4B99EACD33160C5D4A525920F1E2BB7C3A551596136D2FCD6453D99"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B20_solutions.md",
+    "Length": 7971,
+    "SHA256": "0B807FF22452C9A8D22F5BAB6A6737588812B0B71571728502F4CB34291CD3A0"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B21_lesson.md",
+    "Length": 12218,
+    "SHA256": "A0CC804115D5B70548AD5D8E0F5409EE416B75316061F1CA8C9ED42EF6A6D365"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B21_solutions.md",
+    "Length": 10760,
+    "SHA256": "A137E3CEEEC4BB27F93807F92823C00CA487722EA729434405132308CF49980D"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B22_lesson.md",
+    "Length": 11645,
+    "SHA256": "A5BD0EB735C96038D029FB17F74F2DF4AB88C1FE314A2168FCCAB7EDBD589FBD"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B22_solutions.md",
+    "Length": 9861,
+    "SHA256": "BAE0E87567BB315F9366B3B2112D121CC47872D106460651736A46A1E4E345C1"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B23_lesson.md",
+    "Length": 13533,
+    "SHA256": "CC101D26D15A11DF127060FFEE7A368E14EF94D054D89A1EDD477E8DB43BDFCF"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B23_solutions.md",
+    "Length": 13193,
+    "SHA256": "78B65F3499C7FD425C1B58303CCB9DCE230F36FD07655FB97200FD9303633B0D"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B24_lesson.md",
+    "Length": 16140,
+    "SHA256": "5742BAAD6FE397B3DCCDB6214E8807F94990411DB07A6300C6DF32FF896928F0"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\03_R5\\B24_solutions.md",
+    "Length": 10802,
+    "SHA256": "A77F171B432FAB9ABFA95F679560ED69EEDE515CA87153AD238F5B07B2A279F8"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\04_G2\\G2_inputs.md",
+    "Length": 36126,
+    "SHA256": "19E423729E1BD6F62C547A91FEEEAD2583B33B5385044C320CE9F440149C0E75"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\04_G2\\G2_learner.md",
+    "Length": 11383,
+    "SHA256": "EBEEC1CBBE15A031DA0254C760E27D3BD6837D7F5CA46135D5C25C5AD64FCA9D"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\04_G2\\G2_reassessment_inputs.md",
+    "Length": 36469,
+    "SHA256": "B27379D328202AC9B1DF8D7F3E88AF212939D2F2F47274FEBEC2992CF465C329"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\04_G2\\G2_reassessment_learner.md",
+    "Length": 7787,
+    "SHA256": "8C6A0128489DA11528FAF1B9932D431F36E7FAA80FC8E60E37ACAC56964CF377"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\04_G2\\G2_reassessment_solutions_assessor.md",
+    "Length": 28058,
+    "SHA256": "825AB2525DAA03DB97990B0A5878A243A43DD755E22F08DB418A385B3F18C75F"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\04_G2\\G2_remediation.md",
+    "Length": 13067,
+    "SHA256": "1F39CB35C9F5275F842B3152D2468ACCB066CF09B70A3B6EAEB29984AE9A30A5"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\04_G2\\G2_rubric.md",
+    "Length": 8326,
+    "SHA256": "AF77C1BC862701DDEDF9BE62B9282ED3CF9F76837D6E30B95CCBF6A8F9556CE4"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\04_G2\\G2_solutions_assessor.md",
+    "Length": 27537,
+    "SHA256": "3C10D0A4906E54C1BA15734019181EF3DC85D7B49BA73991A0944E808A850B5F"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\benefits_planning_memo.md",
+    "Length": 2349,
+    "SHA256": "816FA45E07124821CFBAC7FE76525D2FED55C885A313F4B54EF5E3905350876A"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\case_contract_r4_r5.json",
+    "Length": 6799,
+    "SHA256": "A1D2355DCAB587263194D8426220C3FEBFCD8DB7C1AB23C38994B0CF702ED185"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\goods_supplier_dossiers.md",
+    "Length": 47015,
+    "SHA256": "381F5C79F1645AC372F4D7388FBC1E1636278C82EEB94B14C15E7A2FF07E7C85"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\market_evidence_pack.md",
+    "Length": 13687,
+    "SHA256": "E83A09E1534BD5CA57426F06CC08F006BBDD570F1214AD1D2FE5397889269DB4"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\market_input_dictionary.md",
+    "Length": 2952,
+    "SHA256": "AA36C408721D5D9EBD4F6450D4269B1ACE28B2332599FC52EFE6C2F5F2D91642"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\part_a_bridge.md",
+    "Length": 5326,
+    "SHA256": "389CD6CCC4958B70DD14533A9517E968F29588E44E9D6727EB968895BF84A7E3"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\R4_supporting_records.md",
+    "Length": 39703,
+    "SHA256": "18B62BA2884366E26050DAF13E731AD1EDCB1EEB10DCF6935CF6F4330ECC7359"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\R5_correspondence.md",
+    "Length": 18949,
+    "SHA256": "0F95A4DF45234C8E9AF7315E498486C17E085C4753DFDBD29799B2EA21EC6ED1"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\R5_goods_offers.md",
+    "Length": 17873,
+    "SHA256": "736A30A01DD443A221779ED392D8DFACA111C64F48DED59B381E6F5350AC611E"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\R5_release_and_method.md",
+    "Length": 23263,
+    "SHA256": "0BC3F0CD1957ACF38DCD7B4E96B8D4DDCBF32F4BA7A64B6270A19191DC1838D1"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\R5_services_offers.md",
+    "Length": 16459,
+    "SHA256": "86F13765D74B99B4DBC2987DAEF18DE1C1355B06F52875D4DC30B3AC3E4C3B25"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\RFx_goods_pack.md",
+    "Length": 10826,
+    "SHA256": "4EC7994FD0FA64E8529AC618C72BC835DA46DC1B22340CCD63B2D35C067B8FA0"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\RFx_services_pack.md",
+    "Length": 11279,
+    "SHA256": "219AD798AFFCD083A66F2F2B426966B4A79B0C70C0462EB3D9D4E1E616C5CDC3"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\services_supplier_dossiers.md",
+    "Length": 25815,
+    "SHA256": "5003AF55EFC1694955AF0A7DB4640649FCA2105954A7FCF5F7CA485F07A241E9"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\SG1_review_and_closure.md",
+    "Length": 15287,
+    "SHA256": "F49599458E965A75536E562B405AB0D190DCA8D8378D6CDBBDE20005D164BE8E"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\05_shared\\sourcing_policy.md",
+    "Length": 14609,
+    "SHA256": "6BD5364940F1594F2F381B847320377183185F2131467AA341B8AAB7F8C8A3E0"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\annex_closure_calendar_r4.csv",
+    "Length": 637,
+    "SHA256": "0A862E39EDCB3AF06F17981EDD50144F1BBBA8C4B893864ADD17379E67939FD2"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\cash_terms_inputs.csv",
+    "Length": 520,
+    "SHA256": "CF1FA5E19BD7954DB97AA19914FEFB2022B6E8F3974A04D2FD9B03915312FD44"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\data_dictionary.md",
+    "Length": 6992,
+    "SHA256": "6D151D2398AA22909BCCA3AED0473A43BB9EF559B70B3754E03D6877EF4F1557"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\fx_assumptions.csv",
+    "Length": 276,
+    "SHA256": "21CB21B1E1B63C30C5AAD15AF93BD10BEA788942961033D887B1FB68C3B2F98A"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\g2_goods_offer_inputs.csv",
+    "Length": 1289,
+    "SHA256": "1CF9FD4FED5433F22CA7CF244B9B3F724895070AE2576A9384122A0D43ABE903"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\g2_reassessment_goods_offer_inputs.csv",
+    "Length": 1401,
+    "SHA256": "AF6A2EAF0B1F2F85C78950CB34CD64CFDD583733C516DDC56785F3CFFA2CEEC7"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\g2_reassessment_services_offer_inputs.csv",
+    "Length": 1163,
+    "SHA256": "80BE29CF2D834051BBB2415DA2BF78ACC564C0EB6D778F2ADC20C88027CB35A5"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\g2_reassessment_tco_assumptions.csv",
+    "Length": 4398,
+    "SHA256": "C166A63FDE333ACB2CC987B42326848F1184F2079A934B6257DA7DD86835907D"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\g2_services_offer_inputs.csv",
+    "Length": 1087,
+    "SHA256": "9B509D8B28B027C3CC57FE44F4CE5565C284F013168117E4CC3C4CFFB47D712A"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\g2_tco_assumptions.csv",
+    "Length": 4151,
+    "SHA256": "8A429878FB940F122A9D280D02123321A9460CEC4BA195CA800DBC8C6747D5D4"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\goods_estimate_ranges.csv",
+    "Length": 4923,
+    "SHA256": "FE4CC1060ECAB690F807CA5C473004DB1B7E9ED0A3142BED0F65E1410145CF82"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\goods_price_breakdown.csv",
+    "Length": 613,
+    "SHA256": "25F436B8FCF7A5BC1493BD3C9080461FBC6E7081D53634C7FC5F2499EF5814AE"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\goods_tco_inputs.csv",
+    "Length": 3746,
+    "SHA256": "748384CF05A517663FA31A6144B93FFBE24CF9E014C6D61CE6EDBF0FC046F283"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\r4_candidate_register.csv",
+    "Length": 1797,
+    "SHA256": "7075090DFDF648EBC0F327C893677306EA10E1F20A6C74E8D4E19E02D13A5145"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\r4_capacity_inputs.csv",
+    "Length": 2238,
+    "SHA256": "C7A9047AC9B3545ED9D6A627EE3B92AA428CBDCA281836963BC5DBA3244EB821"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\r4_financial_extracts.csv",
+    "Length": 4058,
+    "SHA256": "B46B7311DB394867146AF8F5648250087159B3701C94980730C0E08FFBA3A192"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\r4_service_unit_metadata.csv",
+    "Length": 793,
+    "SHA256": "894504BBC03D922DC86065AE60945E22B44DDD6EE9B9C0A0C47D9E11BEAA1AC9"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\r5_goods_offer_inputs.csv",
+    "Length": 1127,
+    "SHA256": "6C9B3E381CF1612652BE13F6D93D8EF74A94A2C5E815FAF0A0CF30240786799D"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\r5_services_offer_inputs.csv",
+    "Length": 1121,
+    "SHA256": "7A9CEF7C73140FA399677D534B80D586C6027C6D979E75E4DEFE2438C4BB87AC"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\r5_tco_assumptions.csv",
+    "Length": 4650,
+    "SHA256": "BA46F6ECDABA71D864DE06890B5E192DD7B2F184D2C8F752209944B67279A13E"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\spend_raw_100.csv",
+    "Length": 19694,
+    "SHA256": "55CE782C15DFE6D1CAE1671F1645D49C15A4483295359187D1E91975CC28EF81"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\model\\benefits_baseline_model.csv",
+    "Length": 1982,
+    "SHA256": "68D66E9F98E7A7B040DB66F289459F3E173F02A9E501FAF1906B72C56404025E"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\model\\goods_acquisition_cash_baseline.csv",
+    "Length": 978,
+    "SHA256": "199C4685B58B0B38BA06F79BD144C1ABA5091CB393F894957BD50C700AABBBC2"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\model\\goods_acquisition_cash_schedule.csv",
+    "Length": 1988,
+    "SHA256": "315EBC6CD15456BFA7FBA306013E3F865D86783B0D2A7B2F19E7E19BA7B7E362"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\model\\goods_project_cash_forecast.csv",
+    "Length": 2384,
+    "SHA256": "B1D35A29A3FFEB6C91525F0666C6FE47CBDF521DA739B54DB6E499985DCCEB36"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\model\\goods_sensitivity_expected_results.csv",
+    "Length": 8126,
+    "SHA256": "DD9678EB496398B11D1F9D4935E2B6F33E77E39CEA70F1B56600115F1118954A"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\model\\goods_tco_expected_results.csv",
+    "Length": 1211,
+    "SHA256": "14F4F2741824F2692404342ADB2BD853BB612979492778B333C265C0C34F69A6"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\model\\spend_controls.csv",
+    "Length": 381,
+    "SHA256": "A01237C86E81D6821A69E222C90BDA53D555D8A6DFE99EDE118868836E4AA583"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\model\\spend_correction_log_model.csv",
+    "Length": 44499,
+    "SHA256": "B2A21D0CCE6BF1466130FE6727A9B8966265FD78FAC3DA69DBA1A34A9BA17186"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\model\\spend_dispositions_model.csv",
+    "Length": 23471,
+    "SHA256": "77F04A53C646849618E3CFA67E3A65625286E77F737149E97FA0B7F5CB0DBFA6"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\model\\spend_summary_model.csv",
+    "Length": 4256,
+    "SHA256": "4F93682976BE76CBE0FF82005A87D23953647A34DE781B539F66011029E710DA"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\source_records\\benefits_evidence.csv",
+    "Length": 1517,
+    "SHA256": "C6BA9E9BD1DC7336C062DB62A5635123874C48C5313D7DEEEAA2AE0BAC4832CC"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\source_records\\category_map.csv",
+    "Length": 614,
+    "SHA256": "C4FBB952C4D1FCF556765E518C70ECD94DA3877077142C1DB1F5483A33539890"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\source_records\\import_events.csv",
+    "Length": 8393,
+    "SHA256": "DB48D7E38F8A7887A3592A46A47AA26F242C135CE795891E83BE12EEFE9D6223"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\source_records\\invoice_extracts.csv",
+    "Length": 17975,
+    "SHA256": "84DF3FE4888067558C497D7A4E2B424535E16A0885881ABC7D71D9EF4A8900EF"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\source_records\\raw_source_control_totals.csv",
+    "Length": 313,
+    "SHA256": "DFB50F0E5F17B852DF67EDE7263CA732C7F7766F3CA21F3C55C55ABDA04E14F9"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\06_datasets\\source_records\\supplier_alias_map.csv",
+    "Length": 3680,
+    "SHA256": "361AD37AB625839BD2E8467EB1B6E6973663C813CF80D4F369BECD915E51FBCB"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\G2_Evaluation_Learner.xlsx",
+    "Length": 96304,
+    "SHA256": "C76547B96EEB751FC6FFB714B03F02F48C3362421DED415293EE2E16D0AC1A3A"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\G2_Evaluation_Model.xlsx",
+    "Length": 99493,
+    "SHA256": "18AC3E673CC615302BD7C5DA8DEE7BDA29A5C629ABCAEDAB73828C99D21B9F91"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\G2_Reassessment_Learner.xlsx",
+    "Length": 96380,
+    "SHA256": "99703C6979FB657CC9156BE999B0C45C4AD1C66DAF1F90A66D9F442C4CF57F56"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\G2_Reassessment_Model.xlsx",
+    "Length": 99581,
+    "SHA256": "AB2B5547EB2C5D3B7E64BECF9788608790F0B817C1130689FA74CAD2AD1C51BC"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\R3_Benefits_Learner.xlsx",
+    "Length": 13904,
+    "SHA256": "A005C65A48329F57D42647E1E584BA469D5B24F557D99E06D713A025E88D3855"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\R3_Benefits_Model.xlsx",
+    "Length": 14321,
+    "SHA256": "1C51569DBD2811CF2B3CFC1DECB547728891F0431B8D3536360392881E9571B2"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\R3_Spend_Learner.xlsx",
+    "Length": 42940,
+    "SHA256": "1EC6B22EFF48D939C76459DC4F57485F0A92DD522AA14679AE2E2760D8441793"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\R3_Spend_Model.xlsx",
+    "Length": 82898,
+    "SHA256": "166A98DA80EFBF213E8E470C6EFC7B9972B7689403A07C67C8D5C9F7553E1D47"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\R3_TCO_Learner.xlsx",
+    "Length": 26511,
+    "SHA256": "3E298A1447D49FECED678D7188C249A2298874A3527E3228F5BB06AC9170D156"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\R3_TCO_Model.xlsx",
+    "Length": 29675,
+    "SHA256": "DDD1B183A8FEBC1B80583B14F61D7033C7491A5BA72980BC3DBE414266203AE2"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\R4_Due_Diligence_Learner.xlsx",
+    "Length": 52016,
+    "SHA256": "119DEF3DCB155DF0235F3C597E8F7A22DBD45B805C9A3B65D9CF3B4C9E88DD80"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\R4_Due_Diligence_Model.xlsx",
+    "Length": 58597,
+    "SHA256": "BCF731F360DA06C91C261CEA6BDC301ED101E411039719BEAB8AD6E85B9066CC"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\R4_Sourcing_Controls_Learner.xlsx",
+    "Length": 46499,
+    "SHA256": "347D0BEB283303D94E681D187707B8897EA8F098D973E40B4DBEA91D4F0798FF"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\R4_Sourcing_Controls_Model.xlsx",
+    "Length": 48237,
+    "SHA256": "697DCA0347A87099BC91C8D11FB0AE8872473213438A220FF13F8EF34E8A1391"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\R5_Goods_Evaluation_Learner.xlsx",
+    "Length": 41927,
+    "SHA256": "6FEF14761282A53F652BCDB4A9B58FC95EB712B5FBB8BD2026E6717366EA7F82"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\R5_Goods_Evaluation_Model.xlsx",
+    "Length": 45100,
+    "SHA256": "74092F15C93A215B033CB3A16580C49048B3F09B0CDFDECFF33BF9EAF75FF279"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\R5_Services_Evaluation_Learner.xlsx",
+    "Length": 40254,
+    "SHA256": "CADCE946579BAC8FC75976C0661720B3AFA50776A4CF5D153D5492D788ADE7B9"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\R5_Services_Evaluation_Model.xlsx",
+    "Length": 43302,
+    "SHA256": "B7FD335E33BB05753071625087E0E4AEB28AA8889835AC639D8FDB220053F3BE"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\07_workbooks\\README.md",
+    "Length": 3462,
+    "SHA256": "20BA18EB45E15B72C10FD7D683860716F406C533D60A47D2093C40ACD2A88ABD"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\T01_spend_controls.md",
+    "Length": 4955,
+    "SHA256": "FCF9778E5BC64ECE32C78688D22E8857AF27E3A5FD632817019BE5C8D9838718"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\T02_cost_TCO_sensitivity.md",
+    "Length": 6009,
+    "SHA256": "250D6ECAB928561617B7BC0F0C8AB3587E4A6C7A18F577B619BAC884EDAE72AC"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\T03_benefits_baseline.md",
+    "Length": 4660,
+    "SHA256": "FFBE06A24C0779F9C43E8B041C9F2126E035530FD7F2D3A00EBDBA00E932F531"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\T04_market_review.md",
+    "Length": 4755,
+    "SHA256": "F4B9F0D284FDC2AD6583C3D05C9A9C56C620E9D8B93B5CBE249B4207202CA8DC"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\T05_due_diligence.md",
+    "Length": 5872,
+    "SHA256": "3A5C3A8B8334DC794D1C3D399FC244A8C6684FAAFC38C8FBAFEE543F3DEB4B8B"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\T06_sourcing_controls.md",
+    "Length": 5187,
+    "SHA256": "AB9CE3B44ADB63672307AF209A0482FFD321C80DA7DF088C27ED554B5668F84A"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\T07_sourcing_plan.md",
+    "Length": 5274,
+    "SHA256": "67569E8914AF60BB2157122C7A07E1AAD4FFB0F68C962C1FDFC8FE8BB8075B4B"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\T08_rfx_and_response.md",
+    "Length": 6548,
+    "SHA256": "AA9C838DFC920472BDF9BE56A2E510738F6BE22E40BCE676F40F40D4F08ECAFD"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\T09_evaluation_and_moderation.md",
+    "Length": 5753,
+    "SHA256": "87A7CBC96D40A79647BF7B7B0CBBD4E9C47D94DAAEC481E1CCF81403BC08B4A8"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\T10_recommendation_and_handover.md",
+    "Length": 4770,
+    "SHA256": "5B75857F36BB9E7CD2AD5985B2B8FC866522E6791FAB856B15D34EE76139255C"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\model\\T01_spend_controls_example.md",
+    "Length": 5006,
+    "SHA256": "621BF81877C406021EF356CA6443AEB9692422ED656B8456D17756D179ECAB7F"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\model\\T02_cost_TCO_sensitivity_example.md",
+    "Length": 5758,
+    "SHA256": "E1D63569CB53777F2EF6B2F7C82FFA564CF5F3800D6DA63F58D58AA23CDFD5FD"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\model\\T03_benefits_baseline_example.md",
+    "Length": 4340,
+    "SHA256": "6E5F0A4DF619A7F6C73DB178BFC7EE45BE4851E9CDACBA198B16EA6FE0D21093"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\model\\T04_market_review_example.md",
+    "Length": 9229,
+    "SHA256": "C0209CB20F3926B76EF9C80CADA44AB99E147142B95C7862C138094D24CC88AC"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\model\\T05_due_diligence_example.md",
+    "Length": 9248,
+    "SHA256": "F53ED595EBCCEB52CB3B177D992729A62596927F3AD9A281494E50571C3A29DD"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\model\\T06_sourcing_controls_example.md",
+    "Length": 13024,
+    "SHA256": "598CA6BF3EBC675E1DCBD5A1BCC453839DAEA79A84566F530D3191BDF3C86206"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\model\\T07_sourcing_plan_example.md",
+    "Length": 13188,
+    "SHA256": "0A53DA4B093536776759C2DAD4B4AEDD7F5757B2D39E7612F3747C11DD747672"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\model\\T08_rfx_and_response_example.md",
+    "Length": 9484,
+    "SHA256": "051BB89E403DA706110BBF9A6FCFE98F13E3129BC5EDC5BC1E3DA3BBE4A7DCE6"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\model\\T09_evaluation_and_moderation_example.md",
+    "Length": 13588,
+    "SHA256": "7A1E6E1572C9228D10761E87ED471DAF2C380C5AEDFFFF3945ACE96DE7243FDC"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\08_templates\\model\\T10_recommendation_and_handover_example.md",
+    "Length": 13373,
+    "SHA256": "46E7C841600103E5C65380B77224CA3FCF9A0D97BF3B70DF67B1CE9D3F9A1B1B"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\assumptions_and_changes.md",
+    "Length": 10207,
+    "SHA256": "77B9CBA0A0BC46F73962CC1AEACF256E763941687E00D930BDBD30D3229A2566"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\file_manifest.csv",
+    "Length": 19036,
+    "SHA256": "008CEDB5E95F4CA956B0D25F6365BE8B55B37B7FF9C608494763148D07A10800"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\final_coverage_audit.json",
+    "Length": 1067441,
+    "SHA256": "2E3B220396CA559208EE3D33274D5C7DBBDD41EED7A5AB5BA7C8754597472099"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\final_coverage_audit.md",
+    "Length": 4434,
+    "SHA256": "218D5C33281D7E5877C1F0A4B8AEB58F8E3E1B16152CF35E126F2E4BBA8EE34F"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\G2_acceptance.json",
+    "Length": 5855,
+    "SHA256": "F567FD2A57F173A879A7A2AD826A819B2C05A5FDB7F8EAA0331E3D47BB090507"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\G2_acceptance.md",
+    "Length": 2263,
+    "SHA256": "ECF687620CBADCD4D00A1D3173A5122954198CE8CECCA5EB7FA35505AA566C3F"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\progress_tracker.md",
+    "Length": 11969,
+    "SHA256": "7A29B143258AA1D26E43BD1F70A0105E74060166421679E052D692C4C80C09BB"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\quality_report.md",
+    "Length": 7006,
+    "SHA256": "B1747F1AF33637F9AB763097CDE44D666D4FC5C55E90B455881081C49368C266"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\R3_acceptance.json",
+    "Length": 5477,
+    "SHA256": "7BCF5A07040EF6764865035476F520D19B03B111D99D28A55EC2E75D6D90901C"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\R3_acceptance.md",
+    "Length": 2554,
+    "SHA256": "6478C0F64E0F4EBB1E331D7CC05DB403D7225FDCD0B078E3C4E009467DAE9E10"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\R4_acceptance.json",
+    "Length": 10464,
+    "SHA256": "6D6B8E281589AB8FE381EE22010E1E32D54E59259A4A5F9E1273D184BFA33FF4"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\R4_acceptance.md",
+    "Length": 2539,
+    "SHA256": "D5CADF20F4DD23999EFE8A9CEE01B86FEAE8F6CF7B76B795A81AA119B571177D"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\R5_practice_acceptance.json",
+    "Length": 7258,
+    "SHA256": "FC5351A5784EFBB999BC83EB79D3EBD690A86D5A08680269C9563E80A4C393FF"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\R5_practice_acceptance.md",
+    "Length": 1789,
+    "SHA256": "6BD8EC37B41265C0B159595D1BC717541AB77AFC17E82C8A2EF85E46F9175187"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\source_register.csv",
+    "Length": 60232,
+    "SHA256": "D0DA34FE543DBCDBE4A23E7CFDFA28D12783F35809D5BEEB546E72233506A23C"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\source_register.json",
+    "Length": 80958,
+    "SHA256": "F5C56996FB2CF9BA8DE2CCDF326833FF92F7B28C77BCC9533A7596B47354A492"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\source_register.md",
+    "Length": 71898,
+    "SHA256": "2988E964B8A1C55EB1EA997B78B4C16914159A303A3420623C5791030A5CF8D4"
+  },
+  {
+    "Path": "Part_B_Learning_Library\\09_quality\\supplementary_source_checks.md",
+    "Length": 2985,
+    "SHA256": "93FC8163C63938309A8CB9DE37BB753990F5504D62B6B6CDD6E27EFCDEE8FA37"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Delivery_Verification.json",
+    "Length": 81339,
+    "SHA256": "D40AE9AF236C453039CFB13C25D377E46B667349718A66F5C084B271AD7D2F4D"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\00_File_Hashes.csv",
+    "Length": 22224,
+    "SHA256": "C7AB38C428B26653082E2A8B97490F606D9726B196A6A10404B5FC5444E7E459"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\00_Source_to_Output_Index.csv",
+    "Length": 57995,
+    "SHA256": "E28F134EF3A41101ECB09394884F5EE944477A7348123B80B243C61B239E4295"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\00_Start_Here.docx",
+    "Length": 38963,
+    "SHA256": "A1088579882F56E494E257BA680D93C686D9E0E5ED65EC7FCA1EE3152859FFFB"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\file_index.docx",
+    "Length": 53235,
+    "SHA256": "69010B71534DE31648DC08C8E34C1690EA98B211A823699FA42CAF1D8B1C1471"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\README.docx",
+    "Length": 39679,
+    "SHA256": "6EB1C393D664F84464FB5C21FD5AFFC7804E66CEC3254C1F938CA33F149A2A5B"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\G2\\G2_inputs.docx",
+    "Length": 53785,
+    "SHA256": "05AE73D4FB56C15132856E4FFCB0F5805AFF3972107FE4DD7C4BCFE9D94803A5"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\G2\\G2_learner.docx",
+    "Length": 45953,
+    "SHA256": "B10E45973D74BBC610DD53EED44B50CC0CC7950B965934C15978ADE50BD955D5"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\G2\\G2_reassessment_inputs.docx",
+    "Length": 53899,
+    "SHA256": "2BAC75EC6FE957E0B2A9214274C9A53058BBF856F8E0F758C751678B6D46F933"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\G2\\G2_reassessment_learner.docx",
+    "Length": 44169,
+    "SHA256": "894ABE101B9BE3E5B7EA6FB00E99B99992DD2AFCC8DBB96DC45C7C3C6CBDA9D0"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\G2\\G2_rubric.docx",
+    "Length": 44530,
+    "SHA256": "22A92A87141DAE3D0DBCD323DA85C33A91C460151AB12AB8E6BE8699CBA4111F"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\G2\\Solutions\\G2_reassessment_solutions_assessor.docx",
+    "Length": 56056,
+    "SHA256": "63E5E6F265901D1B14F9B23C7A362879E4C2232E7EDB50E5B614BAD96B023A5E"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\G2\\Solutions\\G2_remediation.docx",
+    "Length": 45024,
+    "SHA256": "2F2E0EEEB392204CF105E7B5A836BDEF91158DB5374AACAF78CE497A0FF1778E"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\G2\\Solutions\\G2_solutions_assessor.docx",
+    "Length": 55911,
+    "SHA256": "4729A3CF60180ABDE16CE5F5E81C6A013E166AAF027FEC74EBE9EA88086F436B"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\G2\\Workbooks\\G2_Evaluation_Learner.xlsx",
+    "Length": 96398,
+    "SHA256": "3BC51B68FDC789353D3FF98AF33638FF6C8E1AD88B4AB39F9E8D4C03F27AF34A"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\G2\\Workbooks\\G2_Evaluation_Model.xlsx",
+    "Length": 99587,
+    "SHA256": "ADD1E5664597180AFD5B55459B3E469E3714D1CA7F380A859F95F31198DB3A7E"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\G2\\Workbooks\\G2_Reassessment_Learner.xlsx",
+    "Length": 96500,
+    "SHA256": "9501920ED05A6D42D03B5064230C8C6650C14A6C1741ED2DA2CD0EAEF5F971BB"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\G2\\Workbooks\\G2_Reassessment_Model.xlsx",
+    "Length": 99701,
+    "SHA256": "44C62FD26F781B3D8B32889267A8534BACD9C7E188382E3A865A723561FBD9B0"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Learner\\B01_lesson.docx",
+    "Length": 47891,
+    "SHA256": "74A950181B121F1E68F4F0D19759DC09BE19187E15361E40E1E6B2018D39F45B"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Learner\\B02_lesson.docx",
+    "Length": 47812,
+    "SHA256": "D49BF5479C787E1D713416B120FBD532E457BE0B34C0C4F3D356FD5B4F86DF58"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Learner\\B03_lesson.docx",
+    "Length": 46985,
+    "SHA256": "5929B20B9523870D4267D7443CAECDC750481428079B779558BAAB73CE334F71"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Learner\\B04_lesson.docx",
+    "Length": 47177,
+    "SHA256": "F1B48929D5AE5DA8E8E356B44201C1340B768C2E04A0F06E280524256B26BADC"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Learner\\B05_lesson.docx",
+    "Length": 47806,
+    "SHA256": "99AF8E2D2232B0CC1E668D9B8DC6BA12BED46EF95F02CAEB688E5B68FFC3047F"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Learner\\B06_lesson.docx",
+    "Length": 47084,
+    "SHA256": "D969FD6A19702F7F7196E38CDB955E48F4A09FABB3A8757E96F057AD9F3F0D68"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Learner\\B07_lesson.docx",
+    "Length": 47574,
+    "SHA256": "60CF21DA8BF0D09DAAB34D7909C11B520E2A058B4B30D950B461C1248CEEC05A"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Learner\\B08_lesson.docx",
+    "Length": 49032,
+    "SHA256": "11A34FC978208CF9D15450B5BF8AD79AEC48295F7BA1E8D179D49F595E09AA92"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Solutions\\B01_solutions.docx",
+    "Length": 44073,
+    "SHA256": "FE1AD8510155F17ABDAC82195A15B481EA16C0CC7ED9E7F787FF9E4F4D71AFB2"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Solutions\\B02_solutions.docx",
+    "Length": 42986,
+    "SHA256": "376537C50E94A4D0A35DAD20C80A676353D50608E599FC953A82A45A6DF94F08"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Solutions\\B03_solutions.docx",
+    "Length": 42994,
+    "SHA256": "F41D3F3113E27F4D80BA81C1D78F7F3B4085AEAFED310B78234A5A1A579EE535"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Solutions\\B04_solutions.docx",
+    "Length": 42051,
+    "SHA256": "3184E03816E8D669051F0045B2E7725ECCB89425E913C009E8B4E3B38A6A36AF"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Solutions\\B05_solutions.docx",
+    "Length": 42213,
+    "SHA256": "FA27FEC0054301CA1E1298FDF0442F4C0C6437EA273257F27B7A7F03DA882CE2"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Solutions\\B06_solutions.docx",
+    "Length": 42512,
+    "SHA256": "AAE9AFCEF31C1C79D08E9DFE44A1AE2D81FE53911BCC1C15ECF21711D14CB4FA"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Solutions\\B07_solutions.docx",
+    "Length": 43698,
+    "SHA256": "7A930C729E3F0B27CCE40196C91EF52724B32AB8E4F856ECF4416E100A912545"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Solutions\\B08_solutions.docx",
+    "Length": 44100,
+    "SHA256": "F79F9FEECB8FA4795B5B9183562D399CFBAEDFE09F4270C9355F3BA902702ACC"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Workbooks\\R3_Benefits_Learner.xlsx",
+    "Length": 13841,
+    "SHA256": "83B1BDED4C45254D977AE0A640094C7B8916A08544112FCAC9F992A2CCC6F321"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Workbooks\\R3_Benefits_Model.xlsx",
+    "Length": 14258,
+    "SHA256": "5552E9060FA0341D62F0DA668EA1C8C36A03556BE7B19DEAED330C60BAF1EB6A"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Workbooks\\R3_Operational_Templates_Learner.xlsx",
+    "Length": 26566,
+    "SHA256": "AF6A4CE6003E84FB613D653D865C7CF176515685ACBCC80BF7404B420D3CFEA5"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Workbooks\\R3_Operational_Templates_Solutions.xlsx",
+    "Length": 28871,
+    "SHA256": "B80FE5572D3D9A9F0F255C0848891CBEBCB9EE88971501B618359BA3F7D2AAB5"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Workbooks\\R3_Spend_Learner.xlsx",
+    "Length": 42793,
+    "SHA256": "A6C5EAF07B2AC4D3890B2085BEEBC23C60C7C4324FD255652258258CB5EFA8B5"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Workbooks\\R3_Spend_Model.xlsx",
+    "Length": 96367,
+    "SHA256": "50367D383606C037952AAA7753E2314F9FF0C37B199D072ED594F1EDBF3F76BB"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Workbooks\\R3_TCO_Learner.xlsx",
+    "Length": 26304,
+    "SHA256": "7CE2F54D16A71CA45D95B0E1BC2AB3C655578A624D72FA8C7CBACABE36A1E559"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R3\\Workbooks\\R3_TCO_Model.xlsx",
+    "Length": 29466,
+    "SHA256": "BFDC2A9C395A2C0F734EBDEC41864E763ADAC9E393E81257DC7633EC7960931E"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Learner\\B09_lesson.docx",
+    "Length": 48249,
+    "SHA256": "DEA80FC1F13A1381FFC012A93016A6B6BCBE9195ABDB4043F8F76756E79EF8E4"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Learner\\B10_lesson.docx",
+    "Length": 46513,
+    "SHA256": "E9E6B4D619FE6E0392657A466B592E2A31A0FE0F09D6C88C23D9333A0DC2A795"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Learner\\B11_lesson.docx",
+    "Length": 47024,
+    "SHA256": "A2B3AE706E109FA07578110552118102E654A4C1F4648FC66BC1760F4BD47E25"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Learner\\B12_lesson.docx",
+    "Length": 47268,
+    "SHA256": "A0ED774F173AEDC0A2A9A4F30146FD65F91F99660F6F5A82EAB1AE662488EA1C"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Learner\\B13_lesson.docx",
+    "Length": 47278,
+    "SHA256": "94D65210DADCBCB8D28058407CDE9974E3B7A5969C5D6CBBB4B376F17CCB5D28"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Learner\\B14_lesson.docx",
+    "Length": 47349,
+    "SHA256": "E0C3CD6DF86351498C0ACA0A76C65BD6D67B22249F82E61F78DFA69BE93723BC"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Learner\\B15_lesson.docx",
+    "Length": 47370,
+    "SHA256": "C0142A95A95CA7801BEA9171957A7250B7643FFF857EA0225F6BCA5591017CD8"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Learner\\B16_lesson.docx",
+    "Length": 48187,
+    "SHA256": "27FEF5CBFA30D57B1C905A215A22789A2FA557F5D527EB63A9368D840546E797"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Solutions\\B09_solutions.docx",
+    "Length": 45643,
+    "SHA256": "7CE9844370931CA93F228CB3023496904979243643D79657B09EBE6C50E0A2D0"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Solutions\\B10_solutions.docx",
+    "Length": 46772,
+    "SHA256": "3E9453B55E7BCE8043CEE56C558005E75630AC0B5577C07DF5422BF6CF4143BA"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Solutions\\B11_solutions.docx",
+    "Length": 46906,
+    "SHA256": "07FE683471F243F986A51000CAE6A917A473520D4FF8A174CE5628A5990D3E4F"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Solutions\\B12_solutions.docx",
+    "Length": 45413,
+    "SHA256": "4600974E7903D0DBEFFBF8FB6AA6761A5683526C1C37CD64D30EF7DE33B392F9"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Solutions\\B13_solutions.docx",
+    "Length": 45064,
+    "SHA256": "7A96A3561AFCF1D0601A36F00BE31A0E781E5EB3E641970A18DCE29E466573D4"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Solutions\\B14_solutions.docx",
+    "Length": 47292,
+    "SHA256": "D654F6645BA3283CC0F6A1D5DEDDE2D00CC47D68BEE15654B67066566B147B41"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Solutions\\B15_solutions.docx",
+    "Length": 47324,
+    "SHA256": "F267AEFE82297490A489F26E7C29B7416D8E7F442D1017D580C2784275ED71B8"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Solutions\\B16_solutions.docx",
+    "Length": 49302,
+    "SHA256": "BDF4AAD5A4985F1A36AEBDA1E3CDFCA98DD0E8CF076E62CD6200C9B110707C51"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Workbooks\\R4_Due_Diligence_Learner.xlsx",
+    "Length": 51982,
+    "SHA256": "7BD50451C9725FD68100C663C0DE0266549991884700AB6AD42D151F27C2A301"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Workbooks\\R4_Due_Diligence_Model.xlsx",
+    "Length": 58562,
+    "SHA256": "2880F22266D50B3002564AB224FA0CAD20772009714F93FD5D6908066C59839A"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Workbooks\\R4_Operational_Templates_Learner.xlsx",
+    "Length": 27793,
+    "SHA256": "014CC7D49931CEA8E607B21340233167F9EA7878BCD3B8CC617687F4724CF1DF"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Workbooks\\R4_Operational_Templates_Solutions.xlsx",
+    "Length": 13673,
+    "SHA256": "AA1C917ABDADD37E4A9EBB08D4659DCC912A4828AE6DDB211EDECA5418470DFE"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Workbooks\\R4_Sourcing_Controls_Learner.xlsx",
+    "Length": 46404,
+    "SHA256": "D2E7145A6D76AE47C39BEE01CD4FD04603869CBA8029D58778D81DC39023D901"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R4\\Workbooks\\R4_Sourcing_Controls_Model.xlsx",
+    "Length": 48144,
+    "SHA256": "D4D0ADA4D39B2A6DFB5190BF14317E2E4491541AB5B4988CF59B613C04DEA25D"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Learner\\B17_lesson.docx",
+    "Length": 46934,
+    "SHA256": "BF31C5680E496858BF95E46609D020731640EBF772FD31A95B7130E04220E18D"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Learner\\B18_lesson.docx",
+    "Length": 47131,
+    "SHA256": "D7D8BF0AF4286FCE306FEEE6D7E487AFA8D2572213205B7886E29D463099DD00"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Learner\\B19_lesson.docx",
+    "Length": 46049,
+    "SHA256": "0E447AEF7D1BCE368A82EA40015D8C6C8082549F443F734087B9370896D95F47"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Learner\\B20_lesson.docx",
+    "Length": 46693,
+    "SHA256": "823F5D8F375E5AE580CA6D2D8074FF06665EE97C3017E0E20CF4471342DDB856"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Learner\\B21_lesson.docx",
+    "Length": 46289,
+    "SHA256": "DBC89785C8F529EDC05E7A7AC5C03C6D4A332DB574A517BF65C5BAC022D7050C"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Learner\\B22_lesson.docx",
+    "Length": 46013,
+    "SHA256": "0C6E045C0BDF60178CA7ABFECC5306C7AF388E3783978C2E7FA297CB89FB8A16"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Learner\\B23_lesson.docx",
+    "Length": 46704,
+    "SHA256": "5C654BF937B45B8A2D234541FBC9913E21B655395442D830CFB90745953B6999"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Learner\\B24_lesson.docx",
+    "Length": 48004,
+    "SHA256": "1BB70DB9EAE10E5300A1DD9CD24C7E4F036E45ACD3AF8B17E310A486C8BE7666"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Solutions\\B17_solutions.docx",
+    "Length": 43609,
+    "SHA256": "9DAF0A07EAA0A699CA38C81FC27FCC1AB81896C54EAFDF2E412A584CDCD6E959"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Solutions\\B18_solutions.docx",
+    "Length": 45800,
+    "SHA256": "33A8E4CAC044BABB4D5CFDCA0CF5A7FB473BA998A170AE410743B76D9460D587"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Solutions\\B19_solutions.docx",
+    "Length": 43509,
+    "SHA256": "01F14C3F5417EA0E9D9122DF66A7D92E748BDEC8A9F9EFE4FD8B1F2CC88F232B"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Solutions\\B20_solutions.docx",
+    "Length": 44478,
+    "SHA256": "0C655E1002B61A6188E0442AE2A4033716CC4D6447B2A0F004C879B4A1961776"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Solutions\\B21_solutions.docx",
+    "Length": 45575,
+    "SHA256": "39BFBB049A24668A16A014C6B77DD140075FBAFE037A24065E29F832BE9B47A9"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Solutions\\B22_solutions.docx",
+    "Length": 45358,
+    "SHA256": "F84F80B346706441D620D8BDFDD072ED31DA65921BE69246E17F18264BF90DB8"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Solutions\\B23_solutions.docx",
+    "Length": 46008,
+    "SHA256": "9C293F95A602DAD1FEBCC53CD2A86EDED6109B97DCBF585DF79806964A1D9CC1"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Solutions\\B24_solutions.docx",
+    "Length": 44846,
+    "SHA256": "F71E767D31890C91BF035888417562E31B5F7DF3DD04F6B9656FE2CAB1666AF3"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Workbooks\\R5_Goods_Evaluation_Learner.xlsx",
+    "Length": 41820,
+    "SHA256": "2CFA4C15FD6BFCF11FA5E348CF3814F9583F02A7AB42574E5D2739F814CE86DE"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Workbooks\\R5_Goods_Evaluation_Model.xlsx",
+    "Length": 44992,
+    "SHA256": "E6594192AB751477A2F4FAF7E49553BD96AA372DF441D17D47D8DC50E902F863"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Workbooks\\R5_Operational_Templates_Learner.xlsx",
+    "Length": 26328,
+    "SHA256": "4B40E2029E4527BE9D5F6A3F480441D06EAED14A5EA81A07FB9CEF38B7E300A1"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Workbooks\\R5_Operational_Templates_Solutions.xlsx",
+    "Length": 15875,
+    "SHA256": "2CBF7CFDE47263DB2915DDBDD7BF5C3B1A7C4E4A952CE67123E0A1F90D9D498A"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Workbooks\\R5_Services_Evaluation_Learner.xlsx",
+    "Length": 40149,
+    "SHA256": "1EBF1C369DC277FF1EE10E41233D1B475C578BA8E38DD500BBC05F7BC2414D36"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\R5\\Workbooks\\R5_Services_Evaluation_Model.xlsx",
+    "Length": 43198,
+    "SHA256": "76F02CE3D8BBF8DD08C8190290F6B5B4CFCE3F7983DC7EE753090629C7C853D6"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\benefits_planning_memo.docx",
+    "Length": 39272,
+    "SHA256": "97D00581860A6A702AACF7EE9F9115BB345987B42A7085A7BED5628940DE345A"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\case_contract_r4_r5.json",
+    "Length": 6799,
+    "SHA256": "A1D2355DCAB587263194D8426220C3FEBFCD8DB7C1AB23C38994B0CF702ED185"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\goods_supplier_dossiers.docx",
+    "Length": 69036,
+    "SHA256": "29B73FC00079CDBEB7EE6BE47952A7C973F1750A6D4546ED6698EAA543ABE251"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\market_evidence_pack.docx",
+    "Length": 46464,
+    "SHA256": "81BD5D4DAC0A317DFBB96141B7A42D1C6B6C22723AFC56F55F18A2717B89093F"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\market_input_dictionary.docx",
+    "Length": 40290,
+    "SHA256": "D45CA7E32F17F254D142099521A5D76D061A3D207B9C5DDA7CB210DC5B0C6F70"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\part_a_bridge.docx",
+    "Length": 40725,
+    "SHA256": "18A6A7262CFFED33DAD389B540828D7D0E5AA4E998EEFA236F8C9DBCF202E31C"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\R4_supporting_records.docx",
+    "Length": 60460,
+    "SHA256": "664151AF92233B0EC31B9ADD5BB479AF0FF759CEF339910F8D99D4B0083A839B"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\R5_correspondence.docx",
+    "Length": 47792,
+    "SHA256": "1400AC661C4876E4DEAC8364555BCBEC15C3A79F0B883FADD4FD844E78EF0F28"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\R5_goods_offers.docx",
+    "Length": 48004,
+    "SHA256": "0214A08EF3B1C0689E28855C5169C6F62BB6031C149DF56F21FEAE961B072DE0"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\R5_release_and_method.docx",
+    "Length": 52215,
+    "SHA256": "C65466D5D99890ED13BAACC06781D606DDBE987882B9091587E8885EE98F3A79"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\R5_services_offers.docx",
+    "Length": 46861,
+    "SHA256": "E5FF22BD229620B9E703233EBE8348D0C17EF14AF1DE72CAB0FA5A3F026A7C85"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\RFx_goods_pack.docx",
+    "Length": 44850,
+    "SHA256": "A16F3716870C2D3B5B8E12C756D2F93506B286533F58F241A7F87CAF630D9CED"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\RFx_services_pack.docx",
+    "Length": 44875,
+    "SHA256": "221D3334A52D263DF3FE6BCCE923EF3FA9678B24CD7D420B40B4D153AB3E1EAE"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\services_supplier_dossiers.docx",
+    "Length": 54701,
+    "SHA256": "3776FE6AA03F579C9B6C86F377519B57B5CE20FE3590995ABF66D0BF004DC5ED"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\SG1_review_and_closure.docx",
+    "Length": 47187,
+    "SHA256": "6F6F5CA284BAD83A71A4ACF96795B9F5B3F075D21AA892A95844B7808D5A6DBE"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Cases\\sourcing_policy.docx",
+    "Length": 45663,
+    "SHA256": "C948CF6131B356324B5F4086003104F81FD67A22DAA77E7D26CD9843D7B902E2"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Conversion_Verification\\Format_Recoveries.csv",
+    "Length": 10475,
+    "SHA256": "73B106727714EF04875D657DFF4D54764F2C4ECF9941EB0D0F1F1D5EAF93A31D"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Conversion_Verification\\Progress_Checklist.csv",
+    "Length": 27453,
+    "SHA256": "55262BE388B7392A45FE487C5F203D1EBE98913C7CA15B90E7375E6B9A43BF15"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Conversion_Verification\\Requirements_Checks.csv",
+    "Length": 7882,
+    "SHA256": "0F58C6520373D5B39551849F0A9E80623C8B9D970D94C80ED16752CF23C1F045"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Course\\12_week_schedule.docx",
+    "Length": 41026,
+    "SHA256": "12C357D634F7010280D7222E873C2FCF5B89D55B492CDE25AA01D31F3996D110"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Course\\course_guide.docx",
+    "Length": 42331,
+    "SHA256": "EB6B2C64C8412A2F83BCA69A83D602A6533B2CA49883F39E71ED9B4A14460979"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Course\\coverage_matrix.csv",
+    "Length": 37761,
+    "SHA256": "2CB15BAAC26A595A16AEEAD63AA4779701689A54E86DC35BD43763BF5B615A21"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Course\\coverage_matrix.docx",
+    "Length": 56576,
+    "SHA256": "D39EBB31CC139DCA32EAD8537176EFF621E81BBE7634875D8E21EF2626A68F27"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Course\\learner_index.docx",
+    "Length": 41548,
+    "SHA256": "53FF64720EE809F2009DC0CDE9933F4B21BEB457295D9AE1E098B3A9BB00CF7A"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Course\\Part_C_handover.docx",
+    "Length": 41731,
+    "SHA256": "977C84F18C958D83AD84627F9271A0A98C53912E6371E8994388A2A38B12E589"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Course\\readiness_check.docx",
+    "Length": 42978,
+    "SHA256": "C2C8ECD9358A8811AC029AE2AC83AB8954FBFDB6DA32CA3A900CD6A64D76BF65"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Course\\readiness_solutions.docx",
+    "Length": 42624,
+    "SHA256": "25F8374253A16B9C0961F7305585A5029AD023724D5537DFE712966E4E7AD7A4"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Course\\requirement_clause_audit.csv",
+    "Length": 323065,
+    "SHA256": "1499E4BD407421E3CC9E0C2BDF417F3C8105171CB353068B355DC21FCF8AF027"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Course\\solutions_index.docx",
+    "Length": 39989,
+    "SHA256": "E6E62B9E70BD3F9E264C29222F76322760293B5C34C2909B1EF2BC2DDE5472E6"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\annex_closure_calendar_r4.csv",
+    "Length": 637,
+    "SHA256": "0A862E39EDCB3AF06F17981EDD50144F1BBBA8C4B893864ADD17379E67939FD2"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\cash_terms_inputs.csv",
+    "Length": 520,
+    "SHA256": "CF1FA5E19BD7954DB97AA19914FEFB2022B6E8F3974A04D2FD9B03915312FD44"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\data_dictionary.docx",
+    "Length": 42799,
+    "SHA256": "DE777F0F0E4F7DDD3086F64E49570A831A2E50774016DE29390B7FEC2D332BCC"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\fx_assumptions.csv",
+    "Length": 276,
+    "SHA256": "21CB21B1E1B63C30C5AAD15AF93BD10BEA788942961033D887B1FB68C3B2F98A"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\g2_goods_offer_inputs.csv",
+    "Length": 1289,
+    "SHA256": "1CF9FD4FED5433F22CA7CF244B9B3F724895070AE2576A9384122A0D43ABE903"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\g2_reassessment_goods_offer_inputs.csv",
+    "Length": 1401,
+    "SHA256": "AF6A2EAF0B1F2F85C78950CB34CD64CFDD583733C516DDC56785F3CFFA2CEEC7"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\g2_reassessment_services_offer_inputs.csv",
+    "Length": 1163,
+    "SHA256": "80BE29CF2D834051BBB2415DA2BF78ACC564C0EB6D778F2ADC20C88027CB35A5"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\g2_reassessment_tco_assumptions.csv",
+    "Length": 4398,
+    "SHA256": "C166A63FDE333ACB2CC987B42326848F1184F2079A934B6257DA7DD86835907D"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\g2_services_offer_inputs.csv",
+    "Length": 1087,
+    "SHA256": "9B509D8B28B027C3CC57FE44F4CE5565C284F013168117E4CC3C4CFFB47D712A"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\g2_tco_assumptions.csv",
+    "Length": 4151,
+    "SHA256": "8A429878FB940F122A9D280D02123321A9460CEC4BA195CA800DBC8C6747D5D4"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\goods_estimate_ranges.csv",
+    "Length": 4923,
+    "SHA256": "FE4CC1060ECAB690F807CA5C473004DB1B7E9ED0A3142BED0F65E1410145CF82"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\goods_price_breakdown.csv",
+    "Length": 613,
+    "SHA256": "25F436B8FCF7A5BC1493BD3C9080461FBC6E7081D53634C7FC5F2499EF5814AE"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\goods_tco_inputs.csv",
+    "Length": 3746,
+    "SHA256": "748384CF05A517663FA31A6144B93FFBE24CF9E014C6D61CE6EDBF0FC046F283"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\r4_candidate_register.csv",
+    "Length": 1797,
+    "SHA256": "7075090DFDF648EBC0F327C893677306EA10E1F20A6C74E8D4E19E02D13A5145"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\r4_capacity_inputs.csv",
+    "Length": 2238,
+    "SHA256": "C7A9047AC9B3545ED9D6A627EE3B92AA428CBDCA281836963BC5DBA3244EB821"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\r4_financial_extracts.csv",
+    "Length": 4058,
+    "SHA256": "B46B7311DB394867146AF8F5648250087159B3701C94980730C0E08FFBA3A192"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\r4_service_unit_metadata.csv",
+    "Length": 793,
+    "SHA256": "894504BBC03D922DC86065AE60945E22B44DDD6EE9B9C0A0C47D9E11BEAA1AC9"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\r5_goods_offer_inputs.csv",
+    "Length": 1127,
+    "SHA256": "6C9B3E381CF1612652BE13F6D93D8EF74A94A2C5E815FAF0A0CF30240786799D"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\r5_services_offer_inputs.csv",
+    "Length": 1121,
+    "SHA256": "7A9CEF7C73140FA399677D534B80D586C6027C6D979E75E4DEFE2438C4BB87AC"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\r5_tco_assumptions.csv",
+    "Length": 4650,
+    "SHA256": "BA46F6ECDABA71D864DE06890B5E192DD7B2F184D2C8F752209944B67279A13E"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\spend_raw_100.csv",
+    "Length": 19694,
+    "SHA256": "55CE782C15DFE6D1CAE1671F1645D49C15A4483295359187D1E91975CC28EF81"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\model\\benefits_baseline_model.csv",
+    "Length": 1982,
+    "SHA256": "68D66E9F98E7A7B040DB66F289459F3E173F02A9E501FAF1906B72C56404025E"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\model\\goods_acquisition_cash_baseline.csv",
+    "Length": 978,
+    "SHA256": "199C4685B58B0B38BA06F79BD144C1ABA5091CB393F894957BD50C700AABBBC2"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\model\\goods_acquisition_cash_schedule.csv",
+    "Length": 1988,
+    "SHA256": "315EBC6CD15456BFA7FBA306013E3F865D86783B0D2A7B2F19E7E19BA7B7E362"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\model\\goods_project_cash_forecast.csv",
+    "Length": 2384,
+    "SHA256": "B1D35A29A3FFEB6C91525F0666C6FE47CBDF521DA739B54DB6E499985DCCEB36"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\model\\goods_sensitivity_expected_results.csv",
+    "Length": 8126,
+    "SHA256": "DD9678EB496398B11D1F9D4935E2B6F33E77E39CEA70F1B56600115F1118954A"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\model\\goods_tco_expected_results.csv",
+    "Length": 1211,
+    "SHA256": "14F4F2741824F2692404342ADB2BD853BB612979492778B333C265C0C34F69A6"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\model\\spend_controls.csv",
+    "Length": 381,
+    "SHA256": "A01237C86E81D6821A69E222C90BDA53D555D8A6DFE99EDE118868836E4AA583"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\model\\spend_correction_log_model.csv",
+    "Length": 44499,
+    "SHA256": "B2A21D0CCE6BF1466130FE6727A9B8966265FD78FAC3DA69DBA1A34A9BA17186"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\model\\spend_dispositions_model.csv",
+    "Length": 23471,
+    "SHA256": "77F04A53C646849618E3CFA67E3A65625286E77F737149E97FA0B7F5CB0DBFA6"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\model\\spend_summary_model.csv",
+    "Length": 4256,
+    "SHA256": "4F93682976BE76CBE0FF82005A87D23953647A34DE781B539F66011029E710DA"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\source_records\\benefits_evidence.csv",
+    "Length": 1517,
+    "SHA256": "C6BA9E9BD1DC7336C062DB62A5635123874C48C5313D7DEEEAA2AE0BAC4832CC"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\source_records\\category_map.csv",
+    "Length": 614,
+    "SHA256": "C4FBB952C4D1FCF556765E518C70ECD94DA3877077142C1DB1F5483A33539890"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\source_records\\import_events.csv",
+    "Length": 8393,
+    "SHA256": "DB48D7E38F8A7887A3592A46A47AA26F242C135CE795891E83BE12EEFE9D6223"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\source_records\\invoice_extracts.csv",
+    "Length": 17975,
+    "SHA256": "84DF3FE4888067558C497D7A4E2B424535E16A0885881ABC7D71D9EF4A8900EF"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\source_records\\raw_source_control_totals.csv",
+    "Length": 313,
+    "SHA256": "DFB50F0E5F17B852DF67EDE7263CA732C7F7766F3CA21F3C55C55ABDA04E14F9"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Data\\source_records\\supplier_alias_map.csv",
+    "Length": 3680,
+    "SHA256": "361AD37AB625839BD2E8467EB1B6E6973663C813CF80D4F369BECD915E51FBCB"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\assumptions_and_changes.docx",
+    "Length": 45549,
+    "SHA256": "4A9D6307E9E53B0950D8C18BB5E91495B750946E0DCDFD18A067318B37717A10"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\file_manifest.csv",
+    "Length": 19036,
+    "SHA256": "008CEDB5E95F4CA956B0D25F6365BE8B55B37B7FF9C608494763148D07A10800"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\final_coverage_audit.docx",
+    "Length": 40619,
+    "SHA256": "593E259106BD2B0A73B7974E1A21C323F8CFBC7242E3BA801C105D169AD608F5"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\final_coverage_audit.json",
+    "Length": 1067441,
+    "SHA256": "2E3B220396CA559208EE3D33274D5C7DBBDD41EED7A5AB5BA7C8754597472099"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\G2_acceptance.docx",
+    "Length": 39431,
+    "SHA256": "2B9D82C455BC8F69B25E54A5CBC9BFEB2CFB7EAB0B085194322E0EE65D568A4F"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\G2_acceptance.json",
+    "Length": 5855,
+    "SHA256": "F567FD2A57F173A879A7A2AD826A819B2C05A5FDB7F8EAA0331E3D47BB090507"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\progress_tracker.docx",
+    "Length": 43948,
+    "SHA256": "C157EDD371F46B9C7DF2D295054BAB084F46A1F3221D45B9F28337F9DD2B6402"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\quality_report.docx",
+    "Length": 42738,
+    "SHA256": "29BD1683D1EB11A58786D1F890B30AF154F6D7128427AEB29785BABBA900FA28"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\R3_acceptance.docx",
+    "Length": 39531,
+    "SHA256": "3CE9228AF78FB9BC9B02AB5181E5F6636A268EDD1368F500CE9A61E6F2527174"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\R3_acceptance.json",
+    "Length": 5477,
+    "SHA256": "7BCF5A07040EF6764865035476F520D19B03B111D99D28A55EC2E75D6D90901C"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\R4_acceptance.docx",
+    "Length": 39544,
+    "SHA256": "D6A9E1216780EFB857255D26300AA11B0AC67A465A276EB3B77493CF5A5AE1ED"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\R4_acceptance.json",
+    "Length": 10464,
+    "SHA256": "6D6B8E281589AB8FE381EE22010E1E32D54E59259A4A5F9E1273D184BFA33FF4"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\R5_practice_acceptance.docx",
+    "Length": 39148,
+    "SHA256": "4CD7539F6F0E537B86060281A93385EEDE2F0339D702192522C7E0E5E76A0247"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\R5_practice_acceptance.json",
+    "Length": 7258,
+    "SHA256": "FC5351A5784EFBB999BC83EB79D3EBD690A86D5A08680269C9563E80A4C393FF"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\source_register.csv",
+    "Length": 60232,
+    "SHA256": "D0DA34FE543DBCDBE4A23E7CFDFA28D12783F35809D5BEEB546E72233506A23C"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\source_register.docx",
+    "Length": 75191,
+    "SHA256": "6B94484F76B0C612479B7F615A0DF1A45C8D85FC0F7FDA5E49117226E050B265"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\source_register.json",
+    "Length": 80958,
+    "SHA256": "F5C56996FB2CF9BA8DE2CCDF326833FF92F7B28C77BCC9533A7596B47354A492"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Source_Quality\\supplementary_source_checks.docx",
+    "Length": 39794,
+    "SHA256": "D02FC66FCE42C0077908926875FFBA531A4E175C38F1E00EA303DBF3E0B17F03"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\T01_spend_controls.docx",
+    "Length": 41605,
+    "SHA256": "8829BCA8783D72F9F92354920300E1A1CDF8B9C3F23671BE78F54511592E1D1C"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\T02_cost_TCO_sensitivity.docx",
+    "Length": 41251,
+    "SHA256": "2B09186CE8A2DE51631376DBD2877CA6A326F1F9315E400F36CBD0B3D24DA3FA"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\T03_benefits_baseline.docx",
+    "Length": 41379,
+    "SHA256": "91420402BE5E4728C6B9CE35CDEB365DE34E75C65371FB7A8DE337E00743F208"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\T04_market_review.docx",
+    "Length": 41181,
+    "SHA256": "5572E138F03DC7BF309827E4CCF053008A54629FCA1DEF148A61F4A4ED0CCD3C"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\T05_due_diligence.docx",
+    "Length": 41123,
+    "SHA256": "F32DC55A054EAC7E00C9764DC4C75896BE9B8B9D1DD637C5BEAA7D371363D6D6"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\T06_sourcing_controls.docx",
+    "Length": 40778,
+    "SHA256": "077E2D217AE84D66785D259BEFC4C3D54D1FEDC06E66AC23B872BC65C1D1482A"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\T07_sourcing_plan.docx",
+    "Length": 42807,
+    "SHA256": "0C742B045D1E45978433E2DC170A169F031DAF8A7A527F8B9BEBC6104D786CCF"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\T08_rfx_and_response.docx",
+    "Length": 43474,
+    "SHA256": "0DE7B6A8DBF5BC44B90FB35973F08A617F51807B7740BD7477DE6044D981CE50"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\T09_evaluation_and_moderation.docx",
+    "Length": 41244,
+    "SHA256": "6CE966BB43729D2B05DCA90140A98B76CA2F697FFC01C3A8A392D24FAC3BFED3"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\T10_recommendation_and_handover.docx",
+    "Length": 42528,
+    "SHA256": "0118F5843DFCF5EA42E537FF547D847DA73076CECCC14733E63732DAB84DA107"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\model\\T01_spend_controls_example.docx",
+    "Length": 42287,
+    "SHA256": "7DD49DD1C7047F076E7949A616A034CAEC125608171090A7B9F1D44FFEC86967"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\model\\T02_cost_TCO_sensitivity_example.docx",
+    "Length": 43604,
+    "SHA256": "962FF4AD77B7501185D41476747D4811A3A5F7921C0FF2D980C721964F96D494"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\model\\T03_benefits_baseline_example.docx",
+    "Length": 41221,
+    "SHA256": "BCA60D6A83E8E5B6012E8DD9E1012F5879138665DFEF15CF344F3A8CD63DF54D"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\model\\T04_market_review_example.docx",
+    "Length": 43887,
+    "SHA256": "FF849C3651C103649E58BFD97622F2E6DFC8A1E99B7A7F1D6350A3539474B783"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\model\\T05_due_diligence_example.docx",
+    "Length": 44589,
+    "SHA256": "2B2396B53A3B458A2CAD435862CA2712FEE4B0858A4FA361781950BDE607742C"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\model\\T06_sourcing_controls_example.docx",
+    "Length": 43058,
+    "SHA256": "69037213024D187501BDCF6ECFFAA5DBE64A68018110E3F8DC13C8DCAB7A397D"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\model\\T07_sourcing_plan_example.docx",
+    "Length": 45642,
+    "SHA256": "E36E4D43C8526AAAF88A7B8891B9943E2805CFE1286407A744D25EA3DE77F4C1"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\model\\T08_rfx_and_response_example.docx",
+    "Length": 44147,
+    "SHA256": "D1A464B0DA6775A6FD6A0451EE88D3C2AC40A85423D8697358FC74D5B9723576"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\model\\T09_evaluation_and_moderation_example.docx",
+    "Length": 48103,
+    "SHA256": "32262011A71C52667179A1F1679801A564EEC4B93FE981199E1684751DFB37DC"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Templates\\model\\T10_recommendation_and_handover_example.docx",
+    "Length": 44237,
+    "SHA256": "E95917C359D3F40804635DBAA4A9B4958600CF6C9F299D9DF2369B5AE6670B10"
+  },
+  {
+    "Path": "Part_B_Word_Excel_Delivery_2026-11-05\\Part_B_Word_Excel\\Shared_Resources\\Workbooks\\README.docx",
+    "Length": 40877,
+    "SHA256": "46DCBFEE1B518E5042B43BBE9C93F1E646C5E45EF3E9AD20FA137D64BF4297B2"
+  }
+]

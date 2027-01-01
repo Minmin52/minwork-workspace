@@ -1,0 +1,40 @@
+# Interim assessment design review
+
+Version 1.0 | October 25, 2026 | **PREPRODUCTION — not final assessment verification**
+
+Read the external working files `assessment_design_notes.md` and all 361 lines of `produce_assessments.py`. The builder is treated as the current design where the scratch notes differ. It was **not imported or executed**. A read-only AST parse confirmed Python syntax; independent decimal/date arithmetic checked the supplied constants. No diagnostic or assessment output was generated, and no builder, lesson, template or tracker was edited.
+
+## One minor source-status correction
+
+`produce_assessments.py:125`: the diagnostic model PR gives the purpose as “participation in approved training application,” while the learner's Task 3 says the supported training application is not supplied and asks Ben to confirm it. To model honest unknowns consistently, change the purpose to “participation in training; supported application to be confirmed by Ben,” or provide explicit approval evidence. This is a small evidence-status wording issue, not an arithmetic or overall assessment-design failure. It should not become a hidden criterion that learners must invent an application approval.
+
+No essential assessment-logic, input-sufficiency, freshness, numerical, equivalent-difficulty or rubric defect was identified in the current builder design. The estimates below are not a learner timing trial.
+
+## Checks performed
+
+| Area | Result |
+|---|---|
+| Diagnostic structure | Three distinct 30-minute tasks, explicitly before R0 and outside 80 hours. Quote comparison, 30-row cleaning, and draft PR/clarification all have supplied inputs, constraints, outputs, success criteria and model/error guidance. Unfinished work is reported honestly. |
+| Diagnostic quotation arithmetic | QD-A six packs × USD 18 + USD 12 = USD 120 net, tax USD 12, cash USD 132. QD-B 30 × USD 3.40 × 0.95 + USD 30 = USD 126.90 net, tax USD 12.69, cash USD 139.59. Difference USD 6.90. Unit basis and uncertain QD-B date are correctly distinguished. |
+| Diagnostic data design | The loop specifies exactly 30 retained rows, ten field corrections, DQ15 held for unconfirmed BOX content and DQ30 excluded as confirmed duplicate. Intended counts are 28/1/1. Independent reconstruction gives DS01 USD 385, DS02 USD 324, DS03 USD 540, subtotal USD 1,249. Quantities are separately 95 cables, 90 keyboards and 27 labor-hours. No aggregate mixed physical-unit claim. This checks the design, not generated CSV output. |
+| Diagnostic honest drafting | Headset quantity/use date/budget/requester and technical owner are provided. No quotation, actual amount, connection or acceptance method is supplied. The model leaves those unknown and routes approval only after a supported estimate; the minor application-approval wording above should be corrected. |
+| G1 goods inputs | Fresh 12 tablet kits, compatibility script, inclusions, 64 GB case threshold, location, budget, use/delivery dates, MOQ/increment, quotations, FX/tax assumptions and evidence are supplied. Existing-framework authorization is explicitly independent from the numerical comparison. |
+| Reassessment goods inputs | Fresh 15 headsets, matching audio test, changed budget/dates/quotes and independent framework. Both variants require three packs and have two-thirds accepted plus one-third failed. No reused practice numerical answer. |
+| Fresh service inputs | Both variants now have a brief six-month requirement with area/rooms, 24 planned visits, hours, task outcomes, exclusions, supplier/buyer inputs, budget, owner, proposed acceptance/rework times and validation gaps. Four Saturday visits per month is a selected synthetic schedule, not a claim that every Saturday is covered; the model asks for the agreed calendar. A brief SOW can be drafted without pretending that open access/safety/calendar/funding facts are closed. |
+| G1 quotation results | X USD 6,470.40; Y USD 6,400; Z USD 6,446 at 1.10. Z becomes USD 6,328.80 at 1.08. Base Y < Z < X; changed Z < Y < X. Differences USD 46, USD 70.40 and USD 71.20 respectively are consistent with the model expressions. Y gross USD 7,040. |
+| Reassessment quotation results | A USD 5,850; B USD 5,800; C USD 5,841 at 1.10. C becomes USD 5,734.80 at 1.08. Base B < C < A; changed C < B < A. Differences USD 41, USD 50 and USD 65.20 are consistent. B gross USD 6,380. |
+| Dates and authority | G1 May 19 + ten days = May 29; plus two testing days and one contingency day = June 1. Reassessment June 18 + ten = June 28; plus three = July 1. Approval precedes release and quote validity includes release. Aggregate USD 6,400/USD 5,800 route to Eli; proposed USD 3,200/USD 2,900 splits do not change the need. |
+| Mini P2P control | Stage 2 provides separate AP and FUND records. Faulty unapproved three-EACH PR must be visibly corrected to three packs before prepared transaction use. Source test records support only 8/12 or 10/15 acceptance. Full invoice is held, with no invented final acceptance, due date, partial-payment right or unilateral invoice edit. Correct pricing does not override failed tests. |
+| Role/evidence limits | Seven explicit RACI activities separate payment approval and execution. Supplied approval cards are references, not invitations to forge signatures. Existing master data is unchanged; later bank changes require independent checks. Missing service funding stays open. |
+| Freshness and equivalence | Both gates use new goods quantities/specifications and separate brief services contexts. Each requires unit conversion, goods-only discount, fee inclusion, currency conversion, sensitivity, aggregate authority, failed-acceptance hold, splitting pressure and oral judgment. Same rubric and comparable output scope apply. |
+| Time | 5 read + 25 requirements + 10 RACI + 25 comparison + 25 mini P2P + 10 exception + 10 oral + 10 checks = 120 minutes. Seven RACI rows replace the scratch note's six to preserve payment separation; this is acceptable with concise prelisted rows. Requirements are bounded, service task stays brief, and only one goods transaction pack is required. |
+| Feedback and extra time | Initial G1 remains within L16, with 30-minute feedback and 30-minute revision blocks afterward. Fresh reassessment is another 120 minutes beyond the initial 80 core hours; no automatic on-schedule pass is promised. Preparation must not release the fresh task/model before the attempt. |
+| Rubric | Weights total 100: 20/20/15/15/20/10. Sub-item maxima sum correctly within every criterion. Minima are 10/10/7.5/7.5/10/5. Half-point scoring, observable evidence, justified partial credit and calibration examples are supplied. All three pass conditions apply. |
+| Critical errors/remediation | The roadmap's fabrication, concealed conflict, decision-changing calculation, ignored mandatory, unauthorized commitment, confidentiality and unsupported-legal principles are retained. No unpresented conflict is invented for scoring. Original/revised scores are separated; critical errors require fresh evidence demonstration. Remediation cards and fresh reassessment are available. |
+| Scope and access | No instructor, paid system, actual supplier, negotiation, advanced TCO, legal analysis or full competitive sourcing is needed. Self-scoring is provisional; source models do not establish learner completion or competence. |
+
+## Production checks still required later
+
+After verified L16 and authorized builder execution, inspect actual generated Markdown/CSVs, parse every row, verify IDs/source links/values, check final English and typography, and rerun internal links. Ensure the builder's directory assumptions hold and that generated services/reassessment outputs match their model references. The file-existence guard does not itself prove L16 verification; the parent must enforce the requested production order.
+
+The 120-minute gate appears workable with the supplied concise response format and prior practice. Actual time should be recorded, and an honest unfinished response should not be hidden. Final assessment readiness cannot be claimed solely from this static design review.

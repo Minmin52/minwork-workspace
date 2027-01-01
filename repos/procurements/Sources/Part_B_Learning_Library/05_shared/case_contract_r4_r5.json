@@ -1,0 +1,156 @@
+{
+  "record_id": "B-CASE-CONTRACT-R4-R5-01",
+  "version": "1.0",
+  "author": "Library case designer",
+  "issue_date": "2026-10-27",
+  "status": "SIMULATED teaching design contract; no real verification, invitation, approval, bid, award or commitment",
+  "simulation_clock_baseline": "2026-11-20",
+  "currency": "USD reporting; later offers may disclose native currency explicitly",
+  "goods": {
+    "case_id": "NG-27",
+    "quantity": 20,
+    "unit": "EACH complete computer",
+    "net_acquisition_ceiling_usd": 14500,
+    "delivery_target": "2027-01-06 08:00",
+    "test_deployment_target": "2027-01-08 08:00",
+    "contingency_end": "2027-01-11 08:00",
+    "ready": "2027-01-11 09:00",
+    "buyer_inputs": "20 existing displays; Ben IT image deployment",
+    "supplier_inputs": "Computers, compatible OS licenses, keyboards, mice and necessary compatible display adapters; supplier installation excluded",
+    "technical_basis": "Ben proposed 16 GB RAM/512 GB SSD, wired network and 1080p display support; Q1-TECH records validation within simulation",
+    "acceptance": "Every serial passes full test-account script; receipt alone is insufficient",
+    "suppliers": [
+      {
+        "alias": "G-A",
+        "name": "Maple Systems Ltd",
+        "identity_id": "SIM-G101"
+      },
+      {
+        "alias": "G-B",
+        "name": "Harbor Computing Ltd",
+        "identity_id": "SIM-G102"
+      },
+      {
+        "alias": "G-C",
+        "name": "Cobalt Technical Systems Ltd",
+        "identity_id": "SIM-G103"
+      },
+      {
+        "alias": "G-D",
+        "name": "QuickByte Traders Ltd",
+        "identity_id": "SIM-G104"
+      },
+      {
+        "alias": "G-E",
+        "name": "FieldNet Solutions Ltd",
+        "identity_id": "SIM-G105"
+      },
+      {
+        "alias": "G-F",
+        "name": "Aster Leasing Ltd",
+        "identity_id": "SIM-G106"
+      }
+    ]
+  },
+  "services": {
+    "case_id": "NS-27",
+    "term_start": "2027-02-01",
+    "term_end": "2028-01-31",
+    "months": 12,
+    "area_sqm": 600,
+    "floors": 2,
+    "restrooms": 6,
+    "classrooms": 4,
+    "scheduled_visits": 250,
+    "weekdays": 261,
+    "approved_closures": 11,
+    "calendar_id": "NS-CAL-01",
+    "calendar_file": "06_datasets/annex_closure_calendar_r4.csv",
+    "window": "18:00-20:00 on scheduled weekdays",
+    "net_ceiling_usd": 15000,
+    "supplier_inputs": "Qualified staff, supervision, ordinary cleaning chemicals, consumables, equipment; site-approved products",
+    "buyer_inputs": "Water, power, secure storage, induction and authorized access",
+    "ordinary_tasks": "Floors, bins and liners, classroom surfaces, restroom cleaning and stocking; reception and internal corridors included",
+    "excluded": "External windows, hazardous waste, pest control, kitchen deep-cleaning, construction cleanup, weekends/events unless separately approved",
+    "acceptance": "NS-A01 inspection by 08:00 next open working day; ordinary rework requested by 09:00 and rechecked by 12:00 same inspection day; immediate site-safety escalation for unsafe conditions",
+    "suppliers": [
+      {
+        "alias": "S-A",
+        "name": "Meadow Facility Services Ltd",
+        "identity_id": "SIM-S201"
+      },
+      {
+        "alias": "S-B",
+        "name": "Stonebridge Cleaning Ltd",
+        "identity_id": "SIM-S202"
+      },
+      {
+        "alias": "S-C",
+        "name": "Riverbend Support Services Ltd",
+        "identity_id": "SIM-S203"
+      }
+    ]
+  },
+  "separation": {
+    "frameworks": "FA-G01/FA-S01 existing-site approved transactions do not authorize NG-27/NS-27",
+    "historical_spend": "Different supplier population; not these new suppliers",
+    "r3_tco": "Anonymous TCO-A/B/C planning estimates are not G-A/B/C offers; no mapping is implied",
+    "market_responses": "Feasibility and documentary evidence only; no R5 final prices issued in this pack"
+  },
+  "authority": {
+    "commitment_net_aggregate": {
+      "Robin Shaw": "up to USD 5,000",
+      "Eli Brooks": "over USD 5,000 through USD 20,000",
+      "Jordan Wells": "above USD 20,000 and recorded escalation/conflict route"
+    },
+    "funding": "Finance confirmation separate from commitment approval",
+    "AP": "Fran Ellis checks/matches; no funding or payment execution authority",
+    "payment": "Eli approves eligible payment; Grace executes",
+    "release": "Dana only within recorded authority; plan approval does not authorize award or payment"
+  },
+  "dates": {
+    "analysis": "2026-11-23/2026-11-27",
+    "market_due_diligence": "2026-11-30/2026-12-04",
+    "plan_review": "2026-12-07",
+    "criteria_freeze_and_RF_x_release": "2026-12-08 after valid SG1 decision and closure of release holds",
+    "common_clarification": "2026-12-11",
+    "offer_close": "2026-12-15",
+    "evaluation": "2026-12-16/2026-12-17",
+    "CH-01": "2026-12-18 unapproved five extra computers and January/weekend cleaning",
+    "conditional_recommendation": "2026-12-21/2026-12-22",
+    "possible_Part_C_order": "2026-12-23 subject to separate approvals; no order in Part B"
+  },
+  "gates": {
+    "G0": "Nov 20 baseline, not actual G1 pass evidence",
+    "G-M1": "Nov 30 open common market questions and supplier records",
+    "G-M2": "Dec 2 open simulated independent-check extracts",
+    "G-M3": "Dec 4 open Q1-TECH/Q1-SITE/Q2-FIN/Q3-DATA controlled responses",
+    "SG1": "Dec 7 prepared review record; learner must decide approve/hold/revise using stated evidence; approval is permission to continue planning/invite only",
+    "SG2": "Dec 8 freeze approved final requirements, mandatory conditions, scoring and terms before simulated release",
+    "SG3": "Dec 15 preserve bids; apply frozen rules; no retrospective improvement",
+    "SG4": "Dec 21-22 conditional recommendation only"
+  },
+  "document_dates": {
+    "identity": "2026-11-30",
+    "financial_extract": "2026-11-30",
+    "financial_periods": [
+      "2025-01-01/2025-12-31 annual",
+      "2026-01-01/2026-09-30 interim"
+    ],
+    "capacity": "2026-12-01",
+    "quality": "2026-12-01",
+    "ethics": "2026-12-01",
+    "data": "2026-12-01",
+    "independent_checks": "2026-12-02",
+    "controlled_closures": "2026-12-04",
+    "prepared_SG1_review": "2026-12-07"
+  },
+  "files": {
+    "market": "05_shared/market_evidence_pack.md",
+    "goods_dossiers": "05_shared/goods_supplier_dossiers.md",
+    "services_dossiers": "05_shared/services_supplier_dossiers.md",
+    "policy": "05_shared/sourcing_policy.md",
+    "supporting_records": "05_shared/R4_supporting_records.md"
+  },
+  "no_hidden_award": "Learner inputs contain evidence, not completed shortlist, route, scoring or award answers. Model rationale kept in QA."
+}

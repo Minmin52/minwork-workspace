@@ -1,0 +1,110 @@
+[
+  {
+    "evidence_id": "E01",
+    "template": "Financial Readout",
+    "fields": "Report/Period/Cutoff/Unit/VAT basis/Source/Owner/Definition/Comparison/Variance/Question/Evidence/Action",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E02",
+    "template": "AR Register & Reconciliation",
+    "fields": "Customer ID/Invoice ID/Posting Date/Due Date/Amount/Currency/Receipt ID/Allocation ID/Effective Date/Adjustment ID/Type/Status/Cutoff/Open Balance/Unallocated Cash/Unapplied Credit/Net Difference/Unmatched/Absolute Difference/Coverage",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E02",
+    "template": "Collection Action Log",
+    "fields": "Customer/Invoice/Dispute/Payment Promise/Amount/Date/Confidence basis/Owner/Next Action/Due Date/Status/Evidence",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E03",
+    "template": "Cash Calendar & Scenarios",
+    "fields": "Obligation/Event ID/Bank/Date/Amount/In-Out/Source/AR-AP-PO Link/Status/Scenario/Assumption/Owner/Opening Cash/Closing Cash/Minimum Cash/Funding Condition/Actual/Variance/Action",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E04",
+    "template": "Economics & Budget Review",
+    "fields": "Period/SKU-Channel-Cost Centre/Net Sales/COGS/Variable Cost/Scrap/Setup/Shared Cost Scope/Fixed-Step Costs/Driver/Original Budget/Flexed/Actual/Forecast/Price-Volume-Cost Bridge/Source/Owner/Action/Guardrail",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E05",
+    "template": "Integrated 14-day Plan",
+    "fields": "Date/SKU-Lot-Location/Base Unit/Expiry/Quality Status/Forecast/Firm Order/Stockout Flag/Lead Time/Review Period/On Order/Backorder/MOQ/Proposed Purchase/Receipt Date/Payment Date/Capacity/OTIF/Exception/Owner",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E06.SP01",
+    "template": "Assortment Scorecard",
+    "fields": "SKU/Pack/Channel/Customer Segment/Window/Units/Net Sales/Contribution/Cost Scope/Returns/Scrap/Stock/AR/Service/Cannibalization Assumption/Option/Source/Decision",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E06.SP02",
+    "template": "Product Opportunity Brief",
+    "fields": "Customer Job/Pain/Evidence/Alternative/SKU-Pack-Price-Channel-Term/Specification/Acceptance/Desirability-Feasibility-Viability Assumptions/Source/Owner",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E06.SP03",
+    "template": "Product Economics & Cash",
+    "fields": "Quantity Purchased-Sold-Scrap-Ending/Unit Price/Landed Cost/Selling Cost/Setup/Cost Scope/Payment Date/Collection Date/Cumulative Cash/Peak Funding/Budget/Reserve/Gap/Scenario/Source",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E06.SP04",
+    "template": "Pilot Protocol",
+    "fields": "Hypothesis/Evidence Needed/Test/Metric/Denominator/Cohort/Window/Threshold/Budget/Stop Rule/Quality/Capacity/Approval/Owner/Review Date",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E06.SP05",
+    "template": "Pilot Readout",
+    "fields": "Expected vs Actual/Cohort Start/Eligible Count/Pending Count/Repeat/Sell-in-Sell-through/Net Sales/Contribution/AR Due/Collections/Stock Balance/Quality/Service/Confounders/Evidence Status/Next Review",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E06.SP06",
+    "template": "Product Decision & Exit",
+    "fields": "Scale-Change-Hold-Stop/Alternatives/Evidence/Assumptions/Economics/Peak Funding/Next Batch/Quality-Capacity/Cannibalization/PO-AR-AP-Tail/Approvals/Owner/Review",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E07",
+    "template": "Team/Delegation/Skills/Coaching",
+    "fields": "Role/Goals/Task/Outcome/Definition of Done/Authority/Resources/Checkpoint/Escalation/Skill Evidence/Backup/Feedback/Development Action/Review Date/Observed Result",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E08",
+    "template": "SOP & Control Matrix",
+    "fields": "Process/Trigger/Input/Step/Decision Rule/Role/Authority/Risk/Control/Evidence/Frequency/Exception/Approval/Version/Test/Handover",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E08",
+    "template": "Improvement/Risk/Decision Log",
+    "fields": "Problem/Baseline/Options/Expected Benefit/Guardrails/Resources/Milestone/Risk/Trigger/Contingency/Owner/Decision/Action/Due Date/Actual Effect/Limit/Review",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E09",
+    "template": "Assistant/Automation Test Log",
+    "fields": "Task/Input-Source/Cutoff/Rule/Expected Result/Output/Validation Method/Error Severity/Reviewer/Decision/Duplicate Guard/Permission/Recovery/Version/Time With Review",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E10",
+    "template": "90-day Plan & Business Case",
+    "fields": "Customer/Value Proposition/Priority/Problem-Evidence/Options/Incremental P&L-Cash/Capacity-People-Quality/Budget/Owner/Milestone/Approval/Risk/Review/Actual Benefit",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  },
+  {
+    "evidence_id": "E10",
+    "template": "JD Match & Portfolio Case",
+    "fields": "Employer/Role/JD URL/Checked Date/Status/Scope/Must-have-Preferred/Requirement/Evidence/Scope-Year-Size/Unknown-Gap/Action/Case Result/Source/Limit/Reviewer",
+    "delivery_type": "FIELD_BLUEPRINT_ONLY_NOT_FORMULA_WORKBOOK"
+  }
+]

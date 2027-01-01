@@ -1,0 +1,102 @@
+{
+  "status": "COMPLETE_VERIFIED",
+  "completed_at": "2026-11-13T00:05:20.356124+07:00",
+  "message_en": "Procurement and Management were reorganized; inventory, links, file bytes, and access permissions passed comparison. No remaining user decisions were required to complete the reorganization.",
+  "structure": {
+    "Procurements": [
+      "START_HERE.md",
+      "Learning/",
+      "Sources/",
+      "Archive/Source_Packages/",
+      "Management/",
+      "Records/"
+    ],
+    "Management": [
+      "START_HERE.md",
+      "Current/",
+      "Tools/",
+      "Archive/",
+      "Archive/Original_Links/"
+    ]
+  },
+  "canonical_choices": [
+    {
+      "system": "Procurement",
+      "primary_content": "Sources/Part_A_Learning_Library (v1.0) và Sources/Part_B_Learning_Library (v1.1)",
+      "working_materials": "Learning/Part_A_Word_Excel và Learning/Part_B_Word_Excel_Delivery_2026-11-05",
+      "reason_en": "READMEs, indexes, and conversion records identify Markdown/CSV as content sources and Word/Excel as complementary working editions. Complete packages and learner/solution separation are retained."
+    },
+    {
+      "system": "Management",
+      "primary": "Management/Current/Management_Roadmap_V3_Operations_Manager_2026-11-09",
+      "reason_en": "The review covered 42 V2 sections, retained the 72-hour Product route, and added Budget, People, Process, Risk, and Strategy for the Operations Manager goal: 28 weeks and 336 hours. Selection was based on content, not only date or version.",
+      "complements": "Visual Map V3 and the Excel map are complementary; V1/V2 are in Archive."
+    }
+  ],
+  "user_approved_decisions": [
+    "Place Management inside Procurements to retain existing sharing.",
+    "Update only 22 link targets in three Markdown files and three PDFs; retain all six byte-identical originals under Archive/Original_Links.",
+    "Full paths, checksums, Drive IDs, and permission evidence may be retained in Records under the existing sharing boundary."
+  ],
+  "checks": {
+    "independent_audit_passed": true,
+    "original_files": 1003,
+    "original_folders": 82,
+    "byte_identical_original_files": 997,
+    "approved_link_update_files": 6,
+    "byte_identical_recovery_snapshots": 6,
+    "active_local_link_occurrences": 3423,
+    "broken_active_local_links": 0,
+    "pdf_pages_pixel_identical_before_after_at_72_dpi": 136,
+    "original_drive_items_id_name_mime_parent_and_effective_permissions_verified": 1002,
+    "new_drive_items_with_matching_effective_permissions": 25,
+    "root_permissions_unchanged": true,
+    "permanent_deletions": 0,
+    "unapproved_original_content_changes": 0
+  },
+  "independent_summaries": {
+    "inventory": {
+      "original_records": 1085,
+      "original_files": 1003,
+      "original_folders": 82,
+      "approved_changed_files": 6,
+      "byte_identical_original_files": 997
+    },
+    "links": {
+      "total_occurrences": 4947,
+      "local_occurrences": 3423,
+      "broken_occurrences": 0,
+      "exclusion_reason": "Six byte-identical originals preserve original addresses for rollback; they are restoration snapshots, not active reading copies. Active V1/V2 archived reading copies use corrected addresses.",
+      "external_http_targets": "Recorded only; website availability not checked."
+    },
+    "remote": {
+      "original_ids_checked": 1002,
+      "source_id_count_before": 1002,
+      "source_ids_missing_after": 0,
+      "all_original_effective_permission_sets_identical": true,
+      "all_expected_parents_match": true,
+      "scope": "Normalized effective permission sets; connector does not expose inheritance provenance."
+    }
+  },
+  "preserved_differences": [
+    "The A/B source ZIPs exactly match the expanded libraries and were placed in Archive/Source_Packages.",
+    "The Part A full/R0 Office ZIPs differ from the L01 working copy in the 15/20-minute heading suffixes and formatting. Working, Markdown-source, and distribution ZIP editions remain separate; content was not replaced.",
+    "The two visual-map PDFs differ at byte level and remain separate complementary resources.",
+    "Historical QA, hashes, and authoring paths were preserved and interpreted through the old-to-new location map."
+  ],
+  "scope_and_limits_en": [
+    "Hashes and internal link targets were reread on the mounted Drive; IDs, locations, and effective permissions were checked directly through the Google Drive connection.",
+    "The tool returned effective permissions without complete inheritance provenance. Before/after checks matched for all original items and for permissions on 25 new items. No sharing-permission mutation was called.",
+    "Link checks resolved paths and checked target existence; they did not open every link in Word/Excel or validate every external webpage. Original Drive IDs were retained.",
+    "Microsoft Word/Excel Desktop checks were not run. Observed readbacks were not generalized into evidence of complete Google Drive synchronization.",
+    "Only the six Original_Links files are recovery snapshots with old addresses; they are not active learning editions and are excluded from active link checks."
+  ],
+  "artifacts": {
+    "catalog": "File_Catalog.csv",
+    "undo_log": "Change_Log.jsonl",
+    "detailed_evidence": "Verification_Evidence.zip"
+  },
+  "undo_en": "Read the log in reverse. Restore six files from backup_path and verify old_sha256 before reversing parent-folder MOVE operations. Preserve Drive IDs and stop if an old destination contains data. Do not permanently delete or overwrite other data.",
+  "unresolved_decisions": [],
+  "language_presentation": "English translation of a historical record; the original is preserved in the external pre-conversion backup."
+}

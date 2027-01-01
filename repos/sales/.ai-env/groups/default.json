@@ -1,0 +1,10 @@
+{
+  "skills": [
+    {
+      "name": "sales-workflows",
+      "path": ".ai-env/skills/sales-workflows"
+    }
+  ],
+  "schemaVersion": 2,
+  "plugins": []
+}

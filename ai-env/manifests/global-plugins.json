@@ -1,0 +1,58 @@
+{
+  "$note": "Official global plugins installed from upstream marketplaces or official GitHub repositories on both minwork and oaoa.",
+  "plugins": [
+    {
+      "name": "obsidian",
+      "enabled": true,
+      "sourceRepo": "https://github.com/obsidianmd/obsidian-skills.git",
+      "antigravity": {
+        "pluginDir": "obsidian",
+        "marketplaceId": "antigravity-plugins-partners/plugin/obsidian",
+        "marketplaceTarget": "obsidian@antigravity-plugins-partners",
+        "githubPluginSubdir": "plugins/obsidian"
+      },
+      "codex": {
+        "marketplaceName": "obsidian-skills",
+        "marketplaceSource": "https://github.com/obsidianmd/obsidian-skills.git",
+        "pluginId": "obsidian@obsidian-skills"
+      }
+    },
+    {
+      "name": "chrome-devtools-plugin",
+      "enabled": true,
+      "sourceRepo": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
+      "antigravity": {
+        "pluginDir": "chrome-devtools-plugin",
+        "marketplaceId": "antigravity-plugins-official/plugin/chrome-devtools-plugin",
+        "marketplaceTarget": "chrome-devtools-plugin@antigravity-plugins-official"
+      }
+    },
+    {
+      "name": "gcalendar",
+      "enabled": true,
+      "antigravity": {
+        "pluginDir": "gcalendar",
+        "marketplaceId": "antigravity-plugins-official/plugin/gcalendar",
+        "marketplaceTarget": "gcalendar@antigravity-plugins-official"
+      }
+    },
+    {
+      "name": "gdrive",
+      "enabled": true,
+      "antigravity": {
+        "pluginDir": "gdrive",
+        "marketplaceId": "antigravity-plugins-official/plugin/gdrive",
+        "marketplaceTarget": "gdrive@antigravity-plugins-official"
+      }
+    },
+    {
+      "name": "gsheets",
+      "enabled": true,
+      "antigravity": {
+        "pluginDir": "gsheets",
+        "marketplaceId": "antigravity-plugins-official/plugin/gsheets",
+        "marketplaceTarget": "gsheets@antigravity-plugins-official"
+      }
+    }
+  ]
+}

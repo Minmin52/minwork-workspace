@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"5555555555550001","type":"file","x":0,"y":0,"width":360,"height":150,"file":"10_Knowledge/Reconcile accrual revenue VAS 511 521 and three statements.md"},
+		{"id":"5555555555550002","type":"file","x":420,"y":0,"width":360,"height":150,"file":"10_Knowledge/Apply IAS 2 costing and overhead allocation rules.md"},
+		{"id":"5555555555550003","type":"file","x":840,"y":0,"width":360,"height":150,"file":"10_Knowledge/Build flexed FP&A budgets and variance bridges.md"},
+		{"id":"5555555555550004","type":"file","x":1260,"y":0,"width":360,"height":150,"file":"10_Knowledge/Manage treasury CCC liquidity and debt covenants.md"},
+		{"id":"5555555555550005","type":"file","x":1680,"y":0,"width":360,"height":150,"file":"10_Knowledge/Appraise CapEx with WACC NPV and IRR.md"},
+		{"id":"5555555555550006","type":"file","x":420,"y":210,"width":360,"height":150,"file":"10_Knowledge/Enforce COSO controls Vietnam CIT and Decree 70 e-invoices.md"}
+	],
+	"edges":[
+		{"id":"6666666666660001","fromNode":"5555555555550001","fromSide":"right","toNode":"5555555555550002","toSide":"left","toEnd":"arrow","label":"net revenue"},
+		{"id":"6666666666660002","fromNode":"5555555555550002","fromSide":"right","toNode":"5555555555550003","toSide":"left","toEnd":"arrow","label":"gross margin"},
+		{"id":"6666666666660003","fromNode":"5555555555550003","fromSide":"right","toNode":"5555555555550004","toSide":"left","toEnd":"arrow","label":"EBIT to cash"},
+		{"id":"6666666666660004","fromNode":"5555555555550004","fromSide":"right","toNode":"5555555555550005","toSide":"left","toEnd":"arrow","label":"funding"},
+		{"id":"6666666666660005","fromNode":"5555555555550001","fromSide":"bottom","toNode":"5555555555550006","toSide":"left","toEnd":"arrow","label":"Decree 70 & CIT"}
+	]
+}

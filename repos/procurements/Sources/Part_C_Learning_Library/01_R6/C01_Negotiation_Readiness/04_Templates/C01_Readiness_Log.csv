@@ -1,0 +1,11 @@
+﻿artifact_id,item_id,skill,attempt_evidence_path,source_version_and_section,actual_result,repair_action,optional_extra_minutes,recheck_evidence,status
+C01-READY-01,1,Goods native price and FX,,,,,,,
+C01-READY-01,2,Tax versus comparison/cash,,,,,,,
+C01-READY-01,3,Service units and term,,,,,,,
+C01-READY-01,4,Mandatory acceptance,,,,,,,
+C01-READY-01,5,Authority and segregation,,,,,,,
+C01-READY-01,6,Current appointment scope,,,,,,,
+C01-READY-01,7,Clarification versus negotiation,,,,,,,
+C01-READY-01,8,Distinct transaction/assessment streams,,,,,,,
+C01-READY-01,9,Benefit evidence status,,,,,,,
+C01-READY-01,10,Portfolio status and traceability,,,,,,,

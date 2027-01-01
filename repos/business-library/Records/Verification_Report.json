@@ -1,0 +1,8 @@
+{
+  "verified_date": "2026-12-30",
+  "federated_catalog": "Business Library/00_Indexes/Federated_Catalog.json",
+  "totals": { "domains": 4, "modules": 22, "kpis": 50, "playbooks_and_knowledge": 133, "cases": 23, "sources": 160 },
+  "bases": 5,
+  "canvases": 2,
+  "generator": "scripts/build_library.py (knap batch)"
+}

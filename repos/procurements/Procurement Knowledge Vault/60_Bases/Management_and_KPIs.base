@@ -1,0 +1,70 @@
+filters:
+  and:
+    - or:
+        - module != null && /^M\d\d$/.matches(module)
+        - kpi_ids != null
+        - evidence_id != null
+        - id == "K-OPERATIONS-CASH"
+    - '!file.inFolder("90_Templates")'
+properties:
+  note.id:
+    displayName: ID
+  note.type:
+    displayName: Type
+  note.module:
+    displayName: Module
+  note.evidence_id:
+    displayName: Deliverable
+  note.kpi_ids:
+    displayName: KPIs
+  note.domain:
+    displayName: Domain
+  note.review_status:
+    displayName: Status
+views:
+  - type: table
+    name: By Module (M01-M10)
+    groupBy:
+      property: module
+      direction: ASC
+    order:
+      - file.name
+      - id
+      - type
+      - evidence_id
+      - kpi_ids
+      - review_status
+    sort:
+      - property: id
+        direction: ASC
+  - type: table
+    name: Deliverables & KPIs (E01-E10)
+    filters:
+      or:
+        - evidence_id != null
+        - kpi_ids != null
+    order:
+      - evidence_id
+      - id
+      - file.name
+      - module
+      - kpi_ids
+      - type
+    sort:
+      - property: evidence_id
+        direction: ASC
+      - property: module
+        direction: ASC
+  - type: table
+    name: Management Cases
+    filters: type == "case"
+    order:
+      - file.name
+      - id
+      - case_id
+      - module
+      - kpi_ids
+      - evidence_id
+    sort:
+      - property: module
+        direction: ASC

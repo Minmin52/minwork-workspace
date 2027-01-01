@@ -1,0 +1,22 @@
+filters:
+  and:
+    - 'file.inFolder("50_Cases")'
+    - 'file.ext == "md"'
+properties:
+  note.id:
+    displayName: "Case Ref"
+  note.domain:
+    displayName: "Domain"
+  note.case_id:
+    displayName: "Simulated Case ID"
+views:
+  - type: table
+    name: "SME Simulated Case Ledger"
+    sort:
+      - property: domain
+        direction: ASC
+    order:
+      - file.name
+      - id
+      - domain
+      - case_id

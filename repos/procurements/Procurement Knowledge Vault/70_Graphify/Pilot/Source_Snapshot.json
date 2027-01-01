@@ -1,0 +1,46 @@
+[
+  {
+    "source_id": "S-B05",
+    "original_path": "Sources/Part_B_Learning_Library/01_R3/B05_lesson.md",
+    "line_range": [
+      1,
+      73
+    ],
+    "word_count": 1174,
+    "original_sha256": "8c5aedd7d08154b109366f542a1e9c8685008303d0d2a8a80eebe6cf392deca3",
+    "staged_sha256": "edf190ff041e85a768df1e53b46deae150eed2c3f0bdc22dd38a54a58edba88c"
+  },
+  {
+    "source_id": "S-B06",
+    "original_path": "Sources/Part_B_Learning_Library/01_R3/B06_lesson.md",
+    "line_range": [
+      1,
+      55
+    ],
+    "word_count": 1068,
+    "original_sha256": "6454bb7b49ba741f1f41d74f687952512dc23ffd98d868a4532ecc0e38854c40",
+    "staged_sha256": "930727eee39cf005da5959813d9eec3ac52e303151e00db537c4301bb15475aa"
+  },
+  {
+    "source_id": "S-C03",
+    "original_path": "Sources/Part_C_Learning_Library/01_R6/C03_Conditional_Package_Trades/01_Learner.md",
+    "line_range": [
+      1,
+      89
+    ],
+    "word_count": 2038,
+    "original_sha256": "c17862ecc810d6ab8f2cd41190d5b751f61a294e2633f5311172ee911f08edc1",
+    "staged_sha256": "e244af474b5817a29732b7c2880060ca7978b0c37376d542eb1f5f523d5a974d"
+  },
+  {
+    "source_id": "S-C17",
+    "original_path": "Sources/Part_C_Learning_Library/03_R8/C17_Invoice_and_Receipt_Exceptions/01_Learner.md",
+    "line_range": [
+      1,
+      68
+    ],
+    "word_count": 1686,
+    "original_sha256": "dc1c91bfeb97e2af85c0904dd19fafa6e2bb93fbb80abcf01a8d730f6563852c",
+    "staged_sha256": "3d6d3f262e213a6c4c220b82d2998c931ace2ff744da106e64ec8885870ab748"
+  }
+]

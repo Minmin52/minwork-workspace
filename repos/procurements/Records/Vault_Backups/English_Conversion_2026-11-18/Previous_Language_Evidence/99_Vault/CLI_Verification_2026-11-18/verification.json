@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-11-18T14:52:42.248128+07:00",
+  "vault": "D:\\Workspace\\repos\\procurements\\Procurement Learning Vault",
+  "cli_enabled": true,
+  "native_vault_target_verified": true,
+  "native_unresolved_link_count": 0,
+  "native_base_views": {
+    "Tong quan": 60,
+    "Dang hoc": 0,
+    "Can on tap": 0,
+    "Theo tung phan": 60
+  },
+  "native_design_hours_total": 300.0,
+  "native_part_counts": {
+    "A": 16,
+    "B": 24,
+    "C": 20
+  },
+  "native_template_count": 5,
+  "native_canvas": {
+    "view_type": "canvas",
+    "nodes": 16,
+    "edges": 11
+  },
+  "native_visual_render_verified": true,
+  "screenshots_reviewed": [
+    "obsidian_progress_loaded_cli.png",
+    "obsidian_canvas_cli.png",
+    "obsidian_home_cli.png"
+  ],
+  "console_errors_during_check": 0,
+  "learner_notes_or_progress_modified": false,
+  "earlier_file_integrity_check": "99_Vault/Vault_Recheck_2026-11-18.json",
+  "earlier_cli_disabled_reports_are_historical": true
+}

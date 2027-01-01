@@ -1,0 +1,31 @@
+filters:
+  and:
+    - 'file.inFolder("10_Knowledge")'
+    - 'file.ext == "md"'
+properties:
+  note.id:
+    displayName: "Note ID"
+  note.module:
+    displayName: "Module"
+  note.domain:
+    displayName: "Domain"
+  note.deliverable_id:
+    displayName: "Deliverable"
+views:
+  - type: table
+    name: "Sales Modules (SL01-SL06)"
+    sort:
+      - property: module
+        direction: ASC
+    order:
+      - file.name
+      - id
+      - module
+      - domain
+      - deliverable_id
+  - type: cards
+    name: "Sales Knowledge Cards"
+    order:
+      - file.name
+      - module
+      - kpi_ids

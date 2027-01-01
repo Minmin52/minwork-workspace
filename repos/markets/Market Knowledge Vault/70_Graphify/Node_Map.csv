@@ -1,0 +1,28 @@
+node_id,record_id,title,path,case_id,source_id,source_version,source_location
+km_ind_struct,KM-IND-STRUCT,"KM-IND-STRUCT · Classify Market Structure, Differentiation, and Price-War Traps",10_Knowledge/Classify market structure differentiation and price-war traps.md,,P-MKT-02,1.0,L1-L40
+km_price_waterfall,KM-PRICE-WATERFALL,KM-PRICE-WATERFALL · Control Gross-to-Net Price Waterfalls and Elasticity Volume Hurdles,10_Knowledge/Control gross-to-net price waterfalls and elasticity volume hurdles.md,,P-MKT-08,1.0,L1-L40
+km_rtm_conflict,KM-RTM-CONFLICT,KM-RTM-CONFLICT · Design Route-to-Market Channels and Prevent Channel Conflict,10_Knowledge/Design route-to-market channels and prevent channel conflict.md,,P-MKT-09,1.0,L1-L40
+km_buying_center,KM-BUYING-CENTER,KM-BUYING-CENTER · Map Value Propositions Across B2C Triggers and B2B Buying Centers,10_Knowledge/Map value propositions across B2C triggers and B2B buying centers.md,,P-MKT-06,1.0,L1-L40
+km_mkt_env,KM-MKT-ENV,KM-MKT-ENV · Scan Macro PESTLE Shifts and Competition-Law Boundaries,10_Knowledge/Scan macro PESTLE shifts and competition-law boundaries.md,,P-MKT-01,1.0,L1-L40
+km_som_adams,KM-SOM-ADAMS,KM-SOM-ADAMS · Size Bottoms-Up SOM and Qualify Segments with ADAMS,10_Knowledge/Size bottoms-up SOM and qualify segments with ADAMS.md,,P-MKT-04,1.0,L1-L40
+pm_b2b_cash_gate,PM-B2B-CASH-GATE,PM-B2B-CASH-GATE · Check Upfront Working-Capital Funding on B2B Service Contracts,20_Playbooks_and_Tools/Check upfront working-capital funding on B2B service contracts.md,,P-MKT-07,1.0,L1-L40
+pm_g2_discount_gate,PM-G2-DISCOUNT-GATE,PM-G2-DISCOUNT-GATE · Evaluate a Trade Discount Proposal with Price Waterfall and Volume Hurdles,20_Playbooks_and_Tools/Evaluate a trade discount proposal with price waterfall and volume hurdles.md,,P-MKT-03,1.0,L1-L40
+pm_g3_o2c_handover,PM-G3-O2C-HANDOVER,PM-G3-O2C-HANDOVER · Hand Over Commercial GTM Terms into Order-to-Cash Operations,20_Playbooks_and_Tools/Hand over commercial GTM terms into Order-to-Cash operations.md,,P-MKT-09,1.0,L1-L40
+pm_g1_segment_gate,PM-G1-SEGMENT-GATE,PM-G1-SEGMENT-GATE · Run Gate G1 Market Sizing and ADAMS Qualification,20_Playbooks_and_Tools/Run Gate G1 market sizing and ADAMS qualification.md,,P-MKT-01,1.0,L1-L40
+cm_b2b_svc_gtm,CM-B2B-SVC-GTM,CM-B2B-SVC-GTM · B2B Cold-Chain QA Service Buying Center and 120-Day Funding Gap Case,30_Cases/B2B cold-chain QA service buying center and 120-day funding gap case.md,CASE-B2B-SVC-GTM-01,P-MKT-06,1.0,L1-L40
+cm_vn_dairy_gtm,CM-VN-DAIRY-GTM,CM-VN-DAIRY-GTM · Vietnam Chilled Dairy GT Versus MT and HoReCa Route-to-Market Case,30_Cases/Vietnam chilled dairy GT versus MT and HoReCa route-to-market case.md,CASE-VN-DAIRY-GTM-01,P-MKT-03,1.0,L1-L40
+p_mkt_01,P-MKT-01,P-MKT-01 · Principles of Marketing - 1.3 Factors Comprising and Affecting the Marketing Environment,40_Sources/P-MKT-01.md,,P-MKT-01,2023-01-25,L1-L25
+p_mkt_02,P-MKT-02,P-MKT-02 · Principles of Microeconomics 3e - 10.1 Monopolistic Competition,40_Sources/P-MKT-02.md,,P-MKT-02,2022-12-14,L1-L25
+p_mkt_03,P-MKT-03,P-MKT-03 · Principles of Microeconomics 3e - 10.2 Oligopoly,40_Sources/P-MKT-03.md,,P-MKT-03,2022-12-14,L1-L25
+p_mkt_04,P-MKT-04,P-MKT-04 · Market research and competitive analysis (Plan your business),40_Sources/P-MKT-04.md,,P-MKT-04,2025-01-01,L1-L25
+p_mkt_05,P-MKT-05,P-MKT-05 · Principles of Marketing - 5.4 Essential Factors in Effective Market Segmentation,40_Sources/P-MKT-05.md,,P-MKT-05,2023-01-25,L1-L25
+p_mkt_06,P-MKT-06,P-MKT-06 · The Value Proposition Canvas,40_Sources/P-MKT-06.md,,P-MKT-06,2026-01-01,L1-L25
+p_mkt_07,P-MKT-07,P-MKT-07 · Principles of Marketing - 4.2 Buyers and Buying Situations in a B2B Market,40_Sources/P-MKT-07.md,,P-MKT-07,2023-01-25,L1-L25
+p_mkt_08,P-MKT-08,P-MKT-08 · Principles of Microeconomics 3e - 5.1 Price Elasticity of Demand and Price Elasticity of Supply,40_Sources/P-MKT-08.md,,P-MKT-08,2022-12-14,L1-L25
+p_mkt_09,P-MKT-09,P-MKT-09 · Principles of Marketing - 12.2 The Five Critical Cs of Pricing,40_Sources/P-MKT-09.md,,P-MKT-09,2023-01-25,L1-L25
+p_mkt_10,P-MKT-10,P-MKT-10 · Principles of Marketing - 17.4 Managing the Distribution Channel & Managerial Accounting 3.2 Break-Even,40_Sources/P-MKT-10.md,,P-MKT-10,2023-01-25,L1-L25
+s_mkt_roadmap,S-MKT-ROADMAP,S-MKT-ROADMAP · Market Environment and Commercial GTM Roadmap V1,40_Sources/S-MKT-ROADMAP.md,,S-MKT-ROADMAP,1.0,L1-L25
+s_mkt_metrics,S-MKT-METRICS,S-MKT-METRICS · Markets Metric Dictionary V1 (MK-K01 to MK-K12),40_Sources/S-MKT-METRICS.md,,S-MKT-METRICS,1.0,L1-L25
+s_mkt_val,S-MKT-VAL,S-MKT-VAL · Markets Simulated Validation Cases V1 (MK-VAL01 to MK-VAL10),40_Sources/S-MKT-VAL.md,,S-MKT-VAL,1.0,L1-L25
+s_case_dairy_gtm,S-CASE-DAIRY-GTM,S-CASE-DAIRY-GTM · Simulated Vietnam Chilled Dairy GTM Dataset,40_Sources/S-CASE-DAIRY-GTM.md,,S-CASE-DAIRY-GTM,1.0,L1-L25
+s_case_b2b_svc,S-CASE-B2B-SVC,S-CASE-B2B-SVC · Simulated B2B Cold-Chain QA Service GTM Dataset,40_Sources/S-CASE-B2B-SVC.md,,S-CASE-B2B-SVC,1.0,L1-L25

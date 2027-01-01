@@ -1,0 +1,154 @@
+{
+  "filters": {
+    "and": [
+      "file.inFolder(\"20_Study/Lessons\")",
+      "type == \"lesson-plan\""
+    ]
+  },
+  "formulas": {
+    "completed_hours": "if(status == \"completed\", planned_hours, 0)",
+    "actual_hours": "if(actual_minutes, (actual_minutes / 60).round(2), 0)",
+    "review_state": "if(next_review, if(date(next_review) <= today(), \"Due\", \"Not yet due\"), \"Not scheduled\")"
+  },
+  "properties": {
+    "file.name": {
+      "displayName": "Lesson"
+    },
+    "note.order": {
+      "displayName": "Order"
+    },
+    "note.title": {
+      "displayName": "Lesson title"
+    },
+    "note.part": {
+      "displayName": "Part"
+    },
+    "note.module": {
+      "displayName": "Module"
+    },
+    "note.status": {
+      "displayName": "Study status"
+    },
+    "note.planned_hours": {
+      "displayName": "Design hours"
+    },
+    "note.actual_minutes": {
+      "displayName": "Actual minutes"
+    },
+    "note.next_review": {
+      "displayName": "Next review"
+    },
+    "note.assessment_status": {
+      "displayName": "Assessment"
+    },
+    "formula.completed_hours": {
+      "displayName": "Completed design hours"
+    },
+    "formula.actual_hours": {
+      "displayName": "Actual hours"
+    },
+    "formula.review_state": {
+      "displayName": "Review schedule"
+    }
+  },
+  "views": [
+    {
+      "type": "table",
+      "name": "Overview",
+      "order": [
+        "file.name",
+        "title",
+        "part",
+        "module",
+        "status",
+        "planned_hours",
+        "formula.completed_hours",
+        "formula.actual_hours",
+        "next_review"
+      ],
+      "sort": [
+        {
+          "property": "order",
+          "direction": "ASC"
+        }
+      ],
+      "summaries": {
+        "planned_hours": "Sum",
+        "formula.completed_hours": "Sum",
+        "formula.actual_hours": "Sum"
+      }
+    },
+    {
+      "type": "table",
+      "name": "In Progress",
+      "filters": {
+        "and": [
+          "status != \"not-started\"",
+          "status != \"completed\""
+        ]
+      },
+      "order": [
+        "file.name",
+        "title",
+        "status",
+        "actual_minutes",
+        "next_review"
+      ],
+      "sort": [
+        {
+          "property": "order",
+          "direction": "ASC"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "Due for Review",
+      "filters": {
+        "and": [
+          "next_review",
+          "date(next_review) <= today()"
+        ]
+      },
+      "order": [
+        "file.name",
+        "title",
+        "next_review",
+        "formula.review_state",
+        "status"
+      ],
+      "sort": [
+        {
+          "property": "next_review",
+          "direction": "ASC"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "name": "By Part",
+      "groupBy": {
+        "property": "part",
+        "direction": "ASC"
+      },
+      "order": [
+        "file.name",
+        "title",
+        "module",
+        "status",
+        "planned_hours",
+        "formula.completed_hours"
+      ],
+      "sort": [
+        {
+          "property": "order",
+          "direction": "ASC"
+        }
+      ],
+      "summaries": {
+        "planned_hours": "Sum",
+        "formula.completed_hours": "Sum"
+      }
+    }
+  ]
+}

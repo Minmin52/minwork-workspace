@@ -1,0 +1,311 @@
+﻿{
+  "revision": "2026-12-22.85e7695ba015",
+  "matches": [
+    {
+      "id": "C-C18-WBANK",
+      "title": "C18-WBANK verification of a proposed payee change",
+      "aliases": [
+        "C18-WBANK",
+        "C-MASTER-G01",
+        "PAYREF-G-A",
+        "PAYREF-G-B"
+      ],
+      "topic": "P2P and exceptions",
+      "type": "case",
+      "vault_relative_path": "30_Cases/C18-WBANK verification of a proposed payee change.md",
+      "source_ids": [
+        "S-C18",
+        "S-R8-CONTACT"
+      ],
+      "review_state": "source_checked",
+      "case_id": "C18-WBANK",
+      "summary": "SIMULATED. A message requests an immediate change to the active Cobalt payment token and supplies a new callback. Treat it as a pending claim. S-C18 · 1.0 · L45–L52 · 6. A bank-change request requires its own independent evidence · S-C18 · 1.0 · L53–L60 · 7. S",
+      "locators": [
+        {
+          "source_id": "S-C18",
+          "locator": "L45–L52 · 6. A bank-change request requires its own independent evidence"
+        },
+        {
+          "source_id": "S-C18",
+          "locator": "L53–L60 · 7. Separate worked bank case WBANK"
+        },
+        {
+          "source_id": "S-R8-CONTACT",
+          "locator": "L7–L19 · 1. Supplied onboarding and contact-source evidence"
+        }
+      ]
+    },
+    {
+      "id": "D-P2P-EXCEPTION",
+      "title": "Resolve a mismatched receipt and invoice",
+      "aliases": [
+        "invoice does not match receipt",
+        "hold release",
+        "payment mismatch"
+      ],
+      "topic": "P2P and exceptions",
+      "type": "playbook",
+      "vault_relative_path": "20_Playbooks_and_Tools/Resolve a mismatched receipt and invoice.md",
+      "source_ids": [
+        "S-C17",
+        "S-C18"
+      ],
+      "review_state": "source_checked",
+      "case_id": "",
+      "summary": "Preserve documents, identify the affected PO line and invoice, and record the interim control on the specific unresolved issue. S-C17 · 1.0 · L17–L22 · 2. A consistent exception workflow · S-C17 · 1.0 · L37–L44 · 5. Hold, eligibility, date basis and overall cl",
+      "locators": [
+        {
+          "source_id": "S-C17",
+          "locator": "L17–L22 · 2. A consistent exception workflow"
+        },
+        {
+          "source_id": "S-C17",
+          "locator": "L37–L44 · 5. Hold, eligibility, date basis and overall closure"
+        },
+        {
+          "source_id": "S-C18",
+          "locator": "L25–L30 · 3. Reconcile invoice and credit with explicit signs"
+        }
+      ]
+    },
+    {
+      "id": "K-BANK",
+      "title": "Independently verify a supplier or bank detail change",
+      "aliases": [
+        "bank account change",
+        "payee verification",
+        "supplier master",
+        "callback",
+        "independent verification"
+      ],
+      "topic": "P2P and exceptions",
+      "type": "exception",
+      "vault_relative_path": "10_Knowledge/Independently verify a supplier or bank detail change.md",
+      "source_ids": [
+        "S-L09",
+        "S-C15",
+        "S-C18",
+        "S-R8-CONTACT"
+      ],
+      "review_state": "source_checked",
+      "case_id": "",
+      "summary": "Protect the affected payment path as soon as a change request is received. Verify the correct supplier using an established contact whose source is independent of the request. S-L09 · 1.0 · L48–L55 · Independently verify supplier payment changes · S-C15 · 1.0 ",
+      "locators": [
+        {
+          "source_id": "S-L09",
+          "locator": "L48–L55 · Independently verify supplier payment changes"
+        },
+        {
+          "source_id": "S-C15",
+          "locator": "L43–L48 · 5. Independent contact and an inspectable trail"
+        },
+        {
+          "source_id": "S-C18",
+          "locator": "L45–L52 · 6. A bank-change request requires its own independent evidence"
+        },
+        {
+          "source_id": "S-C18",
+          "locator": "L53–L60 · 7. Separate worked bank case WBANK"
+        },
+        {
+          "source_id": "S-R8-CONTACT",
+          "locator": "L7–L19 · 1. Supplied onboarding and contact-source evidence"
+        }
+      ]
+    },
+    {
+      "id": "K-DUPLICATE",
+      "title": "Investigate a suspected duplicate invoice",
+      "aliases": [
+        "duplicate payment",
+        "reference collision",
+        "invoice copy",
+        "one liability"
+      ],
+      "topic": "P2P and exceptions",
+      "type": "exception",
+      "vault_relative_path": "10_Knowledge/Investigate a suspected duplicate invoice.md",
+      "source_ids": [
+        "S-L10",
+        "S-C18"
+      ],
+      "review_state": "source_checked",
+      "case_id": "",
+      "summary": "Treat a normalized reference match as a candidate. Establish document identity and the underlying liability before releasing any payment. S-L10 · 1.0 · L30–L37 · A flag begins investigation · S-L10 · 1.0 · L56–L70 · Worked investigation and workflow - 25-minut",
+      "locators": [
+        {
+          "source_id": "S-L10",
+          "locator": "L30–L37 · A flag begins investigation"
+        },
+        {
+          "source_id": "S-L10",
+          "locator": "L56–L70 · Worked investigation and workflow - 25-minute analysis"
+        },
+        {
+          "source_id": "S-L10",
+          "locator": "L71–L76 · Assemble a transaction pack someone can audit"
+        },
+        {
+          "source_id": "S-C18",
+          "locator": "L11–L18 · 1. A document is not automatically another liability"
+        },
+        {
+          "source_id": "S-C18",
+          "locator": "L39–L44 · 5. Worked duplicate WDUP — same monthly liability, two documents"
+        }
+      ]
+    },
+    {
+      "id": "K-RETURNS",
+      "title": "Reconcile returns and signed credits to the original invoice",
+      "aliases": [
+        "returns",
+        "excess delivery",
+        "credit note",
+        "negative liability",
+        "wrong price"
+      ],
+      "topic": "P2P and exceptions",
+      "type": "exception",
+      "vault_relative_path": "10_Knowledge/Reconcile returns and signed credits to the original invoice.md",
+      "source_ids": [
+        "S-C18",
+        "S-C17"
+      ],
+      "review_state": "source_checked",
+      "case_id": "",
+      "summary": "Preserve the original order, custody, return receipt and invoice. Place unauthorized excess or a disputed amount under the applicable hold while receiving and AP reconcile the branch. S-C18 · 1.0 · L19–L24 · 2. Required goods, rejected goods and unrequested ex",
+      "locators": [
+        {
+          "source_id": "S-C18",
+          "locator": "L19–L24 · 2. Required goods, rejected goods and unrequested excess"
+        },
+        {
+          "source_id": "S-C18",
+          "locator": "L25–L30 · 3. Reconcile invoice and credit with explicit signs"
+        },
+        {
+          "source_id": "S-C18",
+          "locator": "L31–L38 · 4. Worked return/credit WRET — two unrequested kits"
+        },
+        {
+          "source_id": "S-C17",
+          "locator": "L45–L52 · 6. Worked exception W1 — correct arithmetic, wrong goods price"
+        }
+      ]
+    },
+    {
+      "id": "T-P2P",
+      "title": "Inspect the R8 transaction review workbook",
+      "aliases": [
+        "R8 workbook",
+        "transaction review",
+        "invoice reconciliation worksheet"
+      ],
+      "topic": "P2P and exceptions",
+      "type": "tool",
+      "vault_relative_path": "20_Playbooks_and_Tools/Inspect the R8 transaction review workbook.md",
+      "source_ids": [
+        "S-WB-R8",
+        "S-C17",
+        "S-C18"
+      ],
+      "review_state": "source_checked",
+      "case_id": "",
+      "summary": "Use the blank learner workbook to align quantities, price, credit and date calculations with source evidence for the currently opened branch. The original workbook keeps the typed fields for exercise inputs blank. S-WB-R8 · Part C 1.0 learner edition · Transac",
+      "locators": [
+        {
+          "source_id": "S-WB-R8",
+          "locator": "Transaction review!A8:O13; Transaction review!A18:O23; Transaction review!A28:A31; Transaction review!A40:H46"
+        },
+        {
+          "source_id": "S-C17",
+          "locator": "L79–L85 · Optional functional transaction workbook"
+        },
+        {
+          "source_id": "S-C18",
+          "locator": "L81–L87 · Optional functional transaction workbook"
+        }
+      ]
+    },
+    {
+      "id": "K-ETHICS",
+      "title": "Disclose conflicts and protect supplier information",
+      "aliases": [
+        "conflict of interest",
+        "gifts",
+        "recusal",
+        "confidentiality",
+        "split orders"
+      ],
+      "topic": "Purchasing controls",
+      "type": "control",
+      "vault_relative_path": "10_Knowledge/Disclose conflicts and protect supplier information.md",
+      "source_ids": [
+        "S-L09",
+        "S-B19",
+        "P-ISM-ETHICS"
+      ],
+      "review_state": "source_checked",
+      "case_id": "",
+      "summary": "Disclose a relationship, gift, or information-handling concern through the designated governance route before continuing the affected evaluation or transaction. S-L09 · 1.0 · L30–L35 · Conflicts require disclosure, not a private verdict · S-L09 · 1.0 · L36–L41",
+      "locators": [
+        {
+          "source_id": "S-L09",
+          "locator": "L30–L35 · Conflicts require disclosure, not a private verdict"
+        },
+        {
+          "source_id": "S-L09",
+          "locator": "L36–L41 · Gifts and confidentiality are separate issues"
+        },
+        {
+          "source_id": "S-L09",
+          "locator": "L42–L47 · Approval avoidance is different from legitimate phasing"
+        },
+        {
+          "source_id": "S-B19",
+          "locator": "L23–L34 · 5. Explanation"
+        },
+        {
+          "source_id": "P-ISM-ETHICS",
+          "locator": "Sections 2–5 and 7"
+        }
+      ]
+    },
+    {
+      "id": "K-SUPPLIER-ID",
+      "title": "Confirm supplier identity and financial evidence",
+      "aliases": [
+        "supplier due diligence",
+        "entity",
+        "financial ratios",
+        "ownership",
+        "bank verification"
+      ],
+      "topic": "Sourcing and evaluation",
+      "type": "control",
+      "vault_relative_path": "10_Knowledge/Confirm supplier identity and financial evidence.md",
+      "source_ids": [
+        "S-B11"
+      ],
+      "review_state": "source_checked",
+      "case_id": "",
+      "summary": "Identify the legal entity expected to contract and the independently verified payment identity before making either decision. S-B11 · Explicit edition unstated; catalog and byte pin · L19–L24 · 4. Identity: who would contract, who may receive payment · S-B11 ·",
+      "locators": [
+        {
+          "source_id": "S-B11",
+          "locator": "L19–L24 · 4. Identity: who would contract, who may receive payment"
+        },
+        {
+          "source_id": "S-B11",
+          "locator": "L25–L34 · 5. Financial condition in plain language"
+        },
+        {
+          "source_id": "S-B11",
+          "locator": "L35–L47 · 6. Workflow and tool route"
+        }
+      ]
+    }
+  ],
+  "source_matches": []
+}

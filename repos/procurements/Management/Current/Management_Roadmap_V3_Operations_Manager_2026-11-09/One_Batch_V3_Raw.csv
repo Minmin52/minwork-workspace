@@ -1,0 +1,5 @@
+﻿day,label,amount,cumulative
+0,Setup,-2000000,-2000000.0
+1,Batch 1 purchase,-20000000,-22000000.0
+7,Batch 1 selling,-950000,-22950000.0
+37,Batch 1 receipt,28500000,5550000.0

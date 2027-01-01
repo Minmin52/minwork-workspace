@@ -1,0 +1,82 @@
+[
+  {
+    "id": "P-GSA-RFX",
+    "source_url": "https://www.gsa.gov/small-business/training-and-events/rfis-rfqs-and-rfps",
+    "locator": "Sections 1–3; U.S. federal context",
+    "accessed": "2026-11-24",
+    "fingerprint_type": "SHA-256 of the obtained web-text excerpt; original full bytes not asserted",
+    "text_sha256": "7b107949cc59886664317593797951c5ee9e2b6198211d4a27178a9766df65dd"
+  },
+  {
+    "id": "P-CIPS-CYCLE",
+    "source_url": "https://www.cips.org/intelligence-hub/procurement/procurement-supply-cycle",
+    "locator": "Documentation, criteria, tender, evaluation and contract stages",
+    "accessed": "2026-11-24",
+    "fingerprint_type": "SHA-256 of the obtained web-text excerpt; original full bytes not asserted",
+    "text_sha256": "e468e44368354dc1b903285964ef9169ab1aec23aad2703c03e6dd200fc2fcfe"
+  },
+  {
+    "id": "P-ISM-ETHICS",
+    "source_url": "https://www.ismworld.org/globalassets/ho1_ethics.pdf",
+    "locator": "Sections 2–5 and 7",
+    "accessed": "2026-11-24",
+    "fingerprint_type": "SHA-256 of the obtained web-text excerpt; original full bytes not asserted",
+    "text_sha256": "6d045bdc51f0f5da076545b2dfbe93bad53a5186f41f2ce7204403cc0ced44dc"
+  },
+  {
+    "id": "P-ACCA-WC",
+    "source_url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f9/technical-articles/wcm.html",
+    "locator": "Cash operating cycle",
+    "accessed": "2026-11-24",
+    "fingerprint_type": "SHA-256 of the obtained web-text excerpt; original full bytes not asserted",
+    "text_sha256": "11e515ecb46d91472bcb53d5245865ab768c8815fd10a7e88ff29b7708c2974b"
+  },
+  {
+    "id": "P-SAP-IV",
+    "source_url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-and-procurement/entering-an-invoice-for-stock-material_c5215178-39f9-4023-8c54-2a8976f9566a",
+    "locator": "Invoice verification and payment blocking dependent on configuration",
+    "accessed": "2026-11-24",
+    "fingerprint_type": "SHA-256 of the obtained web-text excerpt; original full bytes not asserted",
+    "text_sha256": "2dc311063e1ba2389799cdc00ba857317fca133427700dec362abab69200925f"
+  },
+  {
+    "id": "P-NIST-LCC",
+    "source_url": "https://nvlpubs.nist.gov/nistpubs/hb/2025/NIST.HB.135e2025.pdf",
+    "locator": "Sections 2.4.2 and 8.2–8.3; use method in its source context",
+    "accessed": "2026-11-24",
+    "fingerprint_type": "SHA-256 of the obtained web-text excerpt; original full bytes not asserted",
+    "text_sha256": "6c4f7dc4a6bad3a112a3f49c56d0a9ee787c10aba32b132e985918bcce31c1c4"
+  },
+  {
+    "id": "P-CODEX-VEG",
+    "source_url": "https://www.fao.org/fao-who-codexalimentarius/sh-proxy/zh/?lnk=1&url=https%253A%252F%252Fworkspace.fao.org%252Fsites%252Fcodex%252FStandards%252FCXC%2B53-2003%252FCXC_053e.pdf",
+    "locator": "Section 5.7, printed page 17, grower, packer and lot records",
+    "accessed": "2026-11-24",
+    "fingerprint_type": "SHA-256 of the obtained web-text excerpt; original full bytes not asserted",
+    "text_sha256": "11636aa4ead071a8c74596c5246c5209ef6519192afaff44a465eb94e704a47c"
+  },
+  {
+    "id": "P-CODEX-EGG",
+    "source_url": "https://www.fao.org/fao-who-codexalimentarius/sh-proxy/zh/?lnk=1&url=https%253A%252F%252Fworkspace.fao.org%252Fsites%252Fcodex%252FStandards%252FCXC%2B15-1976%252FCXC_015e.pdf",
+    "locator": "PDF p. 12, shell egg handling; p. 19, egg-product storage and distribution",
+    "accessed": "2026-11-24",
+    "fingerprint_type": "SHA-256 of the obtained web-text excerpt; original full bytes not asserted",
+    "text_sha256": "a9eb3386f41cf87d0bd8bcc08b5c4284d039dfc96c0b94cf3dc2aa53b1b60654"
+  },
+  {
+    "id": "P-CODEX-MILK",
+    "source_url": "https://www.fao.org/fao-who-codexalimentarius/sh-proxy/en/?lnk=1&url=https%253A%252F%252Fworkspace.fao.org%252Fsites%252Fcodex%252FStandards%252FCXC%2B57-2004%252FCXC_057e.pdf",
+    "locator": "Section 3.3, printed page 17, and 3.3.4.3, printed page 19",
+    "accessed": "2026-11-24",
+    "fingerprint_type": "SHA-256 of the obtained web-text excerpt; original full bytes not asserted",
+    "text_sha256": "56bcc3c3fde41969cb31c6950041002f35a5010dbf49e33d8c89fa2ae604826b"
+  },
+  {
+    "id": "P-VN-TRACE",
+    "source_url": "https://vanban.chinhphu.vn/default.aspx?docid=204774&pageid=27160",
+    "locator": "Published scope and original effective date February 2, 2022; check applicability with local owner",
+    "accessed": "2026-11-24",
+    "fingerprint_type": "SHA-256 of the obtained web-text excerpt; original full bytes not asserted",
+    "text_sha256": "c4ad707531d7e41a37f5a4879bfe89a8f649f859e1c5d8f15a5b36b1ba567ffc"
+  }
+]

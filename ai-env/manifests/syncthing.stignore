@@ -1,0 +1,46 @@
+// Standard Syncthing ignore rules for D:\Workspace\local and D:\Workspace\scratch
+// Prevents syncing heavy dependencies, build artifacts, git metadata, and OS junk.
+
+// Version control (Git repos belong in D:\Workspace\repos, not Syncthing)
+.git
+.svn
+.hg
+
+// Node / JS / TS
+node_modules
+.next
+.nuxt
+.turbo
+.parcel-cache
+.vite
+dist
+build
+out
+coverage
+
+// Python
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.mypy_cache
+.ruff_cache
+
+// Rust / Go / Java / .NET
+target
+bin
+obj
+.gradle
+
+// Logs, Temp & OS metadata
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*

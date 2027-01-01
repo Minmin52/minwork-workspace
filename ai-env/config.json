@@ -1,0 +1,10 @@
+{
+  "workspaceRoot": "H:\\My Drive\\WORKSPACE",
+  "reposSubdir": "repos",
+  "localSubdir": "local",
+  "scratchSubdir": "scratch",
+  "ageKeyPath": "%USERPROFILE%\\.config\\sops\\age\\keys.txt",
+  "antigravityConfigDir": "%USERPROFILE%\\.gemini\\config",
+  "codexConfigDir": "%USERPROFILE%\\.codex",
+  "maxMergedAgentsBytes": 24000
+}

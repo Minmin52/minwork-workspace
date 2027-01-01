@@ -1,0 +1,44 @@
+filters:
+  and:
+    - file.inFolder("40_Sources")
+    - 'file.ext == "md"'
+
+properties:
+  note.id:
+    displayName: "Source ID"
+  note.ingestion_method:
+    displayName: "Ingestion Method"
+  note.owner:
+    displayName: "Owner"
+  note.review_status:
+    displayName: "Review Status"
+  note.last_verified:
+    displayName: "Last Checked"
+
+views:
+  - type: table
+    name: "All Pinned Sources"
+    order:
+      - file.name
+      - id
+      - ingestion_method
+      - owner
+      - review_status
+      - last_verified
+    sort:
+      - property: id
+        direction: ASC
+
+  - type: kanban
+    name: "By Ingestion Pipeline"
+    groupBy:
+      property: note.ingestion_method
+      direction: ASC
+    groupOrder:
+      - "obsidian_lookup_extract"
+      - "markitdown_local"
+      - "markitdown_web_research"
+    order:
+      - file.name
+      - id
+      - owner

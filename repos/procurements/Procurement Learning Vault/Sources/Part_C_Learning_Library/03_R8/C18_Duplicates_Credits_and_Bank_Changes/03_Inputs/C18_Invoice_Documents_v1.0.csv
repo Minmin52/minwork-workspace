@@ -1,0 +1,4 @@
+﻿document_row,branch_id,supplier_invoice_number,supplier_id,PO_id,line,quantity,purchase_unit,unit_net,currency,service_period,source_net,source_tax,source_gross,received_at,simulation
+IRET-D1,C18-IRET,IRET-INV,SIM-G103,PO-C-NG-01,10,21,EACH,525.00,EUR,NG-27,11025.00,1102.50,12127.50,2027-01-08 10:00,SIMULATED SUPPLIER DOCUMENT; review not completed
+IDUP-D1,C18-IDUP,MFS-C18-002,SIM-S201,PO-C-NS-01,10,1,MONTH,1137.50,USD,2027-03,1137.50,113.75,1251.25,2027-04-01 14:00,SIMULATED SUPPLIER DOCUMENT; review not completed
+IDUP-D2,C18-IDUP,mfs c18 002,SIM-S201,PO-C-NS-01,10,1,MONTH,1137.50,USD,2027-03,1137.50,113.75,1251.25,2027-04-02 09:00,SIMULATED SUPPLIER DOCUMENT; review not completed

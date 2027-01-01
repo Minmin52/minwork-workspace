@@ -1,0 +1,616 @@
+{
+  "nodes": [
+    {
+      "id": "ks_terr_cov",
+      "label": "KS-TERR-COV \u00b7 Design Sales Roles, Coverage Models, and Territory Sizing",
+      "source_file": "10_Knowledge/Design sales roles coverage models and territory sizing.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "ks_pipe_vel",
+      "label": "KS-PIPE-VEL \u00b7 Manage Pipeline Stages, Qualification, and Sales Velocity",
+      "source_file": "10_Knowledge/Manage pipeline stages qualification and sales velocity.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "ks_b2b_deal",
+      "label": "KS-B2B-DEAL \u00b7 Run Consultative B2B Deals and Milestone Deposit Terms",
+      "source_file": "10_Knowledge/Run consultative B2B deals and milestone deposit terms.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "ks_kam_promo",
+      "label": "KS-KAM-PROMO \u00b7 Govern Key Account Plans and Trade Promotion ROI",
+      "source_file": "10_Knowledge/Govern key account plans and trade promotion ROI.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "ks_comp_gov",
+      "label": "KS-COMP-GOV \u00b7 Align Quotas, Margin-Protected Commissions, and Discount Ethics",
+      "source_file": "10_Knowledge/Align quotas margin-protected commissions and discount ethics.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "ks_nrr_snop",
+      "label": "KS-NRR-SNOP \u00b7 Drive Customer Retention, NRR, and S&OP Demand Commits",
+      "source_file": "10_Knowledge/Drive customer retention NRR and S&OP demand commits.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "ps_g1_pipe_gate",
+      "label": "PS-G1-PIPE-GATE \u00b7 Run Gate G1 Territory and Pipeline Coverage Audit",
+      "source_file": "20_Playbooks_and_Tools/Run Gate G1 territory and pipeline coverage audit.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "ps_g2_deposit_deal",
+      "label": "PS-G2-DEPOSIT-DEAL \u00b7 Negotiate Upfront Deposits on Long-Cycle B2B Service Deals",
+      "source_file": "20_Playbooks_and_Tools/Negotiate upfront deposits on long-cycle B2B service deals.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "ps_comp_clawback",
+      "label": "PS-COMP-CLAWBACK \u00b7 Design Margin-Protected Commissions and Bad-Debt Clawbacks",
+      "source_file": "20_Playbooks_and_Tools/Design margin-protected commissions and bad-debt clawbacks.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "ps_g3_o2c_fin_handover",
+      "label": "PS-G3-O2C-FIN-HANDOVER \u00b7 Hand Over Bookings, Deposits, and S&OP Commits to Operations and Finance",
+      "source_file": "20_Playbooks_and_Tools/Hand over bookings deposits and S&OP commits to operations and finance.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "cs_vn_dairy_sales",
+      "label": "CS-VN-DAIRY-SALES \u00b7 Vietnam Chilled Dairy Territory Quota and Commission Trap Case",
+      "source_file": "30_Cases/Vietnam chilled dairy territory quota and commission trap case.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "cs_b2b_svc_sales",
+      "label": "CS-B2B-SVC-SALES \u00b7 B2B Cold-Chain QA Service Deposit and NRR Cohort Case",
+      "source_file": "30_Cases/B2B cold-chain QA service deposit and NRR cohort case.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_sls_01",
+      "label": "P-SLS-01 \u00b7 Principles of Marketing - 15.2 Classifications of Salespeople Involved in Personal Selling",
+      "source_file": "40_Sources/P-SLS-01.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_sls_02",
+      "label": "P-SLS-02 \u00b7 Principles of Marketing - 15.4 Management of the Sales Force",
+      "source_file": "40_Sources/P-SLS-02.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_sls_03",
+      "label": "P-SLS-03 \u00b7 Principles of Marketing - 15.3 Steps in the Personal Selling Process",
+      "source_file": "40_Sources/P-SLS-03.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_sls_04",
+      "label": "P-SLS-04 \u00b7 Entrepreneurship - 8.6 Sales and Customer Service",
+      "source_file": "40_Sources/P-SLS-04.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_sls_05",
+      "label": "P-SLS-05 \u00b7 Principles of Marketing - 15.5 Sales Promotion and Its Role in the Promotion Mix",
+      "source_file": "40_Sources/P-SLS-05.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_sls_06",
+      "label": "P-SLS-06 \u00b7 Principles of Marketing - 15.6 Main Types of Sales Promotion",
+      "source_file": "40_Sources/P-SLS-06.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_sls_07",
+      "label": "P-SLS-07 \u00b7 Principles of Marketing - 15.7 Ethical Issues in Personal Selling and Sales Promotion",
+      "source_file": "40_Sources/P-SLS-07.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_sls_08",
+      "label": "P-SLS-08 \u00b7 Principles of Marketing - 1.6 Customer Relationship Management (CRM)",
+      "source_file": "40_Sources/P-SLS-08.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_sls_09",
+      "label": "P-SLS-09 \u00b7 Entrepreneurship - 11.2 Designing the Business Model",
+      "source_file": "40_Sources/P-SLS-09.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "p_sls_10",
+      "label": "P-SLS-10 \u00b7 Commercial Law No. 36/2005/QH11 and Consumer Rights Law No. 19/2023/QH15 (Statutory Summary)",
+      "source_file": "40_Sources/P-SLS-10.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "s_sls_roadmap",
+      "label": "S-SLS-ROADMAP \u00b7 Sales Execution and Revenue Operations Roadmap V1",
+      "source_file": "40_Sources/S-SLS-ROADMAP.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "s_sls_metrics",
+      "label": "S-SLS-METRICS \u00b7 Sales Metric Dictionary V1 (SL-K01 to SL-K12)",
+      "source_file": "40_Sources/S-SLS-METRICS.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "s_sls_val",
+      "label": "S-SLS-VAL \u00b7 Sales Simulated Validation Cases V1 (SL-VAL01 to SL-VAL10)",
+      "source_file": "40_Sources/S-SLS-VAL.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "s_case_dairy_sales",
+      "label": "S-CASE-DAIRY-SALES \u00b7 Simulated Vietnam Chilled Dairy Sales Dataset",
+      "source_file": "40_Sources/S-CASE-DAIRY-SALES.md",
+      "file_type": "markdown"
+    },
+    {
+      "id": "s_case_b2b_svc_sales",
+      "label": "S-CASE-B2B-SVC-SALES \u00b7 Simulated B2B Cold-Chain QA Service Sales Dataset",
+      "source_file": "40_Sources/S-CASE-B2B-SVC-SALES.md",
+      "file_type": "markdown"
+    }
+  ],
+  "links": [
+    {
+      "source": "ks_terr_cov",
+      "target": "ks_pipe_vel",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_terr_cov",
+      "target": "p_sls_01",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_terr_cov",
+      "target": "p_sls_02",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_terr_cov",
+      "target": "s_sls_roadmap",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_terr_cov",
+      "target": "ks_pipe_vel",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_pipe_vel",
+      "target": "ks_b2b_deal",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_pipe_vel",
+      "target": "p_sls_03",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_pipe_vel",
+      "target": "s_sls_metrics",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_pipe_vel",
+      "target": "ks_b2b_deal",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_b2b_deal",
+      "target": "ps_g2_deposit_deal",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_b2b_deal",
+      "target": "p_sls_03",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_b2b_deal",
+      "target": "p_sls_04",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_b2b_deal",
+      "target": "s_sls_metrics",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_pipe_vel",
+      "target": "ks_kam_promo",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_kam_promo",
+      "target": "ks_comp_gov",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_kam_promo",
+      "target": "p_sls_05",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_kam_promo",
+      "target": "p_sls_06",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_kam_promo",
+      "target": "p_sls_10",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_kam_promo",
+      "target": "s_sls_metrics",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_kam_promo",
+      "target": "ks_comp_gov",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_comp_gov",
+      "target": "ps_comp_clawback",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_comp_gov",
+      "target": "p_sls_02",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_comp_gov",
+      "target": "p_sls_07",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_comp_gov",
+      "target": "s_sls_metrics",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_comp_gov",
+      "target": "ks_nrr_snop",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_nrr_snop",
+      "target": "ps_g3_o2c_fin_handover",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_nrr_snop",
+      "target": "p_sls_08",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_nrr_snop",
+      "target": "p_sls_09",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_nrr_snop",
+      "target": "s_sls_metrics",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_terr_cov",
+      "target": "ps_g1_pipe_gate",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_pipe_vel",
+      "target": "ps_g1_pipe_gate",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_g1_pipe_gate",
+      "target": "cs_vn_dairy_sales",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_g1_pipe_gate",
+      "target": "p_sls_02",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_g1_pipe_gate",
+      "target": "p_sls_03",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_g1_pipe_gate",
+      "target": "s_sls_metrics",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_b2b_deal",
+      "target": "ps_g2_deposit_deal",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_g2_deposit_deal",
+      "target": "cs_b2b_svc_sales",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_g2_deposit_deal",
+      "target": "p_sls_03",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_g2_deposit_deal",
+      "target": "p_sls_04",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_g2_deposit_deal",
+      "target": "s_sls_metrics",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_comp_gov",
+      "target": "ps_comp_clawback",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_comp_clawback",
+      "target": "cs_vn_dairy_sales",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_comp_clawback",
+      "target": "p_sls_02",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_comp_clawback",
+      "target": "p_sls_07",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_comp_clawback",
+      "target": "s_sls_metrics",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_nrr_snop",
+      "target": "ps_g3_o2c_fin_handover",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_g3_o2c_fin_handover",
+      "target": "p_sls_08",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_g3_o2c_fin_handover",
+      "target": "p_sls_09",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_g3_o2c_fin_handover",
+      "target": "s_sls_roadmap",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ps_g3_o2c_fin_handover",
+      "target": "s_sls_metrics",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_comp_gov",
+      "target": "cs_vn_dairy_sales",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cs_vn_dairy_sales",
+      "target": "ps_g3_o2c_fin_handover",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cs_vn_dairy_sales",
+      "target": "p_sls_02",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cs_vn_dairy_sales",
+      "target": "p_sls_06",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cs_vn_dairy_sales",
+      "target": "p_sls_07",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cs_vn_dairy_sales",
+      "target": "s_sls_val",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cs_vn_dairy_sales",
+      "target": "s_case_dairy_sales",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "ks_b2b_deal",
+      "target": "cs_b2b_svc_sales",
+      "relation": "enables_prerequisite",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cs_b2b_svc_sales",
+      "target": "ps_g3_o2c_fin_handover",
+      "relation": "produces",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cs_b2b_svc_sales",
+      "target": "p_sls_03",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cs_b2b_svc_sales",
+      "target": "p_sls_04",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cs_b2b_svc_sales",
+      "target": "p_sls_08",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cs_b2b_svc_sales",
+      "target": "s_sls_val",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    },
+    {
+      "source": "cs_b2b_svc_sales",
+      "target": "s_case_b2b_svc_sales",
+      "relation": "supported_by",
+      "confidence": "EXTRACTED",
+      "source_file": "YAML+Body"
+    }
+  ]
+}

@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="en" class="terminal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Procurement L04. Clean data and check spreadsheet analysis. Based on the Procurement Learning and Knowledge libraries in Obsidian.">
+<title>Procurement L04 | Clean data and check spreadsheet analysis</title>
+<style>
+/* === EMBEDDED FONTS AND FIXED STAGE === */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(data:font/woff2;base64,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) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* ===========================================
+   FIXED 16:9 STAGE: MANDATORY BASE STYLES
+   Include this ENTIRE file in every presentation.
+   Slides are authored at 1920×1080 and scaled as a whole.
+   =========================================== */
+
+/* 1. Lock the browser viewport */
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    background: var(--stage-bg, #000);
+}
+
+/* 2. Full-window deck viewport */
+.deck-viewport {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    background: var(--stage-bg, #000);
+}
+
+/* 3. Fixed 16:9 design canvas.
+   JavaScript sets transform: translate(...) scale(...). */
+.deck-stage {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    transform-origin: 0 0;
+    background: var(--slide-bg, #fff);
+}
+
+/* 4. Slides stack inside the fixed stage.
+   Content must be laid out at 1920×1080, not reflowed per device. */
+.slide {
+    position: absolute;
+    inset: 0;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    display: block;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    background: var(--slide-bg, #fff);
+}
+
+.slide.active,
+.slide.visible {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+    z-index: 1;
+}
+
+/* 5. Keep media inside authored slide bounds */
+img,
+video,
+canvas,
+svg {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+/* 6. Presentation chrome stays outside the slide design system */
+.deck-controls {
+    position: fixed;
+    left: 50%;
+    bottom: 22px;
+    transform: translateX(-50%);
+    z-index: 1000;
+}
+
+/* 7. Print one fixed-size slide per page */
+@media print {
+    html,
+    body {
+        width: 1920px;
+        height: auto;
+        overflow: visible;
+        background: #fff;
+    }
+
+    .deck-viewport {
+        position: static;
+        overflow: visible;
+        background: #fff;
+    }
+
+    .deck-stage {
+        position: static;
+        width: auto;
+        height: auto;
+        transform: none !important;
+        background: none;
+    }
+
+    .slide {
+        position: relative;
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+        width: 1920px;
+        height: 1080px;
+        break-after: page;
+        page-break-after: always;
+    }
+
+    .slide:last-child {
+        break-after: auto;
+        page-break-after: auto;
+    }
+
+    .deck-controls {
+        display: none !important;
+    }
+}
+
+/* 8. Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.2s !important;
+    }
+}
+
+/* === SHARED TYPE, RHYTHM, AND STAGE === */
+:root {
+    --display: "Outfit", sans-serif;
+    --body: "Outfit", sans-serif;
+    --mono: "JetBrains Mono", monospace;
+    --stage-bg: #191b1f;
+    --slide-bg: #f7f5ef;
+    --fg: #1f2422;
+    --muted: #4b5550;
+    --accent: #4f315f;
+    --line: #bbb7ad;
+    --panel: #fdfbf4;
+    --answer-bg: #252832;
+    --answer-fg: #ffffff;
+    --edge: 112px;
+    --title-size: 82px;
+    --cover-size: 147px;
+    --body-size: 40px;
+    --note-size: 33px;
+    --radius: 0px;
+    --ease: cubic-bezier(.22,.65,.3,1);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { color: var(--fg); font-family: var(--body); }
+.slide { color: var(--fg); }
+h1,h2,h3,p,dl,dd,ol,pre { margin: 0; }
+h1, h2, h3 { font-family: var(--display); }
+b { font-weight: inherit; opacity: .75; }
+a { color: inherit; text-underline-offset: .14em; }
+:where(button,a,[contenteditable]):focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
+button {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+.deck-stage:focus { outline: none; }
+.mast,.foot {
+    position: absolute;
+    left: var(--edge);
+    right: var(--edge);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--muted);
+    font: 600 24px/1.1 var(--mono);
+    letter-spacing: .09em;
+    text-transform: uppercase;
+}
+.mast { top: 51px; padding-bottom: 22px; border-bottom: 2px solid var(--line); }
+.foot { bottom: 38px; padding-top: 16px; border-top: 2px solid var(--line); font-size: 21px; }
+
+/* === COVER LAYOUT === */
+.cover-inner {
+    position: absolute;
+    top: 152px;
+    right: var(--edge);
+    bottom: 132px;
+    left: var(--edge);
+    display: grid;
+    grid-template-columns: 1.46fr 1fr;
+    gap: 62px;
+    align-items: center;
+}
+.hero-copy { min-width: 0; }
+.cover h1 {
+    font-size: var(--cover-size);
+    font-weight: 750;
+    letter-spacing: -.059em;
+    line-height: .95;
+}
+.cover h1 span { display: block; }
+.cover .subject { margin-top: 38px; color: var(--muted); font-size: 35px; line-height: 1.18; }
+.cover .hook { margin-top: 26px; color: var(--accent); font-size: 33px; line-height: 1.2; font-weight: 600; }
+.cover-art { display: grid; gap: 20px; min-width: 0; }
+.art-row {
+    min-width: 0;
+    padding: 24px 30px;
+    display: grid;
+    gap: 10px;
+    align-content: center;
+    background: var(--panel);
+    border: 2px solid var(--line);
+    border-radius: var(--radius);
+}
+.art-row span { color: var(--muted); font: 650 25px/1.15 var(--mono); }
+.art-row strong { font: 700 48px/1.04 var(--display); }
+
+/* === BODY, CONCEPTS, DIAGRAMS, AND SOURCE LINKS === */
+.frame {
+    position: absolute;
+    top: 142px;
+    bottom: 115px;
+    left: var(--edge);
+    right: var(--edge);
+    display: flex;
+    flex-direction: column;
+    gap: 27px;
+}
+.slide-head h2 {
+    font-size: var(--title-size);
+    font-weight: 730;
+    line-height: .99;
+    letter-spacing: -.045em;
+}
+.slide-body {
+    flex: 1 1 0;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 27px;
+}
+.slide-body p {
+    font-size: var(--body-size);
+    line-height: 1.21;
+}
+.slide-body .lead { color: var(--muted); }
+.slide-body .prompt {
+    color: var(--accent);
+    font-weight: 650;
+    font-size: 40px;
+    line-height: 1.17;
+}
+.discussion .slide-body { justify-content: center; }
+.discussion .prompt { font-size: 57px; max-width: 1450px; }
+.panels, .definitions, .flow {
+    display: grid;
+    grid-template-columns: repeat(var(--columns), minmax(0,1fr));
+    gap: 23px;
+}
+.panel,.term {
+    min-width: 0;
+    background: var(--panel);
+    padding: 27px 31px;
+    border: 2px solid var(--line);
+    border-radius: var(--radius);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.panel-tag { color: var(--muted); font: 650 25px/1.15 var(--mono); letter-spacing: .035em; }
+.panel-title,.term dt {
+    font: 700 47px/1.04 var(--display);
+    letter-spacing: -.022em;
+}
+.slide-body .panel-detail { color: var(--muted); font-size: 35px; }
+.term dt { color: var(--accent); }
+.ste { display: grid; gap: 11px; }
+.slide-body .ste p { font-size: 37px; }
+.flow { list-style: none; padding: 0; gap: 21px; }
+.flow li {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    position: relative;
+    padding: 28px 20px;
+    background: var(--panel);
+    border: 2px solid var(--line);
+    border-top: 7px solid var(--accent);
+    border-radius: var(--radius);
+}
+.flow li + li::before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    border-top: 2px solid var(--accent);
+    left: -22px;
+    top: 48%;
+}
+.flow li strong { font: 700 39px/1.07 var(--display); letter-spacing: -.026em; }
+.slide-body .flow li p { font-size: 30px; color: var(--muted); }
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: var(--fg);
+    font-size: 32px;
+    line-height: 1.13;
+}
+.data-table :where(th,td) { text-align: left; padding: 15px 19px; border-bottom: 2px solid var(--line); overflow-wrap: break-word; }
+.data-table thead { background: var(--panel); color: var(--accent); }
+.data-table thead th { font-family: var(--mono); font-weight: 650; }
+.data-table tbody th { font-weight: 700; }
+.data-table .number { text-align: right; font-variant-numeric: tabular-nums; }
+.formula {
+    border: 2px solid var(--line);
+    border-left: 7px solid var(--accent);
+    background: var(--panel);
+    padding: 25px 33px;
+    border-radius: var(--radius);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font: 560 33px/1.24 var(--mono);
+}
+.source-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 74px; }
+.source-columns section { min-width: 0; }
+.source-columns h3 { color: var(--accent); font-size: 42px; }
+.source-columns ul { padding-left: 37px; margin: 12px 0 20px; font-size: 31px; line-height: 1.24; }
+.source-columns li { margin-block: 8px; }
+.source-columns p { color: var(--muted); font-size: 29px; }
+
+/* === MODEL ANSWERS AND ENTRANCE MOTION === */
+.qa-strip {
+    flex: 0 0 auto;
+    display: grid;
+    align-items: start;
+    grid-template-columns: 210px minmax(0,1fr);
+    gap: 20px;
+    min-height: 118px;
+}
+.answer-toggle {
+    padding: 18px 15px;
+    min-height: 64px;
+    border: 2px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--panel);
+    color: var(--fg);
+    font: 700 25px/1 var(--body);
+}
+.answer-toggle:hover, .answer-toggle[aria-expanded="true"] { background: var(--answer-bg); color: var(--answer-fg); border-color: transparent; }
+.answer {
+    min-width: 0;
+    padding: 17px 24px;
+    border-radius: var(--radius);
+    background: var(--answer-bg);
+    color: var(--answer-fg);
+    font-size: var(--note-size);
+    line-height: 1.16;
+    display: grid;
+    gap: 6px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(8px);
+    transition: opacity .2s ease, transform .2s var(--ease), visibility .2s;
+}
+.answer.is-open { opacity: 1; visibility: visible; pointer-events: auto; transform: none; }
+.reveal { opacity: 0; transform: translateY(20px); }
+.slide.active .reveal { opacity: 1; transform: none; transition: opacity .33s ease, transform .42s var(--ease); }
+.slide.active .slide-body, .cover.active .cover-art { transition-delay: .075s; }
+.slide.active .qa-strip { transition-delay: .13s; }
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+    .reveal,.answer { transform: none !important; }
+}
+
+/* === VIEWPORT CONTROLS, NOTES, AND TEXT EDITING === */
+.deck-controls {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    padding: 5px;
+    border: 1px solid #525760;
+    border-radius: 9px;
+    background: #171a20;
+    color: #f5f6f7;
+    bottom: max(11px, env(safe-area-inset-bottom));
+    font: 600 15px/1.1 var(--body);
+    white-space: nowrap;
+}
+.deck-controls button, .notes-dialog button, .edit-ui button {
+    border: 1px solid transparent;
+    border-radius: 5px;
+    padding: 6px 10px;
+    min-width: 34px;
+    min-height: 33px;
+    background: #272b34;
+    color: #f5f6f7;
+    font-size: 15px;
+}
+.deck-controls button:hover,.notes-dialog button:hover,.edit-ui button:hover { background: #3f4551; }
+.deck-controls button:disabled { opacity: .42; cursor: default; }
+.deck-controls button[data-nav] { font-size: 25px; padding-block: 0; }
+.page-status { min-width: 60px; text-align: center; font-variant-numeric: tabular-nums; }
+.notes-dialog {
+    width: min(760px, calc(100vw - 24px));
+    max-height: min(82vh, 800px);
+    overflow: auto;
+    overscroll-behavior: contain;
+    padding: 0;
+    border: 1px solid #535761;
+    border-radius: 10px;
+    background: #faf9f6;
+    color: #181b20;
+    font: 400 17px/1.48 var(--body);
+}
+.notes-dialog::backdrop { background: rgba(18,19,25,.76); }
+.notes-dialog header {
+    position: sticky; top: 0;
+    display: flex; align-items: start; justify-content: space-between; gap: 14px;
+    padding: 16px 22px; border-bottom: 1px solid #c9c7c2;
+    background: #faf9f6;
+}
+.notes-dialog h2 { font-size: 24px; line-height: 1.12; }
+.notes-dialog .notes-body { padding: 18px 22px 23px; display: grid; gap: 12px; }
+.notes-dialog ul { margin: 0; padding-left: 22px; }
+.edit-hotzone { position: fixed; inset: 0 auto auto 0; width: 42px; height: 42px; z-index: 1001; }
+.edit-ui {
+    visibility: hidden; position: fixed; top: 8px; left: 8px; z-index: 1002;
+    display: flex; gap: 6px; padding: 5px; border-radius: 8px; background: #171a20;
+}
+.edit-ui.show,.edit-ui.is-editing,.edit-ui:focus-within { visibility: visible; }
+[data-edit][contenteditable] { outline: 2px dashed currentColor; outline-offset: 3px; cursor: text; }
+@media print {
+    .edit-hotzone,.edit-ui,.notes-dialog { display: none !important; }
+    .reveal { opacity: 1 !important; transform: none !important; }
+    .slide { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+/* === TERMINAL GREEN === */
+.terminal {
+    --display: "JetBrains Mono", monospace;
+    --body: "JetBrains Mono", monospace;
+    --mono: "JetBrains Mono", monospace;
+    --stage-bg: #090e12; --slide-bg: #0d1117; --fg: #edf6ef; --muted: #acc2b5;
+    --line: #365447; --accent: #72ef9a; --panel: #121d1a;
+    --answer-bg: #153d2b; --answer-fg: #e8fff0;
+    --cover-size: 100px; --title-size: 70px; --body-size: 36px; --note-size: 29px;
+}
+.terminal .slide {
+    background-image: repeating-linear-gradient(180deg,rgba(145,255,172,.032) 0 1px,transparent 1px 8px);
+}
+.terminal .mast { border-bottom-style: dashed; }
+.terminal .mast span:last-child, .terminal .cover h1 span:last-child { color: var(--accent); }
+.terminal .cover-inner { grid-template-columns: 1.72fr 1fr; }
+.terminal .cover h1 { letter-spacing: -.07em; }
+.terminal .cover h1 span:last-child::after {
+    content: "";
+    display: inline-block;
+    margin-left: 17px;
+    width: 24px; height: .75em;
+    background: var(--accent);
+    animation: terminal-cursor 1.65s step-end 2;
+}
+@keyframes terminal-cursor { 50% { opacity: 0; } }
+.terminal .cover-art { gap: 0; padding: 12px 30px; border: 2px dashed var(--line); background: var(--panel); }
+.terminal .art-row { border: 0; border-bottom: 2px solid var(--line); padding: 30px 0; }
+.terminal .art-row:last-child { border: 0; }
+.terminal .art-row strong { color: var(--accent); font-size: 38px; }
+.terminal .frame { gap: 22px; }
+.terminal .panel,.terminal .term { border-style: dashed; }
+.terminal .panel-title, .terminal .term dt { font-size: 38px; }
+.terminal .panel-detail, .terminal .slide-body .ste p { font-size: 32px; }
+.terminal .flow li strong { font-size: 35px; }
+.terminal .formula { color: var(--accent); }
+.terminal .data-table { font-size: 28px; }
+.terminal .data-table :where(th,td) { padding: 13px 15px; }
+.terminal .emphasis { background-color: #10251d; }
+.terminal .source-columns ul { font-size: 29px; margin-block: 10px 14px; }
+</style>
+</head>
+<body>
+<!-- === SLIDE STAGE === -->
+<div class="deck-viewport"><main id="deckStage" class="deck-stage" aria-label="Procurement L04" tabindex="-1">
+<section id="cover" class="slide cover active visible" aria-labelledby="cover-title" aria-hidden="false"><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>L04</span></header><div class="cover-inner"><div class="hero-copy reveal"><h1 id="cover-title"><span data-edit>Clean the data.</span><span data-edit>Check the total.</span></h1><p class="subject" data-edit>Clean data and check spreadsheet analysis</p><p class="hook" data-edit>Can you explain every change to the raw data?</p></div><div class="cover-art reveal" aria-label="Key lesson concepts"><div class="art-row"><span data-edit>Source table</span><strong data-edit>30 rows</strong></div><div class="art-row"><span data-edit>Work table</span><strong data-edit>Same 30 row IDs</strong></div><div class="art-row"><span data-edit>Summary</span><strong data-edit>Included rows only</strong></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 1 of 19">01 / 19</span></footer><template class="presenter-note"><p>This is the last R0 lesson. The data set is independent of the later Northstar framework orders. Ask learners to keep the raw file, source cards and working copy open, and leave the model closed until feedback.</p><p>The source lesson has 300 minutes. Use 60 minutes to read and explain, 60 to analyze, 120 to practice, 30 for feedback, and 30 to revise and explain.</p><p>Use A to show or hide a model answer. Use N to open the instructor notes. Ask learners to give their answer before you show the model.</p></template></section>
+<!-- === SLIDE-02 === -->
+<section id="slide-02" class="slide discussion" aria-labelledby="slide-02-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Recall</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-02-title" data-edit>Can a correct formula give a wrong result?</h2></header><div class="slide-body reveal"><p class="lead" data-edit>Two computers at USD 700 each. Apply a 2% goods discount. Add USD 20 delivery.</p><p class="prompt" data-edit>What is the net amount? What if the quantity unit is wrong?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-02">Show answer</button><div id="answer-slide-02" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>2 × 700 × 0.98 + 20 = USD 1,392.</p><p data-edit>Check: 2 × 686 + 20 = USD 1,392. A wrong unit can change the result.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 2 of 19">02 / 19</span></footer><template class="presenter-note"><p>Retrieval · 15 minutes. Ask for the discount base, the pack-to-each distinction and the FX direction from L01–L03. Ask learners why a net subtotal does not show when cash will leave.</p></template></section>
+<!-- === SLIDE-03 === -->
+<section id="slide-03" class="slide blocks emphasis" aria-labelledby="slide-03-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Open the case</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-03-title" data-edit>What did the cleanup hide?</h2></header><div class="slide-body reveal"><div class="panels" style="--columns:2"><div class="panel"><span class="panel-tag" data-edit>Dana needs a subtotal</span><strong class="panel-title" data-edit>30 raw rows</strong><p class="panel-detail" data-edit>The file includes price text, blanks and a credit.</p></div><div class="panel"><span class="panel-tag" data-edit>A colleague works fast</span><strong class="panel-title" data-edit>Delete repeats</strong><p class="panel-detail" data-edit>Replace blanks with zero. Apply PACK5 to all keyboard rows.</p></div></div><p class="prompt" data-edit>Which facts or records could this approach hide?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-03">Show answer</button><div id="answer-slide-03" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>It can remove D24, the valid second line of T023.</p><p data-edit>It can hide the unknown unit in D28 and the missing price in D29.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 3 of 19">03 / 19</span></footer><template class="presenter-note"><p>Opening problem · 20 minutes. Use the raw CSV and source cards. Ask learners to identify one correction that needs evidence and one record that must remain unchanged before they open the model.</p></template></section>
+<!-- === SLIDE-04 === -->
+<section id="slide-04" class="slide concepts" aria-labelledby="slide-04-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Define the row</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-04-title" data-edit>What does one row show?</h2></header><div class="slide-body reveal"><dl class="definitions" style="--columns:2"><div class="term"><dt data-edit>Grain</dt><dd class="ste"><p data-edit>The grain gives the unit of analysis for a row.</p><p data-edit>In this data set, one row contains one transaction line.</p></dd></div><div class="term"><dt data-edit>Candidate key</dt><dd class="ste"><p data-edit>A candidate key uses data fields to find possible duplicate lines.</p><p data-edit>For this check, use the supplier ID, transaction ID and item ID.</p></dd></div></dl><p class="prompt" data-edit>Why can two rows have transaction ID T023?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-04">Show answer</button><div id="answer-slide-04" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>D23 has the PC line. D24 has the KB line. Keep both lines.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 4 of 19">04 / 19</span></footer><template class="presenter-note"><p>Use the raw row ID to return to the source. The candidate key uses normalized, source-supported identifiers. It is a screening rule for the export, with a separate investigation for invoice duplicates in L10.</p></template></section>
+<!-- === SLIDE-05 === -->
+<section id="slide-05" class="slide concepts" aria-labelledby="slide-05-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Set the statuses</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-05-title" data-edit>Three decisions for a row</h2></header><div class="slide-body reveal"><dl class="definitions" style="--columns:3"><div class="term"><dt data-edit>Include</dt><dd class="ste"><p data-edit>If the source record gives the necessary data, add the transaction line to the subtotal.</p></dd></div><div class="term"><dt data-edit>Hold</dt><dd class="ste"><p data-edit>If a necessary value is unknown, keep the transaction line on hold.</p></dd></div><div class="term"><dt data-edit>Exclude duplicate</dt><dd class="ste"><p data-edit>The source record shows a copy of the same transaction line in the data export.</p></dd></div></dl><p class="prompt" data-edit>What should the dependent calculation show on a held row?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-05">Show answer</button><div id="answer-slide-05" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>Leave the dependent value blank. Use zero only when the source gives a value of zero.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 5 of 19">05 / 19</span></footer><template class="presenter-note"><p>The model uses INCLUDE, HOLD and EXCLUDE_DUPLICATE. Include is limited to the analytical subtotal. All three statuses retain the source row. D30 is a confirmed re-export of D01.</p></template></section>
+<!-- === SLIDE-06 === -->
+<section id="slide-06" class="slide sequence" aria-labelledby="slide-06-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Preserve and correct</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-06-title" data-edit>Start with the original file</h2></header><div class="slide-body reveal"><ol class="flow" style="--columns:6"><li><strong data-edit>Preserve</strong><p data-edit>Keep 30 raw IDs</p></li><li><strong data-edit>Examine</strong><p data-edit>Find unusual values</p></li><li><strong data-edit>Check</strong><p data-edit>Read the source cards</p></li><li><strong data-edit>Record</strong><p data-edit>Keep the old and new values</p></li><li><strong data-edit>Calculate</strong><p data-edit>Use included lines</p></li><li><strong data-edit>Reconcile</strong><p data-edit>Check counts and totals</p></li></ol><p class="prompt" data-edit>What belongs in the correction record?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-06">Show answer</button><div id="answer-slide-06" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>Record the row ID, field, old and new values, source, reason, author and version.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 6 of 19">06 / 19</span></footer><template class="presenter-note"><p>Analysis · 25 minutes. Use the Knowledge Library guidance on preserving the snapshot, checking uniqueness and unmatched values, and reconciling back to the same raw revision. Sketch the working sheet and decide who can confirm an unknown value.</p></template></section>
+<!-- === SLIDE-07 === -->
+<section id="slide-07" class="slide tabular" aria-labelledby="slide-07-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Preserve and correct</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-07-title" data-edit>When can you change a blank?</h2></header><div class="slide-body reveal"><table class="data-table"><colgroup><col style="width:14%"><col style="width:32%"><col style="width:54%"></colgroup><thead><tr><th scope="col" data-edit>Row</th><th scope="col" data-edit>Raw value</th><th scope="col" data-edit>Source decision</th></tr></thead><tbody><tr><th scope="row" data-edit>D09</th><td data-edit>Currency is blank</td><td data-edit>SR09 confirms USD</td></tr><tr><th scope="row" data-edit>D11</th><td data-edit>11/04/26</td><td data-edit>SR11 confirms November 4, 2026</td></tr><tr><th scope="row" data-edit>D29</th><td data-edit>Price is blank</td><td data-edit>SR29 gives no price</td></tr></tbody></table><p class="prompt" data-edit>Which rows can you correct now?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-07">Show answer</button><div id="answer-slide-07" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>Record USD for D09 and 2026-11-04 for D11. Keep D29 on hold.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 7 of 19">07 / 19</span></footer><template class="presenter-note"><p>Ask learners to describe the old and new values for D09. The other supported corrections are D03, D05, D07, D13, D15, D17, D19, D25 and D26. The L04 change log records 11 field corrections in total.</p></template></section>
+<!-- === SLIDE-08 === -->
+<section id="slide-08" class="slide blocks" aria-labelledby="slide-08-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Preserve and correct</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-08-title" data-edit>A credit keeps its minus sign</h2></header><div class="slide-body reveal"><div class="panels" style="--columns:3"><div class="panel"><span class="panel-tag" data-edit>D21</span><strong class="panel-title" data-edit>−1 month</strong><p class="panel-detail" data-edit>SR21 confirms a credit at USD 1,200 per month.</p></div><div class="panel"><span class="panel-tag" data-edit>D17</span><strong class="panel-title" data-edit>5 means 5%</strong><p class="panel-detail" data-edit>SR17 confirms a whole-percent field.</p></div><div class="panel"><span class="panel-tag" data-edit>D28</span><strong class="panel-title" data-edit>2 UNIT</strong><p class="panel-detail" data-edit>SR28 gives no confirmed pack contents.</p></div></div><p class="prompt" data-edit>What amounts can the analysis use?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-08">Show answer</button><div id="answer-slide-08" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>D21 contributes −USD 1,200. D17 uses 5 ÷ 100. Keep D28 out of the included subtotal.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 8 of 19">08 / 19</span></footer><template class="presenter-note"><p>D28’s nominal extension is 2 × 50 = USD 100 as entered. The unit still lacks confirmation. The master PACK5 factor cannot prove what the source meant. A credit can be a valid negative quantity and amount.</p></template></section>
+<!-- === SLIDE-09 === -->
+<section id="slide-09" class="slide concepts" aria-labelledby="slide-09-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Check the mapping</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-09-title" data-edit>Check the key before the lookup</h2></header><div class="slide-body reveal"><dl class="definitions" style="--columns:2"><div class="term"><dt data-edit>Master data</dt><dd class="ste"><p data-edit>Master data gives the approved values for an item or a supplier.</p></dd></div><div class="term"><dt data-edit>Exact lookup</dt><dd class="ste"><p data-edit>An exact lookup finds a record with the same key.</p><p data-edit>If the master table has 2 records with the same key, examine the 2 records.</p></dd></div></dl><pre class="formula" data-edit>=XLOOKUP(D2,Suppliers!$A$2:$A$4,Suppliers!$B$2:$B$4,&quot;UNMAPPED&quot;,0)</pre><p class="prompt" data-edit>What can a first match hide?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-09">Show answer</button><div id="answer-slide-09" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>A second master row with the same key. Check that the master key is unique.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 9 of 19">09 / 19</span></footer><template class="presenter-note"><p>The formula uses the Work layout in the lesson. Check the purchase unit against the source before using the base factor. For an older Excel edition, use the supplied exact VLOOKUP with FALSE or work from the master table by hand. Keep unmapped values visible.</p></template></section>
+<!-- === SLIDE-10 === -->
+<section id="slide-10" class="slide sequence" aria-labelledby="slide-10-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Build the formula</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-10-title" data-edit>Calculate net USD for included rows</h2></header><div class="slide-body reveal"><ol class="flow" style="--columns:4"><li><strong data-edit>F2 × H2</strong><p data-edit>Quantity × purchase-unit price</p></li><li><strong data-edit>1 − J2/100</strong><p data-edit>Apply goods discount</p></li><li><strong data-edit>+ K2</strong><p data-edit>Add delivery</p></li><li><strong data-edit>× P2</strong><p data-edit>Convert to USD</p></li></ol><pre class="formula" data-edit>=IF(M2=&quot;INCLUDE&quot;,ROUND((F2*H2*(1-J2/100)+K2)*P2,2),&quot;&quot;)</pre><p class="prompt" data-edit>Why do you use the pack price once per pack?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-10">Show answer</button><div id="answer-slide-10" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>The purchase quantity and price use the same unit. Use the factor only for the base quantity.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 10 of 19">10 / 19</span></footer><template class="presenter-note"><p>Work columns use F quantity, H price, J whole discount percent, K delivery, M status, and P USD per currency unit. Q holds net USD. O gives base quantity as F × T only for included rows. Check references in the first, middle and last filled rows.</p></template></section>
+<!-- === SLIDE-11 === -->
+<section id="slide-11" class="slide blocks" aria-labelledby="slide-11-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Work the rows</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-11-title" data-edit>D08 uses two different conversions</h2></header><div class="slide-body reveal"><div class="panels" style="--columns:2"><div class="panel"><span class="panel-tag" data-edit>Money</span><strong class="panel-title" data-edit>1 pack at EUR 45</strong><p class="panel-detail" data-edit>The dataset rate is USD 1.10 per EUR.</p></div><div class="panel"><span class="panel-tag" data-edit>Quantity</span><strong class="panel-title" data-edit>1 PACK5</strong><p class="panel-detail" data-edit>Each pack contains 5 keyboards.</p></div></div><p class="prompt" data-edit>What are the net USD and the base quantity?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-11">Show answer</button><div id="answer-slide-11" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>1 × EUR 45 × 1.10 = USD 49.50.</p><p data-edit>1 pack × 5 keyboards per pack = 5 keyboards.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 11 of 19">11 / 19</span></footer><template class="presenter-note"><p>Point to FX-DATA-01. Use the exchange rate for this dataset only. USD 49.50 is higher than EUR 45 as a numeric amount because the multiplier is 1.10. A second pack factor on the price is an error.</p></template></section>
+<!-- === SLIDE-12 === -->
+<section id="slide-12" class="slide tabular" aria-labelledby="slide-12-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Work the rows</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-12-title" data-edit>Check discounts and credit by hand</h2></header><div class="slide-body reveal"><table class="data-table"><colgroup><col style="width:12%"><col style="width:48%"><col style="width:40%"></colgroup><thead><tr><th scope="col" data-edit>Row</th><th scope="col" data-edit>Inputs</th><th scope="col" data-edit>Check</th></tr></thead><tbody><tr><th scope="row" data-edit>D01</th><td data-edit>2 × USD 700; 2% discount; USD 20 delivery</td><td data-edit>2 × 686 + 20 = USD 1,392</td></tr><tr><th scope="row" data-edit>D17</th><td data-edit>2 packs × USD 50; 5% discount</td><td data-edit>100 − 5 = USD 95</td></tr><tr><th scope="row" data-edit>D21</th><td data-edit>Credit for one month at USD 1,200</td><td data-edit>−1 × 1,200 = −USD 1,200</td></tr></tbody></table><p class="prompt" data-edit>What does D17 give if 0.05 is in the whole-percent field?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-12">Show answer</button><div id="answer-slide-12" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>The formula gives USD 99.95. SR17 requires the value 5, which gives USD 95.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 12 of 19">12 / 19</span></footer><template class="presenter-note"><p>Recalculate each example independently. Keep the physical quantity and money calculations separate. D01 has a USD 28 goods discount. D17 contains 10 keyboards after the base conversion.</p></template></section>
+<!-- === SLIDE-13 === -->
+<section id="slide-13" class="slide concepts" aria-labelledby="slide-13-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Summarize</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-13-title" data-edit>Make two totals agree</h2></header><div class="slide-body reveal"><dl class="definitions" style="--columns:3"><div class="term"><dt data-edit>SUMIFS</dt><dd class="ste"><p data-edit>SUMIFS adds the values for records with the specified conditions.</p></dd></div><div class="term"><dt data-edit>PivotTable</dt><dd class="ste"><p data-edit>A PivotTable shows totals for groups of records.</p></dd></div><div class="term"><dt data-edit>Reconciliation</dt><dd class="ste"><p data-edit>A reconciliation compares results from the same records.</p><p data-edit>If the results are different, find the cause.</p></dd></div></dl><p class="prompt" data-edit>What filters and value setting should the table use?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-13">Show answer</button><div id="answer-slide-13" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>Use INCLUDE, supplier in Rows, item in Columns and Sum of net_USD.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 13 of 19">13 / 19</span></footer><template class="presenter-note"><p>Set the supplier and INCLUDE criteria on the net USD column for SUMIFS. For S01 use =SUMIFS($Q$2:$Q$31,$D$2:$D$31,&quot;S01&quot;,$M$2:$M$31,&quot;INCLUDE&quot;). To group manually, allocate every included amount to its supplier and item. Check types if a PivotTable shows Count and refresh after changing the data.</p></template></section>
+<!-- === SLIDE-14 === -->
+<section id="slide-14" class="slide tabular" aria-labelledby="slide-14-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Summarize</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-14-title" data-edit>What does the subtotal cover?</h2></header><div class="slide-body reveal"><table class="data-table"><colgroup><col style="width:29%"><col style="width:16%"><col style="width:16%"><col style="width:17%"><col style="width:22%"></colgroup><thead><tr><th scope="col" data-edit>Supplier</th><th scope="col" data-edit class="number">PC</th><th scope="col" data-edit class="number">KB</th><th scope="col" data-edit class="number">CLN</th><th scope="col" data-edit class="number">Total USD</th></tr></thead><tbody><tr><th scope="row" data-edit>S01 Cedar Devices</th><td data-edit class="number">7,580.00</td><td data-edit class="number">50.00</td><td data-edit class="number">0.00</td><td data-edit class="number">7,630.00</td></tr><tr><th scope="row" data-edit>S02 ClearPath Cleaning</th><td data-edit class="number">0.00</td><td data-edit class="number">0.00</td><td data-edit class="number">6,000.00</td><td data-edit class="number">6,000.00</td></tr><tr><th scope="row" data-edit>S03 Keyline Accessories</th><td data-edit class="number">0.00</td><td data-edit class="number">803.50</td><td data-edit class="number">0.00</td><td data-edit class="number">803.50</td></tr><tr><th scope="row" data-edit>Item totals</th><td data-edit class="number">7,580.00</td><td data-edit class="number">853.50</td><td data-edit class="number">6,000.00</td><td data-edit class="number">14,433.50</td></tr></tbody></table><p class="prompt" data-edit>Which quantity totals must you report separately?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-14">Show answer</button><div id="answer-slide-14" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>11 computers, 85 keyboards and 5 net cleaning months.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 14 of 19">14 / 19</span></footer><template class="presenter-note"><p>Show this worked summary after learners try a reconciliation. 27 INCLUDE plus 2 HOLD plus 1 EXCLUDE_DUPLICATE equals 30. D28 and D29 contribute no amounts. Count groups and add supplier, item and row totals independently. Never add incompatible physical units. The subtotal is neither a complete ledger total nor a payment decision.</p></template></section>
+<!-- === SLIDE-15 === -->
+<section id="slide-15" class="slide blocks" aria-labelledby="slide-15-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Guided practice</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-15-title" data-edit>Build the first eight work rows</h2></header><div class="slide-body reveal"><div class="panels" style="--columns:3"><div class="panel"><span class="panel-tag" data-edit>D01</span><strong class="panel-title" data-edit>Start with a check</strong><p class="panel-detail" data-edit>Work the formula and compare with a manual result.</p></div><div class="panel"><span class="panel-tag" data-edit>D03 / D05 / D07</span><strong class="panel-title" data-edit>Check the source</strong><p class="panel-detail" data-edit>Record each change.</p></div><div class="panel"><span class="panel-tag" data-edit>D08</span><strong class="panel-title" data-edit>Calculate both outputs</strong><p class="panel-detail" data-edit>Check the base quantity and net USD.</p></div></div><p class="prompt" data-edit>Which IDs must still be in the work table?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-15">Show answer</button><div id="answer-slide-15" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>Keep all eight IDs. For the full exercise, keep D01 through D30.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 15 of 19">15 / 19</span></footer><template class="presenter-note"><p>Guided practice · 45 minutes. Start with D01, then use the answers and source cards for D03/D05/D07 as feedback. Confirm that D08 returns USD 49.50. Record a candidate key and an issue list without deleting rows.</p></template></section>
+<!-- === SLIDE-16 === -->
+<section id="slide-16" class="slide sequence" aria-labelledby="slide-16-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Independent practice</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-16-title" data-edit>Finish the 30-row review</h2></header><div class="slide-body reveal"><ol class="flow" style="--columns:4"><li><strong data-edit>D09–D30</strong><p data-edit>Check and classify</p></li><li><strong data-edit>Summary</strong><p data-edit>Supplier and item totals</p></li><li><strong data-edit>Check</strong><p data-edit>Recount and recalculate</p></li><li><strong data-edit>Handover</strong><p data-edit>State the limits</p></li></ol><p class="prompt" data-edit>Which two facts do you need from the source owner?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-16">Show answer</button><div id="answer-slide-16" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>Ask for D28’s purchase-unit contents and D29’s price. Keep both holds until evidence arrives.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 16 of 19">16 / 19</span></footer><template class="presenter-note"><p>Independent practice · 55 minutes. Allow 25 minutes for source decisions, 15 for calculations and 15 for checks and memo. Submit raw copy, work file, change log, summary, separate quantities, D01/D17/D21 hand checks and data-quality handover. A workbook preserves formulas. A CSV can hold the values.</p></template></section>
+<!-- === SLIDE-17 === -->
+<section id="slide-17" class="slide discussion emphasis" aria-labelledby="slide-17-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Changed case</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-17-title" data-edit>Dana asks you to finish today</h2></header><div class="slide-body reveal"><p class="lead" data-edit>Use PACK5 for D28. Copy 700 into D29. Remove the credit. Delete the repeated T023 line.</p><p class="prompt" data-edit>What will you keep? What will you refer for confirmation?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-17">Show answer</button><div id="answer-slide-17" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>Keep the D21 credit and both T023 item lines. Keep D28 and D29 on hold.</p><p data-edit>Report the checked subtotal and ask the source owner for the unit and price.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 17 of 19">17 / 19</span></footer><template class="presenter-note"><p>Exception · 20 minutes. Check the effects independently. Dropping D21 gives USD 15,633.50. Adding D30 again gives USD 15,825.50. Dropping D24 gives USD 14,383.50. Discuss how a completed analysis can have unresolved source facts.</p></template></section>
+<!-- === SLIDE-18 === -->
+<section id="slide-18" class="slide blocks" aria-labelledby="slide-18-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Feedback and revision</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-18-title" data-edit>Can another person repeat your result?</h2></header><div class="slide-body reveal"><div class="panels" style="--columns:2"><div class="panel"><span class="panel-tag" data-edit>Feedback</span><strong class="panel-title" data-edit>Compare v0.1</strong><p class="panel-detail" data-edit>Check each source decision and each subtotal.</p></div><div class="panel"><span class="panel-tag" data-edit>Revision</span><strong class="panel-title" data-edit>Save v0.2</strong><p class="panel-detail" data-edit>Record old and new values. Update the affected totals.</p></div></div><p class="prompt" data-edit>Why are 27 included lines different from 27 payable invoices?</p></div><div class="qa-strip reveal"><button class="answer-toggle" type="button" aria-keyshortcuts="A" aria-expanded="false" aria-controls="answer-slide-18">Show answer</button><div id="answer-slide-18" class="answer" role="region" aria-label="Answer" aria-hidden="true" inert><p data-edit>The subtotal uses 27 supported export lines. Payment requires separate invoice and authority checks.</p></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 18 of 19">18 / 19</span></footer><template class="presenter-note"><p>Feedback · 30 minutes; revision · 30 minutes. Score source corrections 5, disposition and traceability 5, calculations 6, judgment 4. Target 16/20 with critical errors corrected. Ask for a two-minute explanation. L05 puts the records inside the procurement lifecycle.</p></template></section>
+<!-- === SLIDE-19 === -->
+<section id="slide-19" class="slide references" aria-labelledby="slide-19-title" aria-hidden="true" inert><header class="mast"><span>Procurement <b>/</b> Part A <b>/</b> R0</span><span>Sources</span></header><div class="frame"><header class="slide-head reveal"><h2 id="slide-19-title" data-edit>Open the data and the source records</h2></header><div class="slide-body reveal"><div class="source-columns"><section><h3>Learning Library</h3><ul><li><a href="obsidian://open?vault=Procurement%20Learning%20Vault&amp;file=20_Study%2FLessons%2FL04.md">Lesson plan</a></li><li><a href="obsidian://open?vault=Procurement%20Learning%20Vault&amp;file=Sources%2FPart_A_Learning_Library%2F02_R0%2FL04_lesson.md">Lesson v1.0</a></li><li><a href="obsidian://open?vault=Procurement%20Learning%20Vault&amp;file=Sources%2FPart_A_Learning_Library%2F06_datasets%2Fpractice_transactions_raw.csv">Raw transaction history</a></li><li><a href="obsidian://open?vault=Procurement%20Learning%20Vault&amp;file=Sources%2FPart_A_Learning_Library%2F06_datasets%2Fdata_dictionary.md">Data dictionary</a></li><li><a href="obsidian://open?vault=Procurement%20Learning%20Vault&amp;file=Sources%2FPart_A_Learning_Library%2F06_datasets%2Ftransaction_source_notes.md">Transaction source cards</a></li><li><a href="obsidian://open?vault=Procurement%20Learning%20Vault&amp;file=Sources%2FPart_A_Learning_Library%2F06_datasets%2Fitem_master.csv">Item master</a></li><li><a href="obsidian://open?vault=Procurement%20Learning%20Vault&amp;file=Sources%2FPart_A_Learning_Library%2F06_datasets%2Fsupplier_master.csv">Supplier master</a></li><li><a href="obsidian://open?vault=Procurement%20Learning%20Vault&amp;file=Sources%2FPart_A_Learning_Library%2F06_datasets%2Ffx_rates.csv">Dataset exchange rates</a></li><li><a href="obsidian://open?vault=Procurement%20Learning%20Vault&amp;file=Sources%2FPart_A_Learning_Library%2F07_templates%2FT01_quotes_and_data_quality.md">T01 data-quality form</a></li></ul></section><section><h3>Knowledge Library</h3><ul><li><a href="obsidian://open?vault=Procurement%20Knowledge%20Vault&amp;file=10_Knowledge%2FKeep%20raw%20data%20and%20reconcile%20a%20clean%20analysis.md">Keep raw data and reconcile a clean analysis</a></li><li><a href="obsidian://open?vault=Procurement%20Knowledge%20Vault&amp;file=10_Knowledge%2FDefine%20the%20spend%20question%20and%20control%20total.md">Define the spend question and control total</a></li></ul><h3>Writing standard</h3><ul><li><a href="https://www.asd-ste100.org/about_STE.html">ASD-STE100 Issue 9</a></li></ul><p>Open instructor notes for the worked sources.</p></section></div></div></div><footer class="foot"><span>Northstar <b>/</b> Simulated case</span><span aria-label="Slide 19 of 19">19 / 19</span></footer><template class="presenter-note"><p>The data-workflow explanation uses the Knowledge Library’s raw-preservation and reconciliation notes. Read them with L04 v1.0. The standard reference supports the concept explanations.</p><h3>Feedback sources</h3><ul><li><a href="obsidian://open?vault=Procurement%20Learning%20Vault&amp;file=Sources%2FPart_A_Learning_Library%2F02_R0%2FL04_solutions.md">Worked solutions</a></li><li><a href="obsidian://open?vault=Procurement%20Learning%20Vault&amp;file=Sources%2FPart_A_Learning_Library%2F02_R0%2FL04_transactions_model.csv">Model transactions</a></li><li><a href="obsidian://open?vault=Procurement%20Learning%20Vault&amp;file=Sources%2FPart_A_Learning_Library%2F02_R0%2FL04_change_log_model.csv">Model change log</a></li></ul><p>Open the worked solutions after you save your own work.</p></template></section>
+</main></div>
+<!-- === PRESENTER UI === -->
+<nav class="deck-controls" aria-label="Presentation controls"><button type="button" data-nav="prev" aria-label="Previous slide" title="Previous slide (←)" disabled>‹</button><span class="page-status" id="pageStatus" aria-live="polite">1 / 19</span><button type="button" data-nav="next" aria-label="Next slide" title="Next slide (→ or Space)">›</button><button type="button" id="notesButton" aria-keyshortcuts="N" title="Instructor notes (N)">Notes</button><button type="button" id="fullscreenButton" aria-keyshortcuts="F" title="Full screen (F)" aria-label="Full screen">⛶</button></nav><dialog class="notes-dialog" id="notes" aria-labelledby="notesTitle"><header><h2 id="notesTitle">Instructor notes</h2><button type="button" autofocus>Close</button></header><div class="notes-body"></div></dialog><div class="edit-hotzone" aria-hidden="true"></div><div class="edit-ui"><button type="button" id="editToggle" aria-keyshortcuts="E" aria-pressed="false" title="Edit slide text (E)">Edit text</button><button type="button" id="saveDeck" title="Download edited HTML (Ctrl+S)" hidden>Download HTML</button></div>
+<script type="text/plain" id="font-licenses">
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+
+This license is copied below, and is also available with a FAQ at: https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+</script>
+<script>
+
+/* === PRESENTATION CONTROLLER === */
+class SlidePresentation {
+    constructor() {
+        this.stage = document.getElementById('deckStage');
+        this.viewport = document.querySelector('.deck-viewport');
+        this.slides = [...this.stage.querySelectorAll('.slide')];
+        this.previous = document.querySelector('[data-nav="prev"]');
+        this.next = document.querySelector('[data-nav="next"]');
+        this.pageStatus = document.getElementById('pageStatus');
+        this.notes = document.getElementById('notes');
+        this.notesButton = document.getElementById('notesButton');
+        this.fullscreenButton = document.getElementById('fullscreenButton');
+        this.editUI = document.querySelector('.edit-ui');
+        this.editToggle = document.getElementById('editToggle');
+        this.saveDeck = document.getElementById('saveDeck');
+        this.editables = this.slides.flatMap(slide => [...slide.querySelectorAll('[data-edit]')].map((node, index) => {
+            node.dataset.editKey = slide.id + '.' + index;
+            return node;
+        }));
+        this.storageKey = 'procurements.l04.en.v1/' + location.pathname;
+        this.editing = false;
+        this.current = 0;
+        this.wheelTime = -Infinity;
+        this.touchStart = null;
+        this.edits = this.readEdits();
+        this.editables.forEach(node => {
+            const stored = this.edits[node.dataset.editKey];
+            if (typeof stored === 'string') node.textContent = stored;
+        });
+        this.bindNavigation();
+        this.bindEditor();
+        this.scaleStage();
+        this.go(0);
+    }
+
+    /* === ONE TRANSFORM FOR THE FIXED 1920 × 1080 STAGE === */
+    scaleStage() {
+        const scale = Math.min(innerWidth / 1920, innerHeight / 1080);
+        const x = (innerWidth - 1920 * scale) / 2;
+        const y = (innerHeight - 1080 * scale) / 2;
+        this.stage.style.transform = 'translate(' + x + 'px,' + y + 'px) scale(' + scale + ')';
+    }
+
+    go(index) {
+        const page = Math.max(0, Math.min(index, this.slides.length - 1));
+        const outgoing = this.slides[this.current];
+        if (page !== this.current && outgoing.contains(document.activeElement)) this.stage.focus();
+        this.current = page;
+        this.slides.forEach((slide, i) => {
+            const visible = i === page;
+            slide.classList.toggle('active', visible);
+            slide.classList.toggle('visible', visible);
+            slide.setAttribute('aria-hidden', String(!visible));
+            slide.inert = !visible;
+            if (!visible) this.setAnswer(slide.querySelector('.answer-toggle'), false);
+        });
+        this.previous.disabled = page === 0;
+        this.next.disabled = page === this.slides.length - 1;
+        this.pageStatus.textContent = (page + 1) + ' / ' + this.slides.length;
+    }
+
+    /* === ANSWERS AND INSTRUCTOR NOTES === */
+    setAnswer(button, open) {
+        if (!button) return;
+        const answer = document.getElementById(button.getAttribute('aria-controls'));
+        button.setAttribute('aria-expanded', String(open));
+        button.textContent = open ? 'Hide answer' : 'Show answer';
+        answer.classList.toggle('is-open', open);
+        answer.inert = !open;
+        answer.setAttribute('aria-hidden', String(!open));
+    }
+
+    toggleAnswer(button = this.slides[this.current].querySelector('.answer-toggle')) {
+        if (button) this.setAnswer(button, button.getAttribute('aria-expanded') !== 'true');
+    }
+
+    openNotes() {
+        const slide = this.slides[this.current];
+        const title = slide.querySelector('h1, h2').innerText.replace(/\s+/g, ' ').trim();
+        this.notes.querySelector('h2').textContent = title;
+        this.notes.querySelector('.notes-body').replaceChildren(slide.querySelector('template').content.cloneNode(true));
+        this.notes.showModal();
+    }
+
+    async toggleFullscreen() {
+        try {
+            if (document.fullscreenElement) await document.exitFullscreen();
+            else if (document.fullscreenEnabled) await document.documentElement.requestFullscreen();
+        } catch {
+            this.fullscreenButton.blur();
+        }
+    }
+
+    /* === KEYBOARD, WHEEL, BUTTON, AND TOUCH CONTROLS === */
+    bindNavigation() {
+        addEventListener('resize', () => this.scaleStage());
+        this.previous.addEventListener('click', () => this.go(this.current - 1));
+        this.next.addEventListener('click', () => this.go(this.current + 1));
+        this.notesButton.addEventListener('click', () => this.openNotes());
+        this.notes.querySelector('button').addEventListener('click', () => this.notes.close());
+        this.stage.querySelectorAll('.answer-toggle').forEach(button =>
+            button.addEventListener('click', () => this.toggleAnswer(button)));
+        this.fullscreenButton.hidden = !document.fullscreenEnabled;
+        this.fullscreenButton.addEventListener('click', () => this.toggleFullscreen());
+        document.addEventListener('fullscreenchange', () => {
+            const label = document.fullscreenElement ? 'Exit full screen' : 'Full screen';
+            this.fullscreenButton.setAttribute('aria-label', label);
+            this.fullscreenButton.title = label + ' (F)';
+        });
+        addEventListener('keydown', event => this.handleKey(event));
+        addEventListener('wheel', event => {
+            if (event.ctrlKey || this.notes.open || this.editing || Math.abs(event.deltaY) < (event.deltaMode ? 1 : 25)) return;
+            if (performance.now() - this.wheelTime < 540) return;
+            this.wheelTime = performance.now();
+            this.go(this.current + Math.sign(event.deltaY));
+        }, {passive: true});
+        this.viewport.addEventListener('touchstart', event => {
+            const touch = event.changedTouches[0];
+            const actionable = event.target.closest('button,a,[contenteditable]');
+            this.touchStart = event.touches.length === 1 && !actionable ? touch : null;
+        }, {passive: true});
+        this.viewport.addEventListener('touchcancel', () => { this.touchStart = null; }, {passive: true});
+        this.viewport.addEventListener('touchend', event => {
+            const start = this.touchStart;
+            this.touchStart = null;
+            const end = event.changedTouches[0];
+            if (!start || end.identifier !== start.identifier || this.editing || this.notes.open) return;
+            const dx = end.clientX - start.clientX;
+            const dy = end.clientY - start.clientY;
+            if (Math.abs(dx) >= 45 && Math.abs(dx) > Math.abs(dy) * 1.4) this.go(this.current - Math.sign(dx));
+        }, {passive: true});
+    }
+
+    handleKey(event) {
+        const key = event.key.toLowerCase();
+        if (this.notes.open) return;
+        if ((event.ctrlKey || event.metaKey) && key === 's' && this.editing) {
+            event.preventDefault();
+            this.download();
+            return;
+        }
+        if (event.ctrlKey || event.metaKey || event.altKey) return;
+        if (key === 'escape' && this.editing) {
+            this.setEditing(false);
+            return;
+        }
+        if (event.target.isContentEditable) return;
+        if (key === 'e') {
+            this.setEditing(!this.editing);
+            return;
+        }
+        if (this.editing) return;
+        if (key === 'n') this.openNotes();
+        if (key === 'a') this.toggleAnswer();
+        if (key === 'f') this.toggleFullscreen();
+        if (key === ' ' && event.target instanceof Element && event.target.closest('button,a')) return;
+        const movements = {'arrowright': 1, 'arrowdown': 1, 'pagedown': 1, ' ': 1, 'arrowleft': -1, 'arrowup': -1, 'pageup': -1};
+        if (movements[key] !== undefined) {
+            event.preventDefault();
+            this.go(this.current + (event.shiftKey && key === ' ' ? -1 : movements[key]));
+        }
+        if (key === 'home' || key === 'end') {
+            event.preventDefault();
+            this.go(key === 'home' ? 0 : this.slides.length - 1);
+        }
+    }
+
+    /* === INLINE EDITING AND DOWNLOAD === */
+    bindEditor() {
+        const hotzone = document.querySelector('.edit-hotzone');
+        let hideTimeout;
+        const show = () => {
+            clearTimeout(hideTimeout);
+            this.editUI.classList.add('show');
+        };
+        const delayHide = () => {
+            hideTimeout = setTimeout(() => this.editUI.classList.remove('show'), 400);
+        };
+        [hotzone, this.editUI].forEach(node => {
+            node.addEventListener('mouseenter', show);
+            node.addEventListener('mouseleave', delayHide);
+        });
+        hotzone.addEventListener('click', () => this.setEditing(!this.editing));
+        this.editToggle.addEventListener('click', () => this.setEditing(!this.editing));
+        this.saveDeck.addEventListener('click', () => this.download());
+        this.stage.addEventListener('input', event => {
+            const node = event.target.closest('[data-edit-key]');
+            if (node) this.persist(node);
+        });
+        this.stage.addEventListener('keydown', event => {
+            if (event.key === 'Enter' && event.target.isContentEditable) {
+                event.preventDefault();
+                event.target.blur();
+            }
+        });
+    }
+
+    setEditing(enabled) {
+        if (document.activeElement?.isContentEditable) document.activeElement.blur();
+        this.editing = enabled;
+        this.editUI.classList.toggle('is-editing', enabled);
+        this.editToggle.setAttribute('aria-pressed', String(enabled));
+        this.editToggle.textContent = enabled ? 'Done' : 'Edit text';
+        this.saveDeck.hidden = !enabled;
+        this.editables.forEach(node => {
+            if (enabled) node.setAttribute('contenteditable', 'plaintext-only');
+            else node.removeAttribute('contenteditable');
+        });
+    }
+
+    readEdits() {
+        try {
+            return JSON.parse(localStorage.getItem(this.storageKey)) ?? {};
+        } catch {
+            return {};
+        }
+    }
+
+    persist(node) {
+        this.edits[node.dataset.editKey] = node.textContent;
+        try {
+            localStorage.setItem(this.storageKey, JSON.stringify(this.edits));
+        } catch {
+            // The download control also works where file URLs restrict local storage.
+        }
+    }
+
+    download() {
+        const copy = document.documentElement.cloneNode(true);
+        copy.querySelector('#deckStage').removeAttribute('style');
+        copy.querySelectorAll('[contenteditable]').forEach(node => node.removeAttribute('contenteditable'));
+        copy.querySelectorAll('.slide').forEach((slide, i) => {
+            slide.classList.toggle('active', i === 0);
+            slide.classList.remove('visible');
+            slide.toggleAttribute('inert', i !== 0);
+            slide.setAttribute('aria-hidden', String(i !== 0));
+        });
+        copy.querySelectorAll('.answer-toggle').forEach(button => {
+            button.setAttribute('aria-expanded', 'false');
+            button.textContent = 'Show answer';
+        });
+        copy.querySelectorAll('.answer').forEach(answer => {
+            answer.classList.remove('is-open');
+            answer.inert = true;
+            answer.setAttribute('aria-hidden', 'true');
+        });
+        copy.querySelector('.edit-ui').classList.remove('show', 'is-editing');
+        copy.querySelector('#editToggle').setAttribute('aria-pressed', 'false');
+        copy.querySelector('#editToggle').textContent = 'Edit text';
+        copy.querySelector('#saveDeck').hidden = true;
+        copy.querySelector('#notes').removeAttribute('open');
+        copy.querySelector('#notes h2').textContent = 'Instructor notes';
+        copy.querySelector('.notes-body').replaceChildren();
+        const blob = new Blob(['<!doctype html>\n', copy.outerHTML], {type:'text/html;charset=utf-8'});
+        const url = URL.createObjectURL(blob);
+        const anchor = document.createElement('a');
+        anchor.href = url;
+        anchor.download = 'Procurement_L04_Edited.html';
+        anchor.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+}
+
+new SlidePresentation();
+
+</script>
+</body>
+</html>

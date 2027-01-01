@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400pt" height="1050pt" viewBox="0 0 1400 1050" role="img" aria-labelledby="title desc"><title id="title">Operations Manager Visual Map V3</title><desc id="desc">Ten learning modules,28weeks,336hours. Nine colored spreadsheet-style cards and a final full-width Manager Portfolio card. English technical terms and Vietnamese practical outcomes.</desc><rect width="100%" height="100%" fill="white"/><text x="45.000" y="46.569" font-family="Arial" font-size="31" font-weight="700" fill="#17222E">OPERATIONS MANAGER  |  VISUAL MAP V3</text>
+<text x="45.000" y="87.174" font-family="Times New Roman" font-size="19" font-weight="400" fill="#17222E">10 Modules  |  28 Weeks  |  336 Hours  |  12 Hours/Week  |  Vietnam - Agriculture &amp; Food/FMCG</text>
+<text x="45.000" y="119.579" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">Đọc trái sang phải, trên xuống dưới. Ưu tiên 30 ngày đầu: AR baseline. Product 72h đã nằm trong tổng 336h.</text>
+<rect x="45" y="151" width="420" height="204" fill="#FCE4D6"/>
+<rect x="45" y="151" width="420" height="31" fill="#BC570E"/>
+<text x="57.000" y="169.648" font-family="Arial" font-size="16" font-weight="700" fill="#FFFFFF">MODULE M01  |  WEEK 1  |  12H</text>
+<text x="57.000" y="208.345" font-family="Times New Roman" font-size="21" font-weight="700" fill="#17222E">Financial Foundations</text>
+<rect x="45" y="225" width="34" height="56" fill="#FCE4D6" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="79" y="225" width="386" height="56" fill="#FCE4D6" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="57.000" y="246.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">1</text>
+<text x="84.000" y="247.687" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">P&amp;L, Balance Sheet, Cash Flow;</text>
+<text x="84.000" y="266.287" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">Units, ratios, Cutoff; Profit vs Cash.</text>
+<rect x="45" y="281" width="34" height="62" fill="#FCE4D6" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="79" y="281" width="386" height="62" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="57.000" y="301.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">2</text>
+<text x="86.000" y="298.733" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">Can do: Đọc báo cáo; giải thích</text>
+<text x="86.000" y="317.333" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">vì sao có Profit vẫn thiếu Cash.</text>
+<text x="86.000" y="333.080" font-family="Times New Roman" font-size="15.2" font-weight="700" fill="#17222E">E01 Financial Readout</text>
+<path d="M45,225 H465" stroke="white" stroke-width="1.3"/>
+<rect x="490" y="151" width="420" height="204" fill="#E2EFDA"/>
+<rect x="490" y="151" width="420" height="31" fill="#548235"/>
+<text x="502.000" y="169.648" font-family="Arial" font-size="16" font-weight="700" fill="#FFFFFF">MODULE M02  |  WEEKS 2-4  |  36H</text>
+<text x="502.000" y="208.345" font-family="Times New Roman" font-size="21" font-weight="700" fill="#17222E">Data &amp; Receivables</text>
+<rect x="490" y="225" width="34" height="56" fill="#E2EFDA" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="524" y="225" width="386" height="56" fill="#E2EFDA" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="502.000" y="246.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">1</text>
+<text x="529.000" y="247.687" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">Excel/Power Query; Grain, Keys, Data Quality;</text>
+<text x="529.000" y="266.287" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">AR Allocation, Aging, Snapshot, Reconciliation.</text>
+<rect x="490" y="281" width="34" height="62" fill="#E2EFDA" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="524" y="281" width="386" height="62" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="502.000" y="301.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">2</text>
+<text x="531.000" y="298.733" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">Can do: Đối chiếu AR, lập Aging và</text>
+<text x="531.000" y="317.333" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">so sánh Snapshot theo cùng Cutoff.</text>
+<text x="531.000" y="333.080" font-family="Times New Roman" font-size="15.2" font-weight="700" fill="#17222E">E02 Reconciled AR Pack</text>
+<path d="M490,225 H910" stroke="white" stroke-width="1.3"/>
+<rect x="935" y="151" width="420" height="204" fill="#D6DCE4"/>
+<rect x="935" y="151" width="420" height="31" fill="#222B35"/>
+<text x="947.000" y="169.648" font-family="Arial" font-size="16" font-weight="700" fill="#FFFFFF">MODULE M03  |  WEEKS 5-6  |  24H</text>
+<text x="947.000" y="208.345" font-family="Times New Roman" font-size="21" font-weight="700" fill="#17222E">Cash Flow &amp; Working Capital</text>
+<rect x="935" y="225" width="34" height="56" fill="#D6DCE4" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="969" y="225" width="386" height="56" fill="#D6DCE4" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="947.000" y="246.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">1</text>
+<text x="974.000" y="247.687" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">13-week Rolling Cash Forecast;</text>
+<text x="974.000" y="266.287" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">AR, AP, PO; Minimum Cash; Scenarios.</text>
+<rect x="935" y="281" width="34" height="62" fill="#D6DCE4" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="969" y="281" width="386" height="62" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="947.000" y="301.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">2</text>
+<text x="976.000" y="298.733" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">Can do: Tìm tuần thiếu tiền và chọn</text>
+<text x="976.000" y="317.333" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">hành động xử lý trước hạn.</text>
+<text x="976.000" y="333.080" font-family="Times New Roman" font-size="15.2" font-weight="700" fill="#17222E">E03 Cash Decision Pack</text>
+<path d="M935,225 H1355" stroke="white" stroke-width="1.3"/>
+<rect x="45" y="376" width="420" height="204" fill="#DDEBF7"/>
+<rect x="45" y="376" width="420" height="31" fill="#1F4E78"/>
+<text x="57.000" y="394.648" font-family="Arial" font-size="16" font-weight="700" fill="#FFFFFF">MODULE M04  |  WEEKS 7-9  |  36H</text>
+<text x="57.000" y="433.345" font-family="Times New Roman" font-size="21" font-weight="700" fill="#17222E">Economics &amp; Budget Control</text>
+<rect x="45" y="450" width="34" height="56" fill="#DDEBF7" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="79" y="450" width="386" height="56" fill="#DDEBF7" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="57.000" y="471.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">1</text>
+<text x="84.000" y="472.687" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">SKU/Channel Contribution; Cost-to-Serve;</text>
+<text x="84.000" y="491.287" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">Budget, Flexed Budget, Actual; Variance.</text>
+<rect x="45" y="506" width="34" height="62" fill="#DDEBF7" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="79" y="506" width="386" height="62" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="57.000" y="526.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">2</text>
+<text x="86.000" y="523.733" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">Can do: Giải thích Profit Variance,</text>
+<text x="86.000" y="542.333" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">rồi chọn action theo cost drivers.</text>
+<text x="86.000" y="558.080" font-family="Times New Roman" font-size="15.2" font-weight="700" fill="#17222E">E04 Budget Review Pack</text>
+<path d="M45,450 H465" stroke="white" stroke-width="1.3"/>
+<rect x="490" y="376" width="420" height="204" fill="#E8EDF6"/>
+<rect x="490" y="376" width="420" height="31" fill="#637EAF"/>
+<text x="502.000" y="394.648" font-family="Arial" font-size="16" font-weight="700" fill="#FFFFFF">MODULE M05  |  WEEKS 10-12  |  36H</text>
+<text x="502.000" y="433.345" font-family="Times New Roman" font-size="21" font-weight="700" fill="#17222E">Inventory, Capacity &amp; Service</text>
+<rect x="490" y="450" width="34" height="56" fill="#E8EDF6" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="524" y="450" width="386" height="56" fill="#E8EDF6" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="502.000" y="471.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">1</text>
+<text x="529.000" y="472.687" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">Lot, FEFO, Quality Hold; Demand, MOQ;</text>
+<text x="529.000" y="491.287" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">Lead Time, Review Period; Capacity, OTIF.</text>
+<rect x="490" y="506" width="34" height="62" fill="#E8EDF6" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="524" y="506" width="386" height="62" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="502.000" y="526.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">2</text>
+<text x="531.000" y="523.733" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">Can do: Ghép kế hoạch mua - tồn - giao</text>
+<text x="531.000" y="542.333" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">với Quality, Capacity và Cash.</text>
+<text x="531.000" y="558.080" font-family="Times New Roman" font-size="15.2" font-weight="700" fill="#17222E">E05 Integrated Operating Plan</text>
+<path d="M490,450 H910" stroke="white" stroke-width="1.3"/>
+<rect x="935" y="376" width="420" height="204" fill="#FFF2CC"/>
+<rect x="935" y="376" width="420" height="31" fill="#AE7900"/>
+<text x="947.000" y="394.648" font-family="Arial" font-size="16" font-weight="700" fill="#FFFFFF">MODULE M06  |  WEEKS 13-18  |  72H</text>
+<text x="947.000" y="433.345" font-family="Times New Roman" font-size="21" font-weight="700" fill="#17222E">Product &amp; Category Management</text>
+<rect x="935" y="450" width="34" height="56" fill="#FFF2CC" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="969" y="450" width="386" height="56" fill="#FFF2CC" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="947.000" y="471.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">1</text>
+<text x="971.500" y="464.734" font-family="Times New Roman" font-size="14.8" font-weight="400" fill="#17222E">SP01 Assortment; SP02 Customer Need;</text>
+<text x="971.500" y="481.534" font-family="Times New Roman" font-size="14.8" font-weight="400" fill="#17222E">SP03 Economics &amp; Cash; SP04 Pilot;</text>
+<text x="971.500" y="498.334" font-family="Times New Roman" font-size="14.8" font-weight="400" fill="#17222E">SP05 Readout; SP06 Scale/Change/Hold/Stop.</text>
+<rect x="935" y="506" width="34" height="62" fill="#FFF2CC" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="969" y="506" width="386" height="62" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="947.000" y="526.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">2</text>
+<text x="976.000" y="523.733" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">Can do: Chọn SKU/Pack cần giữ, thử,</text>
+<text x="976.000" y="542.333" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">mở rộng hoặc dừng trong giới hạn tiền.</text>
+<text x="976.000" y="558.080" font-family="Times New Roman" font-size="15.2" font-weight="700" fill="#17222E">E06 Product Decision Pack</text>
+<path d="M935,450 H1355" stroke="white" stroke-width="1.3"/>
+<rect x="45" y="601" width="420" height="204" fill="#FCE4D6"/>
+<rect x="45" y="601" width="420" height="31" fill="#BC570E"/>
+<text x="57.000" y="619.648" font-family="Arial" font-size="16" font-weight="700" fill="#FFFFFF">MODULE M07  |  WEEKS 19-21  |  36H</text>
+<text x="57.000" y="658.345" font-family="Times New Roman" font-size="21" font-weight="700" fill="#17222E">People &amp; Cross-functional Management</text>
+<rect x="45" y="675" width="34" height="56" fill="#FCE4D6" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="79" y="675" width="386" height="56" fill="#FCE4D6" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="57.000" y="696.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">1</text>
+<text x="84.000" y="697.687" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">Goals, Delegation, Decision Rights;</text>
+<text x="84.000" y="716.287" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">Coaching, Feedback; Skills Matrix; Alignment.</text>
+<rect x="45" y="731" width="34" height="62" fill="#FCE4D6" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="79" y="731" width="386" height="62" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="57.000" y="751.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">2</text>
+<text x="86.000" y="748.733" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">Can do: Giao việc có quyền, coaching</text>
+<text x="86.000" y="767.333" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">và kiểm người khác tự thực hiện.</text>
+<text x="86.000" y="783.080" font-family="Times New Roman" font-size="15.2" font-weight="700" fill="#17222E">E07 Team Management Pack</text>
+<path d="M45,675 H465" stroke="white" stroke-width="1.3"/>
+<rect x="490" y="601" width="420" height="204" fill="#E2EFDA"/>
+<rect x="490" y="601" width="420" height="31" fill="#548235"/>
+<text x="502.000" y="619.648" font-family="Arial" font-size="16" font-weight="700" fill="#FFFFFF">MODULE M08  |  WEEKS 22-24  |  36H</text>
+<text x="502.000" y="658.345" font-family="Times New Roman" font-size="21" font-weight="700" fill="#17222E">Operating System &amp; Improvement</text>
+<rect x="490" y="675" width="34" height="56" fill="#E2EFDA" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="524" y="675" width="386" height="56" fill="#E2EFDA" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="502.000" y="696.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">1</text>
+<text x="529.000" y="697.687" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">O2C/P2P; SOP, RACI, KPI, WBR/MBR;</text>
+<text x="529.000" y="716.287" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">PDCA, Root Cause; Risk, Supplier Review.</text>
+<rect x="490" y="731" width="34" height="62" fill="#E2EFDA" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="524" y="731" width="386" height="62" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="502.000" y="751.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">2</text>
+<text x="531.000" y="748.733" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">Can do: Chuẩn hóa SOP, xử lý exception</text>
+<text x="531.000" y="767.333" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">và đo kết quả thay đổi.</text>
+<text x="531.000" y="783.080" font-family="Times New Roman" font-size="15.2" font-weight="700" fill="#17222E">E08 Controlled Workflow</text>
+<path d="M490,675 H910" stroke="white" stroke-width="1.3"/>
+<rect x="935" y="601" width="420" height="204" fill="#DDEBF7"/>
+<rect x="935" y="601" width="420" height="31" fill="#1F4E78"/>
+<text x="947.000" y="619.648" font-family="Arial" font-size="16" font-weight="700" fill="#FFFFFF">MODULE M09  |  WEEKS 25-26  |  24H</text>
+<text x="947.000" y="658.345" font-family="Times New Roman" font-size="21" font-weight="700" fill="#17222E">Systems, Automation &amp; AI</text>
+<rect x="935" y="675" width="34" height="56" fill="#DDEBF7" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="969" y="675" width="386" height="56" fill="#DDEBF7" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="947.000" y="696.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">1</text>
+<text x="974.000" y="697.687" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">Repeatable refresh; ERP literacy;</text>
+<text x="974.000" y="716.287" font-family="Times New Roman" font-size="16.7" font-weight="400" fill="#17222E">Grounded AI, tests, rights, logs, recovery.</text>
+<rect x="935" y="731" width="34" height="62" fill="#DDEBF7" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="969" y="731" width="386" height="62" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="947.000" y="751.513" font-family="Times New Roman" font-size="17" font-weight="700" fill="#17222E">2</text>
+<text x="976.000" y="748.733" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">Can do: Hỗ trợ task bằng AI; kiểm</text>
+<text x="976.000" y="767.333" font-family="Times New Roman" font-size="16" font-weight="400" fill="#17222E">nguồn, lỗi và quyền phê duyệt.</text>
+<text x="976.000" y="783.080" font-family="Times New Roman" font-size="15.2" font-weight="700" fill="#17222E">E09 Tested Assistant</text>
+<path d="M935,675 H1355" stroke="white" stroke-width="1.3"/>
+<rect x="45" y="827" width="1310" height="140" fill="#DDEBF7"/>
+<rect x="45" y="827" width="1310" height="31" fill="#17222E"/>
+<text x="57.000" y="845.648" font-family="Arial" font-size="16" font-weight="700" fill="#FFFFFF">MODULE M10  |  WEEKS 27-28  |  24H</text>
+<text x="57.000" y="886.577" font-family="Times New Roman" font-size="23" font-weight="700" fill="#17222E">Strategy Execution &amp; Manager Portfolio</text>
+<text x="57.000" y="918.190" font-family="Times New Roman" font-size="18" font-weight="700" fill="#17222E">E10 Manager Evidence Pack  |  90-day Plan + Business Case + JD Match + 5 cases có evidence</text>
+<text x="57.000" y="947.480" font-family="Times New Roman" font-size="18" font-weight="400" fill="#17222E">Can do: Chốt ưu tiên, phân bổ nguồn lực và trình bày kết quả quản lý theo yêu cầu từng JD.</text>
+<text x="45.000" y="997.400" font-family="Times New Roman" font-size="15" font-weight="400" fill="#17222E">1 = Focus  |  2 = Can do + Output. Excel/Power Query dùng từ M01-M02; M09 củng cố và tự động hóa.</text>
+<text x="45.000" y="1020.054" font-family="Times New Roman" font-size="14.5" font-weight="400" fill="#17222E">Links: Data -&gt; Cash -&gt; Economics -&gt; Inventory/Product | People -&gt; SOP/Controls -&gt; AI | Procurement: Spec, MOQ, TCO, Terms/AP, Supplier Review.</text>
+<text x="45.000" y="1040.222" font-family="Times New Roman" font-size="13.3" font-weight="400" fill="#17222E">Dùng cùng Roadmap/Mindmap V3 đầy đủ. Can do là mục tiêu thực hành, chưa phải năng lực đã xác nhận. 10 Nov 2026 | Visual 1.0</text></svg>

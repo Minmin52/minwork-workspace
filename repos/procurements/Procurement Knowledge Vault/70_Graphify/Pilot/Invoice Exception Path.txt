@@ -1,0 +1,3 @@
+Shortest path (2 hops):
+  C17-W3 --implements [EXTRACTED]--> Affected Invoice Hold --references [EXTRACTED]--> Separate Payment Approval and Execution
+Path confidence: EXTRACTED (weakest hop 1: implements) (weakest of 2 equal-length routes)

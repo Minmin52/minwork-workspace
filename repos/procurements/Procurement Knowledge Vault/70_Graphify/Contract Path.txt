@@ -1,0 +1,65 @@
+﻿{
+  "revision": "2026-12-22.85e7695ba015",
+  "endpoints": [
+    {
+      "node_id": "k_req_to_terms",
+      "record_id": "K-REQ-TO-TERMS",
+      "title": "Trace requirements through offers, minutes, and contract terms",
+      "path": "10_Knowledge/Trace requirements through offers, minutes, and contract terms.md",
+      "case_id": "",
+      "source_id": "S-C07",
+      "source_version": "1.0",
+      "source_location": "L13-L20"
+    },
+    {
+      "node_id": "k_contract_release",
+      "record_id": "K-CONTRACT-RELEASE",
+      "title": "Verify the contract release state before ordering",
+      "path": "10_Knowledge/Verify the contract release state before ordering.md",
+      "case_id": "",
+      "source_id": "S-C14",
+      "source_version": "1.0",
+      "source_location": "L9-L16"
+    }
+  ],
+  "status": 0,
+  "graphify_output": "Shortest path (3 hops):\n  Trace requirements through offers, minutes, and contract terms --produces [EXTRACTED]--> Create an obligation and dependency register --produces [EXTRACTED]--> Confirm mobilization and incumbent transition evidence --constrains [EXTRACTED]--> Verify the contract release state before ordering\nPath confidence: EXTRACTED (weakest hop 1: produces)",
+  "reviewed_hops": [
+    {
+      "source_record": "K-REQ-TO-TERMS",
+      "target_record": "K-OBLIGATIONS",
+      "relation": "produces",
+      "source_id": "S-C11",
+      "source_version": "1.0",
+      "locator": "L9-L26",
+      "case_id": "R7 continuing practice",
+      "provenance": "EXTRACTED",
+      "review_status": "source_checked_for_scope",
+      "scope_reason": "Control the clause, owner, decision and evidence of fulfillment in the register."
+    },
+    {
+      "source_record": "K-OBLIGATIONS",
+      "target_record": "K-MOBILIZE",
+      "relation": "produces",
+      "source_id": "S-C12",
+      "source_version": "1.0",
+      "locator": "L9-L24",
+      "case_id": "R7 continuing practice",
+      "provenance": "EXTRACTED",
+      "review_status": "source_checked_for_scope",
+      "scope_reason": "Assign buyer and supplier mobilization dependencies and validate individual evidence."
+    },
+    {
+      "source_record": "K-MOBILIZE",
+      "target_record": "K-CONTRACT-RELEASE",
+      "relation": "constrains",
+      "source_id": "S-C14",
+      "source_version": "1.0",
+      "locator": "L9-L28",
+      "case_id": "R7 continuing practice",
+      "provenance": "EXTRACTED",
+      "review_status": "source_checked_for_scope",
+      "scope_reason": "Rehearse state and assess prerequisites before release."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - or:
+        - 'file.inFolder("10_Knowledge")'
+        - 'file.inFolder("20_Playbooks_and_Tools")'
+        - 'file.inFolder("30_Cases")'
+
+formulas:
+  has_o2c_bridge: 'if(bridge_ids, "Linked to procurements", "Internal")'
+
+properties:
+  note.id:
+    displayName: "Record ID"
+  note.module:
+    displayName: "Module"
+  note.bridge_ids:
+    displayName: "Procurements Modules"
+  formula.has_o2c_bridge:
+    displayName: "Bridge Status"
+
+views:
+  - type: table
+    name: "GTM to Procurements O2C Bridges"
+    sort:
+      - property: module
+        direction: ASC
+    order:
+      - file.name
+      - id
+      - module
+      - bridge_ids
+      - formula.has_o2c_bridge

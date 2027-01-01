@@ -1,0 +1,40 @@
+{
+  "protocol_version": "preview-bundle/v1",
+  "bundle_id": "20261231T152333Z_7e078a64_editions",
+  "bundle_kind": "static",
+  "software": "vectorcraft",
+  "recipe": "editions",
+  "status": "ok",
+  "created_at": "2026-12-31T15:23:35.032836Z",
+  "cache_key": "sha256:7e078a64b572289cf13cfe7b3e0594b1281b46d6b24c831cec2fc3ed486539f8",
+  "generator": {
+    "name": "cli-anything-vectorcraft",
+    "version": "0.1.0",
+    "backend": "vectorcraft-cli"
+  },
+  "source": {
+    "path": "D:\\Workspace\\local\\coach-studio\\packages\\procurements\\tco-basics-poc\\sources-vector\\tco_iceberg.vectorcraft",
+    "fingerprint": "sha256:7904aa4b64eaadd125a2b10d13ab59f8daa0e254ca0d7218175ab04f89fd7bcf"
+  },
+  "summary_path": "summary.json",
+  "artifacts": [
+    {
+      "artifact_id": "learner-png",
+      "role": "learner",
+      "kind": "image",
+      "label": "Learner edition (150 PPI)",
+      "media_type": "image/png",
+      "path": "artifacts/preview_learner.png",
+      "bytes": 78137
+    },
+    {
+      "artifact_id": "coach-png",
+      "role": "coach",
+      "kind": "image",
+      "label": "Coach edition (150 PPI)",
+      "media_type": "image/png",
+      "path": "artifacts/preview_coach.png",
+      "bytes": 85073
+    }
+  ]
+}

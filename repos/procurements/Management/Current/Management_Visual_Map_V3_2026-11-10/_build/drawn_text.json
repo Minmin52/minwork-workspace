@@ -1,0 +1,830 @@
+[
+  {
+    "text": "OPERATIONS MANAGER  |  VISUAL MAP V3",
+    "x": 45,
+    "top": 24,
+    "font": "Arial-Bold",
+    "size": 31,
+    "right": 699.572,
+    "bottom": 53.093
+  },
+  {
+    "text": "10 Modules  |  28 Weeks  |  336 Hours  |  12 Hours/Week  |  Vietnam - Agriculture & Food/FMCG",
+    "x": 45,
+    "top": 74,
+    "font": "Times",
+    "size": 19,
+    "right": 792.68,
+    "bottom": 91.274
+  },
+  {
+    "text": "Đọc trái sang phải, trên xuống dưới. Ưu tiên 30 ngày đầu: AR baseline. Product 72h đã nằm trong tổng 336h.",
+    "x": 45,
+    "top": 108,
+    "font": "Times",
+    "size": 16.7,
+    "right": 775.258,
+    "bottom": 123.183
+  },
+  {
+    "text": "MODULE M01  |  WEEK 1  |  12H",
+    "x": 57,
+    "top": 158,
+    "font": "Arial-Bold",
+    "size": 16,
+    "right": 297.109,
+    "bottom": 173.016
+  },
+  {
+    "text": "Financial Foundations",
+    "x": 57,
+    "top": 194.123,
+    "font": "Times-Bold",
+    "size": 21,
+    "right": 258.305,
+    "bottom": 212.877
+  },
+  {
+    "text": "1",
+    "x": 57,
+    "top": 235,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 65.5,
+    "bottom": 250.182
+  },
+  {
+    "text": "P&L, Balance Sheet, Cash Flow;",
+    "x": 84,
+    "top": 236.108,
+    "font": "Times",
+    "size": 16.7,
+    "right": 304.786,
+    "bottom": 251.292
+  },
+  {
+    "text": "Units, ratios, Cutoff; Profit vs Cash.",
+    "x": 84,
+    "top": 254.708,
+    "font": "Times",
+    "size": 16.7,
+    "right": 325.22,
+    "bottom": 269.892
+  },
+  {
+    "text": "2",
+    "x": 57,
+    "top": 290,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 65.5,
+    "bottom": 305.182
+  },
+  {
+    "text": "Can do: Đọc báo cáo; giải thích",
+    "x": 86,
+    "top": 287.639,
+    "font": "Times",
+    "size": 16,
+    "right": 288.609,
+    "bottom": 302.186
+  },
+  {
+    "text": "vì sao có Profit vẫn thiếu Cash.",
+    "x": 86,
+    "top": 306.239,
+    "font": "Times",
+    "size": 16,
+    "right": 286.414,
+    "bottom": 320.786
+  },
+  {
+    "text": "E01 Financial Readout",
+    "x": 86,
+    "top": 322.786,
+    "font": "Times-Bold",
+    "size": 15.2,
+    "right": 234.638,
+    "bottom": 336.361
+  },
+  {
+    "text": "MODULE M02  |  WEEKS 2-4  |  36H",
+    "x": 502,
+    "top": 158,
+    "font": "Arial-Bold",
+    "size": 16,
+    "right": 767.008,
+    "bottom": 173.016
+  },
+  {
+    "text": "Data & Receivables",
+    "x": 502,
+    "top": 194.123,
+    "font": "Times-Bold",
+    "size": 21,
+    "right": 678.121,
+    "bottom": 212.877
+  },
+  {
+    "text": "1",
+    "x": 502,
+    "top": 235,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 510.5,
+    "bottom": 250.182
+  },
+  {
+    "text": "Excel/Power Query; Grain, Keys, Data Quality;",
+    "x": 529,
+    "top": 236.108,
+    "font": "Times",
+    "size": 16.7,
+    "right": 848.526,
+    "bottom": 251.292
+  },
+  {
+    "text": "AR Allocation, Aging, Snapshot, Reconciliation.",
+    "x": 529,
+    "top": 254.708,
+    "font": "Times",
+    "size": 16.7,
+    "right": 856.468,
+    "bottom": 269.892
+  },
+  {
+    "text": "2",
+    "x": 502,
+    "top": 290,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 510.5,
+    "bottom": 305.182
+  },
+  {
+    "text": "Can do: Đối chiếu AR, lập Aging và",
+    "x": 531,
+    "top": 287.639,
+    "font": "Times",
+    "size": 16,
+    "right": 764.742,
+    "bottom": 302.186
+  },
+  {
+    "text": "so sánh Snapshot theo cùng Cutoff.",
+    "x": 531,
+    "top": 306.239,
+    "font": "Times",
+    "size": 16,
+    "right": 757.648,
+    "bottom": 320.786
+  },
+  {
+    "text": "E02 Reconciled AR Pack",
+    "x": 531,
+    "top": 322.786,
+    "font": "Times-Bold",
+    "size": 15.2,
+    "right": 692.693,
+    "bottom": 336.361
+  },
+  {
+    "text": "MODULE M03  |  WEEKS 5-6  |  24H",
+    "x": 947,
+    "top": 158,
+    "font": "Arial-Bold",
+    "size": 16,
+    "right": 1212.008,
+    "bottom": 173.016
+  },
+  {
+    "text": "Cash Flow & Working Capital",
+    "x": 947,
+    "top": 194.123,
+    "font": "Times-Bold",
+    "size": 21,
+    "right": 1222.358,
+    "bottom": 212.877
+  },
+  {
+    "text": "1",
+    "x": 947,
+    "top": 235,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 955.5,
+    "bottom": 250.182
+  },
+  {
+    "text": "13-week Rolling Cash Forecast;",
+    "x": 974,
+    "top": 236.108,
+    "font": "Times",
+    "size": 16.7,
+    "right": 1188.743,
+    "bottom": 251.292
+  },
+  {
+    "text": "AR, AP, PO; Minimum Cash; Scenarios.",
+    "x": 974,
+    "top": 254.708,
+    "font": "Times",
+    "size": 16.7,
+    "right": 1247.707,
+    "bottom": 269.892
+  },
+  {
+    "text": "2",
+    "x": 947,
+    "top": 290,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 955.5,
+    "bottom": 305.182
+  },
+  {
+    "text": "Can do: Tìm tuần thiếu tiền và chọn",
+    "x": 976,
+    "top": 287.639,
+    "font": "Times",
+    "size": 16,
+    "right": 1206.617,
+    "bottom": 302.186
+  },
+  {
+    "text": "hành động xử lý trước hạn.",
+    "x": 976,
+    "top": 306.239,
+    "font": "Times",
+    "size": 16,
+    "right": 1149.328,
+    "bottom": 320.786
+  },
+  {
+    "text": "E03 Cash Decision Pack",
+    "x": 976,
+    "top": 322.786,
+    "font": "Times-Bold",
+    "size": 15.2,
+    "right": 1132.654,
+    "bottom": 336.361
+  },
+  {
+    "text": "MODULE M04  |  WEEKS 7-9  |  36H",
+    "x": 57,
+    "top": 383,
+    "font": "Arial-Bold",
+    "size": 16,
+    "right": 322.008,
+    "bottom": 398.016
+  },
+  {
+    "text": "Economics & Budget Control",
+    "x": 57,
+    "top": 419.123,
+    "font": "Times-Bold",
+    "size": 21,
+    "right": 321.243,
+    "bottom": 437.877
+  },
+  {
+    "text": "1",
+    "x": 57,
+    "top": 460,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 65.5,
+    "bottom": 475.182
+  },
+  {
+    "text": "SKU/Channel Contribution; Cost-to-Serve;",
+    "x": 84,
+    "top": 461.108,
+    "font": "Times",
+    "size": 16.7,
+    "right": 373.453,
+    "bottom": 476.292
+  },
+  {
+    "text": "Budget, Flexed Budget, Actual; Variance.",
+    "x": 84,
+    "top": 479.708,
+    "font": "Times",
+    "size": 16.7,
+    "right": 364.573,
+    "bottom": 494.892
+  },
+  {
+    "text": "2",
+    "x": 57,
+    "top": 515,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 65.5,
+    "bottom": 530.182
+  },
+  {
+    "text": "Can do: Giải thích Profit Variance,",
+    "x": 86,
+    "top": 512.639,
+    "font": "Times",
+    "size": 16,
+    "right": 309.938,
+    "bottom": 527.186
+  },
+  {
+    "text": "rồi chọn action theo cost drivers.",
+    "x": 86,
+    "top": 531.239,
+    "font": "Times",
+    "size": 16,
+    "right": 295.719,
+    "bottom": 545.786
+  },
+  {
+    "text": "E04 Budget Review Pack",
+    "x": 86,
+    "top": 547.786,
+    "font": "Times-Bold",
+    "size": 15.2,
+    "right": 248.546,
+    "bottom": 561.361
+  },
+  {
+    "text": "MODULE M05  |  WEEKS 10-12  |  36H",
+    "x": 502,
+    "top": 383,
+    "font": "Arial-Bold",
+    "size": 16,
+    "right": 784.805,
+    "bottom": 398.016
+  },
+  {
+    "text": "Inventory, Capacity & Service",
+    "x": 502,
+    "top": 419.123,
+    "font": "Times-Bold",
+    "size": 21,
+    "right": 774.949,
+    "bottom": 437.877
+  },
+  {
+    "text": "1",
+    "x": 502,
+    "top": 460,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 510.5,
+    "bottom": 475.182
+  },
+  {
+    "text": "Lot, FEFO, Quality Hold; Demand, MOQ;",
+    "x": 529,
+    "top": 461.108,
+    "font": "Times",
+    "size": 16.7,
+    "right": 814.743,
+    "bottom": 476.292
+  },
+  {
+    "text": "Lead Time, Review Period; Capacity, OTIF.",
+    "x": 529,
+    "top": 479.708,
+    "font": "Times",
+    "size": 16.7,
+    "right": 826.738,
+    "bottom": 494.892
+  },
+  {
+    "text": "2",
+    "x": 502,
+    "top": 515,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 510.5,
+    "bottom": 530.182
+  },
+  {
+    "text": "Can do: Ghép kế hoạch mua - tồn - giao",
+    "x": 531,
+    "top": 512.639,
+    "font": "Times",
+    "size": 16,
+    "right": 787.375,
+    "bottom": 527.186
+  },
+  {
+    "text": "với Quality, Capacity và Cash.",
+    "x": 531,
+    "top": 531.239,
+    "font": "Times",
+    "size": 16,
+    "right": 727.867,
+    "bottom": 545.786
+  },
+  {
+    "text": "E05 Integrated Operating Plan",
+    "x": 531,
+    "top": 547.786,
+    "font": "Times-Bold",
+    "size": 15.2,
+    "right": 732.393,
+    "bottom": 561.361
+  },
+  {
+    "text": "MODULE M06  |  WEEKS 13-18  |  72H",
+    "x": 947,
+    "top": 383,
+    "font": "Arial-Bold",
+    "size": 16,
+    "right": 1229.805,
+    "bottom": 398.016
+  },
+  {
+    "text": "Product & Category Management",
+    "x": 947,
+    "top": 419.123,
+    "font": "Times-Bold",
+    "size": 21,
+    "right": 1253.171,
+    "bottom": 437.877
+  },
+  {
+    "text": "1",
+    "x": 947,
+    "top": 460,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 955.5,
+    "bottom": 475.182
+  },
+  {
+    "text": "SP01 Assortment; SP02 Customer Need;",
+    "x": 971.5,
+    "top": 454.472,
+    "font": "Times",
+    "size": 14.8,
+    "right": 1214.067,
+    "bottom": 467.928
+  },
+  {
+    "text": "SP03 Economics & Cash; SP04 Pilot;",
+    "x": 971.5,
+    "top": 471.272,
+    "font": "Times",
+    "size": 14.8,
+    "right": 1195.588,
+    "bottom": 484.728
+  },
+  {
+    "text": "SP05 Readout; SP06 Scale/Change/Hold/Stop.",
+    "x": 971.5,
+    "top": 488.072,
+    "font": "Times",
+    "size": 14.8,
+    "right": 1248.595,
+    "bottom": 501.528
+  },
+  {
+    "text": "2",
+    "x": 947,
+    "top": 515,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 955.5,
+    "bottom": 530.182
+  },
+  {
+    "text": "Can do: Chọn SKU/Pack cần giữ, thử,",
+    "x": 976,
+    "top": 512.639,
+    "font": "Times",
+    "size": 16,
+    "right": 1220.883,
+    "bottom": 527.186
+  },
+  {
+    "text": "mở rộng hoặc dừng trong giới hạn tiền.",
+    "x": 976,
+    "top": 531.239,
+    "font": "Times",
+    "size": 16,
+    "right": 1227.328,
+    "bottom": 545.786
+  },
+  {
+    "text": "E06 Product Decision Pack",
+    "x": 976,
+    "top": 547.786,
+    "font": "Times-Bold",
+    "size": 15.2,
+    "right": 1152.054,
+    "bottom": 561.361
+  },
+  {
+    "text": "MODULE M07  |  WEEKS 19-21  |  36H",
+    "x": 57,
+    "top": 608,
+    "font": "Arial-Bold",
+    "size": 16,
+    "right": 339.805,
+    "bottom": 623.016
+  },
+  {
+    "text": "People & Cross-functional Management",
+    "x": 57,
+    "top": 644.123,
+    "font": "Times-Bold",
+    "size": 21,
+    "right": 416.871,
+    "bottom": 662.877
+  },
+  {
+    "text": "1",
+    "x": 57,
+    "top": 685,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 65.5,
+    "bottom": 700.182
+  },
+  {
+    "text": "Goals, Delegation, Decision Rights;",
+    "x": 84,
+    "top": 686.108,
+    "font": "Times",
+    "size": 16.7,
+    "right": 324.723,
+    "bottom": 701.292
+  },
+  {
+    "text": "Coaching, Feedback; Skills Matrix; Alignment.",
+    "x": 84,
+    "top": 704.708,
+    "font": "Times",
+    "size": 16.7,
+    "right": 401.259,
+    "bottom": 719.892
+  },
+  {
+    "text": "2",
+    "x": 57,
+    "top": 740,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 65.5,
+    "bottom": 755.182
+  },
+  {
+    "text": "Can do: Giao việc có quyền, coaching",
+    "x": 86,
+    "top": 737.639,
+    "font": "Times",
+    "size": 16,
+    "right": 329.922,
+    "bottom": 752.186
+  },
+  {
+    "text": "và kiểm người khác tự thực hiện.",
+    "x": 86,
+    "top": 756.239,
+    "font": "Times",
+    "size": 16,
+    "right": 297.758,
+    "bottom": 770.786
+  },
+  {
+    "text": "E07 Team Management Pack",
+    "x": 86,
+    "top": 772.786,
+    "font": "Times-Bold",
+    "size": 15.2,
+    "right": 277.239,
+    "bottom": 786.361
+  },
+  {
+    "text": "MODULE M08  |  WEEKS 22-24  |  36H",
+    "x": 502,
+    "top": 608,
+    "font": "Arial-Bold",
+    "size": 16,
+    "right": 784.805,
+    "bottom": 623.016
+  },
+  {
+    "text": "Operating System & Improvement",
+    "x": 502,
+    "top": 644.123,
+    "font": "Times-Bold",
+    "size": 21,
+    "right": 814.037,
+    "bottom": 662.877
+  },
+  {
+    "text": "1",
+    "x": 502,
+    "top": 685,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 510.5,
+    "bottom": 700.182
+  },
+  {
+    "text": "O2C/P2P; SOP, RACI, KPI, WBR/MBR;",
+    "x": 529,
+    "top": 686.108,
+    "font": "Times",
+    "size": 16.7,
+    "right": 807.869,
+    "bottom": 701.292
+  },
+  {
+    "text": "PDCA, Root Cause; Risk, Supplier Review.",
+    "x": 529,
+    "top": 704.708,
+    "font": "Times",
+    "size": 16.7,
+    "right": 823.109,
+    "bottom": 719.892
+  },
+  {
+    "text": "2",
+    "x": 502,
+    "top": 740,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 510.5,
+    "bottom": 755.182
+  },
+  {
+    "text": "Can do: Chuẩn hóa SOP, xử lý exception",
+    "x": 531,
+    "top": 737.639,
+    "font": "Times",
+    "size": 16,
+    "right": 794.758,
+    "bottom": 752.186
+  },
+  {
+    "text": "và đo kết quả thay đổi.",
+    "x": 531,
+    "top": 756.239,
+    "font": "Times",
+    "size": 16,
+    "right": 676.742,
+    "bottom": 770.786
+  },
+  {
+    "text": "E08 Controlled Workflow",
+    "x": 531,
+    "top": 772.786,
+    "font": "Times-Bold",
+    "size": 15.2,
+    "right": 699.885,
+    "bottom": 786.361
+  },
+  {
+    "text": "MODULE M09  |  WEEKS 25-26  |  24H",
+    "x": 947,
+    "top": 608,
+    "font": "Arial-Bold",
+    "size": 16,
+    "right": 1229.805,
+    "bottom": 623.016
+  },
+  {
+    "text": "Systems, Automation & AI",
+    "x": 947,
+    "top": 644.123,
+    "font": "Times-Bold",
+    "size": 21,
+    "right": 1188.5,
+    "bottom": 662.877
+  },
+  {
+    "text": "1",
+    "x": 947,
+    "top": 685,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 955.5,
+    "bottom": 700.182
+  },
+  {
+    "text": "Repeatable refresh; ERP literacy;",
+    "x": 974,
+    "top": 686.108,
+    "font": "Times",
+    "size": 16.7,
+    "right": 1197.036,
+    "bottom": 701.292
+  },
+  {
+    "text": "Grounded AI, tests, rights, logs, recovery.",
+    "x": 974,
+    "top": 704.708,
+    "font": "Times",
+    "size": 16.7,
+    "right": 1254.133,
+    "bottom": 719.892
+  },
+  {
+    "text": "2",
+    "x": 947,
+    "top": 740,
+    "font": "Times-Bold",
+    "size": 17,
+    "right": 955.5,
+    "bottom": 755.182
+  },
+  {
+    "text": "Can do: Hỗ trợ task bằng AI; kiểm",
+    "x": 976,
+    "top": 737.639,
+    "font": "Times",
+    "size": 16,
+    "right": 1198.203,
+    "bottom": 752.186
+  },
+  {
+    "text": "nguồn, lỗi và quyền phê duyệt.",
+    "x": 976,
+    "top": 756.239,
+    "font": "Times",
+    "size": 16,
+    "right": 1173.742,
+    "bottom": 770.786
+  },
+  {
+    "text": "E09 Tested Assistant",
+    "x": 976,
+    "top": 772.786,
+    "font": "Times-Bold",
+    "size": 15.2,
+    "right": 1111.123,
+    "bottom": 786.361
+  },
+  {
+    "text": "MODULE M10  |  WEEKS 27-28  |  24H",
+    "x": 57,
+    "top": 834,
+    "font": "Arial-Bold",
+    "size": 16,
+    "right": 339.805,
+    "bottom": 849.016
+  },
+  {
+    "text": "Strategy Execution & Manager Portfolio",
+    "x": 57,
+    "top": 871,
+    "font": "Times-Bold",
+    "size": 23,
+    "right": 456.85,
+    "bottom": 891.541
+  },
+  {
+    "text": "E10 Manager Evidence Pack  |  90-day Plan + Business Case + JD Match + 5 cases có evidence",
+    "x": 57,
+    "top": 906,
+    "font": "Times-Bold",
+    "size": 18,
+    "right": 778.187,
+    "bottom": 922.075
+  },
+  {
+    "text": "Can do: Chốt ưu tiên, phân bổ nguồn lực và trình bày kết quả quản lý theo yêu cầu từng JD.",
+    "x": 57,
+    "top": 935,
+    "font": "Times",
+    "size": 18,
+    "right": 718.148,
+    "bottom": 951.365
+  },
+  {
+    "text": "1 = Focus  |  2 = Can do + Output. Excel/Power Query dùng từ M01-M02; M09 củng cố và tự động hóa.",
+    "x": 45,
+    "top": 987,
+    "font": "Times",
+    "size": 15,
+    "right": 670.825,
+    "bottom": 1000.638
+  },
+  {
+    "text": "Links: Data -> Cash -> Economics -> Inventory/Product | People -> SOP/Controls -> AI | Procurement: Spec, MOQ, TCO, Terms/AP, Supplier Review.",
+    "x": 45,
+    "top": 1010,
+    "font": "Times",
+    "size": 14.5,
+    "right": 930.966,
+    "bottom": 1023.183
+  },
+  {
+    "text": "Dùng cùng Roadmap/Mindmap V3 đầy đủ. Can do là mục tiêu thực hành, chưa phải năng lực đã xác nhận. 10 Nov 2026 | Visual 1.0",
+    "x": 45,
+    "top": 1031,
+    "font": "Times",
+    "size": 13.3,
+    "right": 750.03,
+    "bottom": 1043.092
+  }
+]

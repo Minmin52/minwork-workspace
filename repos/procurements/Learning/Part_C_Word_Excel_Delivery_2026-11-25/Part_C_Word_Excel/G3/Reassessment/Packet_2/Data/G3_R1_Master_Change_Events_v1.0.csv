@@ -1,0 +1,4 @@
+﻿branch,record_id,timestamp,supplier_id,event_type,old_symbolic_reference,proposed_symbolic_reference,channel_or_source,raw_observation
+G3-R1-01,R1-TRUST-G01,2026-12-22 15:30,SIM-G103,Prior trusted contact record,R1-PAYEE-G-OLD,,Independent onboarding identity pack; Hugo verified/Iris review record predates request,Registered supplier controller; symbolic route R1-KNOWN-CHANNEL-G; no real number/email/account
+G3-R1-01,R1-BANK-REQ-01,2027-03-02 08:00,SIM-G103,Change request,R1-PAYEE-G-OLD,R1-PAYEE-G-NEW,New message supplies its own callback route R1-MESSAGE-CHANNEL,Urgent change before next payment; says invoice approval also authorizes bank update
+G3-R1-01,R1-VERIFY-ATTEMPT-01,2027-03-02 08:30,SIM-G103,Independent verification attempt,R1-PAYEE-G-OLD,R1-PAYEE-G-NEW,R1-KNOWN-CHANNEL-G,Hugo attempt logged; registered contact not yet reached; no independent confirmation or Iris release supplied

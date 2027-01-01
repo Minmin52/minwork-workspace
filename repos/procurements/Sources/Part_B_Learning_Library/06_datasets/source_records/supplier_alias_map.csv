@@ -1,0 +1,25 @@
+supplier_id,supplier_name_alias,canonical_supplier_name,evidence_id,evidence
+LEG01,CircuitWorks Legacy,CircuitWorks Legacy,MASTER-LEG01,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG01,circuit works legacy,CircuitWorks Legacy,MASTER-LEG01,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG01,CIRCUITWORKS LEGACY ,CircuitWorks Legacy,MASTER-LEG01,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG02,EuroByte Support Legacy,EuroByte Support Legacy,MASTER-LEG02,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG02,Eurobyte support legacy,EuroByte Support Legacy,MASTER-LEG02,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG02,EUROBYTE SUPPORT LEGACY,EuroByte Support Legacy,MASTER-LEG02,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG03,BrightMop Legacy,BrightMop Legacy,MASTER-LEG03,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG03,Bright Mop Legacy,BrightMop Legacy,MASTER-LEG03,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG03,BRIGHTMOP LEGACY,BrightMop Legacy,MASTER-LEG03,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG04,Paperlane Legacy,Paperlane Legacy,MASTER-LEG04,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG04,Paper Lane Legacy,Paperlane Legacy,MASTER-LEG04,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG04,PAPERLANE LEGACY,Paperlane Legacy,MASTER-LEG04,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG05,LearnLeaf Legacy,LearnLeaf Legacy,MASTER-LEG05,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG05,Learn Leaf Legacy,LearnLeaf Legacy,MASTER-LEG05,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG05,LEARNLEAF LEGACY,LearnLeaf Legacy,MASTER-LEG05,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG06,CityGrid Legacy,CityGrid Legacy,MASTER-LEG06,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG06,City Grid Legacy,CityGrid Legacy,MASTER-LEG06,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG06,CITYGRID LEGACY,CityGrid Legacy,MASTER-LEG06,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG07,AnnexCare Legacy,AnnexCare Legacy,MASTER-LEG07,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG07,Annex Care Legacy,AnnexCare Legacy,MASTER-LEG07,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG07,ANNEXCARE LEGACY,AnnexCare Legacy,MASTER-LEG07,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG08,TransitDesk Legacy,TransitDesk Legacy,MASTER-LEG08,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG08,Transit Desk Legacy,TransitDesk Legacy,MASTER-LEG08,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient
+LEG08,TRANSITDESK LEGACY,TransitDesk Legacy,MASTER-LEG08,SIMULATED supplier master confirms exact legal entity; name similarity alone is insufficient

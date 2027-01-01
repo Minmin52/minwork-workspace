@@ -1,0 +1,7 @@
+﻿criterion,maximum_points,actual_score_unassessed_until_review,actual_evidence_reference,strength_gap_consequence,targeted_repair,recheck_condition,critical_error_status_unassessed,reviewer_mode_date
+Technical accuracy,20,,,,,,UNASSESSED,
+Commercial reasoning,20,,,,,,UNASSESSED,
+Data and evidence,15,,,,,,UNASSESSED,
+Risk and ethics,15,,,,,,UNASSESSED,
+Implementability,20,,,,,,UNASSESSED,
+Communication,10,,,,,,UNASSESSED,

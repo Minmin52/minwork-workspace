@@ -1,0 +1,101 @@
+{
+  "status": "COMPLETE_VERIFIED",
+  "completed_at": "2026-11-13T00:05:20.356124+07:00",
+  "message_vi": "Đã tổ chức thực tế Procurement và Management; kiểm kê, liên kết, byte file và quyền truy cập đã đối chiếu đạt. Không còn việc cần người dùng quyết định để hoàn tất sắp xếp.",
+  "structure": {
+    "Procurements": [
+      "START_HERE.md",
+      "Learning/",
+      "Sources/",
+      "Archive/Source_Packages/",
+      "Management/",
+      "Records/"
+    ],
+    "Management": [
+      "START_HERE.md",
+      "Current/",
+      "Tools/",
+      "Archive/",
+      "Archive/Original_Links/"
+    ]
+  },
+  "canonical_choices": [
+    {
+      "system": "Procurement",
+      "primary_content": "Sources/Part_A_Learning_Library (v1.0) và Sources/Part_B_Learning_Library (v1.1)",
+      "working_materials": "Learning/Part_A_Word_Excel và Learning/Part_B_Word_Excel_Delivery_2026-11-05",
+      "reason_vi": "README, chỉ mục và hồ sơ chuyển đổi xác định Markdown/CSV là nguồn nội dung; Word/Excel là bộ sử dụng bổ sung. Giữ toàn bộ từng bộ và tách học viên/đáp án."
+    },
+    {
+      "system": "Management",
+      "primary": "Management/Current/Management_Roadmap_V3_Operations_Manager_2026-11-09",
+      "reason_vi": "Đã rà soát 42 phần V2, giữ Product 72 giờ và bổ sung Budget, People, Process, Risk, Strategy cho mục tiêu Operations Manager; 28 tuần/336 giờ. Chọn theo nội dung, không chỉ ngày/số phiên bản.",
+      "complements": "Visual Map V3 và bản đồ Excel; V1/V2 nằm trong Archive."
+    }
+  ],
+  "user_approved_decisions": [
+    "Đặt Management trong Procurements để giữ quyền chia sẻ hiện có.",
+    "Chỉ cập nhật 22 đích liên kết trong 3 Markdown và 3 PDF; lưu đủ 6 bản gốc nguyên byte trong Archive/Original_Links.",
+    "Cho phép lưu đầy đủ đường dẫn, mã kiểm tra, ID Drive và hồ sơ quyền trong Records với quyền chia sẻ hiện có."
+  ],
+  "checks": {
+    "independent_audit_passed": true,
+    "original_files": 1003,
+    "original_folders": 82,
+    "byte_identical_original_files": 997,
+    "approved_link_update_files": 6,
+    "byte_identical_recovery_snapshots": 6,
+    "active_local_link_occurrences": 3423,
+    "broken_active_local_links": 0,
+    "pdf_pages_pixel_identical_before_after_at_72_dpi": 136,
+    "original_drive_items_id_name_mime_parent_and_effective_permissions_verified": 1002,
+    "new_drive_items_with_matching_effective_permissions": 25,
+    "root_permissions_unchanged": true,
+    "permanent_deletions": 0,
+    "unapproved_original_content_changes": 0
+  },
+  "independent_summaries": {
+    "inventory": {
+      "original_records": 1085,
+      "original_files": 1003,
+      "original_folders": 82,
+      "approved_changed_files": 6,
+      "byte_identical_original_files": 997
+    },
+    "links": {
+      "total_occurrences": 4947,
+      "local_occurrences": 3423,
+      "broken_occurrences": 0,
+      "exclusion_reason": "Six byte-identical originals preserve original addresses for rollback; they are restoration snapshots, not active reading copies. Active V1/V2 archived reading copies use corrected addresses.",
+      "external_http_targets": "Recorded only; website availability not checked."
+    },
+    "remote": {
+      "original_ids_checked": 1002,
+      "source_id_count_before": 1002,
+      "source_ids_missing_after": 0,
+      "all_original_effective_permission_sets_identical": true,
+      "all_expected_parents_match": true,
+      "scope": "Normalized effective permission sets; connector does not expose inheritance provenance."
+    }
+  },
+  "preserved_differences": [
+    "ZIP nguồn A/B khớp hoàn toàn thư viện giải nén; chuyển vào Archive/Source_Packages.",
+    "ZIP Office Part A full/R0 khác bản làm việc L01 ở hai hậu tố tiêu đề thời lượng 15/20 phút và định dạng. Giữ riêng bản làm việc, nguồn Markdown và ZIP phân phối; không thay nội dung.",
+    "Hai PDF visual map khác byte, được giữ riêng như tài liệu bổ sung.",
+    "Hồ sơ QA/hash/đường dẫn biên soạn cũ giữ nguyên và được giải thích qua vị trí cũ → mới."
+  ],
+  "scope_and_limits_vi": [
+    "Hash và đích liên kết nội bộ được đọc lại trên ổ Drive gắn tại máy; ID, vị trí và quyền hiệu lực được kiểm tra trực tiếp qua kết nối Google Drive.",
+    "Công cụ trả quyền hiệu lực; không cung cấp đầy đủ nguồn gốc kế thừa. Trước/sau cho mọi mục gốc và quyền của 25 mục mới đều khớp. Không gọi thao tác đổi quyền chia sẻ.",
+    "Kiểm tra liên kết là phân giải đường dẫn và kiểm tra đích tồn tại; không mở từng liên kết trong giao diện Word/Excel hoặc kiểm tra toàn bộ trang web ngoài. ID Drive gốc được giữ nguyên.",
+    "Không chạy kiểm tra Microsoft Word/Excel Desktop và không suy rộng thành bằng chứng đồng bộ toàn bộ Google Drive ngoài các lần đọc lại đã quan sát.",
+    "Chỉ 6 bản Original_Links là ảnh chụp để phục hồi với địa chỉ cũ; không dùng làm tài liệu học đang dùng và không tính vào liên kết hoạt động."
+  ],
+  "artifacts": {
+    "catalog": "File_Catalog.csv",
+    "undo_log": "Change_Log.jsonl",
+    "detailed_evidence": "Verification_Evidence.zip"
+  },
+  "undo_vi": "Đọc nhật ký ngược; khôi phục 6 file từ backup_path và kiểm tra old_sha256 trước khi đảo MOVE của các thư mục cha. Giữ ID Drive và dừng nếu đích cũ có dữ liệu. Không xóa vĩnh viễn hoặc ghi đè dữ liệu khác.",
+  "unresolved_decisions": []
+}

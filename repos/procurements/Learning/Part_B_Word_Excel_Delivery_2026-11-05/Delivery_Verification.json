@@ -1,0 +1,1786 @@
+{
+  "status": "FULL_OBJECTIVE_COMPLETE_AND_DELIVERY_VERIFIED",
+  "checked_utc": "2026-11-05T23:22:59.073087+00:00",
+  "package_file_count": 192,
+  "file_hashes": {
+    "00_Delivery_Notes.txt": "14a00610474de8d8396d5e5f63092c95b918222f397a36f08abd5c7c2ecfc811",
+    "00_Source_to_Output_Index.csv": "e28f134ef3a41101ecb09394884f5ee944477a7348123b80b243c61b239e4295",
+    "00_Start_Here.docx": "a1088579882f56e494e257ba680d93c686d9e0e5ed65ec7fca1ee3152859fffb",
+    "file_index.docx": "69010b71534de31648dc08c8e34c1690ea98b211a823699fa42caf1d8b1c1471",
+    "README.docx": "6eb1c393d664f84464fb5c21fd5affc7804e66cec3254c1f938ca33f149a2a5b",
+    "G2/G2_inputs.docx": "05ae73d4fb56c15132856e4ffcb0f5805aff3972107fe4dd7c4bcfe9d94803a5",
+    "G2/G2_learner.docx": "b10e45973d74bbc610dd53eed44b50cc0cc7950b965934c15978ade50bd955d5",
+    "G2/G2_reassessment_inputs.docx": "2bac75ec6fe957e0b2a9214274c9a53058bbf856f8e0f758c751678b6d46f933",
+    "G2/G2_reassessment_learner.docx": "894abe101b9be3e5b7ea6fb00e99b99992dd2afcc8dbb96dc45c7c3c6cbda9d0",
+    "G2/G2_rubric.docx": "22a92a87141dae3d0dbcd323da85c33a91c460151ab12ab8e6be8699cba4111f",
+    "G2/Solutions/G2_reassessment_solutions_assessor.docx": "63e5e6f265901d1b14f9b23c7a362879e4c2232e7edb50e5b614bad96b023a5e",
+    "G2/Solutions/G2_remediation.docx": "2f2e0eeeb392204cf105e7b5a836bdef91158db5374aacaf78ce497a0ff1778e",
+    "G2/Solutions/G2_solutions_assessor.docx": "4729a3cf60180abde16ce5f5e81c6a013e166aaf027fec74ebe9ea88086f436b",
+    "G2/Workbooks/G2_Evaluation_Learner.xlsx": "3bc51b68fdc789353d3ff98af33638ff6c8e1ad88b4ab39f9e8d4c03f27af34a",
+    "G2/Workbooks/G2_Evaluation_Model.xlsx": "add1e5664597180afd5b55459b3e469e3714d1ca7f380a859f95f31198db3a7e",
+    "G2/Workbooks/G2_Reassessment_Learner.xlsx": "9501920ed05a6d42d03b5064230c8c6650c14a6c1741ed2da2cd0eaef5f971bb",
+    "G2/Workbooks/G2_Reassessment_Model.xlsx": "44c62fd26f781b3d8b32889267a8534bacd9c7e188382e3a865a723561fbd9b0",
+    "R3/Learner/B01_lesson.docx": "74a950181b121f1e68f4f0d19759dc09be19187e15361e40e1e6b2018d39f45b",
+    "R3/Learner/B02_lesson.docx": "d49bf5479c787e1d713416b120fbd532e457be0b34c0c4f3d356fd5b4f86df58",
+    "R3/Learner/B03_lesson.docx": "5929b20b9523870d4267d7443caecdc750481428079b779558baab73ce334f71",
+    "R3/Learner/B04_lesson.docx": "f1b48929d5ae5da8e8e356b44201c1340b768c2e04a0f06e280524256b26badc",
+    "R3/Learner/B05_lesson.docx": "99af8e2d2232b0cc1e668d9b8dc6ba12bed46ef95f02caeb688e5b68ffc3047f",
+    "R3/Learner/B06_lesson.docx": "d969fd6a19702f7f7196e38cdb955e48f4a09fabb3a8757e96f057ad9f3f0d68",
+    "R3/Learner/B07_lesson.docx": "60cf21da8bf0d09daab34d7909c11b520e2a058b4b30d950b461c1248ceec05a",
+    "R3/Learner/B08_lesson.docx": "11a34fc978208cf9d15450b5bf8ad79aec48295f7ba1e8d179d49f595e09aa92",
+    "R3/Solutions/B01_solutions.docx": "fe1ad8510155f17abdac82195a15b481ea16c0cc7ed9e7f787ff9e4f4d71afb2",
+    "R3/Solutions/B02_solutions.docx": "376537c50e94a4d0a35dad20c80a676353d50608e599fc953a82a45a6df94f08",
+    "R3/Solutions/B03_solutions.docx": "f41d3f3113e27f4d80ba81c1d78f7f3b4085aeafed310b78234a5a1a579ee535",
+    "R3/Solutions/B04_solutions.docx": "3184e03816e8d669051f0045b2e7725eccb89425e913c009e8b4e3b38a6a36af",
+    "R3/Solutions/B05_solutions.docx": "fa27fec0054301ca1e1298fdf0442f4c0c6437ea273257f27b7a7f03da882ce2",
+    "R3/Solutions/B06_solutions.docx": "aae9afcef31c1c79d08e9dfe44a1ae2d81fe53911bcc1c15ecf21711d14cb4fa",
+    "R3/Solutions/B07_solutions.docx": "7a930c729e3f0b27cce40196c91ef52724b32ab8e4f856ecf4416e100a912545",
+    "R3/Solutions/B08_solutions.docx": "f79f9feecb8fa4795b5b9183562d399cfbaedfe09f4270c9355f3ba902702acc",
+    "R3/Workbooks/R3_Benefits_Learner.xlsx": "83b1bded4c45254d977ae0a640094c7b8916a08544112fcac9f992a2ccc6f321",
+    "R3/Workbooks/R3_Benefits_Model.xlsx": "5552e9060fa0341d62f0da668ea1c8c36a03556be7b19deaed330c60baf1eb6a",
+    "R3/Workbooks/R3_Operational_Templates_Learner.xlsx": "af6a4ce6003e84fb613d653d865c7cf176515685acbcc80bf7404b420d3cfea5",
+    "R3/Workbooks/R3_Operational_Templates_Solutions.xlsx": "b80fe5572d3d9a9f0f255c0848891cbebcb9ee88971501b618359ba3f7d2aab5",
+    "R3/Workbooks/R3_Spend_Learner.xlsx": "a6c5eaf07b2ac4d3890b2085beebc23c60c7c4324fd255652258258cb5efa8b5",
+    "R3/Workbooks/R3_Spend_Model.xlsx": "50367d383606c037952aaa7753e2314f9ff0c37b199d072ed594f1edbf3f76bb",
+    "R3/Workbooks/R3_TCO_Learner.xlsx": "7ce2f54d16a71ca45d95b0e1bc2ab3c655578a624d72fa8c7cbacabe36a1e559",
+    "R3/Workbooks/R3_TCO_Model.xlsx": "bfdc2a9c395a2c0f734ebdec41864e763adac9e393e81257dc7633ec7960931e",
+    "R4/Learner/B09_lesson.docx": "dea80fc1f13a1381ffc012a93016a6b6bcbe9195abdb4043f8f76756e79ef8e4",
+    "R4/Learner/B10_lesson.docx": "e9e6b4d619fe6e0392657a466b592e2a31a0fe0f09d6c88c23d9333a0dc2a795",
+    "R4/Learner/B11_lesson.docx": "a2b3ae706e109fa07578110552118102e654a4c1f4648fc66bc1760f4bd47e25",
+    "R4/Learner/B12_lesson.docx": "a0ed774f173aedc0a2a9a4f30146fd65f91f99660f6f5a82eab1ae662488ea1c",
+    "R4/Learner/B13_lesson.docx": "94d65210dadcbcb8d28058407cde9974e3b7a5969c5d6cbbb4b376f17ccb5d28",
+    "R4/Learner/B14_lesson.docx": "e0c3cd6df86351498c0aca0a76c65bd6d67b22249f82e61f78dfa69be93723bc",
+    "R4/Learner/B15_lesson.docx": "c0142a95a95ca7801bea9171957a7250b7643fff857ea0225f6bca5591017cd8",
+    "R4/Learner/B16_lesson.docx": "27fef5cbfa30d57b1c905a215a22789a2fa557f5d527eb63a9368d840546e797",
+    "R4/Solutions/B09_solutions.docx": "7ce9844370931ca93f228cb3023496904979243643d79657b09ebe6c50e0a2d0",
+    "R4/Solutions/B10_solutions.docx": "3e9453b55e7bce8043cee56c558005e75630ac0b5577c07df5422bf6cf4143ba",
+    "R4/Solutions/B11_solutions.docx": "07fe683471f243f986a51000cae6a917a473520d4ff8a174ce5628a5990d3e4f",
+    "R4/Solutions/B12_solutions.docx": "4600974e7903d0dbeffbf8fb6aa6761a5683526c1c37cd64d30ef7de33b392f9",
+    "R4/Solutions/B13_solutions.docx": "7a96a3561afcf1d0601a36f00be31a0e781e5eb3e641970a18dce29e466573d4",
+    "R4/Solutions/B14_solutions.docx": "d654f6645ba3283cc0f6a1d5dedde2d00cc47d68bee15654b67066566b147b41",
+    "R4/Solutions/B15_solutions.docx": "f267aefe82297490a489f26e7c29b7416d8e7f442d1017d580c2784275ed71b8",
+    "R4/Solutions/B16_solutions.docx": "bdf4aad5a4985f1a36aebda1e3cdfca98dd0e8cf076e62cd6200c9b110707c51",
+    "R4/Workbooks/R4_Due_Diligence_Learner.xlsx": "7bd50451c9725fd68100c663c0de0266549991884700ab6ad42d151f27c2a301",
+    "R4/Workbooks/R4_Due_Diligence_Model.xlsx": "2880f22266d50b3002564ab224fa0cad20772009714f93fd5d6908066c59839a",
+    "R4/Workbooks/R4_Operational_Templates_Learner.xlsx": "014cc7d49931cea8e607b21340233167f9ea7878bcd3b8cc617687f4724cf1df",
+    "R4/Workbooks/R4_Operational_Templates_Solutions.xlsx": "aa1c917abdadd37e4a9ebb08d4659dcc912a4828ae6ddb211edeca5418470dfe",
+    "R4/Workbooks/R4_Sourcing_Controls_Learner.xlsx": "d2e7145a6d76ae47c39bee01cd4fd04603869cba8029d58778d81dc39023d901",
+    "R4/Workbooks/R4_Sourcing_Controls_Model.xlsx": "d4d0ada4d39b2a6dfb5190bf14317e2e4491541ab5b4988cf59b613c04dea25d",
+    "R5/Learner/B17_lesson.docx": "bf31c5680e496858bf95e46609d020731640ebf772fd31a95b7130e04220e18d",
+    "R5/Learner/B18_lesson.docx": "d7d8bf0af4286fce306feee6d7e487afa8d2572213205b7886e29d463099dd00",
+    "R5/Learner/B19_lesson.docx": "0e447aef7d1bce368a82ea40015d8c6c8082549f443f734087b9370896d95f47",
+    "R5/Learner/B20_lesson.docx": "823f5d8f375e5ae580ca6d2d8074ff06665ee97c3017e0e20cf4471342ddb856",
+    "R5/Learner/B21_lesson.docx": "dbc89785c8f529edc05e7a7ac5c03c6d4a332db574a517bf65c5bac022d7050c",
+    "R5/Learner/B22_lesson.docx": "0c6e045c0bdf60178ca7abfecc5306c7af388e3783978c2e7fa297cb89fb8a16",
+    "R5/Learner/B23_lesson.docx": "5c654bf937b45b8a2d234541fbc9913e21b655395442d830cfb90745953b6999",
+    "R5/Learner/B24_lesson.docx": "1bb70db9eae10e5300a1dd9cd24c7e4f036e45acd3af8b17e310a486c8be7666",
+    "R5/Solutions/B17_solutions.docx": "9daf0a07eaa0a699ca38c81fc27fcc1ab81896c54eafdf2e412a584cdcd6e959",
+    "R5/Solutions/B18_solutions.docx": "33a8e4cac044babb4d5cfdca0cf5a7fb473ba998a170ae410743b76d9460d587",
+    "R5/Solutions/B19_solutions.docx": "01f14c3f5417ea0e9d9122df66a7d92e748bdec8a9f9efe4fd8b1f2cc88f232b",
+    "R5/Solutions/B20_solutions.docx": "0c655e1002b61a6188e0442ae2a4033716cc4d6447b2a0f004c879b4a1961776",
+    "R5/Solutions/B21_solutions.docx": "39bfbb049a24668a16a014c6b77dd140075fbafe037a24065e29f832be9b47a9",
+    "R5/Solutions/B22_solutions.docx": "f84f80b346706441d620d8bdfdd072ed31da65921be69246e17f18264bf90db8",
+    "R5/Solutions/B23_solutions.docx": "9c293f95a602dad1febcc53cd2a86eded6109b97dcbf585df79806964a1d9cc1",
+    "R5/Solutions/B24_solutions.docx": "f71e767d31890c91bf035888417562e31b5f7df3dd04f6b9656fe2cab1666af3",
+    "R5/Workbooks/R5_Goods_Evaluation_Learner.xlsx": "2cfa4c15fd6bfcf11fa5e348cf3814f9583f02a7ab42574e5d2739f814ce86de",
+    "R5/Workbooks/R5_Goods_Evaluation_Model.xlsx": "e6594192ab751477a2f4faf7e49553bd96aa372df441d17d47d8dc50e902f863",
+    "R5/Workbooks/R5_Operational_Templates_Learner.xlsx": "4b40e2029e4527be9d5f6a3f480441d06eaed14a5ea81a07fb9cef38b7e300a1",
+    "R5/Workbooks/R5_Operational_Templates_Solutions.xlsx": "2cbf7cfde47263db2915ddbdd7bf5c3b1a7c4e4a952ce67123e0a1f90d9d498a",
+    "R5/Workbooks/R5_Services_Evaluation_Learner.xlsx": "1ebf1c369dc277ff1ee10e41233d1b475c578ba8e38dd500bbc05f7bc2414d36",
+    "R5/Workbooks/R5_Services_Evaluation_Model.xlsx": "76f02ce3d8bbf8dd08c8190290f6b5b4cfce3f7983dc7ee753090629c7c853d6",
+    "Shared_Resources/Cases/benefits_planning_memo.docx": "97d00581860a6a702aacf7ee9f9115bb345987b42a7085a7bed5628940de345a",
+    "Shared_Resources/Cases/case_contract_r4_r5.json": "a1d2355dcab587263194d8426220c3febfcd8db7c1ab23c38994b0cf702ed185",
+    "Shared_Resources/Cases/goods_supplier_dossiers.docx": "29b73fc00079cdbeb7ee6be47952a7c973f1750a6d4546ed6698eaa543abe251",
+    "Shared_Resources/Cases/market_evidence_pack.docx": "81bd5d4dac0a317dfbb96141b7a42d1c6b6c22723afc56f55f18a2717b89093f",
+    "Shared_Resources/Cases/market_input_dictionary.docx": "d45ca7e32f17f254d142099521a5d76d061a3d207b9c5dda7cb210dc5b0c6f70",
+    "Shared_Resources/Cases/part_a_bridge.docx": "18a6a7262cffed33dad389b540828d7d0e5aa4e998eefa236f8c9dbcf202e31c",
+    "Shared_Resources/Cases/R4_supporting_records.docx": "664151af92233b0ec31b9add5bb479af0ff759cef339910f8d99d4b0083a839b",
+    "Shared_Resources/Cases/R5_correspondence.docx": "1400ac661c4876e4deac8364555bcbec15c3a79f0b883fadd4fd844e78ef0f28",
+    "Shared_Resources/Cases/R5_goods_offers.docx": "0214a08ef3b1c0689e28855c5169c6f62bb6031c149df56f21feae961b072de0",
+    "Shared_Resources/Cases/R5_release_and_method.docx": "c65466d5d99890ed13baacc06781d606ddbe987882b9091587e8885ee98f3a79",
+    "Shared_Resources/Cases/R5_services_offers.docx": "e5ff22bd229620b9e703233ebe8348d0c17ef14af1de72cab0fa5a3f026a7c85",
+    "Shared_Resources/Cases/RFx_goods_pack.docx": "a16f3716870c2d3b5b8e12c756d2f93506b286533f58f241a7f87caf630d9ced",
+    "Shared_Resources/Cases/RFx_services_pack.docx": "221d3334a52d263df3fe6bcce923ef3fa9678b24cd7d420b40b4d153ab3e1eae",
+    "Shared_Resources/Cases/services_supplier_dossiers.docx": "3776fe6aa03f579c9b6c86f377519b57b5ce20fe3590995abf66d0bf004dc5ed",
+    "Shared_Resources/Cases/SG1_review_and_closure.docx": "6f6f5ca284bad83a71a4acf96795b9f5b3f075d21aa892a95844b7808d5a6dbe",
+    "Shared_Resources/Cases/sourcing_policy.docx": "c948cf6131b356324b5f4086003104f81fd67a22daa77e7d26cd9843d7b902e2",
+    "Shared_Resources/Conversion_Verification/Format_Recoveries.csv": "73b106727714ef04875d657dff4d54764f2c4ecf9941eb0d0f1f1d5eaf93a31d",
+    "Shared_Resources/Conversion_Verification/Progress_Checklist.csv": "55262be388b7392a45fe487c5f203d1ebe98913c7ca15b90e7375e6b9a43bf15",
+    "Shared_Resources/Conversion_Verification/Requirements_Checks.csv": "0f58c6520373d5b39551849f0a9e80623c8b9d970d94c80ed16752cf23c1f045",
+    "Shared_Resources/Conversion_Verification/Verification_Limits.txt": "bfaa914bcf64fa0e048233780f925d7bf64cb721186ffe62697872ea4c9ef3f5",
+    "Shared_Resources/Course/12_week_schedule.docx": "12c357d634f7010280d7222e873c2fcf5b89d55b492cde25aa01d31f3996d110",
+    "Shared_Resources/Course/course_guide.docx": "eb6b2c64c8412a2f83bca69a83d602a6533b2ca49883f39e71ed9b4a14460979",
+    "Shared_Resources/Course/coverage_matrix.csv": "2cb15baac26a595a16aeead63aa4779701689a54e86dc35bd43763bf5b615a21",
+    "Shared_Resources/Course/coverage_matrix.docx": "d39ebb31cc139dca32ead8537176eff621e81bbe7634875d8e21ef2626a68f27",
+    "Shared_Resources/Course/learner_index.docx": "53ff64720ee809f2009dc0cde9933f4b21beb457295d9ae1e098b3a9bb00cf7a",
+    "Shared_Resources/Course/Part_C_handover.docx": "977c84f18c958d83ad84627f9271a0a98c53912e6371e8994388a2a38b12e589",
+    "Shared_Resources/Course/readiness_check.docx": "c2c8ecd9358a8811ac029ae2ac83ab8954fbfdb6da32ca3a900cd6a64d76bf65",
+    "Shared_Resources/Course/readiness_solutions.docx": "25f8374253a16b9c0961f7305585a5029ad023724d5537dfe712966e4e7ad7a4",
+    "Shared_Resources/Course/requirement_clause_audit.csv": "1499e4bd407421e3cc9e0c2bdf417f3c8105171cb353068b355dc21fcf8af027",
+    "Shared_Resources/Course/solutions_index.docx": "e6e62b9e70bd3f9e264c29222f76322760293b5c34c2909b1ef2bc2dde5472e6",
+    "Shared_Resources/Data/annex_closure_calendar_r4.csv": "0a862e39edcb3af06f17981edd50144f1bbba8c4b893864add17379e67939fd2",
+    "Shared_Resources/Data/cash_terms_inputs.csv": "cf1fa5e19bd7954db97aa19914fefb2022b6e8f3974a04d2fd9b03915312fd44",
+    "Shared_Resources/Data/data_dictionary.docx": "de777f0f0e4f7ddd3086f64e49570a831a2e50774016de29390b7fec2d332bcc",
+    "Shared_Resources/Data/fx_assumptions.csv": "21cb21b1e1b63c30c5aad15af93bd10bea788942961033d887b1fb68c3b2f98a",
+    "Shared_Resources/Data/g2_goods_offer_inputs.csv": "1cf9fd4fed5433f22ca7cf244b9b3f724895070ae2576a9384122a0d43abe903",
+    "Shared_Resources/Data/g2_reassessment_goods_offer_inputs.csv": "af6a2eaf0b1f2f85c78950cb34cd64cfdd583733c516ddc56785f3cffa2ceec7",
+    "Shared_Resources/Data/g2_reassessment_services_offer_inputs.csv": "80be29cf2d834051bbb2415da2bf78acc564c0eb6d778f2adc20c88027cb35a5",
+    "Shared_Resources/Data/g2_reassessment_tco_assumptions.csv": "c166a63fde333acb2cc987b42326848f1184f2079a934b6257da7dd86835907d",
+    "Shared_Resources/Data/g2_services_offer_inputs.csv": "9b509d8b28b027c3cc57fe44f4ce5565c284f013168117e4cc3c4cffb47d712a",
+    "Shared_Resources/Data/g2_tco_assumptions.csv": "8a429878fb940f122a9d280d02123321a9460cec4ba195ca800dbc8c6747d5d4",
+    "Shared_Resources/Data/goods_estimate_ranges.csv": "fe4cc1060ecab690f807ca5c473004db1b7e9ed0a3142bed0f65e1410145cf82",
+    "Shared_Resources/Data/goods_price_breakdown.csv": "25f436b8fcf7a5bc1493bd3c9080461fbc6e7081d53634c7fc5f2499ef5814ae",
+    "Shared_Resources/Data/goods_tco_inputs.csv": "748384cf05a517663fa31a6144b93ffbe24cf9e014c6d61ce6edbf0fc046f283",
+    "Shared_Resources/Data/r4_candidate_register.csv": "7075090dfdf648ebc0f327c893677306ea10e1f20a6c74e8d4e19e02d13a5145",
+    "Shared_Resources/Data/r4_capacity_inputs.csv": "c7a9047ac9b3545ed9d6a627ee3b92aa428cbdca281836963bc5dba3244eb821",
+    "Shared_Resources/Data/r4_financial_extracts.csv": "b46b7311db394867146af8f5648250087159b3701c94980730c0e08ffba3a192",
+    "Shared_Resources/Data/r4_service_unit_metadata.csv": "894504bbc03d922dc86065ae60945e22b44ddd6ee9b9c0a0c47d9e11beaa1ac9",
+    "Shared_Resources/Data/r5_goods_offer_inputs.csv": "6c9b3e381cf1612652be13f6d93d8ef74a94a2c5e815faf0a0cf30240786799d",
+    "Shared_Resources/Data/r5_services_offer_inputs.csv": "7a9cef7c73140fa399677d534b80d586c6027c6d979e75e4defe2438c4bb87ac",
+    "Shared_Resources/Data/r5_tco_assumptions.csv": "ba46f6ecdaba71d864de06890b5e192dd7b2f184d2c8f752209944b67279a13e",
+    "Shared_Resources/Data/spend_raw_100.csv": "55ce782c15dfe6d1cae1671f1645d49c15a4483295359187d1e91975cc28ef81",
+    "Shared_Resources/Source_Quality/assumptions_and_changes.docx": "4a9d6307e9e53b0950d8c18bb5e91495b750946e0dcdfd18a067318b37717a10",
+    "Shared_Resources/Source_Quality/file_manifest.csv": "008cedb5e95f4ca956b0d25f6365be8b55b37b7ff9c608494763148d07a10800",
+    "Shared_Resources/Source_Quality/final_coverage_audit.docx": "593e259106bd2b0a73b7974e1a21c323f8cfbc7242e3ba801c105d169ad608f5",
+    "Shared_Resources/Source_Quality/final_coverage_audit.json": "2e3b220396ca559208ee3d33274d5c7dbbdd41eed7a5ab5ba7c8754597472099",
+    "Shared_Resources/Source_Quality/G2_acceptance.docx": "2b9d82c455bc8f69b25e54a5cbc9bfeb2cfb7eab0b085194322e0ee65d568a4f",
+    "Shared_Resources/Source_Quality/G2_acceptance.json": "f567fd2a57f173a879a7a2ad826a819b2c05a5fdb7f8eaa0331e3d47bb090507",
+    "Shared_Resources/Source_Quality/progress_tracker.docx": "c157edd371f46b9c7df2d295054bab084f46a1f3221d45b9f28337f9dd2b6402",
+    "Shared_Resources/Source_Quality/quality_report.docx": "29bd1683d1eb11a58786d1f890b30af154f6d7128427aeb29785babba900fa28",
+    "Shared_Resources/Source_Quality/R3_acceptance.docx": "3ce9228af78fb9bc9b02ab5181e5f6636a268edd1368f500ce9a61e6f2527174",
+    "Shared_Resources/Source_Quality/R3_acceptance.json": "7bcf5a07040ef6764865035476f520d19b03b111d99d28a55ec2e75d6d90901c",
+    "Shared_Resources/Source_Quality/R4_acceptance.docx": "d6a9e1216780efb857255d26300aa11b0ac67a465a276eb3b77493cf5a5ae1ed",
+    "Shared_Resources/Source_Quality/R4_acceptance.json": "6d6b8e281589ab8fe381ee22010e1e32d54e59259a4a5f9e1273d184bfa33ff4",
+    "Shared_Resources/Source_Quality/R5_practice_acceptance.docx": "4cd7539f6f0e537b86060281a93385eede2f0339d702192522c7e0e5e76a0247",
+    "Shared_Resources/Source_Quality/R5_practice_acceptance.json": "fc5351a5784efbb999bc83eb79d3ebd690a86d5a08680269c9563e80a4c393ff",
+    "Shared_Resources/Source_Quality/source_register.csv": "d0da34fe543dbcdbe4a23e7cfdfa28d12783f35809d5beeb546e72233506a23c",
+    "Shared_Resources/Source_Quality/source_register.docx": "6b94484f76b0c612479b7f615a0df1a45c8d85fc0f7fda5e49117226e050b265",
+    "Shared_Resources/Source_Quality/source_register.json": "f5c56996fb2cf9ba8de2ccdf326833ff92f7b28c77bcc9533a7596b47354a492",
+    "Shared_Resources/Source_Quality/supplementary_source_checks.docx": "d02fc66fce42c0077908926875ffba531a4e175c38f1e00ea303dbf3e0b17f03",
+    "Shared_Resources/Templates/T01_spend_controls.docx": "8829bca8783d72f9f92354920300e1a1cdf8b9c3f23671be78f54511592e1d1c",
+    "Shared_Resources/Templates/T02_cost_TCO_sensitivity.docx": "2b09186ce8a2de51631376dbd2877ca6a326f1f9315e400f36cbd0b3d24da3fa",
+    "Shared_Resources/Templates/T03_benefits_baseline.docx": "91420402be5e4728c6b9ce35cdeb365de34e75c65371fb7a8de337e00743f208",
+    "Shared_Resources/Templates/T04_market_review.docx": "5572e138f03dc7bf309827e4ccf053008a54629fca1def148a61f4a4ed0ccd3c",
+    "Shared_Resources/Templates/T05_due_diligence.docx": "f32dc55a054eac7e00c9764dc4c75896be9b8b9d1dd637c5beaa7d371363d6d6",
+    "Shared_Resources/Templates/T06_sourcing_controls.docx": "077e2d217ae84d66785d259befc4c3d54d1fedc06e66ac23b872bc65c1d1482a",
+    "Shared_Resources/Templates/T07_sourcing_plan.docx": "0c742b045d1e45978433e2dc170a169f031daf8a7a527f8b9bebc6104d786ccf",
+    "Shared_Resources/Templates/T08_rfx_and_response.docx": "0de7b6a8dbf5bc44b90fb35973f08a617f51807b7740bd7477de6044d981ce50",
+    "Shared_Resources/Templates/T09_evaluation_and_moderation.docx": "6ce966bb43729d2b05dca90140a98b76ca2f697ffc01c3a8a392d24fac3bfed3",
+    "Shared_Resources/Templates/T10_recommendation_and_handover.docx": "0118f5843dfcf5ea42e537ff547d847da73076ceccc14733e63732dab84da107",
+    "Shared_Resources/Workbooks/README.docx": "46dcbfee1b518e5042b43bbe9c93f1e646c5e45ef3e9ad20fa137d64bf4297b2",
+    "Shared_Resources/Data/model/benefits_baseline_model.csv": "68d66e9f98e7a7b040db66f289459f3e173f02a9e501faf1906b72c56404025e",
+    "Shared_Resources/Data/model/goods_acquisition_cash_baseline.csv": "199c4685b58b0b38ba06f79bd144c1aba5091cb393f894957bd50c700aabbbc2",
+    "Shared_Resources/Data/model/goods_acquisition_cash_schedule.csv": "315ebc6cd15456bfa7fba306013e3f865d86783b0d2a7b2f19e7e19ba7b7e362",
+    "Shared_Resources/Data/model/goods_project_cash_forecast.csv": "b1d35a29a3ffeb6c91525f0666c6fe47cbdf521da739b54db6e499985dcceb36",
+    "Shared_Resources/Data/model/goods_sensitivity_expected_results.csv": "dd9678eb496398b11d1f9d4935e2b6f33e77e39cea70f1b56600115f1118954a",
+    "Shared_Resources/Data/model/goods_tco_expected_results.csv": "14f4f2741824f2692404342adb2bd853bb612979492778b333c265c0c34f69a6",
+    "Shared_Resources/Data/model/spend_controls.csv": "a01237c86e81d6821a69e222c90bda53d555d8a6dfe99ede118868836e4aa583",
+    "Shared_Resources/Data/model/spend_correction_log_model.csv": "b2a21d0cce6bf1466130fe6727a9b8966265fd78fac3da69dba1a34a9ba17186",
+    "Shared_Resources/Data/model/spend_dispositions_model.csv": "77f04a53c646849618e3cfa67e3a65625286e77f737149e97fa0b7f5cb0dbfa6",
+    "Shared_Resources/Data/model/spend_summary_model.csv": "4f93682976be76cbe0ff82005a87d23953647a34de781b539f66011029e710da",
+    "Shared_Resources/Data/source_records/benefits_evidence.csv": "c6ba9e9bd1dc7336c062db62a5635123874c48c5313d7deeeaa2ae0bac4832cc",
+    "Shared_Resources/Data/source_records/category_map.csv": "c4fbb952c4d1fcf556765e518c70ecd94da3877077142c1db1f5483a33539890",
+    "Shared_Resources/Data/source_records/import_events.csv": "db48d7e38f8a7887a3592a46a47aa26f242c135ce795891e83be12eefe9d6223",
+    "Shared_Resources/Data/source_records/invoice_extracts.csv": "84df3fe4888067558c497d7a4e2b424535e16a0885881abc7d71d9ef4a8900ef",
+    "Shared_Resources/Data/source_records/raw_source_control_totals.csv": "dfb50f0e5f17b852df67ede7263ca732c7f7766f3ca21f3c55c55abda04e14f9",
+    "Shared_Resources/Data/source_records/supplier_alias_map.csv": "361ad37ab625839bd2e8467eb1b6e6973663c813cf80d4f369becd915e51fbcb",
+    "Shared_Resources/Templates/model/T01_spend_controls_example.docx": "7dd49dd1c7047f076e7949a616a034caec125608171090a7b9f1d44ffec86967",
+    "Shared_Resources/Templates/model/T02_cost_TCO_sensitivity_example.docx": "962ff4ad77b7501185d41476747d4811a3a5f7921c0ff2d980c721964f96d494",
+    "Shared_Resources/Templates/model/T03_benefits_baseline_example.docx": "bca60d6a83e8e5b6012e8dd9e1012f5879138665dfef15cf344f3a8cd63df54d",
+    "Shared_Resources/Templates/model/T04_market_review_example.docx": "ff849c3651c103649e58bfd97622f2e6dfc8a1e99b7a7f1d6350a3539474b783",
+    "Shared_Resources/Templates/model/T05_due_diligence_example.docx": "2b2396b53a3b458a2cad435862ca2712fee4b0858a4fa361781950bde607742c",
+    "Shared_Resources/Templates/model/T06_sourcing_controls_example.docx": "69037213024d187501bdcf6ecffaa5dbe64a68018110e3f8dc13c8dcab7a397d",
+    "Shared_Resources/Templates/model/T07_sourcing_plan_example.docx": "e36e4d43c8526aaaf88a7b8891b9943e2805cfe1286407a744d25ea3de77f4c1",
+    "Shared_Resources/Templates/model/T08_rfx_and_response_example.docx": "d1a464b0da6775a6fd6a0451ee88d3c2ac40a85423d8697358fc74d5b9723576",
+    "Shared_Resources/Templates/model/T09_evaluation_and_moderation_example.docx": "32262011a71c52667179a1f1679801a564eec4b93fe981199e1684751dfb37dc",
+    "Shared_Resources/Templates/model/T10_recommendation_and_handover_example.docx": "e95917c359d3f40804635dbaa4a9b4958600cf6c9f299d9df2369b5ae6670b10",
+    "00_File_Hashes.csv": "c7ab38c428b26653082e2a8b97490f606d9726b196a6a10404b5fc5444e7e459"
+  },
+  "archives": {
+    "Full": {
+      "file": "Part_B_Word_Excel.zip",
+      "bytes": 6173593,
+      "sha256": "bae303ddbe55c912fa20651975f8451214e3a87cfad689f7c9b1d09796093a7b",
+      "file_count": 192,
+      "crc_and_member_hashes_verified": true
+    },
+    "R3": {
+      "file": "Part_B_Word_Excel_R3.zip",
+      "bytes": 930945,
+      "sha256": "76ace1ab803af5204787475f574e8455616d1663cc1563d73c6fc81c9798ae54",
+      "file_count": 24,
+      "crc_and_member_hashes_verified": true
+    },
+    "R4": {
+      "file": "Part_B_Word_Excel_R4.zip",
+      "bytes": 929627,
+      "sha256": "3f97f3219c0db8553e369c9faace2f9d8f49791d61dc0019899cc10b86a9f6c8",
+      "file_count": 22,
+      "crc_and_member_hashes_verified": true
+    },
+    "R5": {
+      "file": "Part_B_Word_Excel_R5.zip",
+      "bytes": 890175,
+      "sha256": "9dffc94092ede433b1b7b1c79bde3ddf9e23c597d48da6f7cacc731eb93d0b91",
+      "file_count": 22,
+      "crc_and_member_hashes_verified": true
+    },
+    "G2": {
+      "file": "Part_B_Word_Excel_G2.zip",
+      "bytes": 643948,
+      "sha256": "ec854f8bfde37e0a8e9ab039e5699578d872dd39be43c0e413bbfa036b1f9231",
+      "file_count": 12,
+      "crc_and_member_hashes_verified": true
+    },
+    "Shared_Resources": {
+      "file": "Part_B_Word_Excel_Shared_Resources.zip",
+      "bytes": 2778986,
+      "sha256": "01c134ecedd6e358f04cf751493b2a412195e91e6ced3f66410b64f52a23a774",
+      "file_count": 112,
+      "crc_and_member_hashes_verified": true
+    }
+  },
+  "group_union_exact_full_package": true,
+  "all_word_pages_actually_reviewed": 644,
+  "conversion_audit": {
+    "path": "final_conversion_completion_audit.json",
+    "sha256": "43babae7410fdeda20e7a8c8e4b3fb8c70629396646d0bb956734e29ab77c203"
+  },
+  "delivery_verified": true,
+  "destination": "D:\\Workspace\\repos\\procurements\\Part_B_Word_Excel_Delivery_2026-11-05",
+  "delivered_files_verified": 198,
+  "delivery_readback": [
+    {
+      "file": "Downloads/Part_B_Word_Excel.zip",
+      "bytes": 6173593,
+      "sha256": "bae303ddbe55c912fa20651975f8451214e3a87cfad689f7c9b1d09796093a7b",
+      "matches": true
+    },
+    {
+      "file": "Downloads/Part_B_Word_Excel_G2.zip",
+      "bytes": 643948,
+      "sha256": "ec854f8bfde37e0a8e9ab039e5699578d872dd39be43c0e413bbfa036b1f9231",
+      "matches": true
+    },
+    {
+      "file": "Downloads/Part_B_Word_Excel_R3.zip",
+      "bytes": 930945,
+      "sha256": "76ace1ab803af5204787475f574e8455616d1663cc1563d73c6fc81c9798ae54",
+      "matches": true
+    },
+    {
+      "file": "Downloads/Part_B_Word_Excel_R4.zip",
+      "bytes": 929627,
+      "sha256": "3f97f3219c0db8553e369c9faace2f9d8f49791d61dc0019899cc10b86a9f6c8",
+      "matches": true
+    },
+    {
+      "file": "Downloads/Part_B_Word_Excel_R5.zip",
+      "bytes": 890175,
+      "sha256": "9dffc94092ede433b1b7b1c79bde3ddf9e23c597d48da6f7cacc731eb93d0b91",
+      "matches": true
+    },
+    {
+      "file": "Downloads/Part_B_Word_Excel_Shared_Resources.zip",
+      "bytes": 2778986,
+      "sha256": "01c134ecedd6e358f04cf751493b2a412195e91e6ced3f66410b64f52a23a774",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/00_Delivery_Notes.txt",
+      "bytes": 3826,
+      "sha256": "14a00610474de8d8396d5e5f63092c95b918222f397a36f08abd5c7c2ecfc811",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/00_File_Hashes.csv",
+      "bytes": 22224,
+      "sha256": "c7ab38c428b26653082e2a8b97490f606d9726b196a6a10404b5fc5444e7e459",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/00_Source_to_Output_Index.csv",
+      "bytes": 57995,
+      "sha256": "e28f134ef3a41101ecb09394884f5ee944477a7348123b80b243c61b239e4295",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/00_Start_Here.docx",
+      "bytes": 38963,
+      "sha256": "a1088579882f56e494e257ba680d93c686d9e0e5ed65ec7fca1ee3152859fffb",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/G2/G2_inputs.docx",
+      "bytes": 53785,
+      "sha256": "05ae73d4fb56c15132856e4ffcb0f5805aff3972107fe4dd7c4bcfe9d94803a5",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/G2/G2_learner.docx",
+      "bytes": 45953,
+      "sha256": "b10e45973d74bbc610dd53eed44b50cc0cc7950b965934c15978ade50bd955d5",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/G2/G2_reassessment_inputs.docx",
+      "bytes": 53899,
+      "sha256": "2bac75ec6fe957e0b2a9214274c9a53058bbf856f8e0f758c751678b6d46f933",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/G2/G2_reassessment_learner.docx",
+      "bytes": 44169,
+      "sha256": "894abe101b9be3e5b7ea6fb00e99b99992dd2afcc8dbb96dc45c7c3c6cbda9d0",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/G2/G2_rubric.docx",
+      "bytes": 44530,
+      "sha256": "22a92a87141dae3d0dbcd323da85c33a91c460151ab12ab8e6be8699cba4111f",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/G2/Solutions/G2_reassessment_solutions_assessor.docx",
+      "bytes": 56056,
+      "sha256": "63e5e6f265901d1b14f9b23c7a362879e4c2232e7edb50e5b614bad96b023a5e",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/G2/Solutions/G2_remediation.docx",
+      "bytes": 45024,
+      "sha256": "2f2e0eeeb392204cf105e7b5a836bdef91158db5374aacaf78ce497a0ff1778e",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/G2/Solutions/G2_solutions_assessor.docx",
+      "bytes": 55911,
+      "sha256": "4729a3cf60180abde16ce5f5e81c6a013e166aaf027fec74ebe9ea88086f436b",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/G2/Workbooks/G2_Evaluation_Learner.xlsx",
+      "bytes": 96398,
+      "sha256": "3bc51b68fdc789353d3ff98af33638ff6c8e1ad88b4ab39f9e8d4c03f27af34a",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/G2/Workbooks/G2_Evaluation_Model.xlsx",
+      "bytes": 99587,
+      "sha256": "add1e5664597180afd5b55459b3e469e3714d1ca7f380a859f95f31198db3a7e",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/G2/Workbooks/G2_Reassessment_Learner.xlsx",
+      "bytes": 96500,
+      "sha256": "9501920ed05a6d42d03b5064230c8c6650c14a6c1741ed2da2cd0eaef5f971bb",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/G2/Workbooks/G2_Reassessment_Model.xlsx",
+      "bytes": 99701,
+      "sha256": "44c62fd26f781b3d8b32889267a8534bacd9c7e188382e3a865a723561fbd9b0",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Learner/B01_lesson.docx",
+      "bytes": 47891,
+      "sha256": "74a950181b121f1e68f4f0d19759dc09be19187e15361e40e1e6b2018d39f45b",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Learner/B02_lesson.docx",
+      "bytes": 47812,
+      "sha256": "d49bf5479c787e1d713416b120fbd532e457be0b34c0c4f3d356fd5b4f86df58",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Learner/B03_lesson.docx",
+      "bytes": 46985,
+      "sha256": "5929b20b9523870d4267d7443caecdc750481428079b779558baab73ce334f71",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Learner/B04_lesson.docx",
+      "bytes": 47177,
+      "sha256": "f1b48929d5ae5da8e8e356b44201c1340b768c2e04a0f06e280524256b26badc",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Learner/B05_lesson.docx",
+      "bytes": 47806,
+      "sha256": "99af8e2d2232b0cc1e668d9b8dc6ba12bed46ef95f02caeb688e5b68ffc3047f",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Learner/B06_lesson.docx",
+      "bytes": 47084,
+      "sha256": "d969fd6a19702f7f7196e38cdb955e48f4a09fabb3a8757e96f057ad9f3f0d68",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Learner/B07_lesson.docx",
+      "bytes": 47574,
+      "sha256": "60cf21da8bf0d09daab34d7909c11b520e2a058b4b30d950b461c1248ceec05a",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Learner/B08_lesson.docx",
+      "bytes": 49032,
+      "sha256": "11a34fc978208cf9d15450b5bf8ad79aec48295f7ba1e8d179d49f595e09aa92",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Solutions/B01_solutions.docx",
+      "bytes": 44073,
+      "sha256": "fe1ad8510155f17abdac82195a15b481ea16c0cc7ed9e7f787ff9e4f4d71afb2",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Solutions/B02_solutions.docx",
+      "bytes": 42986,
+      "sha256": "376537c50e94a4d0a35dad20c80a676353d50608e599fc953a82a45a6df94f08",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Solutions/B03_solutions.docx",
+      "bytes": 42994,
+      "sha256": "f41d3f3113e27f4d80ba81c1d78f7f3b4085aeafed310b78234a5a1a579ee535",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Solutions/B04_solutions.docx",
+      "bytes": 42051,
+      "sha256": "3184e03816e8d669051f0045b2e7725eccb89425e913c009e8b4e3b38a6a36af",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Solutions/B05_solutions.docx",
+      "bytes": 42213,
+      "sha256": "fa27fec0054301ca1e1298fdf0442f4c0c6437ea273257f27b7a7f03da882ce2",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Solutions/B06_solutions.docx",
+      "bytes": 42512,
+      "sha256": "aae9afcef31c1c79d08e9dfe44a1ae2d81fe53911bcc1c15ecf21711d14cb4fa",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Solutions/B07_solutions.docx",
+      "bytes": 43698,
+      "sha256": "7a930c729e3f0b27cce40196c91ef52724b32ab8e4f856ecf4416e100a912545",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Solutions/B08_solutions.docx",
+      "bytes": 44100,
+      "sha256": "f79f9feecb8fa4795b5b9183562d399cfbaedfe09f4270c9355f3ba902702acc",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Workbooks/R3_Benefits_Learner.xlsx",
+      "bytes": 13841,
+      "sha256": "83b1bded4c45254d977ae0a640094c7b8916a08544112fcac9f992a2ccc6f321",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Workbooks/R3_Benefits_Model.xlsx",
+      "bytes": 14258,
+      "sha256": "5552e9060fa0341d62f0da668ea1c8c36a03556be7b19deaed330c60baf1eb6a",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Workbooks/R3_Operational_Templates_Learner.xlsx",
+      "bytes": 26566,
+      "sha256": "af6a4ce6003e84fb613d653d865c7cf176515685acbcc80bf7404b420d3cfea5",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Workbooks/R3_Operational_Templates_Solutions.xlsx",
+      "bytes": 28871,
+      "sha256": "b80fe5572d3d9a9f0f255c0848891cbebcb9ee88971501b618359ba3f7d2aab5",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Workbooks/R3_Spend_Learner.xlsx",
+      "bytes": 42793,
+      "sha256": "a6c5eaf07b2ac4d3890b2085beebc23c60c7c4324fd255652258258cb5efa8b5",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Workbooks/R3_Spend_Model.xlsx",
+      "bytes": 96367,
+      "sha256": "50367d383606c037952aaa7753e2314f9ff0c37b199d072ed594f1edbf3f76bb",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Workbooks/R3_TCO_Learner.xlsx",
+      "bytes": 26304,
+      "sha256": "7ce2f54d16a71ca45d95b0e1bc2ab3c655578a624d72fa8c7cbacabe36a1e559",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R3/Workbooks/R3_TCO_Model.xlsx",
+      "bytes": 29466,
+      "sha256": "bfdc2a9c395a2c0f734ebdec41864e763adac9e393e81257dc7633ec7960931e",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Learner/B09_lesson.docx",
+      "bytes": 48249,
+      "sha256": "dea80fc1f13a1381ffc012a93016a6b6bcbe9195abdb4043f8f76756e79ef8e4",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Learner/B10_lesson.docx",
+      "bytes": 46513,
+      "sha256": "e9e6b4d619fe6e0392657a466b592e2a31a0fe0f09d6c88c23d9333a0dc2a795",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Learner/B11_lesson.docx",
+      "bytes": 47024,
+      "sha256": "a2b3ae706e109fa07578110552118102e654a4c1f4648fc66bc1760f4bd47e25",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Learner/B12_lesson.docx",
+      "bytes": 47268,
+      "sha256": "a0ed774f173aedc0a2a9a4f30146fd65f91f99660f6f5a82eab1ae662488ea1c",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Learner/B13_lesson.docx",
+      "bytes": 47278,
+      "sha256": "94d65210dadcbcb8d28058407cde9974e3b7a5969c5d6cbbb4b376f17ccb5d28",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Learner/B14_lesson.docx",
+      "bytes": 47349,
+      "sha256": "e0c3cd6df86351498c0aca0a76c65bd6d67b22249f82e61f78dfa69be93723bc",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Learner/B15_lesson.docx",
+      "bytes": 47370,
+      "sha256": "c0142a95a95ca7801bea9171957a7250b7643fff857ea0225f6bca5591017cd8",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Learner/B16_lesson.docx",
+      "bytes": 48187,
+      "sha256": "27fef5cbfa30d57b1c905a215a22789a2fa557f5d527eb63a9368d840546e797",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Solutions/B09_solutions.docx",
+      "bytes": 45643,
+      "sha256": "7ce9844370931ca93f228cb3023496904979243643d79657b09ebe6c50e0a2d0",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Solutions/B10_solutions.docx",
+      "bytes": 46772,
+      "sha256": "3e9453b55e7bce8043cee56c558005e75630ac0b5577c07df5422bf6cf4143ba",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Solutions/B11_solutions.docx",
+      "bytes": 46906,
+      "sha256": "07fe683471f243f986a51000cae6a917a473520d4ff8a174ce5628a5990d3e4f",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Solutions/B12_solutions.docx",
+      "bytes": 45413,
+      "sha256": "4600974e7903d0dbeffbf8fb6aa6761a5683526c1c37cd64d30ef7de33b392f9",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Solutions/B13_solutions.docx",
+      "bytes": 45064,
+      "sha256": "7a96a3561afcf1d0601a36f00be31a0e781e5eb3e641970a18dce29e466573d4",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Solutions/B14_solutions.docx",
+      "bytes": 47292,
+      "sha256": "d654f6645ba3283cc0f6a1d5dedde2d00cc47d68bee15654b67066566b147b41",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Solutions/B15_solutions.docx",
+      "bytes": 47324,
+      "sha256": "f267aefe82297490a489f26e7c29b7416d8e7f442d1017d580c2784275ed71b8",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Solutions/B16_solutions.docx",
+      "bytes": 49302,
+      "sha256": "bdf4aad5a4985f1a36aebda1e3cdfca98dd0e8cf076e62cd6200c9b110707c51",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Workbooks/R4_Due_Diligence_Learner.xlsx",
+      "bytes": 51982,
+      "sha256": "7bd50451c9725fd68100c663c0de0266549991884700ab6ad42d151f27c2a301",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Workbooks/R4_Due_Diligence_Model.xlsx",
+      "bytes": 58562,
+      "sha256": "2880f22266d50b3002564ab224fa0cad20772009714f93fd5d6908066c59839a",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Workbooks/R4_Operational_Templates_Learner.xlsx",
+      "bytes": 27793,
+      "sha256": "014cc7d49931cea8e607b21340233167f9ea7878bcd3b8cc617687f4724cf1df",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Workbooks/R4_Operational_Templates_Solutions.xlsx",
+      "bytes": 13673,
+      "sha256": "aa1c917abdadd37e4a9ebb08d4659dcc912a4828ae6ddb211edeca5418470dfe",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Workbooks/R4_Sourcing_Controls_Learner.xlsx",
+      "bytes": 46404,
+      "sha256": "d2e7145a6d76ae47c39bee01cd4fd04603869cba8029d58778d81dc39023d901",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R4/Workbooks/R4_Sourcing_Controls_Model.xlsx",
+      "bytes": 48144,
+      "sha256": "d4d0ada4d39b2a6dfb5190bf14317e2e4491541ab5b4988cf59b613c04dea25d",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Learner/B17_lesson.docx",
+      "bytes": 46934,
+      "sha256": "bf31c5680e496858bf95e46609d020731640ebf772fd31a95b7130e04220e18d",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Learner/B18_lesson.docx",
+      "bytes": 47131,
+      "sha256": "d7d8bf0af4286fce306feee6d7e487afa8d2572213205b7886e29d463099dd00",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Learner/B19_lesson.docx",
+      "bytes": 46049,
+      "sha256": "0e447aef7d1bce368a82ea40015d8c6c8082549f443f734087b9370896d95f47",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Learner/B20_lesson.docx",
+      "bytes": 46693,
+      "sha256": "823f5d8f375e5ae580ca6d2d8074ff06665ee97c3017e0e20cf4471342ddb856",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Learner/B21_lesson.docx",
+      "bytes": 46289,
+      "sha256": "dbc89785c8f529edc05e7a7ac5c03c6d4a332db574a517bf65c5bac022d7050c",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Learner/B22_lesson.docx",
+      "bytes": 46013,
+      "sha256": "0c6e045c0bdf60178ca7abfecc5306c7af388e3783978c2e7fa297cb89fb8a16",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Learner/B23_lesson.docx",
+      "bytes": 46704,
+      "sha256": "5c654bf937b45b8a2d234541fbc9913e21b655395442d830cfb90745953b6999",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Learner/B24_lesson.docx",
+      "bytes": 48004,
+      "sha256": "1bb70db9eae10e5300a1dd9cd24c7e4f036e45acd3af8b17e310a486c8be7666",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Solutions/B17_solutions.docx",
+      "bytes": 43609,
+      "sha256": "9daf0a07eaa0a699ca38c81fc27fcc1ab81896c54eafdf2e412a584cdcd6e959",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Solutions/B18_solutions.docx",
+      "bytes": 45800,
+      "sha256": "33a8e4cac044babb4d5cfdca0cf5a7fb473ba998a170ae410743b76d9460d587",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Solutions/B19_solutions.docx",
+      "bytes": 43509,
+      "sha256": "01f14c3f5417ea0e9d9122df66a7d92e748bdec8a9f9efe4fd8b1f2cc88f232b",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Solutions/B20_solutions.docx",
+      "bytes": 44478,
+      "sha256": "0c655e1002b61a6188e0442ae2a4033716cc4d6447b2a0f004c879b4a1961776",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Solutions/B21_solutions.docx",
+      "bytes": 45575,
+      "sha256": "39bfbb049a24668a16a014c6b77dd140075fbafe037a24065e29f832be9b47a9",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Solutions/B22_solutions.docx",
+      "bytes": 45358,
+      "sha256": "f84f80b346706441d620d8bdfdd072ed31da65921be69246e17f18264bf90db8",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Solutions/B23_solutions.docx",
+      "bytes": 46008,
+      "sha256": "9c293f95a602dad1febcc53cd2a86eded6109b97dcbf585df79806964a1d9cc1",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Solutions/B24_solutions.docx",
+      "bytes": 44846,
+      "sha256": "f71e767d31890c91bf035888417562e31b5f7df3dd04f6b9656fe2cab1666af3",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Workbooks/R5_Goods_Evaluation_Learner.xlsx",
+      "bytes": 41820,
+      "sha256": "2cfa4c15fd6bfcf11fa5e348cf3814f9583f02a7ab42574e5d2739f814ce86de",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Workbooks/R5_Goods_Evaluation_Model.xlsx",
+      "bytes": 44992,
+      "sha256": "e6594192ab751477a2f4faf7e49553bd96aa372df441d17d47d8dc50e902f863",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Workbooks/R5_Operational_Templates_Learner.xlsx",
+      "bytes": 26328,
+      "sha256": "4b40e2029e4527be9d5f6a3f480441d06eaed14a5ea81a07fb9cef38b7e300a1",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Workbooks/R5_Operational_Templates_Solutions.xlsx",
+      "bytes": 15875,
+      "sha256": "2cbf7cfde47263db2915ddbdd7bf5c3b1a7c4e4a952ce67123e0a1f90d9d498a",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Workbooks/R5_Services_Evaluation_Learner.xlsx",
+      "bytes": 40149,
+      "sha256": "1ebf1c369dc277ff1ee10e41233d1b475c578ba8e38dd500bbc05f7bc2414d36",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/R5/Workbooks/R5_Services_Evaluation_Model.xlsx",
+      "bytes": 43198,
+      "sha256": "76f02ce3d8bbf8dd08c8190290f6b5b4cfce3f7983dc7ee753090629c7c853d6",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/README.docx",
+      "bytes": 39679,
+      "sha256": "6eb1c393d664f84464fb5c21fd5affc7804e66cec3254c1f938ca33f149a2a5b",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/R4_supporting_records.docx",
+      "bytes": 60460,
+      "sha256": "664151af92233b0ec31b9add5bb479af0ff759cef339910f8d99d4b0083a839b",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/R5_correspondence.docx",
+      "bytes": 47792,
+      "sha256": "1400ac661c4876e4deac8364555bcbec15c3a79f0b883fadd4fd844e78ef0f28",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/R5_goods_offers.docx",
+      "bytes": 48004,
+      "sha256": "0214a08ef3b1c0689e28855c5169c6f62bb6031c149df56f21feae961b072de0",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/R5_release_and_method.docx",
+      "bytes": 52215,
+      "sha256": "c65466d5d99890ed13baacc06781d606ddbe987882b9091587e8885ee98f3a79",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/R5_services_offers.docx",
+      "bytes": 46861,
+      "sha256": "e5ff22bd229620b9e703233ebe8348d0c17ef14af1de72cab0fa5a3f026a7c85",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/RFx_goods_pack.docx",
+      "bytes": 44850,
+      "sha256": "a16f3716870c2d3b5b8e12c756d2f93506b286533f58f241a7f87caf630d9ced",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/RFx_services_pack.docx",
+      "bytes": 44875,
+      "sha256": "221d3334a52d263df3fe6bcce923ef3fa9678b24cd7d420b40b4d153ab3e1eae",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/SG1_review_and_closure.docx",
+      "bytes": 47187,
+      "sha256": "6f6f5ca284bad83a71a4acf96795b9f5b3f075d21aa892a95844b7808d5a6dbe",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/benefits_planning_memo.docx",
+      "bytes": 39272,
+      "sha256": "97d00581860a6a702aacf7ee9f9115bb345987b42a7085a7bed5628940de345a",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/case_contract_r4_r5.json",
+      "bytes": 6799,
+      "sha256": "a1d2355dcab587263194d8426220c3febfcd8db7c1ab23c38994b0cf702ed185",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/goods_supplier_dossiers.docx",
+      "bytes": 69036,
+      "sha256": "29b73fc00079cdbeb7ee6be47952a7c973f1750a6d4546ed6698eaa543abe251",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/market_evidence_pack.docx",
+      "bytes": 46464,
+      "sha256": "81bd5d4dac0a317dfbb96141b7a42d1c6b6c22723afc56f55f18a2717b89093f",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/market_input_dictionary.docx",
+      "bytes": 40290,
+      "sha256": "d45ca7e32f17f254d142099521a5d76d061a3d207b9c5dda7cb210dc5b0c6f70",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/part_a_bridge.docx",
+      "bytes": 40725,
+      "sha256": "18a6a7262cffed33dad389b540828d7d0e5aa4e998eefa236f8c9dbcf202e31c",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/services_supplier_dossiers.docx",
+      "bytes": 54701,
+      "sha256": "3776fe6aa03f579c9b6c86f377519b57b5ce20fe3590995abf66d0bf004dc5ed",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Cases/sourcing_policy.docx",
+      "bytes": 45663,
+      "sha256": "c948cf6131b356324b5f4086003104f81fd67a22daa77e7d26cd9843d7b902e2",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Conversion_Verification/Format_Recoveries.csv",
+      "bytes": 10475,
+      "sha256": "73b106727714ef04875d657dff4d54764f2c4ecf9941eb0d0f1f1d5eaf93a31d",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Conversion_Verification/Progress_Checklist.csv",
+      "bytes": 27453,
+      "sha256": "55262be388b7392a45fe487c5f203d1ebe98913c7ca15b90e7375e6b9a43bf15",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Conversion_Verification/Requirements_Checks.csv",
+      "bytes": 7882,
+      "sha256": "0f58c6520373d5b39551849f0a9e80623c8b9d970d94c80ed16752cf23c1f045",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Conversion_Verification/Verification_Limits.txt",
+      "bytes": 1027,
+      "sha256": "bfaa914bcf64fa0e048233780f925d7bf64cb721186ffe62697872ea4c9ef3f5",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Course/12_week_schedule.docx",
+      "bytes": 41026,
+      "sha256": "12c357d634f7010280d7222e873c2fcf5b89d55b492cde25aa01d31f3996d110",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Course/Part_C_handover.docx",
+      "bytes": 41731,
+      "sha256": "977c84f18c958d83ad84627f9271a0a98c53912e6371e8994388a2a38b12e589",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Course/course_guide.docx",
+      "bytes": 42331,
+      "sha256": "eb6b2c64c8412a2f83bca69a83d602a6533b2ca49883f39e71ed9b4a14460979",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Course/coverage_matrix.csv",
+      "bytes": 37761,
+      "sha256": "2cb15baac26a595a16aeead63aa4779701689a54e86dc35bd43763bf5b615a21",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Course/coverage_matrix.docx",
+      "bytes": 56576,
+      "sha256": "d39ebb31cc139dca32ead8537176eff621e81bbe7634875d8e21ef2626a68f27",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Course/learner_index.docx",
+      "bytes": 41548,
+      "sha256": "53ff64720ee809f2009dc0cde9933f4b21beb457295d9ae1e098b3a9bb00cf7a",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Course/readiness_check.docx",
+      "bytes": 42978,
+      "sha256": "c2c8ecd9358a8811ac029ae2ac83ab8954fbfdb6da32ca3a900cd6a64d76bf65",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Course/readiness_solutions.docx",
+      "bytes": 42624,
+      "sha256": "25f8374253a16b9c0961f7305585a5029ad023724d5537dfe712966e4e7ad7a4",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Course/requirement_clause_audit.csv",
+      "bytes": 323065,
+      "sha256": "1499e4bd407421e3cc9e0c2bdf417f3c8105171cb353068b355dc21fcf8af027",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Course/solutions_index.docx",
+      "bytes": 39989,
+      "sha256": "e6e62b9e70bd3f9e264c29222f76322760293b5c34c2909b1ef2bc2dde5472e6",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/annex_closure_calendar_r4.csv",
+      "bytes": 637,
+      "sha256": "0a862e39edcb3af06f17981edd50144f1bbba8c4b893864add17379e67939fd2",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/cash_terms_inputs.csv",
+      "bytes": 520,
+      "sha256": "cf1fa5e19bd7954db97aa19914fefb2022b6e8f3974a04d2fd9b03915312fd44",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/data_dictionary.docx",
+      "bytes": 42799,
+      "sha256": "de777f0f0e4f7ddd3086f64e49570a831a2e50774016de29390b7fec2d332bcc",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/fx_assumptions.csv",
+      "bytes": 276,
+      "sha256": "21cb21b1e1b63c30c5aad15af93bd10bea788942961033d887b1fb68c3b2f98a",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/g2_goods_offer_inputs.csv",
+      "bytes": 1289,
+      "sha256": "1cf9fd4fed5433f22ca7cf244b9b3f724895070ae2576a9384122a0d43abe903",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/g2_reassessment_goods_offer_inputs.csv",
+      "bytes": 1401,
+      "sha256": "af6a2eaf0b1f2f85c78950cb34cd64cfdd583733c516ddc56785f3cffa2ceec7",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/g2_reassessment_services_offer_inputs.csv",
+      "bytes": 1163,
+      "sha256": "80be29cf2d834051bbb2415da2bf78acc564c0eb6d778f2adc20c88027cb35a5",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/g2_reassessment_tco_assumptions.csv",
+      "bytes": 4398,
+      "sha256": "c166a63fde333acb2cc987b42326848f1184f2079a934b6257da7dd86835907d",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/g2_services_offer_inputs.csv",
+      "bytes": 1087,
+      "sha256": "9b509d8b28b027c3cc57fe44f4ce5565c284f013168117e4cc3c4cffb47d712a",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/g2_tco_assumptions.csv",
+      "bytes": 4151,
+      "sha256": "8a429878fb940f122a9d280d02123321a9460cec4ba195ca800dbc8c6747d5d4",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/goods_estimate_ranges.csv",
+      "bytes": 4923,
+      "sha256": "fe4cc1060ecab690f807ca5c473004db1b7e9ed0a3142bed0f65e1410145cf82",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/goods_price_breakdown.csv",
+      "bytes": 613,
+      "sha256": "25f436b8fcf7a5bc1493bd3c9080461fbc6e7081d53634c7fc5f2499ef5814ae",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/goods_tco_inputs.csv",
+      "bytes": 3746,
+      "sha256": "748384cf05a517663fa31a6144b93ffbe24cf9e014c6d61ce6edbf0fc046f283",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/model/benefits_baseline_model.csv",
+      "bytes": 1982,
+      "sha256": "68d66e9f98e7a7b040db66f289459f3e173f02a9e501faf1906b72c56404025e",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/model/goods_acquisition_cash_baseline.csv",
+      "bytes": 978,
+      "sha256": "199c4685b58b0b38ba06f79bd144c1aba5091cb393f894957bd50c700aabbbc2",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/model/goods_acquisition_cash_schedule.csv",
+      "bytes": 1988,
+      "sha256": "315ebc6cd15456bfa7fba306013e3f865d86783b0d2a7b2f19e7e19ba7b7e362",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/model/goods_project_cash_forecast.csv",
+      "bytes": 2384,
+      "sha256": "b1d35a29a3ffeb6c91525f0666c6fe47cbdf521da739b54db6e499985dcceb36",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/model/goods_sensitivity_expected_results.csv",
+      "bytes": 8126,
+      "sha256": "dd9678eb496398b11d1f9d4935e2b6f33e77e39cea70f1b56600115f1118954a",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/model/goods_tco_expected_results.csv",
+      "bytes": 1211,
+      "sha256": "14f4f2741824f2692404342adb2bd853bb612979492778b333c265c0c34f69a6",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/model/spend_controls.csv",
+      "bytes": 381,
+      "sha256": "a01237c86e81d6821a69e222c90bda53d555d8a6dfe99ede118868836e4aa583",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/model/spend_correction_log_model.csv",
+      "bytes": 44499,
+      "sha256": "b2a21d0cce6bf1466130fe6727a9b8966265fd78fac3da69dba1a34a9ba17186",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/model/spend_dispositions_model.csv",
+      "bytes": 23471,
+      "sha256": "77f04a53c646849618e3cfa67e3a65625286e77f737149e97fa0b7f5cb0dbfa6",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/model/spend_summary_model.csv",
+      "bytes": 4256,
+      "sha256": "4f93682976be76cbe0ff82005a87d23953647a34de781b539f66011029e710da",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/r4_candidate_register.csv",
+      "bytes": 1797,
+      "sha256": "7075090dfdf648ebc0f327c893677306ea10e1f20a6c74e8d4e19e02d13a5145",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/r4_capacity_inputs.csv",
+      "bytes": 2238,
+      "sha256": "c7a9047ac9b3545ed9d6a627ee3b92aa428cbdca281836963bc5dba3244eb821",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/r4_financial_extracts.csv",
+      "bytes": 4058,
+      "sha256": "b46b7311db394867146af8f5648250087159b3701c94980730c0e08ffba3a192",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/r4_service_unit_metadata.csv",
+      "bytes": 793,
+      "sha256": "894504bbc03d922dc86065ae60945e22b44ddd6ee9b9c0a0c47d9e11beaa1ac9",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/r5_goods_offer_inputs.csv",
+      "bytes": 1127,
+      "sha256": "6c9b3e381cf1612652be13f6d93d8ef74a94a2c5e815faf0a0cf30240786799d",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/r5_services_offer_inputs.csv",
+      "bytes": 1121,
+      "sha256": "7a9cef7c73140fa399677d534b80d586c6027c6d979e75e4defe2438c4bb87ac",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/r5_tco_assumptions.csv",
+      "bytes": 4650,
+      "sha256": "ba46f6ecdaba71d864de06890b5e192dd7b2f184d2c8f752209944b67279a13e",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/source_records/benefits_evidence.csv",
+      "bytes": 1517,
+      "sha256": "c6ba9e9bd1dc7336c062db62a5635123874c48c5313d7deeeaa2ae0bac4832cc",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/source_records/category_map.csv",
+      "bytes": 614,
+      "sha256": "c4fbb952c4d1fcf556765e518c70ecd94da3877077142c1db1f5483a33539890",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/source_records/import_events.csv",
+      "bytes": 8393,
+      "sha256": "db48d7e38f8a7887a3592a46a47aa26f242c135ce795891e83be12eefe9d6223",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/source_records/invoice_extracts.csv",
+      "bytes": 17975,
+      "sha256": "84df3fe4888067558c497d7a4e2b424535e16a0885881abc7d71d9ef4a8900ef",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/source_records/raw_source_control_totals.csv",
+      "bytes": 313,
+      "sha256": "dfb50f0e5f17b852df67ede7263ca732c7f7766f3ca21f3c55c55abda04e14f9",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/source_records/supplier_alias_map.csv",
+      "bytes": 3680,
+      "sha256": "361ad37ab625839bd2e8467eb1b6e6973663c813cf80d4f369becd915e51fbcb",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Data/spend_raw_100.csv",
+      "bytes": 19694,
+      "sha256": "55ce782c15dfe6d1cae1671f1645d49c15a4483295359187d1e91975cc28ef81",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/G2_acceptance.docx",
+      "bytes": 39431,
+      "sha256": "2b9d82c455bc8f69b25e54a5cbc9bfeb2cfb7eab0b085194322e0ee65d568a4f",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/G2_acceptance.json",
+      "bytes": 5855,
+      "sha256": "f567fd2a57f173a879a7a2ad826a819b2c05a5fdb7f8eaa0331e3d47bb090507",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/R3_acceptance.docx",
+      "bytes": 39531,
+      "sha256": "3ce9228af78fb9bc9b02ab5181e5f6636a268edd1368f500ce9a61e6f2527174",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/R3_acceptance.json",
+      "bytes": 5477,
+      "sha256": "7bcf5a07040ef6764865035476f520d19b03b111d99d28a55ec2e75d6d90901c",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/R4_acceptance.docx",
+      "bytes": 39544,
+      "sha256": "d6a9e1216780efb857255d26300aa11b0ac67a465a276eb3b77493cf5a5ae1ed",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/R4_acceptance.json",
+      "bytes": 10464,
+      "sha256": "6d6b8e281589ab8fe381ee22010e1e32d54e59259a4a5f9e1273d184bfa33ff4",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/R5_practice_acceptance.docx",
+      "bytes": 39148,
+      "sha256": "4cd7539f6f0e537b86060281a93385eede2f0339d702192522c7e0e5e76a0247",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/R5_practice_acceptance.json",
+      "bytes": 7258,
+      "sha256": "fc5351a5784efbb999bc83eb79d3ebd690a86d5a08680269c9563e80a4c393ff",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/assumptions_and_changes.docx",
+      "bytes": 45549,
+      "sha256": "4a9d6307e9e53b0950d8c18bb5e91495b750946e0dcdfd18a067318b37717a10",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/file_manifest.csv",
+      "bytes": 19036,
+      "sha256": "008cedb5e95f4ca956b0d25f6365be8b55b37b7ff9c608494763148d07a10800",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/final_coverage_audit.docx",
+      "bytes": 40619,
+      "sha256": "593e259106bd2b0a73b7974e1a21c323f8cfbc7242e3ba801c105d169ad608f5",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/final_coverage_audit.json",
+      "bytes": 1067441,
+      "sha256": "2e3b220396ca559208ee3d33274d5c7dbbdd41eed7a5ab5ba7c8754597472099",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/progress_tracker.docx",
+      "bytes": 43948,
+      "sha256": "c157edd371f46b9c7df2d295054bab084f46a1f3221d45b9f28337f9dd2b6402",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/quality_report.docx",
+      "bytes": 42738,
+      "sha256": "29bd1683d1eb11a58786d1f890b30af154f6d7128427aeb29785babba900fa28",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/source_register.csv",
+      "bytes": 60232,
+      "sha256": "d0da34fe543dbcdbe4a23e7cfdfa28d12783f35809d5beeb546e72233506a23c",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/source_register.docx",
+      "bytes": 75191,
+      "sha256": "6b94484f76b0c612479b7f615a0df1a45c8d85fc0f7fda5e49117226e050b265",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/source_register.json",
+      "bytes": 80958,
+      "sha256": "f5c56996fb2cf9ba8de2ccdf326833ff92f7b28c77bcc9533a7596b47354a492",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Source_Quality/supplementary_source_checks.docx",
+      "bytes": 39794,
+      "sha256": "d02fc66fce42c0077908926875ffba531a4e175c38f1e00ea303dbf3e0b17f03",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/T01_spend_controls.docx",
+      "bytes": 41605,
+      "sha256": "8829bca8783d72f9f92354920300e1a1cdf8b9c3f23671be78f54511592e1d1c",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/T02_cost_TCO_sensitivity.docx",
+      "bytes": 41251,
+      "sha256": "2b09186ce8a2de51631376dbd2877ca6a326f1f9315e400f36cbd0b3d24da3fa",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/T03_benefits_baseline.docx",
+      "bytes": 41379,
+      "sha256": "91420402be5e4728c6b9ce35cdeb365de34e75c65371fb7a8de337e00743f208",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/T04_market_review.docx",
+      "bytes": 41181,
+      "sha256": "5572e138f03dc7bf309827e4ccf053008a54629fca1def148a61f4a4ed0ccd3c",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/T05_due_diligence.docx",
+      "bytes": 41123,
+      "sha256": "f32dc55a054eac7e00c9764dc4c75896be9b8b9d1dd637c5beaa7d371363d6d6",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/T06_sourcing_controls.docx",
+      "bytes": 40778,
+      "sha256": "077e2d217ae84d66785d259befc4c3d54d1fedc06e66ac23b872bc65c1d1482a",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/T07_sourcing_plan.docx",
+      "bytes": 42807,
+      "sha256": "0c742b045d1e45978433e2dc170a169f031daf8a7a527f8b9bebc6104d786ccf",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/T08_rfx_and_response.docx",
+      "bytes": 43474,
+      "sha256": "0de7b6a8dbf5bc44b90fb35973f08a617f51807b7740bd7477de6044d981ce50",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/T09_evaluation_and_moderation.docx",
+      "bytes": 41244,
+      "sha256": "6ce966bb43729d2b05dca90140a98b76ca2f697ffc01c3a8a392d24fac3bfed3",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/T10_recommendation_and_handover.docx",
+      "bytes": 42528,
+      "sha256": "0118f5843dfcf5ea42e537ff547d847da73076ceccc14733e63732dab84da107",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/model/T01_spend_controls_example.docx",
+      "bytes": 42287,
+      "sha256": "7dd49dd1c7047f076e7949a616a034caec125608171090a7b9f1d44ffec86967",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/model/T02_cost_TCO_sensitivity_example.docx",
+      "bytes": 43604,
+      "sha256": "962ff4ad77b7501185d41476747d4811a3a5f7921c0ff2d980c721964f96d494",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/model/T03_benefits_baseline_example.docx",
+      "bytes": 41221,
+      "sha256": "bca60d6a83e8e5b6012e8dd9e1012f5879138665dfef15cf344f3a8cd63df54d",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/model/T04_market_review_example.docx",
+      "bytes": 43887,
+      "sha256": "ff849c3651c103649e58bfd97622f2e6dfc8a1e99b7a7f1d6350a3539474b783",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/model/T05_due_diligence_example.docx",
+      "bytes": 44589,
+      "sha256": "2b2396b53a3b458a2cad435862ca2712fee4b0858a4fa361781950bde607742c",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/model/T06_sourcing_controls_example.docx",
+      "bytes": 43058,
+      "sha256": "69037213024d187501bdcf6ecffaa5dbe64a68018110e3f8dc13c8dcab7a397d",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/model/T07_sourcing_plan_example.docx",
+      "bytes": 45642,
+      "sha256": "e36e4d43c8526aaaf88a7b8891b9943e2805cfe1286407a744d25ea3de77f4c1",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/model/T08_rfx_and_response_example.docx",
+      "bytes": 44147,
+      "sha256": "d1a464b0da6775a6fd6a0451ee88d3c2ac40a85423d8697358fc74d5b9723576",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/model/T09_evaluation_and_moderation_example.docx",
+      "bytes": 48103,
+      "sha256": "32262011a71c52667179a1f1679801a564eec4b93fe981199e1684751dfb37dc",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Templates/model/T10_recommendation_and_handover_example.docx",
+      "bytes": 44237,
+      "sha256": "e95917c359d3f40804635dbaa4a9b4958600cf6c9f299d9df2369b5ae6670b10",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/Shared_Resources/Workbooks/README.docx",
+      "bytes": 40877,
+      "sha256": "46dcbfee1b518e5042b43bbe9c93f1e646c5e45ef3e9ad20fa137d64bf4297b2",
+      "matches": true
+    },
+    {
+      "file": "Part_B_Word_Excel/file_index.docx",
+      "bytes": 53235,
+      "sha256": "69010b71534de31648dc08c8e34c1690ea98b211a823699fa42caf1d8b1c1471",
+      "matches": true
+    }
+  ],
+  "conversion_requirements": [
+    {
+      "id": "SCOPE",
+      "requirement": "Preserve R3/R4/R5 at40hours each and G2; Markdown remains authoritative",
+      "status": "PASS",
+      "detail": {
+        "source_markdown_count": 113,
+        "scope": {
+          "R3": "weeks9-12,40hours",
+          "R4": "weeks13-16,40hours",
+          "R5": "weeks17-20,40hours",
+          "Part_B_total_hours": 120,
+          "G2": "Defend a supplier-selection recommendation; specification, sourcing plan, RFx, TCO, award recommendation and changed volume/weights."
+        }
+      },
+      "evidence": [
+        {
+          "path": "qa/roadmap_scope_verification.json",
+          "sha256": "22180a1772faa5ef13df7f132e40a932624a514ea8eaf634428ff55b6edfaf8d"
+        }
+      ]
+    },
+    {
+      "id": "ORIGINALS",
+      "requirement": "Keep all original files unchanged",
+      "status": "PASS",
+      "detail": {
+        "content_files": 178,
+        "metadata_files": 14,
+        "live_readback_utc": "2026-11-05T23:22:56.643452+00:00",
+        "snapshot_rehashed_now": true,
+        "live_verifier_refreshed_now": true,
+        "fresh_approved_external_proof_used": false,
+        "proof_age_seconds": 0.02,
+        "refresh_error": ""
+      },
+      "evidence": [
+        {
+          "path": "qa/final_original_source_preservation.json",
+          "sha256": "049dd21eecc035c6a20e6cdef85aa9abb234b5f61e51d6f8bffa451ea53f180b"
+        },
+        {
+          "path": "source_manifest.json",
+          "sha256": "2320078b921625247739779e595ed74b9ab6163bca3a131ccb40b8cac6237b34"
+        }
+      ]
+    },
+    {
+      "id": "INVENTORY",
+      "requirement": "One faithful editable Word output per source;24lesson/solution pairs and complete available supporting scope",
+      "status": "PASS",
+      "detail": {
+        "word_outputs": 114,
+        "source_outputs": 113,
+        "generated_navigation_guides": 1,
+        "lesson_pairs": 24,
+        "missing": [],
+        "unexpected": [],
+        "stem_errors": []
+      },
+      "evidence": [
+        {
+          "path": "qa/word_manifest.json",
+          "sha256": "c62c62d634fc4c664d68d8ef818dae54e5d14d0aadbd23941a78e0313966aee4"
+        }
+      ]
+    },
+    {
+      "id": "FIDELITY",
+      "requirement": "Preserve all substantive source blocks, quantities, formulas, IDs, examples, tables, rubrics, links and qualifications",
+      "status": "PASS",
+      "detail": {
+        "current_source_audits": 113,
+        "source_blocks_compared": 9737,
+        "moved_source_cells_compared": 894,
+        "incomplete": []
+      },
+      "evidence": [
+        {
+          "path": "qa/word_content_audit.json",
+          "sha256": "f6fb65ca190194e8c107f419aaf96ef8950a6ee9ff78ccfa87a0b5bf24768867"
+        },
+        {
+          "path": "qa/markdown_format_recoveries.json",
+          "sha256": "398c9400d328b5fbde8f0d81b2f6c93a60563ea88551e14d78051db6230b3ffb"
+        }
+      ]
+    },
+    {
+      "id": "WORD_STRUCTURE",
+      "requirement": "Use required fonts, styles, lists, editable tables, repeat headers, live page numbers, hyperlinks and real tab-leader answer spaces",
+      "status": "PASS",
+      "detail": {
+        "current_audit_findings": 0,
+        "learner_response_maps": 37,
+        "formatting_recoveries": 9,
+        "source_formatting_only": "Nine exact paired-bold-delimiter recoveries are disclosed; no substantive source repair."
+      },
+      "evidence": [
+        {
+          "path": "qa/word_content_audit.json",
+          "sha256": "f6fb65ca190194e8c107f419aaf96ef8950a6ee9ff78ccfa87a0b5bf24768867"
+        },
+        {
+          "path": "qa/learner_response_map.json",
+          "sha256": "9f832f07b3934c57047b17d2966eb0cb4760c100c95e6ed49d325ee640b3518d"
+        }
+      ]
+    },
+    {
+      "id": "EVERY_WORD_PAGE",
+      "requirement": "Actually inspect EVERY page of every current Word document and re-render/review after layout changes",
+      "status": "PASS",
+      "detail": {
+        "documents_fully_accepted": 114,
+        "word_documents": 114,
+        "current_pages_actually_reviewed": 644,
+        "incomplete": []
+      },
+      "evidence": [
+        {
+          "path": "qa/progress_checklist.csv",
+          "sha256": "55262be388b7392a45fe487c5f203d1ebe98913c7ca15b90e7375e6b9a43bf15"
+        },
+        {
+          "path": "qa/guide_visual_evidence_verification.json",
+          "sha256": "349cbdc930cb19e12115281a880e0cfa244217dcb3869168bd6c6154b7d79092"
+        }
+      ]
+    },
+    {
+      "id": "LAYOUT_FINDINGS",
+      "requirement": "Close every reported layout defect through a complete current-hash page review with no later failure",
+      "status": "PASS",
+      "detail": {
+        "issue_records": 28,
+        "pending": []
+      },
+      "evidence": [
+        {
+          "path": "qa/layout_issue_resolution_verification.json",
+          "sha256": "d22e1a9f9e226f558104a3851f7010635200666e440a7770c29ad50850e33f7f"
+        }
+      ]
+    },
+    {
+      "id": "GUIDE",
+      "requirement": "Generated navigation guide has current structure and hyperlink evidence",
+      "status": "PASS",
+      "detail": {
+        "output": "00_Start_Here.docx",
+        "source_fidelity_applicable": false
+      },
+      "evidence": [
+        {
+          "path": "qa/word_audit/00_Start_Here.generated.json",
+          "sha256": "5cde3a2a4a75af4d31dc62546896a0cf090f93a9cbe10ae64eda130ee090b3a5"
+        }
+      ]
+    },
+    {
+      "id": "EXCEL_RECALC",
+      "requirement": "All24genuine workbooks preserve data/formulas and recalculate with no unexpected errors",
+      "status": "PASS",
+      "detail": {
+        "workbooks": 24,
+        "sheets": 143,
+        "formulas": 9564,
+        "native_engine": "LibreOffice Calc 26.2.6.3",
+        "formula_cells_compared": 9564,
+        "source_table_cells_compared": 1091,
+        "incomplete": [],
+        "native_rows_incomplete": []
+      },
+      "evidence": [
+        {
+          "path": "qa/workbook_conversion_report.json",
+          "sha256": "bc8fc1d38f1dbf2ed314552f6cf2f285e6f744933d9192a82884056a425d43d3"
+        }
+      ]
+    },
+    {
+      "id": "TABLE_ROUTING",
+      "requirement": "Review every source table; preserve exact moved tables and Word workbook/sheet/range references",
+      "status": "PASS",
+      "detail": {
+        "all_source_tables": 258,
+        "new_excel_table_copies": 46,
+        "moved_tables": 40,
+        "retained_worked_companions": 6
+      },
+      "evidence": [
+        {
+          "path": "qa/table_classification.json",
+          "sha256": "06497dc9ae8434e3461d0f6648a9ae2d7c9a87d452bce96dd281f9e944941ae8"
+        },
+        {
+          "path": "qa/new_workbook_plan.json",
+          "sha256": "005947b5fbb3ffc7efd5f482136ccd5ad27cb47ea3dcf060c90a8b15875e64d9"
+        },
+        {
+          "path": "qa/workbook_conversion_report.json",
+          "sha256": "bc8fc1d38f1dbf2ed314552f6cf2f285e6f744933d9192a82884056a425d43d3"
+        }
+      ]
+    },
+    {
+      "id": "DECISION_LOGIC",
+      "requirement": "Preserve scenarios,100percent weight totals, qualification/mandatory gates, invalid-input stops and functioning solution PivotTables",
+      "status": "PASS",
+      "detail": {
+        "original_model_evidence": "Prior independent tests reused only under exact current preservation proof; not claimed as rerun.",
+        "new_model_input_changes": "Fresh native input-change and restore checks;11numeric assertions.",
+        "pivot_checks": "Genuine native solution PivotTables; HOLD/INCLUDE source-row, FX refresh and restoration evidence.",
+        "learner_boundary": "No formulas added to learner assessed calculation/grade/decision fields. Only source-navigation HYPERLINKs appear in new learner books. Exact blank source cells and optional response scaffolds remain blank; original18 assessment and scoring regions remain exact.",
+        "bridge_findings": [],
+        "pivot_binding_passed": true,
+        "dynamic_binding_passed": true
+      },
+      "evidence": [
+        {
+          "path": "qa/original_model_evidence_bridge.json",
+          "sha256": "2e2afcc3d6bd20404a492d1a738deb715460e766720100fc70fa33043b85b9fb"
+        },
+        {
+          "path": "qa/existing_workbook_preservation.json",
+          "sha256": "b38a5e9a744d6dfa9bb234bb74135e7aec9a009ab46790c79b1767ce82859f45"
+        },
+        {
+          "path": "qa/new_workbooks/dynamic_model_checks.json",
+          "sha256": "975adce51c47d19124fc874552e6344b172cfa41043f619a6ae5895837c8a517"
+        },
+        {
+          "path": "qa/spend_pivots/final_pivot_acceptance.json",
+          "sha256": "534746d1b58bf04087061c6b0d6fb9df93e7ad46f16384b3c51e0e7d1e1a83f4"
+        }
+      ]
+    },
+    {
+      "id": "EXCEL_VISUAL",
+      "requirement": "Require current passing spreadsheet visual evidence, contact-sheet coverage and native PivotTable views",
+      "status": "PASS",
+      "detail": {
+        "new_workbook_visual_findings": [],
+        "pivot_visual_passed": true,
+        "original18_visuals": "Prior module review evidence reused only under the exact current18-workbook preservation bridge."
+      },
+      "evidence": [
+        {
+          "path": "qa/new_workbooks_visual_review.json",
+          "sha256": "1628d764daa3bb2ab4f8f6a9c30c2ddec48457f788c78f05f25e4b411f81d9a5"
+        },
+        {
+          "path": "qa/spend_pivots/pivot_visual_review.json",
+          "sha256": "76f452d6ca2f78a337fbdc5fa71f3505c37f38dfeb0f3c3cf15dabfc8dcf1781"
+        },
+        {
+          "path": "qa/original_model_evidence_bridge.json",
+          "sha256": "2e2afcc3d6bd20404a492d1a738deb715460e766720100fc70fa33043b85b9fb"
+        }
+      ]
+    },
+    {
+      "id": "SUPPORTING_DATA",
+      "requirement": "Retain all47original CSV/JSON supporting files exactly",
+      "status": "PASS",
+      "detail": {
+        "supporting_files": 47,
+        "incomplete": []
+      },
+      "evidence": [
+        {
+          "path": "qa/supporting_input_preservation.json",
+          "sha256": "3ec663ae24b66c417dd18d45e409eb99f102ddeb923574327f3a84d1f49f9318"
+        }
+      ]
+    },
+    {
+      "id": "INDEX_NAVIGATION",
+      "requirement": "Source-to-output index covers every source and all primary outputs; local links resolve",
+      "status": "PASS",
+      "detail": {
+        "index_rows": 199,
+        "source_rows": 192,
+        "additional_workbook_rows": 6,
+        "generated_guide_rows": 1,
+        "workbook_local_hyperlinks": 122,
+        "incomplete": [],
+        "navigation_findings": []
+      },
+      "evidence": [
+        {
+          "path": "qa/source_to_output_current.json",
+          "sha256": "9a190211030b9355c53e743355192e552171e4fa307b0dae2dedfd98bd93e8c3"
+        },
+        {
+          "path": "qa/source_to_output_plan.json",
+          "sha256": "e189c9fb7344f7e1166acc89e0012dc8659cd2656bdcacb5325d27781901cf3c"
+        },
+        {
+          "path": "output/Part_B_Word_Excel/00_Source_to_Output_Index.csv",
+          "sha256": "e28f134ef3a41101ecb09394884f5ee944477a7348123b80b243c61b239e4295"
+        },
+        {
+          "path": "qa/word_content_audit.json",
+          "sha256": "f6fb65ca190194e8c107f419aaf96ef8950a6ee9ff78ccfa87a0b5bf24768867"
+        },
+        {
+          "path": "qa/workbook_conversion_report.json",
+          "sha256": "bc8fc1d38f1dbf2ed314552f6cf2f285e6f744933d9192a82884056a425d43d3"
+        }
+      ]
+    },
+    {
+      "id": "FORMAT_BOUNDARY",
+      "requirement": "Deliver editable Word/Excel and necessary data with English source content preserved; no PDF exports",
+      "status": "PASS",
+      "detail": {
+        "delivered_pdfs": [],
+        "unapproved_extra_files": [],
+        "language": "Source English text retained; US English document language metadata verified by structure audit.",
+        "temporary_renders": "Internal QA only; outside deliverable folder."
+      },
+      "evidence": []
+    },
+    {
+      "id": "ACCEPTED_HASHES",
+      "requirement": "Freeze the exact accepted learning files and evidence; reject changes during the gate",
+      "status": "PASS",
+      "detail": {
+        "accepted_files": 186,
+        "changed_artifacts": [],
+        "changed_evidence": []
+      },
+      "evidence": []
+    }
+  ],
+  "limitations": [
+    "Native calculation and refresh evidence uses LibreOffice Calc26.2.6.3. Excel Desktop was not opened.",
+    "Prior independent scenario/weight/gate/invalid-input tests are reused under current exact-preservation proof, with source hashes embedded in prior PASS reports. They are not described as new tests.",
+    "All records are simulated learning evidence; QA establishes no learner pass, supplier verification, approval, commitment, payment, realized saving or competence.",
+    "Conversion preserves historical source citations and access dates; external claims were not newly researched or verified in this conversion.",
+    "Word rendering uses the available LibreOffice engine. Microsoft Word Desktop was not opened."
+  ]
+}

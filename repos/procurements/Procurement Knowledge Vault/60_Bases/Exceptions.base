@@ -1,0 +1,40 @@
+filters:
+  and:
+    - or:
+        - 'type == "exception"'
+        - 'id == "PM-COLD-HOLD"'
+        - 'id == "D-P2P-EXCEPTION"'
+        - 'id == "C-C17-W3"'
+        - 'id == "C-C18-WBANK"'
+        - 'id == "CM-AR-RECON"'
+        - 'id == "CM-REPLENISH-CAP"'
+    - '!file.inFolder("90_Templates")'
+properties:
+  note.id:
+    displayName: "ID"
+  note.type:
+    displayName: "Type"
+  note.module:
+    displayName: "Module"
+  note.domain:
+    displayName: "Domain"
+  note.kpi_ids:
+    displayName: "KPIs"
+  note.review_status:
+    displayName: "Status"
+views:
+  - type: table
+    name: "Exceptions & Traps"
+    order:
+      - file.name
+      - id
+      - type
+      - module
+      - domain
+      - kpi_ids
+      - review_status
+    sort:
+      - property: module
+        direction: ASC
+      - property: file.name
+        direction: ASC

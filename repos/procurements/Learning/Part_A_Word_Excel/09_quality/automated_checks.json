@@ -1,0 +1,513 @@
+{
+  "checks": [
+    {
+      "check": "Required course, diagnostic, assessment, source and quality artifacts exist",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All cited source IDs have defined register entries",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All relative Markdown file links resolve",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "External Markdown destinations contain no accidental whitespace",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Markdown table rows have consistent column counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Sixteen learner lessons",
+      "passed": true,
+      "detail": "16"
+    },
+    {
+      "check": "L01 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L01 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L01 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L01 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "L02 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L02 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L02 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L02 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "L03 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L03 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L03 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L03 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "L04 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L04 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L04 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L04 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "L05 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L05 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L05 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L05 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "L06 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L06 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L06 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L06 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "L07 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L07 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L07 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L07 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "L08 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L08 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L08 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L08 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "L09 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L09 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L09 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L09 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "L10 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L10 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L10 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L10 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "L11 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L11 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L11 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L11 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "L12 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L12 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L12 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L12 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "L13 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L13 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L13 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L13 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "L14 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L14 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L14 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L14 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "L15 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L15 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L15 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L15 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "L16 separate solutions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L16 readable source citation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L16 simulation label",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L16 activity minutes sum to 300",
+      "passed": true,
+      "detail": "[60, 60, 120, 30, 30]"
+    },
+    {
+      "check": "No generated PDFs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All CSVs parse, have uniform row widths and explicit simulation labels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No unfinished tokens or non-English scripts detected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R0 quote arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "FX ranking reversal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R1 goods total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "R1 services total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Service KPI data counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Annex calendar closure count and dates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Annex annual planned visits",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Simulated invoice due dates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "practice_transactions_raw.csv has exactly thirty data rows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "diagnostic_transactions_raw.csv has exactly thirty data rows",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Practice row dispositions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All included practice row amounts and base quantities independently recalculate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Practice included net USD total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Practice supplier S01 total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Practice supplier S02 total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Practice supplier S03 total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "G1 three-quote totals",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "G1 FX changed assumption reverses ranking",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reassessment three-quote totals",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reassessment FX changed assumption reverses ranking",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Diagnostic preserved thirty source IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Diagnostic row dispositions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All included diagnostic row amounts independently recalculate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Diagnostic supplier DS01 total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Diagnostic supplier DS02 total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Diagnostic supplier DS03 total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Diagnostic qualified USD subtotal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Diagnostic quotation totals",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "issues": [],
+  "markdown_files": 90,
+  "csv_files": 12,
+  "lesson_files": 16
+}

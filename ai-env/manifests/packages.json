@@ -1,0 +1,44 @@
+{
+  "$note": "Core CLI & runtime packages installed by scripts/env-bootstrap.ps1 on minwork (single-machine mode).",
+  "winget": [
+    { "id": "Microsoft.PowerShell", "name": "PowerShell 7", "command": "pwsh" },
+    { "id": "Git.Git", "name": "Git for Windows", "command": "git" },
+    { "id": "GitHub.cli", "name": "GitHub CLI (gh)", "command": "gh" },
+    { "id": "FiloSottile.age", "name": "Age encryption", "command": "age" },
+    { "id": "SecretsOPerationS.SOPS", "name": "Secrets OPerationS (SOPS)", "command": "sops" },
+    { "id": "OpenJS.NodeJS.LTS", "name": "Node.js LTS", "command": "node" },
+    { "id": "astral-sh.uv", "name": "uv (Python & uvx)", "command": "uv" }
+  ],
+  "wingetMultiMachineOptional": [
+    { "id": "Tailscale.Tailscale", "name": "Tailscale VPN", "command": "tailscale" },
+    { "id": "Syncthing.Syncthing", "name": "Syncthing P2P", "command": "syncthing" }
+  ],
+  "npmGlobal": [
+    "@openai/codex",
+    "pnpm",
+    "knap",
+    "defuddle"
+  ],
+  "uvTools": [
+    {
+      "name": "markitdown",
+      "command": "markitdown",
+      "args": ["install", "markitdown[all]"]
+    },
+    {
+      "name": "markitdown-mcp",
+      "command": "markitdown-mcp",
+      "args": ["install", "--prerelease=allow", "--with", "markitdown[all]", "markitdown-mcp"]
+    },
+    {
+      "name": "graphifyy",
+      "command": "graphify",
+      "args": ["install", "graphifyy"]
+    },
+    {
+      "name": "skillspector",
+      "command": "skillspector",
+      "args": ["install", "skillspector"]
+    }
+  ]
+}

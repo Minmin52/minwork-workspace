@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "name": "procurements",
+  "profile": "sme-domain",
+  "agents_file": "AGENTS.md",
+  "agents_max_lines": 100,
+  "handoff_file": "handoff.md",
+  "handoff_max_bytes": 2048,
+  "vault_dir": "Procurement Knowledge Vault",
+  "vault_name": "Procurement Knowledge Vault",
+  "link_check_files": ["AGENTS.md", "handoff.md"],
+  "bases_dirs": ["Procurement Knowledge Vault/60_Bases"],
+  "canvas_dirs": ["Procurement Knowledge Vault/50_Maps"],
+  "upstream_handshakes": ["markets", "sales"],
+  "downstream_handshakes": ["finance", "business-library"]
+}

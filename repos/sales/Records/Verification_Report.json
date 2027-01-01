@@ -1,0 +1,8 @@
+{
+  "verified_date": "2026-12-30",
+  "vault_revision": "2026-12-30.f4f7269ce14d",
+  "ste_lint_hard_violations": 0,
+  "primary_sources": { "register": "Sources/01_Shared/Master_Source_Register.csv", "count": 10 },
+  "quantitative_checks": { "metrics_defined": 12, "validation_cases_passed": 10, "reconciled_with_markets": true, "gates_status": "UNASSESSED" },
+  "obsidian_and_graphify": { "curated_notes": 12, "source_records": 15, "bases": 4, "canvases": 2, "graphify_nodes": 27, "graphify_edges": 58, "graphify_communities": 5, "dangling_edges": 0 }
+}

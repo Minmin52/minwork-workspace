@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "skills": [
+    {
+      "name": "handoff-session",
+      "path": "core/skills/handoff-session"
+    },
+    {
+      "name": "asd-ste100",
+      "path": "core/skills/asd-ste100"
+    },
+    {
+      "name": "workspace-harness",
+      "path": "core/skills/workspace-harness"
+    }
+  ],
+  "plugins": [
+    {
+      "id": "repo-continuity",
+      "version": "0.2.1",
+      "client": "portable",
+      "packagePath": "pilot/plugins/repo-continuity"
+    }
+  ]
+}

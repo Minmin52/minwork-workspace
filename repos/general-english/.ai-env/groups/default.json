@@ -1,0 +1,10 @@
+{
+  "skills": [
+    {
+      "name": "english-teaching-workflows",
+      "path": ".ai-env/skills/english-teaching-workflows"
+    }
+  ],
+  "plugins": [],
+  "schemaVersion": 2
+}

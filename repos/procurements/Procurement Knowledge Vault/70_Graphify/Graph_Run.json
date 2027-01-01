@@ -1,0 +1,18 @@
+{
+  "revision": "2026-12-22.85e7695ba015",
+  "graphify_version": "0.9.130",
+  "nodes": 222,
+  "edges": 413,
+  "communities": 14,
+  "approved_lesson_sources": 60,
+  "curated_notes": 121,
+  "consequential_routes": 133,
+  "confidence": {
+    "EXTRACTED": 387,
+    "INFERRED": 26
+  },
+  "construction": "Hybrid pipeline: 6-chunk parallel Graphify deep semantic discovery + curated canonical Node_Map.csv & Relation_Review.csv + native Graphify 0.9.130 directed build",
+  "semantic_full_agent_status": "completed (121/121 files, 161 inferred edges, 18 hyperedges)",
+  "graph_sha256": "85e7695ba0154ff59afb7b0dade04d9aaac4a05f2759fe95e8afb3fc9ba4e278",
+  "input_sha256": "bc6a00f93b00399eca6bfa282e6d5a4c1b888000b065cc717f43f66c0f3dbf85"
+}

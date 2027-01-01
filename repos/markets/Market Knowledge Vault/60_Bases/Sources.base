@@ -1,0 +1,30 @@
+filters:
+  and:
+    - 'file.inFolder("40_Sources")'
+    - 'file.ext == "md"'
+
+properties:
+  note.id:
+    displayName: "Source ID"
+  note.publisher:
+    displayName: "Publisher"
+  note.eligibility:
+    displayName: "AI Eligibility"
+  note.verification_status:
+    displayName: "Verification"
+  note.last_verified:
+    displayName: "Verified Date"
+
+views:
+  - type: table
+    name: "Registered Primary and Blueprint Sources"
+    sort:
+      - property: id
+        direction: ASC
+    order:
+      - file.name
+      - id
+      - publisher
+      - eligibility
+      - verification_status
+      - last_verified

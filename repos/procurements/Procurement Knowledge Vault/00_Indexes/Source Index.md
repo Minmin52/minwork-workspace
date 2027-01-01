@@ -1,0 +1,120 @@
+# Source index
+
+Registered Procurement, Management V3, and primary public-pointer source records in `40_Sources/`.
+
+- [[40_Sources/P-ACCA-FLEX|P-ACCA-FLEX · All about budgeting, part 1]] · public-pointer
+- [[40_Sources/P-ACCA-WC|P-ACCA-WC · Working capital management]] · public-pointer
+- [[40_Sources/P-ASQ-PDCA|P-ASQ-PDCA · ASQ Plan-Do-Check-Act Cycle and Five Whys]] · public-pointer
+- [[40_Sources/P-CIPD-PERF|P-CIPD-PERF · CIPD Five Elements of Good Performance Checklist]] · public-pointer
+- [[40_Sources/P-CIPS-CYCLE|P-CIPS-CYCLE · Procurement and Supply Cycle]] · public-pointer
+- [[40_Sources/P-CMI-STD|P-CMI-STD · CMI Professional Standard and Organisational Performance]] · public-pointer
+- [[40_Sources/P-CODEX-EGG|P-CODEX-EGG · Code of Hygienic Practice for Eggs and Egg Products]] · public-pointer
+- [[40_Sources/P-CODEX-MILK|P-CODEX-MILK · Code of Hygienic Practice for Milk and Milk Products]] · public-pointer
+- [[40_Sources/P-CODEX-VEG|P-CODEX-VEG · Code of Hygienic Practice for Fresh Fruits and Vegetables]] · public-pointer
+- [[40_Sources/P-FAO-GHP|P-FAO-GHP · GHP and HACCP Toolbox: Control of operation]] · public-pointer
+- [[40_Sources/P-GSA-RFX|P-GSA-RFX · Understand common federal contracting terms: RFIs, RFQs, and RFPs]] · public-pointer
+- [[40_Sources/P-IFRS-IAS2|P-IFRS-IAS2 · IAS 2 Inventories overview]] · public-pointer
+- [[40_Sources/P-ISM-ETHICS|P-ISM-ETHICS · Principles and Standards of Ethical Supply Management Conduct with Guidelines]] · public-pointer
+- [[40_Sources/P-LOG-FEFO|P-LOG-FEFO · General Storage Guidelines (Food Items and FEFO)]] · public-pointer
+- [[40_Sources/P-MIT-INV|P-MIT-INV · MIT OCW Supply Chain Planning and Inventory Management]] · public-pointer
+- [[40_Sources/P-NIST-AI|P-NIST-AI · NIST AI 600-1: Generative Artificial Intelligence Profile]] · public-pointer
+- [[40_Sources/P-NIST-LCC|P-NIST-LCC · Life Cycle Costing Manual for the Federal Energy Management Program]] · public-pointer
+- [[40_Sources/P-OPENSTAX-COST|P-OPENSTAX-COST · OpenStax Principles of Managerial Accounting (Relevant Costs and CVP)]] · public-pointer
+- [[40_Sources/P-SAP-IV|P-SAP-IV · Entering an Invoice for Stock Material]] · public-pointer
+- [[40_Sources/P-VN-TRACE|P-VN-TRACE · Thông tư 17/2021/TT-BNNPTNT]] · public-pointer
+- [[40_Sources/S-ABTOC|S-ABTOC · A/B-to-C handover]] · sections
+- [[40_Sources/S-AI-AP|S-AI-AP · AI_Research_Report_2026-11-02.md]] · access-boundary-pointer
+- [[40_Sources/S-ARTIFACTS|S-ARTIFACTS · ABC_Artifact_Register.csv]] · reference
+- [[40_Sources/S-B01|S-B01 · B01 — Spend questions, readiness and source controls]] · sections
+- [[40_Sources/S-B02|S-B02 · B02 — Clean and reconcile the 100-row spend file]] · sections
+- [[40_Sources/S-B03|S-B03 · B03 — Classify spend and investigate concentration]] · sections
+- [[40_Sources/S-B04|S-B04 · B04 — Explain cost drivers and price breakdowns]] · sections
+- [[40_Sources/S-B05|S-B05 · B05 — Compare three options over three years]] · sections
+- [[40_Sources/S-B06|S-B06 · B06 — Test volume, useful life and exchange rates]] · sections
+- [[40_Sources/S-B07|S-B07 · B07 — Explain payment timing and cash requirements]] · sections
+- [[40_Sources/S-B08|S-B08 · B08 — Establish and validate a benefits baseline]] · sections
+- [[40_Sources/S-B09|S-B09 · B09 — Frame a supply-market investigation]] · sections
+- [[40_Sources/S-B10|S-B10 · B10 — Test competition, capacity and alternatives]] · sections
+- [[40_Sources/S-B11|S-B11 · B11 — Check supplier identity and financial condition]] · sections
+- [[40_Sources/S-B12|S-B12 · B12 — Evaluate capability, capacity and quality evidence]] · sections
+- [[40_Sources/S-B13|S-B13 · B13 — Investigate responsible-business and data risks]] · sections
+- [[40_Sources/S-B14|S-B14 · B14 — Build a justified shortlist and use Kraljic carefully]] · sections
+- [[40_Sources/S-B15|S-B15 · B15 — Choose a sourcing route, lots and contingencies]] · sections
+- [[40_Sources/S-B16|S-B16 · B16 — Complete the sourcing plan before RFx release]] · sections
+- [[40_Sources/S-B17|S-B17 · B17 — Choose RFI, RFQ or RFP for the decision]] · sections
+- [[40_Sources/S-B18|S-B18 · B18 — Build the RFx and freeze the evaluation method]] · sections
+- [[40_Sources/S-B19|S-B19 · B19 — Control clarifications, submissions and ethics]] · sections
+- [[40_Sources/S-B20|S-B20 · B20 — Normalize the commercial offers]] · sections
+- [[40_Sources/S-B21|S-B21 · B21 — Score, moderate and document evaluation]] · sections
+- [[40_Sources/S-B22|S-B22 · B22 — Test robustness and transfer evaluation to services]] · sections
+- [[40_Sources/S-B23|S-B23 · B23 — Defend the recommendation and prepare the handover]] · sections
+- [[40_Sources/S-B24|S-B24 · B24 — G2 supplier-selection defense, feedback and revision]] · sections
+- [[40_Sources/S-C-RELEASE|S-C-RELEASE · File_Manifest.csv]] · reference
+- [[40_Sources/S-C01|S-C01 · C01 — Readiness, interests, and negotiation authority]] · sections
+- [[40_Sources/S-C02|S-C02 · C02 — Targets, reservation limits, and feasible alternatives]] · sections
+- [[40_Sources/S-C03|S-C03 · C03 — Conditional concessions and whole-package value]] · sections
+- [[40_Sources/S-C04|S-C04 · C04 — Questioning, listening, ethics, and round one]] · sections
+- [[40_Sources/S-C05|S-C05 · C05 — Changed seller terms, round two, and concession control]] · sections
+- [[40_Sources/S-C06|S-C06 · C06 — Negotiated package defense and contracting handover]] · sections
+- [[40_Sources/S-C07|S-C07 · C07 — Reconcile the evidence before release]] · sections
+- [[40_Sources/S-C08|S-C08 · C08 — Scope, price, delivery and controlled change]] · sections
+- [[40_Sources/S-C09|S-C09 · C09 — Acceptance, payment, warranty and measurable evidence]] · sections
+- [[40_Sources/S-C10|S-C10 · C10 — Specialist contract review without unsupported legal conclusions]] · sections
+- [[40_Sources/S-C11|S-C11 · C11 — Turn terms into accountable work]] · sections
+- [[40_Sources/S-C12|S-C12 · C12 — Make the changeover workable]] · sections
+- [[40_Sources/S-C13|S-C13 · C13 — Define measurement before operation]] · sections
+- [[40_Sources/S-C14|S-C14 · C14 — Rehearse implementation and hand over an honest state]] · sections
+- [[40_Sources/S-C15|S-C15 · C15 — Understand the process before the screen]] · sections
+- [[40_Sources/S-C16-PACK|S-C16-PACK · C16-INPUT-01 — transaction source pack]] · reference
+- [[40_Sources/S-C16|S-C16 · C16 — One requirement, connected evidence]] · sections
+- [[40_Sources/S-C17|S-C17 · C17 — A discrepancy needs evidence, an owner and a traceable resolution]] · sections
+- [[40_Sources/S-C18|S-C18 · C18 — Preserve the evidence and count each liability once]] · sections
+- [[40_Sources/S-C19|S-C19 · C19 — Show an integrated decision trail]] · sections
+- [[40_Sources/S-C20|S-C20 · C20 — Defend what the evidence supports, then improve it visibly]] · sections
+- [[40_Sources/S-CASE-BASE|S-CASE-BASE · Part C continuing practice baseline]] · sections
+- [[40_Sources/S-CASE-FA|S-CASE-FA · Northstar Learning Services: continuing cases]] · sections
+- [[40_Sources/S-CATALOG|S-CATALOG · ABC_Lesson_Catalog.csv]] · reference
+- [[40_Sources/S-CTOD|S-CTOD · Part C-to-D handover — implemented baseline and operational evidence]] · restricted-reference
+- [[40_Sources/S-DELIVERY-PROV|S-DELIVERY-PROV · Verification_Report.json]] · reference
+- [[40_Sources/S-DEPENDENCIES|S-DEPENDENCIES · ABC_Dependency_Map.csv]] · reference
+- [[40_Sources/S-HUB|S-HUB · Procurement A/B/C course hub]] · reference
+- [[40_Sources/S-L01|S-L01 · L01 - Units, packs, ratios, and percentages]] · sections
+- [[40_Sources/S-L02|S-L02 · L02 - Comparable quotations and changing assumptions]] · sections
+- [[40_Sources/S-L03|S-L03 · L03 - Cost, profit, cash flow, and working capital]] · sections
+- [[40_Sources/S-L04|S-L04 · L04 - Clean data and check spreadsheet analysis]] · sections
+- [[40_Sources/S-L05|S-L05 · L05 - The procurement lifecycle and process map]] · sections
+- [[40_Sources/S-L06|S-L06 · L06 - Responsibilities, authority and control design]] · sections
+- [[40_Sources/S-L07|S-L07 · L07 - From approved request to framework purchase order]] · sections
+- [[40_Sources/S-L08|S-L08 · L08 - Goods receipt, service acceptance and invoice review]] · sections
+- [[40_Sources/S-L09|S-L09 · L09 - Ethics, confidentiality and payment-detail changes]] · sections
+- [[40_Sources/S-L10|S-L10 · L10 - Duplicate invoices and the controlled transaction pack]] · sections
+- [[40_Sources/S-L11|S-L11 · L11 - Clarify needs and involve stakeholders]] · sections
+- [[40_Sources/S-L12|S-L12 · L12 - Write measurable computer requirements]] · sections
+- [[40_Sources/S-L13|S-L13 · L13 - Write a cleaning Scope of Work]] · sections
+- [[40_Sources/S-L14|S-L14 · L14 - Demand, lead time, options and the initial timeline]] · sections
+- [[40_Sources/S-L15|S-L15 · L15 - Acceptance, introductory KPIs, and urgent change]] · sections
+- [[40_Sources/S-L16|S-L16 · L16 - Integrate, explain, assess, and revise at G1]] · sections
+- [[40_Sources/S-LEARNING-PROV|S-LEARNING-PROV · Provenance and Updates]] · reference
+- [[40_Sources/S-LEARNING-VAULT|S-LEARNING-VAULT · Procurement Learning Vault]] · reference
+- [[40_Sources/S-MANDATE|S-MANDATE · Part C process decision and negotiation mandates]] · sections
+- [[40_Sources/S-MGMT-CASES|S-MGMT-CASES · Management V3 Validation Cases, Audit Register, and Role Evidence]] · full
+- [[40_Sources/S-MGMT-METRICS|S-MGMT-METRICS · Management V3 Metric Dictionary, Template Blueprints, and Knowledge Map]] · full
+- [[40_Sources/S-MGMT-READ|S-MGMT-READ · Operations Manager Roadmap & Mindmap V3]] · reference
+- [[40_Sources/S-MGMT-SOURCES|S-MGMT-SOURCES · Selected_Sources_V3.csv]] · reference
+- [[40_Sources/S-MGMT-V2|S-MGMT-V2 · Roadmap V2 - Quản lý, sản phẩm và dòng tiền]] · obsolete
+- [[40_Sources/S-MGMT-V3|S-MGMT-V3 · Operations Manager Roadmap V3]] · full
+- [[40_Sources/S-PATHS|S-PATHS · Path_and_Numbering_Map.csv]] · reference
+- [[40_Sources/S-PROJECT|S-PROJECT · Bắt đầu với Procurement]] · reference
+- [[40_Sources/S-R7-DRAFT|S-R7-DRAFT · R7 mock contract extract — source-consistent review draft]] · sections
+- [[40_Sources/S-R8-BRANCH|S-R8-BRANCH · R8 branches and evidence boundaries]] · sections
+- [[40_Sources/S-R8-CONTACT|S-R8-CONTACT · R8 supplier, item and trusted-contact records]] · sections
+- [[40_Sources/S-RESEARCH|S-RESEARCH · Master_Source_Register.csv]] · reference
+- [[40_Sources/S-RFX-METHOD|S-RFX-METHOD · R5 release, frozen method and simulation controls]] · sections
+- [[40_Sources/S-ROADMAP|S-ROADMAP · Procurement_Roadmap_V2_Mindmap.pdf]] · reference
+- [[40_Sources/S-SPEND|S-SPEND · spend_raw_100.csv]] · sections
+- [[40_Sources/S-T-ACCEPT|S-T-ACCEPT · T05 - Receipt, service acceptance and invoice review]] · sections
+- [[40_Sources/S-T-EVAL|S-T-EVAL · T09 — Eligibility, scoring, moderation, and decision log]] · sections
+- [[40_Sources/S-T-HANDOVER|S-T-HANDOVER · T10 — Award recommendation, conditions, and Part C handover]] · sections
+- [[40_Sources/S-T-TCO|S-T-TCO · T02 — Price breakdown, three-year TCO and sensitivity]] · sections
+- [[40_Sources/S-WB-R8|S-WB-R8 · R8_Transaction_Learner.xlsx]] · workbook
+- [[40_Sources/S-WB-TCO|S-WB-TCO · R3_TCO_Learner.xlsx]] · workbook

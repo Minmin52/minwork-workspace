@@ -1,0 +1,333 @@
+{
+  "modules": [
+    {
+      "id": "M01",
+      "title": "Hiểu ngôn ngữ số",
+      "weeks": "Tuần 1 • 12h",
+      "hours": 12,
+      "pre": [],
+      "topics": [
+        "Ba báo cáo; số dư và số phát sinh",
+        "Lợi nhuận khác tiền; phải thu/phải trả",
+        "Tỷ lệ, đơn vị, thuế và thời điểm",
+        "Đọc chênh lệch; hỏi đúng câu hỏi",
+        "Nguồn số và giới hạn báo cáo"
+      ],
+      "out": "Bản đọc số + phạm vi thử",
+      "src": [
+        "S01"
+      ],
+      "proc": "Part A L01-L03"
+    },
+    {
+      "id": "M02",
+      "title": "Dữ liệu và công nợ",
+      "weeks": "Tuần 2-4 • 36h",
+      "hours": 36,
+      "pre": [
+        "M01"
+      ],
+      "topics": [
+        "Khóa, một dòng là gì; chất lượng dữ liệu",
+        "Hóa đơn - thu - phân bổ - giảm trừ",
+        "Tuổi nợ, ngày chốt và thu chưa phân bổ",
+        "Đối chiếu; snapshot; so cùng cơ sở",
+        "Excel, Pivot, Power Query; kiểm tổng"
+      ],
+      "out": "Sổ AR + aging + cầu nối",
+      "src": [
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "proc": "Part A L04; Part B B01-B03"
+    },
+    {
+      "id": "M03",
+      "title": "Quản trị dòng tiền",
+      "weeks": "Tuần 5-6 • 24h",
+      "hours": 24,
+      "pre": [
+        "M01",
+        "M02"
+      ],
+      "topics": [
+        "Thu/chi theo ngày tiền thực vào/ra",
+        "Ngân hàng, AR, AP và nghĩa vụ khác",
+        "Dự báo 13 tuần; thực tế; cuốn chiếu",
+        "Kịch bản và mức tiền tối thiểu",
+        "Vốn lưu động; DSO, DIO, DPO có điều kiện"
+      ],
+      "out": "Dự báo tiền + hành động",
+      "src": [
+        "S02",
+        "S03"
+      ],
+      "proc": "Part A L03; Part B B07"
+    },
+    {
+      "id": "M04",
+      "title": "Lợi nhuận SKU và kênh",
+      "weeks": "Tuần 7-8 • 24h",
+      "hours": 24,
+      "pre": [
+        "M01",
+        "M02",
+        "M03"
+      ],
+      "topics": [
+        "Doanh thu thuần, giá vốn, đóng góp",
+        "Biến phí, định phí; hòa vốn có giả định",
+        "Chiết khấu, trả hàng và hao hụt",
+        "Giá - lượng - cơ cấu; tìm nguyên nhân",
+        "TCO; chi phí thay đổi; baseline lợi ích"
+      ],
+      "out": "Bảng hiệu quả + phép thử",
+      "src": [
+        "S04",
+        "S05",
+        "S14",
+        "S18"
+      ],
+      "proc": "Part B B04-B06, B08"
+    },
+    {
+      "id": "M05",
+      "title": "Hàng tươi và nguồn lực",
+      "weeks": "Tuần 9-10 • 24h",
+      "hours": 24,
+      "pre": [
+        "M02",
+        "M03",
+        "M04"
+      ],
+      "topics": [
+        "SKU, lô, hạn dùng, FEFO và chất lượng",
+        "Nhập - giao - trả - hủy; tồn khả dụng",
+        "Nhu cầu; lead time; MOQ; phần đệm",
+        "Tải kho, xe, người và điểm nghẽn",
+        "Kế hoạch mua - tồn - giao - tiền"
+      ],
+      "out": "Kế hoạch 14 ngày theo lô",
+      "src": [
+        "S02",
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "proc": "L14-L15; B10/B12/B15; chuẩn bị R9-R10"
+    },
+    {
+      "id": "M06",
+      "title": "Sản phẩm, danh mục và tiền",
+      "weeks": "Tuần 11-16 • 72h",
+      "hours": 72,
+      "pre": [
+        "M03",
+        "M04",
+        "M05"
+      ],
+      "topics": [
+        "SP01 danh mục; SP02 nhu cầu/mã mới",
+        "SP03 lời, vốn ứng và lịch thu tiền",
+        "SP04 nguồn cung; SP05 thử có đo",
+        "SP06 mở rộng, sửa, chờ hoặc dừng",
+        "Chi tiết sản phẩm và tiền: trang 2"
+      ],
+      "out": "Hồ sơ sản phẩm + lời và tiền",
+      "src": [
+        "S02",
+        "S03",
+        "S05",
+        "S19",
+        "S25",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "proc": "L11-L15; B04-B23; SP01-SP06"
+    },
+    {
+      "id": "M07",
+      "title": "Workflow và tự động hóa",
+      "weeks": "Tuần 17-18 • 24h",
+      "hours": 24,
+      "pre": [
+        "M02",
+        "M05",
+        "M06"
+      ],
+      "topics": [
+        "Luồng thực tế; vai trò và thẩm quyền",
+        "SOP: điều kiện, quy tắc và ngoại lệ",
+        "Log hành động; review; kiểm và sao lưu",
+        "Refresh; trigger - condition - action",
+        "Chạy lại không trùng; lỗi chuyển người"
+      ],
+      "out": "SOP + luồng thử + bàn giao",
+      "src": [
+        "S08",
+        "S10",
+        "S17",
+        "S21"
+      ],
+      "proc": "Part A L05-L10; chuẩn bị R8/R11"
+    },
+    {
+      "id": "M08",
+      "title": "AI và vận dụng tổng hợp",
+      "weeks": "Tuần 19-20 • 24h",
+      "hours": 24,
+      "pre": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07"
+      ],
+      "topics": [
+        "Dữ liệu - nhiệm vụ - quy tắc - đầu ra",
+        "Tóm tắt, trích trường, nêu câu hỏi",
+        "Kiểm 20 tình huống; số và nguồn",
+        "Bảo mật; quyền; người kiểm tra",
+        "Tình huống mới; portfolio; đo lại"
+      ],
+      "out": "Trợ lý có kiểm tra + portfolio",
+      "src": [
+        "S22"
+      ],
+      "proc": "Procurement V2 R11-R12 (kế hoạch)"
+    }
+  ],
+  "product_modules": [
+    {
+      "id": "SP01",
+      "title": "Danh mục hiện tại",
+      "week": 11,
+      "pre": [
+        "M02",
+        "M04",
+        "M05"
+      ],
+      "topics": [
+        "SKU x kênh; vai trò trong danh mục",
+        "Đóng góp, tồn, công nợ và tải nguồn lực",
+        "Giữ/sửa/chờ/dừng bằng phần thay đổi"
+      ],
+      "out": "Bảng danh mục + một quyết định",
+      "src": [
+        "S28"
+      ]
+    },
+    {
+      "id": "SP02",
+      "title": "Nhu cầu và mã mới",
+      "week": 12,
+      "pre": [
+        "SP01"
+      ],
+      "topics": [
+        "Khách nào; tình huống mua nào?",
+        "Hàng/quy cách/kênh/giá/điều khoản",
+        "Mua lại và ảnh hưởng SKU hiện có"
+      ],
+      "out": "Phiếu sản phẩm một trang",
+      "src": [
+        "S19",
+        "S20",
+        "S26"
+      ]
+    },
+    {
+      "id": "SP03",
+      "title": "Lời, vốn và thời điểm tiền",
+      "week": 13,
+      "pre": [
+        "SP02",
+        "M03",
+        "M04"
+      ],
+      "topics": [
+        "Từng đơn vị, cả lô và cả danh mục",
+        "Chi phí mở thử; tồn khác hủy",
+        "Lịch tiền và mức âm sâu nhất; lô kế"
+      ],
+      "out": "Bảng kinh tế + vốn ứng đỉnh",
+      "src": [
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "id": "SP04",
+      "title": "Nguồn cung và phép thử",
+      "week": 14,
+      "pre": [
+        "SP03",
+        "M05"
+      ],
+      "topics": [
+        "MOQ, lead time, hạn nhận, chất lượng",
+        "Giả thuyết, phép thử, chỉ số và ngưỡng",
+        "Trần chi/tiền ứng; phạm vi và quyền"
+      ],
+      "out": "Kế hoạch thử và cung ứng",
+      "src": [
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S27"
+      ]
+    },
+    {
+      "id": "SP05",
+      "title": "Đo nhóm thử và học lại",
+      "week": 15,
+      "pre": [
+        "SP04",
+        "M02"
+      ],
+      "topics": [
+        "Bán ra, mua lại, trả/hủy và đóng góp",
+        "Thu đã đến hạn; nhóm đủ thời gian",
+        "Không bỏ kết quả kém hay dữ liệu thiếu"
+      ],
+      "out": "Báo cáo kết quả và điều chưa biết",
+      "src": [
+        "S17",
+        "S27"
+      ]
+    },
+    {
+      "id": "SP06",
+      "title": "Mở rộng, sửa, chờ hoặc dừng",
+      "week": 16,
+      "pre": [
+        "SP01",
+        "SP02",
+        "SP03",
+        "SP04",
+        "SP05"
+      ],
+      "topics": [
+        "Kiểm cả danh mục và các lô chồng nhau",
+        "Mở rộng theo tiền và năng lực thật",
+        "Dừng vẫn còn tồn, AR, AP và cam kết"
+      ],
+      "out": "Quyết định + kế hoạch 90 ngày",
+      "src": [
+        "S25",
+        "S28"
+      ]
+    }
+  ]
+}

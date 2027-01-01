@@ -1,0 +1,39 @@
+{
+	"nodes":[
+		{"id":"0000000000000001","type":"file","file":"Start Here.md","x":0,"y":-320,"width":580,"height":250,"color":"4"},
+		{"id":"0000000000000002","type":"file","file":"00 Maps/Course Path.md","x":0,"y":30,"width":580,"height":230,"color":"4"},
+		{"id":"0000000000000003","type":"file","file":"01 Course/Month 1 - Foundations.md","x":-650,"y":350,"width":385,"height":245,"color":"4"},
+		{"id":"0000000000000004","type":"file","file":"01 Course/Month 2 - Everyday Interaction.md","x":95,"y":350,"width":385,"height":245,"color":"4"},
+		{"id":"0000000000000005","type":"file","file":"01 Course/Month 3 - Independent Use.md","x":840,"y":350,"width":385,"height":245,"color":"4"},
+		{"id":"0000000000000006","type":"file","file":"00 Maps/Grammar Map.md","x":-860,"y":30,"width":390,"height":230,"color":"2"},
+		{"id":"0000000000000007","type":"file","file":"00 Maps/Vocabulary Map.md","x":-860,"y":-320,"width":390,"height":230,"color":"3"},
+		{"id":"0000000000000008","type":"file","file":"00 Maps/Skills Map.md","x":1050,"y":-320,"width":390,"height":230,"color":"6"},
+		{"id":"0000000000000009","type":"file","file":"00 Maps/Pronunciation Map.md","x":1050,"y":30,"width":390,"height":230,"color":"6"},
+		{"id":"000000000000000a","type":"file","file":"00 Maps/Real Life Tasks.md","x":850,"y":700,"width":480,"height":240,"color":"5"},
+		{"id":"000000000000000b","type":"file","file":"06 Review/Feedback and Review.md","x":95,"y":700,"width":385,"height":240,"color":"3"},
+		{"id":"000000000000000c","type":"file","file":"07 Sources/Source Map.md","x":-650,"y":700,"width":385,"height":240,"color":"6"},
+		{"id":"7df237d27fc25040","type":"file","x":1520,"y":350,"width":385,"height":245,"file":"01 Course/Month 4 - A2 to B1 Bridge.md"},
+		{"id":"309abed3d3cf5caf","type":"file","x":1980,"y":350,"width":385,"height":245,"file":"01 Course/Month 5 - Practical B1 Negotiation.md","color":"4"},
+		{"id":"bfa7e20f6baa5bea","type":"file","x":1980,"y":700,"width":385,"height":240,"file":"00 Maps/Month 05 Negotiation.canvas"},
+		{"id":"d0a070ccbb69523b","type":"file","file":"00 Maps/Month 04 A2 to B1 Bridge.canvas","x":1520,"y":700,"width":385,"height":240,"color":"4"},
+		{"id":"2a986f92d2f068b3","type":"file","file":"07 Sources/Graphify Map.md","x":-650,"y":1045,"width":385,"height":225,"color":"6"}
+	],
+	"edges":[
+		{"id":"0000000000000032","fromNode":"0000000000000001","fromSide":"bottom","toNode":"0000000000000002","toSide":"top","label":"Follow lessons"},
+		{"id":"0000000000000033","fromNode":"0000000000000001","fromSide":"left","toNode":"0000000000000007","toSide":"right","label":"Build phrases"},
+		{"id":"0000000000000034","fromNode":"0000000000000001","fromSide":"right","toNode":"0000000000000008","toSide":"left","label":"Practice a skill"},
+		{"id":"0000000000000035","fromNode":"0000000000000002","fromSide":"left","toNode":"0000000000000006","toSide":"right","label":"Look up a form"},
+		{"id":"0000000000000036","fromNode":"0000000000000002","fromSide":"bottom","toNode":"0000000000000003","toSide":"top","label":"Start"},
+		{"id":"0000000000000037","fromNode":"0000000000000003","fromSide":"right","toNode":"0000000000000004","toSide":"left","label":"Use in familiar exchanges"},
+		{"id":"0000000000000038","fromNode":"0000000000000004","fromSide":"right","toNode":"0000000000000005","toSide":"left","label":"Work more independently"},
+		{"id":"0000000000000039","fromNode":"0000000000000008","fromSide":"bottom","toNode":"0000000000000009","toSide":"top","label":"Practice clarity"},
+		{"id":"000000000000003a","fromNode":"0000000000000005","fromSide":"bottom","toNode":"000000000000000a","toSide":"top","label":"Transfer"},
+		{"id":"000000000000003b","fromNode":"000000000000000a","fromSide":"left","toNode":"000000000000000b","toSide":"right","label":"Save evidence"},
+		{"id":"000000000000003c","fromNode":"0000000000000003","fromSide":"bottom","toNode":"000000000000000c","toSide":"top","label":"Trace the sources"},
+		{"id":"e7d84a0b0fe55a6e","fromNode":"0000000000000005","fromSide":"right","toNode":"7df237d27fc25040","toSide":"left","toEnd":"arrow","label":"A2-to-B1 bridge"},
+		{"id":"62b4889569525f67","fromNode":"7df237d27fc25040","fromSide":"right","toNode":"309abed3d3cf5caf","toSide":"left","toEnd":"arrow"},
+		{"id":"8129fca9cd565036","fromNode":"309abed3d3cf5caf","fromSide":"bottom","toNode":"bfa7e20f6baa5bea","toSide":"top","toEnd":"arrow","label":"L41–L50"},
+		{"id":"c5ccf6f106a31c63","fromNode":"7df237d27fc25040","fromSide":"bottom","toNode":"d0a070ccbb69523b","toSide":"top","label":"L31–L40"},
+		{"id":"c56574f692cb73f8","fromNode":"000000000000000c","fromSide":"bottom","toNode":"2a986f92d2f068b3","toSide":"top","label":"Trace note links"}
+	]
+}

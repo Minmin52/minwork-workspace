@@ -1,0 +1,75 @@
+filters: kind == "roadmap-stage"
+properties:
+  file.name:
+    displayName: Stage
+  note.roadmap:
+    displayName: Roadmap
+  note.level:
+    displayName: Working range
+  note.status:
+    displayName: Learner evidence
+views:
+  - type: table
+    name: All stages
+    order:
+      - file.name
+      - roadmap
+      - level
+      - status
+    sort:
+      - property: roadmap
+        direction: ASC
+      - property: stage_order
+        direction: ASC
+  - type: table
+    name: Study routes
+    filters: roadmap == "Study routes"
+    order:
+      - file.name
+      - roadmap
+      - level
+      - status
+    sort:
+      - property: roadmap
+        direction: ASC
+      - property: stage_order
+        direction: ASC
+  - type: table
+    name: Four skills
+    filters: roadmap == "Four skills"
+    order:
+      - file.name
+      - roadmap
+      - level
+      - status
+    sort:
+      - property: roadmap
+        direction: ASC
+      - property: stage_order
+        direction: ASC
+  - type: table
+    name: Grammar
+    filters: roadmap == "Grammar"
+    order:
+      - file.name
+      - roadmap
+      - level
+      - status
+    sort:
+      - property: roadmap
+        direction: ASC
+      - property: stage_order
+        direction: ASC
+  - type: table
+    name: Vocabulary
+    filters: roadmap == "Vocabulary"
+    order:
+      - file.name
+      - roadmap
+      - level
+      - status
+    sort:
+      - property: roadmap
+        direction: ASC
+      - property: stage_order
+        direction: ASC

@@ -1,0 +1,230 @@
+{
+  "review_date": "2026-11-24",
+  "source_project_items": 18,
+  "requested_roadmap_and_method_files": [
+    "IELTS-4-Skills_Roadmap.md",
+    "IELTS-Grammar_Roadmap_v2.md",
+    "IELTS-Sumary_Roadmap.md",
+    "IELTS-Vocabulary_Roadmap.md",
+    "StructuredThinking_TBLT_Methods.md"
+  ],
+  "original_course_files": 478,
+  "original_course_files_content_checked": 174,
+  "learner_status": "unassessed",
+  "graph_source": "resolved note wikilinks with line evidence",
+  "study_notes": 194,
+  "new_notes": 91,
+  "wikilinks": 2419,
+  "unresolved_links": 0,
+  "stage_rows": 33,
+  "stage_views": {
+    "Four skills": 7,
+    "Grammar": 9,
+    "Study routes": 8,
+    "Vocabulary": 9
+  },
+  "canvas_note_cards": 194,
+  "canvas": {
+    "files": 198,
+    "panels": 13,
+    "edges": 42
+  },
+  "graphify": {
+    "nodes": 194,
+    "edges": 2297,
+    "communities": 13,
+    "provenance": "exact Obsidian wikilinks with source line",
+    "inferred_edges": 0,
+    "cli_tests": [
+      "A2 - Functional Independence -> B1 - Connected Communication",
+      "C1 - Precise Academic and Professional English -> Hedging Stance and Academic Register"
+    ]
+  },
+  "official_and_publisher_sources": 68,
+  "original_file_targets": 89,
+  "indexed_publisher_sources": 5,
+  "scenarios_added": 7,
+  "separate_teacher_keys": 7,
+  "source_grammar_topics": 62,
+  "mounted_readback": "passed",
+  "obsidian_desktop": {
+    "verified": true,
+    "unresolved": 0,
+    "base_views": {
+      "All stages": 33,
+      "Study routes": 8,
+      "Four skills": 7,
+      "Grammar": 9,
+      "Vocabulary": 9
+    },
+    "original_lessons": 30,
+    "canvas": {
+      "view": "canvas",
+      "file": "00 Maps/English System.canvas",
+      "nodes": 211,
+      "edges": 42,
+      "visibility": "visible",
+      "zoomMethods": [
+        "zoomToSelection",
+        "zoomToFit",
+        "zoomToBbox"
+      ]
+    },
+    "starting_view": {
+      "visible": "visible",
+      "canvas": "00 Maps/English System.canvas",
+      "scale": 0.5965367965367966,
+      "viewport": [
+        511,
+        295
+      ]
+    },
+    "window": {
+      "title": "English System - English Knowledge Vault - Obsidian 1.15.1",
+      "was_visible": true,
+      "visible": true,
+      "foreground": false,
+      "focus_request": false,
+      "on_monitor": true,
+      "dimensions": [
+        1366,
+        1038
+      ]
+    }
+  },
+  "drive_readback": {
+    "matched_names_and_byte_sizes": 98,
+    "root_url": "https://drive.google.com/drive/folders/1rixnglfnbjDrSbvzKkyXp--GxxVAqUOt",
+    "scope": "all current 09 English System files and the updated navigation and Graphify files sampled at the root"
+  },
+  "development_2026_11_26": {
+    "date": "2026-11-26",
+    "authored_notes": 254,
+    "new_notes": 60,
+    "valid_file_targets": 3562,
+    "heading_targets": 31,
+    "local_file_uris": 152,
+    "unavailable_local_uris": [],
+    "unresolved_wikilinks": 0,
+    "practice_modules": {
+      "Academic English Practice Route": 4,
+      "English for Work Practice Route": 4,
+      "General English Practice Route": 7,
+      "IELTS Practice Route": 15,
+      "TOEIC Supplement Route": 1
+    },
+    "roadmap_stages": 33,
+    "course_lessons": 30,
+    "coverage_rows": {
+      "grammar": 62,
+      "lessons": 30
+    },
+    "source_inventory": 496,
+    "project_sources": 18,
+    "canvas": {
+      "nodes": 279,
+      "file_cards": 259,
+      "edges": 53,
+      "groups": 20
+    },
+    "base_views": {
+      "Lesson Directory": 5,
+      "Practice Module Directory": 6,
+      "Roadmap Stage Directory": 5
+    },
+    "assessment_points": {
+      "L10": 100,
+      "L20": 100
+    },
+    "sample_word_counts": {
+      "L10 writing": 104,
+      "L20 writing": 76,
+      "IELTS chart": 160,
+      "IELTS letter": 165
+    },
+    "issues": [],
+    "graphify": {
+      "nodes": 254,
+      "edges": 3010,
+      "communities": 13,
+      "provenance": "exact Obsidian wikilinks with source line",
+      "inferred_edges": 0
+    },
+    "source_fingerprints_before_update": 496,
+    "publication": "verified by local byte readback",
+    "new_files": 61,
+    "updated_files": 46,
+    "published_hash_readback": 107,
+    "original_source_fingerprints_preserved": 496,
+    "existing_vault_material_fingerprints_preserved": 46,
+    "restore_copy": "C:\\Users\\saigo\\AppData\\Local\\Temp\\english-vault-20261126-3f25\\restore-originals",
+    "obsidian_desktop": {
+      "version": "1.15.1",
+      "unresolved": 0,
+      "routes": [
+        {
+          "route": "tempo",
+          "last": "01 Course/Month 2/L20 Student Checkpoint T2-L20-A.md"
+        },
+        {
+          "route": "l10",
+          "last": "01 Course/Month 1/L10 Listening Replacement D-R1.md"
+        },
+        {
+          "route": "ielts_academic",
+          "last": "09 English System/IELTS Modules/IELTS Academic Writing Task 1 - Charts and Tables.md"
+        },
+        {
+          "route": "ielts_general_training",
+          "last": "09 English System/IELTS Modules/IELTS General Training Writing Task 1 - Letters.md"
+        },
+        {
+          "route": "english_for_work",
+          "last": "09 English System/English for Work/Work Practice - Email and Action Requests.md"
+        },
+        {
+          "route": "academic_english",
+          "last": "09 English System/Academic English/Academic Practice - Read and Annotate.md"
+        },
+        {
+          "route": "toeic",
+          "last": "09 English System/TOEIC Supplement/TOEIC Listening and Reading - Workplace Practice.md"
+        },
+        {
+          "route": "general_english",
+          "last": "09 English System/General English Modules/C2 Practice - Mediate a Disputed Proposal.md"
+        }
+      ],
+      "opened": [
+        "tempo",
+        "l10",
+        "ielts_academic",
+        "ielts_general_training",
+        "english_for_work",
+        "academic_english",
+        "toeic",
+        "general_english",
+        "l20_key"
+      ],
+      "bases": {
+        "Practice Module Directory / All modules": 31,
+        "Practice Module Directory / IELTS": 15,
+        "Lesson Directory / All lessons": 30,
+        "Roadmap Stage Directory / All stages": 33
+      },
+      "canvas": {
+        "path": "00 Maps/English System.canvas",
+        "nodes": 279,
+        "edges": 53,
+        "scale": 0.41491841491841486,
+        "panel": 1520,
+        "titles": [
+          "IELTS Practice Route",
+          "TOEIC Supplement Route",
+          "Tempo 2 Lesson Coverage"
+        ]
+      },
+      "table_alias_recheck": "Observed and corrected 8 unescaped links in 4 existing notes, then rechecked routes in Obsidian."
+    }
+  }
+}

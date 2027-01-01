@@ -1,0 +1,861 @@
+{
+  "extracted_utc": "2026-12-11T08:53:23.015219+00:00",
+  "source_vault": "G:\\My Drive\\Procurements\\Procurement Knowledge Vault",
+  "source_vault_revision": "2026-11-24.163e51433773",
+  "obsidian_cli_check": {
+    "command": "obsidian vaults verbose",
+    "returncode": 0,
+    "registered_vaults": [
+      "GE Full Audit Preview\tC:\\Users\\saigo\\AppData\\Local\\Temp\\GE-FULL-4852b\\GE Full Audit Preview",
+      "English Knowledge Vault\tG:\\My Drive\\EngLish Courses\\General English\\English Knowledge Vault"
+    ],
+    "procurement_vault_registered": false,
+    "retrieval_mode": "verified_local_lookup_fallback_per_AGENTS_md"
+  },
+  "notes_count": 10,
+  "sources_count": 9,
+  "notes": [
+    {
+      "revision": "2026-11-24.163e51433773",
+      "id": "K-CASH-BASICS",
+      "path": "10_Knowledge/Separate cost, profit, cash, and working capital.md",
+      "title": "Separate cost, profit, cash, and working capital",
+      "case_id": "",
+      "sources": [
+        {
+          "source_id": "S-L03",
+          "locator": "L30–L39 · Cost, expense, revenue and profit"
+        },
+        {
+          "source_id": "S-L03",
+          "locator": "L40–L61 · Cash flow: put events on dates"
+        },
+        {
+          "source_id": "S-L03",
+          "locator": "L62–L69 · Working capital: a snapshot, not a bank balance - reasoning 25 minutes"
+        }
+      ],
+      "content": "---\nid: \"K-CASH-BASICS\"\ntype: \"definition\"\ndomain: \"Data and calculations\"\naliases: [\"profit vs cash\", \"expense\", \"payables\", \"working capital\"]\nsource_ids: [\"S-L03\"]\nreview_status: \"source_checked\"\nlast_verified: \"2026-11-24\"\n---\n\n# Separate cost, profit, cash, and working capital\n\nDistinguish the time a cost or revenue is recognized from the date cash actually moves. A commercial decision can change funding dates while leaving nominal cost unchanged. [[40_Sources/S-L03#Lines 30|S-L03 · 1.0 · L30–L39 · Cost, expense, revenue and profit]] · [[40_Sources/S-L03#Lines 40|S-L03 · 1.0 · L40–L61 · Cash flow: put events on dates]]\n\n## Work through it\n\nBuild an event list with the amount, currency, document, recognition expectation, cash date, and owner. Link remaining balances to inventory, receivables, and payables on the same cutoff. For an operating working-capital view specify the included balances before comparing periods. [[40_Sources/S-L03#Lines 62|S-L03 · 1.0 · L62–L69 · Working capital: a snapshot, not a bank balance - reasoning 25 minutes]]\n\n## Check the result\n\nCompare the result to purchase commitments, budget, and cash forecast separately. Investigate unallocated receipts, timing and stock changes before treating a movement as a durable cash improvement.\n",
+      "sha256": "7bbdcbf20a7c5daefa12b512872466b727681197f42cf0c9769d5d1ff6ede1e4",
+      "index_record": {
+        "id": "K-CASH-BASICS",
+        "title": "Separate cost, profit, cash, and working capital",
+        "aliases": [
+          "profit vs cash",
+          "expense",
+          "payables",
+          "working capital"
+        ],
+        "topic": "Data and calculations",
+        "type": "definition",
+        "vault_relative_path": "10_Knowledge/Separate cost, profit, cash, and working capital.md",
+        "source_ids": [
+          "S-L03"
+        ],
+        "review_state": "source_checked",
+        "case_id": "",
+        "summary": "Distinguish the time a cost or revenue is recognized from the date cash actually moves. A commercial decision can change funding dates while leaving nominal cost unchanged.",
+        "locators": [
+          {
+            "source_id": "S-L03",
+            "locator": "L30–L39 · Cost, expense, revenue and profit"
+          },
+          {
+            "source_id": "S-L03",
+            "locator": "L40–L61 · Cash flow: put events on dates"
+          },
+          {
+            "source_id": "S-L03",
+            "locator": "L62–L69 · Working capital: a snapshot, not a bank balance - reasoning 25 minutes"
+          }
+        ]
+      }
+    },
+    {
+      "revision": "2026-11-24.163e51433773",
+      "id": "K-ACCEPT",
+      "path": "10_Knowledge/Distinguish physical receipt from acceptance.md",
+      "title": "Distinguish physical receipt from acceptance",
+      "case_id": "",
+      "sources": [
+        {
+          "source_id": "S-L08",
+          "locator": "L30–L37 · Receipt and acceptance answer different questions"
+        },
+        {
+          "source_id": "S-L08",
+          "locator": "L38–L43 · Partial acceptance and replacement tracking"
+        },
+        {
+          "source_id": "S-L08",
+          "locator": "L44–L51 · Service acceptance needs observable work evidence"
+        },
+        {
+          "source_id": "S-L15",
+          "locator": "L32–L43 · Acceptance is a decision supported by evidence"
+        },
+        {
+          "source_id": "S-C16",
+          "locator": "L23–L26 · 2. Amend the authorized order for a supported reason"
+        }
+      ],
+      "content": "---\nid: \"K-ACCEPT\"\ntype: \"control\"\ndomain: \"Purchasing controls\"\naliases: [\"goods receipt\", \"service entry\", \"accepted quantity\", \"rework\"]\nsource_ids: [\"S-L08\", \"S-L15\", \"S-C16\"]\nreview_status: \"source_checked\"\nlast_verified: \"2026-11-24\"\n---\n\n# Distinguish physical receipt from acceptance\n\nRecord arrival or attendance as an observation. Accept only the quantities or service outcomes the appointed role can support with the relevant inspection, test, or completion evidence. [[40_Sources/S-L08#Lines 30|S-L08 · 1.0 · L30–L37 · Receipt and acceptance answer different questions]] · [[40_Sources/S-L08#Lines 38|S-L08 · 1.0 · L38–L43 · Partial acceptance and replacement tracking]]\n\n## Work through it\n\nMatch the order line, version, unit, dates, actual quantity, rejects and serials. For services, link task and inspection/rework evidence to the accepted billing period. Preserve partial acceptance and later corrected events separately. [[40_Sources/S-L08#Lines 44|S-L08 · 1.0 · L44–L51 · Service acceptance needs observable work evidence]] · [[40_Sources/S-L15#Lines 32|S-L15 · 1.0 · L32–L43 · Acceptance is a decision supported by evidence]] · [[40_Sources/S-C16#Lines 23|S-C16 · 1.0 · L23–L26 · 2. Amend the authorized order for a supported reason]]\n\n## Check the result\n\nHold the unsupported portion for the appropriate owner and record the release decision. Verify the goods and service cases using their own units and evidence rather than assuming one acceptance format.\n\n## Related work\n\n- [[10_Knowledge/Confirm mobilization and incumbent transition evidence|Confirm mobilization and incumbent transition evidence]]\n- [[10_Knowledge/Follow the purchase order line through Finance|Follow the purchase order line through Finance]]\n",
+      "sha256": "542760bfb9c862116db3194b65e93b1f47f915dacec3a3110e76e4864c2bc9e6",
+      "index_record": {
+        "id": "K-ACCEPT",
+        "title": "Distinguish physical receipt from acceptance",
+        "aliases": [
+          "goods receipt",
+          "service entry",
+          "accepted quantity",
+          "rework"
+        ],
+        "topic": "Purchasing controls",
+        "type": "control",
+        "vault_relative_path": "10_Knowledge/Distinguish physical receipt from acceptance.md",
+        "source_ids": [
+          "S-L08",
+          "S-L15",
+          "S-C16"
+        ],
+        "review_state": "source_checked",
+        "case_id": "",
+        "summary": "Record arrival or attendance as an observation. Accept only the quantities or service outcomes the appointed role can support with the relevant inspection, test, or completion evidence.",
+        "locators": [
+          {
+            "source_id": "S-L08",
+            "locator": "L30–L37 · Receipt and acceptance answer different questions"
+          },
+          {
+            "source_id": "S-L08",
+            "locator": "L38–L43 · Partial acceptance and replacement tracking"
+          },
+          {
+            "source_id": "S-L08",
+            "locator": "L44–L51 · Service acceptance needs observable work evidence"
+          },
+          {
+            "source_id": "S-L15",
+            "locator": "L32–L43 · Acceptance is a decision supported by evidence"
+          },
+          {
+            "source_id": "S-C16",
+            "locator": "L23–L26 · 2. Amend the authorized order for a supported reason"
+          }
+        ]
+      }
+    },
+    {
+      "revision": "2026-11-24.163e51433773",
+      "id": "K-SUPPLY-PLAN",
+      "path": "10_Knowledge/Plan usable supply and work backward from need.md",
+      "title": "Plan usable supply and work backward from need",
+      "case_id": "",
+      "sources": [
+        {
+          "source_id": "S-L14",
+          "locator": "L30–L37 · Demand and usable supply"
+        },
+        {
+          "source_id": "S-L14",
+          "locator": "L38–L51 · MOQ is not a pack increment"
+        },
+        {
+          "source_id": "S-L14",
+          "locator": "L70–L77 · Preliminary make/buy/lease hypotheses"
+        },
+        {
+          "source_id": "S-L14",
+          "locator": "L78–L88 · Repeatable planning workflow"
+        }
+      ],
+      "content": "---\nid: \"K-SUPPLY-PLAN\"\ntype: \"method\"\ndomain: \"Requirements and planning\"\naliases: [\"demand planning\", \"lead time\", \"MOQ\", \"minimum order\", \"pack multiple\", \"make buy lease\"]\nsource_ids: [\"S-L14\"]\nreview_status: \"source_checked\"\nlast_verified: \"2026-11-24\"\n---\n\n# Plan usable supply and work backward from need\n\nPlan against usable demand by date. Exclude stock that fails availability, compatibility, or quality checks from the usable quantity. [[40_Sources/S-L14#Lines 30|S-L14 · 1.0 · L30–L37 · Demand and usable supply]] · [[40_Sources/S-L14#Lines 38|S-L14 · 1.0 · L38–L51 · MOQ is not a pack increment]]\n\n## Work through it\n\nNet the requirement against supported supply. Apply minimum quantity and pack increment as distinct constraints. Work backward through acceptance, deployment or mobilization, delivery, ordering and approvals. State elapsed or business days and their start trigger. [[40_Sources/S-L14#Lines 70|S-L14 · 1.0 · L70–L77 · Preliminary make/buy/lease hypotheses]] · [[40_Sources/S-L14#Lines 78|S-L14 · 1.0 · L78–L88 · Repeatable planning workflow]]\n\n## Check the result\n\nShow the normal and contingency routes with assumptions, owner, decision deadline, and commercial exposure. Reconfirm feasibility before relying on an alternative.\n",
+      "sha256": "e445cfdfe6a0dd8e442123ea5a164100bcdfd321c07db4602c0be1ab1e86075c",
+      "index_record": {
+        "id": "K-SUPPLY-PLAN",
+        "title": "Plan usable supply and work backward from need",
+        "aliases": [
+          "demand planning",
+          "lead time",
+          "MOQ",
+          "minimum order",
+          "pack multiple",
+          "make buy lease"
+        ],
+        "topic": "Requirements and planning",
+        "type": "method",
+        "vault_relative_path": "10_Knowledge/Plan usable supply and work backward from need.md",
+        "source_ids": [
+          "S-L14"
+        ],
+        "review_state": "source_checked",
+        "case_id": "",
+        "summary": "Plan against usable demand by date. Exclude stock that fails availability, compatibility, or quality checks from the usable quantity.",
+        "locators": [
+          {
+            "source_id": "S-L14",
+            "locator": "L30–L37 · Demand and usable supply"
+          },
+          {
+            "source_id": "S-L14",
+            "locator": "L38–L51 · MOQ is not a pack increment"
+          },
+          {
+            "source_id": "S-L14",
+            "locator": "L70–L77 · Preliminary make/buy/lease hypotheses"
+          },
+          {
+            "source_id": "S-L14",
+            "locator": "L78–L88 · Repeatable planning workflow"
+          }
+        ]
+      }
+    },
+    {
+      "revision": "2026-11-24.163e51433773",
+      "id": "K-COST-DRIVERS",
+      "path": "10_Knowledge/Explain a price with a cost-driver bridge.md",
+      "title": "Explain a price with a cost-driver bridge",
+      "case_id": "",
+      "sources": [
+        {
+          "source_id": "S-B04",
+          "locator": "L21–L34 · 5. Explanation"
+        },
+        {
+          "source_id": "S-B04",
+          "locator": "L35–L46 · 6. Workflow"
+        },
+        {
+          "source_id": "S-B04",
+          "locator": "L47–L56 · 7. Worked goods calculation — 30 analysis minutes"
+        }
+      ],
+      "content": "---\nid: \"K-COST-DRIVERS\"\ntype: \"method\"\ndomain: \"Commercial analysis\"\naliases: [\"cost breakdown\", \"should cost\", \"driver quantities\", \"margin\"]\nsource_ids: [\"S-B04\"]\nreview_status: \"source_checked\"\nlast_verified: \"2026-11-24\"\n---\n\n# Explain a price with a cost-driver bridge\n\nBreak a comparable price into economically meaningful drivers. Separate supplier-observed amounts from your estimated inputs and test what would change the bridge. [[40_Sources/S-B04#Lines 21|S-B04 · 1.0 · L21–L34 · 5. Explanation]] · [[40_Sources/S-B04#Lines 35|S-B04 · 1.0 · L35–L46 · 6. Workflow]]\n\n## Work through it\n\nIdentify quantity, rate, fixed charges, overhead or margin basis, freight, units, and commercial conditions. Reconcile the components to the quoted price. Test a material driver and record ranges and evidence. [[40_Sources/S-B04#Lines 47|S-B04 · 1.0 · L47–L56 · 7. Worked goods calculation — 30 analysis minutes]]\n\n## Check the result\n\nDeliver a transparent cost hypothesis for fact-finding and negotiation. Keep supplier confidential data within the approved information boundary.\n",
+      "sha256": "92d4ae5e1d69863d75bdaa1b0914ed2e844d5229a1a3a0c5b78783fd626d8515",
+      "index_record": {
+        "id": "K-COST-DRIVERS",
+        "title": "Explain a price with a cost-driver bridge",
+        "aliases": [
+          "cost breakdown",
+          "should cost",
+          "driver quantities",
+          "margin"
+        ],
+        "topic": "Commercial analysis",
+        "type": "method",
+        "vault_relative_path": "10_Knowledge/Explain a price with a cost-driver bridge.md",
+        "source_ids": [
+          "S-B04"
+        ],
+        "review_state": "source_checked",
+        "case_id": "",
+        "summary": "Break a comparable price into economically meaningful drivers. Separate supplier-observed amounts from your estimated inputs and test what would change the bridge.",
+        "locators": [
+          {
+            "source_id": "S-B04",
+            "locator": "L21–L34 · 5. Explanation"
+          },
+          {
+            "source_id": "S-B04",
+            "locator": "L35–L46 · 6. Workflow"
+          },
+          {
+            "source_id": "S-B04",
+            "locator": "L47–L56 · 7. Worked goods calculation — 30 analysis minutes"
+          }
+        ]
+      }
+    },
+    {
+      "revision": "2026-11-24.163e51433773",
+      "id": "K-TCO",
+      "path": "10_Knowledge/Compare total cost over an equivalent service period.md",
+      "title": "Compare total cost over an equivalent service period",
+      "case_id": "",
+      "sources": [
+        {
+          "source_id": "S-B05",
+          "locator": "L21–L38 · 5. Explanation: compare the same service, not just the invoice"
+        },
+        {
+          "source_id": "S-B05",
+          "locator": "L39–L51 · 6. Workflow and editable route"
+        },
+        {
+          "source_id": "S-B05",
+          "locator": "L52–L70 · 7. Worked option A — 30 analysis minutes"
+        },
+        {
+          "source_id": "S-B06",
+          "locator": "L27–L34 · 5. Explanation"
+        }
+      ],
+      "content": "---\nid: \"K-TCO\"\ntype: \"method\"\ndomain: \"Commercial analysis\"\naliases: [\"TCO\", \"whole-life cost\", \"economic cost\", \"study period\", \"recoverable tax\"]\nsource_ids: [\"S-B05\", \"S-B06\"]\nreview_status: \"source_checked\"\nlast_verified: \"2026-11-24\"\n---\n\n# Compare total cost over an equivalent service period\n\nUse a common service and analysis horizon. For the B05 anonymous planning case the comparison is 20 complete computers delivering three years of service. [[40_Sources/S-B05#Lines 21|S-B05 · 1.0 · L21–L38 · 5. Explanation: compare the same service, not just the invoice]] · [[40_Sources/S-B05#Lines 39|S-B05 · 1.0 · L39–L51 · 6. Workflow and editable route]]\n\n## Work through it\n\nKeep acquisition, operating costs, maintenance, quality allowances, transition capacity, disposal and terminal receipts on the same basis. Convert only the EUR acquisition line of the EUR option to USD. Show economic TCO, project cash and supplier commitment separately. [[40_Sources/S-B05#Lines 52|S-B05 · 1.0 · L52–L70 · 7. Worked option A — 30 analysis minutes]] · [[40_Sources/S-B06#Lines 27|S-B06 · 1.0 · L27–L34 · 5. Explanation]]\n\n## Check the result\n\nCheck a sample against input units and sums. Option A's guided example gives USD 19,300 economic TCO, USD 18,700 project cash estimate and USD 12,600 initial acquisition. Compare the net acquisition ceiling separately from lifecycle value and funding.\n\n## Related work\n\n- [[10_Knowledge/Normalize supplier offers before comparing price|Normalize supplier offers before comparing price]]\n- [[10_Knowledge/Find why an exchange rate reverses a TCO ranking|Find why an exchange rate reverses a TCO ranking]]\n",
+      "sha256": "673d02ee2fc1f3b9b558691cf242f5063a3bb10185f87b7fe92b943356e331cc",
+      "index_record": {
+        "id": "K-TCO",
+        "title": "Compare total cost over an equivalent service period",
+        "aliases": [
+          "TCO",
+          "whole-life cost",
+          "economic cost",
+          "study period",
+          "recoverable tax"
+        ],
+        "topic": "Commercial analysis",
+        "type": "method",
+        "vault_relative_path": "10_Knowledge/Compare total cost over an equivalent service period.md",
+        "source_ids": [
+          "S-B05",
+          "S-B06"
+        ],
+        "review_state": "source_checked",
+        "case_id": "",
+        "summary": "Use a common service and analysis horizon. For the B05 anonymous planning case the comparison is 20 complete computers delivering three years of service.",
+        "locators": [
+          {
+            "source_id": "S-B05",
+            "locator": "L21–L38 · 5. Explanation: compare the same service, not just the invoice"
+          },
+          {
+            "source_id": "S-B05",
+            "locator": "L39–L51 · 6. Workflow and editable route"
+          },
+          {
+            "source_id": "S-B05",
+            "locator": "L52–L70 · 7. Worked option A — 30 analysis minutes"
+          },
+          {
+            "source_id": "S-B06",
+            "locator": "L27–L34 · 5. Explanation"
+          }
+        ]
+      }
+    },
+    {
+      "revision": "2026-11-24.163e51433773",
+      "id": "K-PAYMENT-TIMING",
+      "path": "10_Knowledge/Model when cash is needed.md",
+      "title": "Model when cash is needed",
+      "case_id": "",
+      "sources": [
+        {
+          "source_id": "S-B07",
+          "locator": "L21–L36 · 5. Explanation"
+        },
+        {
+          "source_id": "S-B07",
+          "locator": "L37–L49 · 6. Workflow and workbook route"
+        },
+        {
+          "source_id": "S-B07",
+          "locator": "L50–L57 · 7. Worked A profile — 30 analysis minutes"
+        },
+        {
+          "source_id": "S-L03",
+          "locator": "L40–L61 · Cash flow: put events on dates"
+        }
+      ],
+      "content": "---\nid: \"K-PAYMENT-TIMING\"\ntype: \"method\"\ndomain: \"Commercial analysis\"\naliases: [\"payment terms\", \"cash profile\", \"cash requirement\", \"advance\", \"tax recovery\"]\nsource_ids: [\"S-B07\", \"S-L03\"]\nreview_status: \"source_checked\"\nlast_verified: \"2026-11-24\"\n---\n\n# Model when cash is needed\n\nBuild dated cash events from the actual contractual triggers and the confirmed approval and funding assumptions. [[40_Sources/S-B07#Lines 21|S-B07 · 1.0 · L21–L36 · 5. Explanation]] · [[40_Sources/S-B07#Lines 37|S-B07 · 1.0 · L37–L49 · 6. Workflow and workbook route]]\n\n## Work through it\n\nSeparate an advance, delivery invoice, accepted service period, tax cash and confirmed recovery, modeled internal capacity, and financial commitments. Include currency and confirmed cash dates. Compare peak cumulative exposure using the same decision scope. [[40_Sources/S-B07#Lines 50|S-B07 · 1.0 · L50–L57 · 7. Worked A profile — 30 analysis minutes]] · [[40_Sources/S-L03#Lines 40|S-L03 · 1.0 · L40–L61 · Cash flow: put events on dates]]\n\n## Check the result\n\nFlag timing assumptions that need Finance or authority review. Keep the economic total, temporary cash peak, and eligibility/approval of each payment separately visible.\n",
+      "sha256": "b9e3280c9c43a1e496def755895b333159280d68ab92c8414b00940158ab91b1",
+      "index_record": {
+        "id": "K-PAYMENT-TIMING",
+        "title": "Model when cash is needed",
+        "aliases": [
+          "payment terms",
+          "cash profile",
+          "cash requirement",
+          "advance",
+          "tax recovery"
+        ],
+        "topic": "Commercial analysis",
+        "type": "method",
+        "vault_relative_path": "10_Knowledge/Model when cash is needed.md",
+        "source_ids": [
+          "S-B07",
+          "S-L03"
+        ],
+        "review_state": "source_checked",
+        "case_id": "",
+        "summary": "Build dated cash events from the actual contractual triggers and the confirmed approval and funding assumptions.",
+        "locators": [
+          {
+            "source_id": "S-B07",
+            "locator": "L21–L36 · 5. Explanation"
+          },
+          {
+            "source_id": "S-B07",
+            "locator": "L37–L49 · 6. Workflow and workbook route"
+          },
+          {
+            "source_id": "S-B07",
+            "locator": "L50–L57 · 7. Worked A profile — 30 analysis minutes"
+          },
+          {
+            "source_id": "S-L03",
+            "locator": "L40–L61 · Cash flow: put events on dates"
+          }
+        ]
+      }
+    },
+    {
+      "revision": "2026-11-24.163e51433773",
+      "id": "K-BENEFITS",
+      "path": "10_Knowledge/Verify a benefits claim against the right baseline.md",
+      "title": "Verify a benefits claim against the right baseline",
+      "case_id": "",
+      "sources": [
+        {
+          "source_id": "S-B08",
+          "locator": "L21–L41 · 5. Explanation: a difference needs a defensible comparison"
+        },
+        {
+          "source_id": "S-B08",
+          "locator": "L42–L55 · 6. Workflow and inputs"
+        },
+        {
+          "source_id": "S-B08",
+          "locator": "L56–L63 · 7. Worked budget-headroom example — 30 analysis minutes"
+        },
+        {
+          "source_id": "S-C03",
+          "locator": "L64–L69 · 6. Payment timing and benefits labels"
+        }
+      ],
+      "content": "---\nid: \"K-BENEFITS\"\ntype: \"control\"\ndomain: \"Commercial analysis\"\naliases: [\"savings\", \"cost avoidance\", \"budget headroom\", \"realized benefit\", \"actual cash savings\", \"Northstar savings outcomes\", \"realized procurement savings\"]\nsource_ids: [\"S-B08\", \"S-C03\"]\nreview_status: \"source_checked\"\nlast_verified: \"2026-11-24\"\n---\n\n# Verify a benefits claim against the right baseline\n\nDefine the comparison basis and accepted baseline before claiming a benefit. State whether the figure is a modeled opportunity, approved estimate, avoidance, budget headroom, or realized result under the local measure. [[40_Sources/S-B08#Lines 21|S-B08 · 1.0 · L21–L41 · 5. Explanation: a difference needs a defensible comparison]] · [[40_Sources/S-B08#Lines 42|S-B08 · 1.0 · L42–L55 · 6. Workflow and inputs]]\n\n## Work through it\n\nCheck equivalent quantities and scope, timing, tax, currency, benefits owner and implementation effects. Retain original and changed evidence. Avoid counting a second benefit from the same price/volume movement. [[40_Sources/S-B08#Lines 56|S-B08 · 1.0 · L56–L63 · 7. Worked budget-headroom example — 30 analysis minutes]] · [[40_Sources/S-C03#Lines 64|S-C03 · 1.0 · L64–L69 · 6. Payment timing and benefits labels]]\n\n## Check the result\n\nRequire actual qualifying transactions and Finance review for a realized amount. Use a reconciliation bridge and show remaining evidence or assumptions.\n",
+      "sha256": "7efdaf27999f7c0c6239d64269c1fdb55884d80f9b97cebb6f38cde1f0c189cf",
+      "index_record": {
+        "id": "K-BENEFITS",
+        "title": "Verify a benefits claim against the right baseline",
+        "aliases": [
+          "savings",
+          "cost avoidance",
+          "budget headroom",
+          "realized benefit",
+          "actual cash savings",
+          "Northstar savings outcomes",
+          "realized procurement savings"
+        ],
+        "topic": "Commercial analysis",
+        "type": "control",
+        "vault_relative_path": "10_Knowledge/Verify a benefits claim against the right baseline.md",
+        "source_ids": [
+          "S-B08",
+          "S-C03"
+        ],
+        "review_state": "source_checked",
+        "case_id": "",
+        "summary": "Define the comparison basis and accepted baseline before claiming a benefit. State whether the figure is a modeled opportunity, approved estimate, avoidance, budget headroom, or realized result under the local measure.",
+        "locators": [
+          {
+            "source_id": "S-B08",
+            "locator": "L21–L41 · 5. Explanation: a difference needs a defensible comparison"
+          },
+          {
+            "source_id": "S-B08",
+            "locator": "L42–L55 · 6. Workflow and inputs"
+          },
+          {
+            "source_id": "S-B08",
+            "locator": "L56–L63 · 7. Worked budget-headroom example — 30 analysis minutes"
+          },
+          {
+            "source_id": "S-C03",
+            "locator": "L64–L69 · 6. Payment timing and benefits labels"
+          }
+        ]
+      }
+    },
+    {
+      "revision": "2026-11-24.163e51433773",
+      "id": "K-INVOICE-MISMATCH",
+      "path": "10_Knowledge/Hold and reconcile an invoice discrepancy.md",
+      "title": "Hold and reconcile an invoice discrepancy",
+      "case_id": "",
+      "sources": [
+        {
+          "source_id": "S-C17",
+          "locator": "L11–L16 · 1. Start with the original and the precise mismatch"
+        },
+        {
+          "source_id": "S-C17",
+          "locator": "L17–L22 · 2. A consistent exception workflow"
+        },
+        {
+          "source_id": "S-C17",
+          "locator": "L23–L28 · 3. Price, quantity and acceptance are different questions"
+        },
+        {
+          "source_id": "S-C17",
+          "locator": "L37–L44 · 5. Hold, eligibility, date basis and overall closure"
+        },
+        {
+          "source_id": "S-C17",
+          "locator": "L61–L68 · 8. Worked exception W3 — service attendance without full acceptance"
+        },
+        {
+          "source_id": "S-WB-R8",
+          "locator": "Transaction review!K9:O13"
+        }
+      ],
+      "content": "---\nid: \"K-INVOICE-MISMATCH\"\ntype: \"exception\"\ndomain: \"P2P and exceptions\"\naliases: [\"invoice mismatch\", \"missing receipt\", \"non-matching invoice\", \"service attendance\", \"C17-W3\", \"price variance\"]\nsource_ids: [\"S-C17\", \"S-WB-R8\"]\nreview_status: \"source_checked\"\nlast_verified: \"2026-11-24\"\n---\n\n# Hold and reconcile an invoice discrepancy\n\nRecord the actual invoice and the precise mismatch. Hold the affected eligibility under the applicable process while AP, receiving or the service owner obtains source-linked evidence. [[40_Sources/S-C17#Lines 11|S-C17 · 1.0 · L11–L16 · 1. Start with the original and the precise mismatch]] · [[40_Sources/S-C17#Lines 17|S-C17 · 1.0 · L17–L22 · 2. A consistent exception workflow]]\n\n## Work through it\n\nCheck case, contract and PO line/version, unit, price, ordered/arrived/accepted quantity, tax, and duplicate/correction evidence. In C17-W3 attendance did not establish monthly completion. Cora's March 2 recheck and SE-C17-W3-02 supplied the acceptance evidence. Iris recorded the hold resolution, and Finance kept the specifically confirmed March 1 valid-undisputed basis and March 31 due date. [[40_Sources/S-C17#Lines 23|S-C17 · 1.0 · L23–L28 · 3. Price, quantity and acceptance are different questions]] · [[40_Sources/S-C17#Lines 37|S-C17 · 1.0 · L37–L44 · 5. Hold, eligibility, date basis and overall closure]] · [[40_Sources/S-C17#Lines 61|S-C17 · 1.0 · L61–L68 · 8. Worked exception W3 — service attendance without full acceptance]] · [[40_Sources/S-WB-R8|S-WB-R8 · Part C 1.0 learner edition · Transaction review!K9:O13]]\n\n## Check the result\n\nKeep the original, actual correction, arithmetic, owner's closure and remaining separate finance decisions. Expediting a missing item or document does not authorize partial payment or a silent PO change.\n\n## Related work\n\n- [[10_Knowledge/Follow the purchase order line through Finance|Follow the purchase order line through Finance]]\n- [[10_Knowledge/Transfer the verified baseline and open operating evidence|Transfer the verified baseline and open operating evidence]]\n",
+      "sha256": "3eaabe004b1d6943febe8a0b687deca0376cb7db43ed262d0354db6a0fa9c618",
+      "index_record": {
+        "id": "K-INVOICE-MISMATCH",
+        "title": "Hold and reconcile an invoice discrepancy",
+        "aliases": [
+          "invoice mismatch",
+          "missing receipt",
+          "non-matching invoice",
+          "service attendance",
+          "C17-W3",
+          "price variance"
+        ],
+        "topic": "P2P and exceptions",
+        "type": "exception",
+        "vault_relative_path": "10_Knowledge/Hold and reconcile an invoice discrepancy.md",
+        "source_ids": [
+          "S-C17",
+          "S-WB-R8"
+        ],
+        "review_state": "source_checked",
+        "case_id": "",
+        "summary": "Record the actual invoice and the precise mismatch. Hold the affected eligibility under the applicable process while AP, receiving or the service owner obtains source-linked evidence.",
+        "locators": [
+          {
+            "source_id": "S-C17",
+            "locator": "L11–L16 · 1. Start with the original and the precise mismatch"
+          },
+          {
+            "source_id": "S-C17",
+            "locator": "L17–L22 · 2. A consistent exception workflow"
+          },
+          {
+            "source_id": "S-C17",
+            "locator": "L23–L28 · 3. Price, quantity and acceptance are different questions"
+          },
+          {
+            "source_id": "S-C17",
+            "locator": "L37–L44 · 5. Hold, eligibility, date basis and overall closure"
+          },
+          {
+            "source_id": "S-C17",
+            "locator": "L61–L68 · 8. Worked exception W3 — service attendance without full acceptance"
+          },
+          {
+            "source_id": "S-WB-R8",
+            "locator": "Transaction review!K9:O13"
+          }
+        ]
+      }
+    },
+    {
+      "revision": "2026-11-24.163e51433773",
+      "id": "K-OPERATIONS-CASH",
+      "path": "10_Knowledge/Connect procurement commitments to cash and service.md",
+      "title": "Connect procurement commitments to cash and service",
+      "case_id": "",
+      "sources": [
+        {
+          "source_id": "S-MGMT-V3",
+          "locator": "L555–L577 · M03 — Working Capital & Forecast Variance"
+        },
+        {
+          "source_id": "S-MGMT-V3",
+          "locator": "L603–L630 · M04 — Budget Control & Variance Bridge"
+        },
+        {
+          "source_id": "S-MGMT-V3",
+          "locator": "L685–L706 · M05 — Demand Planning & Replenishment"
+        },
+        {
+          "source_id": "S-MGMT-V3",
+          "locator": "L1359–L1382 · Procurement Integration — Reuse the Same Work"
+        },
+        {
+          "source_id": "S-B07",
+          "locator": "L37–L49 · 6. Workflow and workbook route"
+        },
+        {
+          "source_id": "S-C13",
+          "locator": "L15–L20 · 2. Specify the population and units"
+        },
+        {
+          "source_id": "P-ACCA-WC",
+          "locator": "Cash operating cycle"
+        }
+      ],
+      "content": "---\nid: \"K-OPERATIONS-CASH\"\ntype: \"method\"\ndomain: \"Operations and finance\"\naliases: [\"cash cycle\", \"payables\", \"inventory\", \"material lead time\", \"budget\", \"service impact\"]\nsource_ids: [\"S-MGMT-V3\", \"S-B07\", \"S-C13\", \"P-ACCA-WC\"]\nreview_status: \"source_checked\"\nlast_verified: \"2026-11-24\"\n---\n\n# Connect procurement commitments to cash and service\n\nTranslate procurement changes into dated cash events, inventory exposure and service risk before choosing a response. Review authority and full obligation with Finance and Operations. [[40_Sources/S-MGMT-V3#Lines 555|S-MGMT-V3 · V3, November 10, 2026 · L555–L577 · M03 — Working Capital & Forecast Variance]] · [[40_Sources/S-MGMT-V3#Lines 603|S-MGMT-V3 · V3, November 10, 2026 · L603–L630 · M04 — Budget Control & Variance Bridge]]\n\n## Work through it\n\nUse the same cutoffs for inventory, payables and receivables. Where relevant, cash operating cycle equals inventory days plus receivables days minus payables days. Reconcile expected and actual cash by date, then show budget amounts and committed exposure separately. [[40_Sources/S-MGMT-V3#Lines 685|S-MGMT-V3 · V3, November 10, 2026 · L685–L706 · M05 — Demand Planning & Replenishment]] · [[40_Sources/S-MGMT-V3#Lines 1359|S-MGMT-V3 · V3, November 10, 2026 · L1359–L1382 · Procurement Integration — Reuse the Same Work]] · [[40_Sources/S-B07#Lines 37|S-B07 · 1.0 · L37–L49 · 6. Workflow and workbook route]] · [[40_Sources/S-C13#Lines 15|S-C13 · 1.0 · L15–L20 · 2. Specify the population and units]] · [[40_Sources/P-ACCA-WC|P-ACCA-WC · Public technical article · Cash operating cycle]]\n\n## Check the result\n\nCompare lead time, order and pack constraints, useable inventory and rejected supply with the service schedule. Meter outcomes with a named owner and data source. Apply sector timing and quality evidence for actual decisions.\n",
+      "sha256": "6673045b8bf1819a2fe1fbe0bde7ce31ad85d1250f542d0bb4fb6e839fe26fee",
+      "index_record": {
+        "id": "K-OPERATIONS-CASH",
+        "title": "Connect procurement commitments to cash and service",
+        "aliases": [
+          "cash cycle",
+          "payables",
+          "inventory",
+          "material lead time",
+          "budget",
+          "service impact"
+        ],
+        "topic": "Operations and finance",
+        "type": "method",
+        "vault_relative_path": "10_Knowledge/Connect procurement commitments to cash and service.md",
+        "source_ids": [
+          "S-MGMT-V3",
+          "S-B07",
+          "S-C13",
+          "P-ACCA-WC"
+        ],
+        "review_state": "source_checked",
+        "case_id": "",
+        "summary": "Translate procurement changes into dated cash events, inventory exposure and service risk before choosing a response. Review authority and full obligation with Finance and Operations.",
+        "locators": [
+          {
+            "source_id": "S-MGMT-V3",
+            "locator": "L555–L577 · M03 — Working Capital & Forecast Variance"
+          },
+          {
+            "source_id": "S-MGMT-V3",
+            "locator": "L603–L630 · M04 — Budget Control & Variance Bridge"
+          },
+          {
+            "source_id": "S-MGMT-V3",
+            "locator": "L685–L706 · M05 — Demand Planning & Replenishment"
+          },
+          {
+            "source_id": "S-MGMT-V3",
+            "locator": "L1359–L1382 · Procurement Integration — Reuse the Same Work"
+          },
+          {
+            "source_id": "S-B07",
+            "locator": "L37–L49 · 6. Workflow and workbook route"
+          },
+          {
+            "source_id": "S-C13",
+            "locator": "L15–L20 · 2. Specify the population and units"
+          },
+          {
+            "source_id": "P-ACCA-WC",
+            "locator": "Cash operating cycle"
+          }
+        ]
+      }
+    },
+    {
+      "revision": "2026-11-24.163e51433773",
+      "id": "K-FOOD-SUPPLY",
+      "path": "10_Knowledge/Define receiving evidence for food supply in Vietnam.md",
+      "title": "Define receiving evidence for food supply in Vietnam",
+      "case_id": "",
+      "sources": [
+        {
+          "source_id": "S-MGMT-V3",
+          "locator": "L662–L684 · M05 — Perishable Inventory & Quality"
+        },
+        {
+          "source_id": "S-MGMT-V3",
+          "locator": "L676–L684 · Bài làm & Gate"
+        },
+        {
+          "source_id": "S-MGMT-V3",
+          "locator": "L1431–L1456 · Transfer to Related Businesses & Conditional Depth"
+        },
+        {
+          "source_id": "P-CODEX-VEG",
+          "locator": "Section 5.7, printed page 17, grower, packer and lot records"
+        },
+        {
+          "source_id": "P-CODEX-EGG",
+          "locator": "PDF p. 12, shell egg handling; p. 19, egg-product storage and distribution"
+        },
+        {
+          "source_id": "P-CODEX-MILK",
+          "locator": "Section 3.3, printed page 17, and 3.3.4.3, printed page 19"
+        },
+        {
+          "source_id": "P-VN-TRACE",
+          "locator": "Published scope and original effective date February 2, 2022; check applicability with local owner"
+        }
+      ],
+      "content": "---\nid: \"K-FOOD-SUPPLY\"\ntype: \"method\"\ndomain: \"Operations and finance\"\naliases: [\"Vietnam food distribution\", \"agriculture\", \"eggs\", \"dairy\", \"cold chain\", \"lot traceability\", \"FEFO\"]\nsource_ids: [\"S-MGMT-V3\", \"P-CODEX-VEG\", \"P-CODEX-EGG\", \"P-CODEX-MILK\", \"P-VN-TRACE\"]\nreview_status: \"source_checked\"\nlast_verified: \"2026-11-24\"\n---\n\n# Define receiving evidence for food supply in Vietnam\n\nSet commodity-specific supplier, receiving and traceability evidence before release. Choose controls and acceptance limits with the site's quality, commercial, and regulatory owners. [[40_Sources/S-MGMT-V3#Lines 662|S-MGMT-V3 · V3, November 10, 2026 · L662–L684 · M05 — Perishable Inventory & Quality]] · [[40_Sources/S-MGMT-V3#Lines 676|S-MGMT-V3 · V3, November 10, 2026 · L676–L684 · Bài làm & Gate]]\n\n## Work through it\n\nFor local produce, link supplier/lot and handling evidence from farm or packer through delivery. For shell eggs, tie lot and condition checks to safe handling and approved quality disposition. For dairy, match product handling and time/temperature evidence to the approved specification and manufacturer's instructions. For food distribution, join lot and expiry to receiving, inventory status, shipment and any recall drill. [[40_Sources/S-MGMT-V3#Lines 1431|S-MGMT-V3 · V3, November 10, 2026 · L1431–L1456 · Transfer to Related Businesses & Conditional Depth]] · [[40_Sources/P-CODEX-VEG|P-CODEX-VEG · CXC 53-2003 · Section 5.7, printed page 17, grower, packer and lot records]] · [[40_Sources/P-CODEX-EGG|P-CODEX-EGG · CXC 15-1976 · PDF p. 12, shell egg handling; p. 19, egg-product storage and distribution]] · [[40_Sources/P-CODEX-MILK|P-CODEX-MILK · CXC 57-2004 · Section 3.3, printed page 17, and 3.3.4.3, printed page 19]] · [[40_Sources/P-VN-TRACE|P-VN-TRACE · December 20, 2021 · Published scope and original effective date February 2, 2022; check applicability with local owner]]\n\n## Check the result\n\nUse documented product-temperature limits, shipment records and usable shelf life where applicable. Test feasibility by SKU, site and route. Record source guidance and confirm the effective Vietnamese requirements against the product and actual operator.\n",
+      "sha256": "35613f69d72143c4064bcdf1ed7c784847b6da34db6873778a495f0bbcdf0e40",
+      "index_record": {
+        "id": "K-FOOD-SUPPLY",
+        "title": "Define receiving evidence for food supply in Vietnam",
+        "aliases": [
+          "Vietnam food distribution",
+          "agriculture",
+          "eggs",
+          "dairy",
+          "cold chain",
+          "lot traceability",
+          "FEFO"
+        ],
+        "topic": "Operations and finance",
+        "type": "method",
+        "vault_relative_path": "10_Knowledge/Define receiving evidence for food supply in Vietnam.md",
+        "source_ids": [
+          "S-MGMT-V3",
+          "P-CODEX-VEG",
+          "P-CODEX-EGG",
+          "P-CODEX-MILK",
+          "P-VN-TRACE"
+        ],
+        "review_state": "source_checked",
+        "case_id": "",
+        "summary": "Set commodity-specific supplier, receiving and traceability evidence before release. Choose controls and acceptance limits with the site's quality, commercial, and regulatory owners.",
+        "locators": [
+          {
+            "source_id": "S-MGMT-V3",
+            "locator": "L662–L684 · M05 — Perishable Inventory & Quality"
+          },
+          {
+            "source_id": "S-MGMT-V3",
+            "locator": "L676–L684 · Bài làm & Gate"
+          },
+          {
+            "source_id": "S-MGMT-V3",
+            "locator": "L1431–L1456 · Transfer to Related Businesses & Conditional Depth"
+          },
+          {
+            "source_id": "P-CODEX-VEG",
+            "locator": "Section 5.7, printed page 17, grower, packer and lot records"
+          },
+          {
+            "source_id": "P-CODEX-EGG",
+            "locator": "PDF p. 12, shell egg handling; p. 19, egg-product storage and distribution"
+          },
+          {
+            "source_id": "P-CODEX-MILK",
+            "locator": "Section 3.3, printed page 17, and 3.3.4.3, printed page 19"
+          },
+          {
+            "source_id": "P-VN-TRACE",
+            "locator": "Published scope and original effective date February 2, 2022; check applicability with local owner"
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-L03",
+      "title": "L03 - Cost, profit, cash flow, and working capital",
+      "path": "Sources/Part_A_Learning_Library/02_R0/L03_lesson.md",
+      "version": "1.0",
+      "language": "English",
+      "eligibility": "sections",
+      "sha256": "ddcb6f7206dc334203febfb784bd0060f8aa8a8feb962a0a4e688a79ff28c69c",
+      "note_path": "40_Sources/S-L03.md",
+      "part": "A",
+      "module": "R0",
+      "lesson_id": "L03"
+    },
+    {
+      "id": "S-L08",
+      "title": "L08 - Goods receipt, service acceptance and invoice review",
+      "path": "Sources/Part_A_Learning_Library/03_R1/L08_lesson.md",
+      "version": "1.0",
+      "language": "English",
+      "eligibility": "sections",
+      "sha256": "ac889c9180e912282f5107ad6b93e99956859e95fe0bc63bcbc23fda4dfbb939",
+      "note_path": "40_Sources/S-L08.md",
+      "part": "A",
+      "module": "R1",
+      "lesson_id": "L08"
+    },
+    {
+      "id": "S-L14",
+      "title": "L14 - Demand, lead time, options and the initial timeline",
+      "path": "Sources/Part_A_Learning_Library/04_R2/L14_lesson.md",
+      "version": "1.0",
+      "language": "English",
+      "eligibility": "sections",
+      "sha256": "5ab96d24feab91f69559d496686088aebc7e2d5ad5ed19099a8df81d9977647f",
+      "note_path": "40_Sources/S-L14.md",
+      "part": "A",
+      "module": "R2",
+      "lesson_id": "L14"
+    },
+    {
+      "id": "S-B04",
+      "title": "B04 — Explain cost drivers and price breakdowns",
+      "path": "Sources/Part_B_Learning_Library/01_R3/B04_lesson.md",
+      "version": "1.0",
+      "language": "English",
+      "eligibility": "sections",
+      "sha256": "d5f43cab096b43583708490e8e0855bedbc6dd1b26e4ff81dce29d11568b4ae9",
+      "note_path": "40_Sources/S-B04.md",
+      "part": "B",
+      "module": "R3",
+      "lesson_id": "B04"
+    },
+    {
+      "id": "S-B05",
+      "title": "B05 — Compare three options over three years",
+      "path": "Sources/Part_B_Learning_Library/01_R3/B05_lesson.md",
+      "version": "1.0",
+      "language": "English",
+      "eligibility": "sections",
+      "sha256": "8c5aedd7d08154b109366f542a1e9c8685008303d0d2a8a80eebe6cf392deca3",
+      "note_path": "40_Sources/S-B05.md",
+      "part": "B",
+      "module": "R3",
+      "lesson_id": "B05"
+    },
+    {
+      "id": "S-B07",
+      "title": "B07 — Explain payment timing and cash requirements",
+      "path": "Sources/Part_B_Learning_Library/01_R3/B07_lesson.md",
+      "version": "1.0",
+      "language": "English",
+      "eligibility": "sections",
+      "sha256": "58f61fd37c01a6737290f2dd4bc47f786e3873bd7ca19c29cab0595962de0ab1",
+      "note_path": "40_Sources/S-B07.md",
+      "part": "B",
+      "module": "R3",
+      "lesson_id": "B07"
+    },
+    {
+      "id": "S-B08",
+      "title": "B08 — Establish and validate a benefits baseline",
+      "path": "Sources/Part_B_Learning_Library/01_R3/B08_lesson.md",
+      "version": "1.0",
+      "language": "English",
+      "eligibility": "sections",
+      "sha256": "9041baa903d251e31294ca2f8f25a44ce669d0f9bba79b22238872faeb3daad6",
+      "note_path": "40_Sources/S-B08.md",
+      "part": "B",
+      "module": "R3",
+      "lesson_id": "B08"
+    },
+    {
+      "id": "S-C17",
+      "title": "C17 — A discrepancy needs evidence, an owner and a traceable resolution",
+      "path": "Sources/Part_C_Learning_Library/03_R8/C17_Invoice_and_Receipt_Exceptions/01_Learner.md",
+      "version": "1.0",
+      "language": "English",
+      "eligibility": "sections",
+      "sha256": "dc1c91bfeb97e2af85c0904dd19fafa6e2bb93fbb80abcf01a8d730f6563852c",
+      "note_path": "40_Sources/S-C17.md",
+      "part": "C",
+      "module": "R8",
+      "lesson_id": "C17"
+    },
+    {
+      "id": "S-MGMT-V3",
+      "title": "Operations Manager Roadmap V3",
+      "path": "Management/Current/Management_Roadmap_V3_Operations_Manager_2026-11-09/Roadmap_Operations_Manager_V3.md",
+      "version": "V3, November 10, 2026",
+      "language": "Vietnamese and English",
+      "eligibility": "sections",
+      "sha256": "cf2c8ed20b46e22acad5cc279b4a48ecdd25f2174c37cd9c9cb17fbf11ab8e2a",
+      "note_path": "40_Sources/S-MGMT-V3.md",
+      "part": "",
+      "module": "",
+      "lesson_id": ""
+    }
+  ]
+}

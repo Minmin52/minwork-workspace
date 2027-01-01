@@ -1,0 +1,34 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - or:
+        - 'file.inFolder("20_Playbooks_and_Tools")'
+        - 'file.inFolder("30_Cases")'
+
+properties:
+  note.id:
+    displayName: "Record ID"
+  note.type:
+    displayName: "Type"
+  note.module:
+    displayName: "Module"
+  note.case_id:
+    displayName: "Simulated Case"
+  note.deliverable_id:
+    displayName: "Deliverable"
+
+views:
+  - type: table
+    name: "Playbooks and Simulated Cases"
+    sort:
+      - property: type
+        direction: DESC
+      - property: id
+        direction: ASC
+    order:
+      - file.name
+      - id
+      - type
+      - module
+      - deliverable_id
+      - case_id

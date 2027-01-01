@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190.55pt" height="841.89pt" viewBox="0 0 1190.55 841.89" role="img" aria-label="M06 sản phẩm và dòng tiền"><title>M06 sản phẩm và dòng tiền</title><rect width="100%" height="100%" fill="white"/><text x="38.00" y="42.00" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#163a43" text-anchor="start">M06: SẢN PHẨM VÀ VÒNG TIỀN</text>
+<text x="38.00" y="64.00" font-family="Arial,sans-serif" font-size="11.1" font-weight="400" fill="#51676d" text-anchor="start">Trang 2/2 • SP01-SP06, mỗi bài 12h • Bán được, có lời và có đủ tiền là ba câu hỏi cần kiểm riêng.</text>
+<text x="38.00" y="83.00" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#51676d" text-anchor="start">Nền: dữ liệu/công nợ M02, tiền M03, kinh tế M04, tồn và nguồn lực M05. Đầu ra đưa vào workflow M07.</text>
+<line x1="398.18372703412075" y1="182.8897637795277" x2="413.18372703412075" y2="182.8897637795277" stroke="#51676d" stroke-width=".75"/>
+<polygon points="413.18372703412075,182.8897637795277 409.7736289458827,180.79901486380504 409.7736289458827,184.98051269525035" fill="#51676d"/>
+<line x1="776.3674540682415" y1="182.8897637795277" x2="791.3674540682415" y2="182.8897637795277" stroke="#51676d" stroke-width=".75"/>
+<polygon points="791.3674540682415,182.8897637795277 787.9573559800035,180.79901486380504 787.9573559800035,184.98051269525035" fill="#51676d"/>
+<line x1="398.18372703412075" y1="356.8897637795277" x2="413.18372703412075" y2="356.8897637795277" stroke="#51676d" stroke-width=".75"/>
+<polygon points="413.18372703412075,356.8897637795277 409.7736289458827,354.79901486380504 409.7736289458827,358.98051269525035" fill="#51676d"/>
+<line x1="776.3674540682415" y1="356.8897637795277" x2="791.3674540682415" y2="356.8897637795277" stroke="#51676d" stroke-width=".75"/>
+<polygon points="791.3674540682415,356.8897637795277 787.9573559800035,354.79901486380504 787.9573559800035,358.98051269525035" fill="#51676d"/>
+<line x1="217.09186351706037" y1="268.8897637795277" x2="217.09186351706037" y2="287.8897637795277" stroke="#51676d" stroke-width=".75"/>
+<polygon points="217.09186351706037,287.8897637795277 219.182612432783,284.4796656912897 215.00111460133775,284.4796656912897" fill="#51676d"/>
+<path d="M973.4593175853018,247.8897637795277 V268.8897637795277 H217.09186351706037" fill="none" stroke="#d5e1df" stroke-width=".8"/>
+<rect x="38.00" y="117.89" width="358.18372703412075" height="130" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="50.00" y="137.89" font-family="Arial,sans-serif" font-size="11.8" font-weight="700" fill="#176b63" text-anchor="start">SP01  Danh mục hiện tại</text>
+<text x="50.00" y="152.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="400" fill="#51676d" text-anchor="start">Tuần 11 • 12h</text>
+<text x="50.00" y="170.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• SKU x kênh; vai trò trong danh mục</text>
+<text x="50.00" y="183.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Đóng góp, tồn, công nợ và tải nguồn lực</text>
+<text x="50.00" y="196.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Giữ/sửa/chờ/dừng bằng phần thay đổi</text>
+<text x="50.00" y="227.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="700" fill="#233c43" text-anchor="start">Đầu ra: Bảng danh mục + một quyết định</text>
+<text x="50.00" y="241.89" font-family="Arial,sans-serif" font-size="8" font-weight="400" fill="#51676d" text-anchor="start">Nguồn: S28</text>
+<rect x="416.18" y="117.89" width="358.18372703412075" height="130" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="428.18" y="137.89" font-family="Arial,sans-serif" font-size="11.8" font-weight="700" fill="#176b63" text-anchor="start">SP02  Nhu cầu và mã mới</text>
+<text x="428.18" y="152.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="400" fill="#51676d" text-anchor="start">Tuần 12 • 12h</text>
+<text x="428.18" y="170.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Khách nào; tình huống mua nào?</text>
+<text x="428.18" y="183.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Hàng/quy cách/kênh/giá/điều khoản</text>
+<text x="428.18" y="196.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Mua lại và ảnh hưởng SKU hiện có</text>
+<text x="428.18" y="227.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="700" fill="#233c43" text-anchor="start">Đầu ra: Phiếu sản phẩm một trang</text>
+<text x="428.18" y="241.89" font-family="Arial,sans-serif" font-size="8" font-weight="400" fill="#51676d" text-anchor="start">Nguồn: S19, S20, S26</text>
+<rect x="794.37" y="117.89" width="358.18372703412075" height="130" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="806.37" y="137.89" font-family="Arial,sans-serif" font-size="11.8" font-weight="700" fill="#176b63" text-anchor="start">SP03  Lời, vốn và thời điểm tiền</text>
+<text x="806.37" y="152.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="400" fill="#51676d" text-anchor="start">Tuần 13 • 12h</text>
+<text x="806.37" y="170.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Từng đơn vị, cả lô và cả danh mục</text>
+<text x="806.37" y="183.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Chi phí mở thử; tồn khác hủy</text>
+<text x="806.37" y="196.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Lịch tiền và mức âm sâu nhất; lô kế</text>
+<text x="806.37" y="227.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="700" fill="#233c43" text-anchor="start">Đầu ra: Bảng kinh tế + vốn ứng đỉnh</text>
+<text x="806.37" y="241.89" font-family="Arial,sans-serif" font-size="8" font-weight="400" fill="#51676d" text-anchor="start">Nguồn: S02, S03, S04, S05</text>
+<rect x="38.00" y="291.89" width="358.18372703412075" height="130" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="50.00" y="311.89" font-family="Arial,sans-serif" font-size="11.8" font-weight="700" fill="#176b63" text-anchor="start">SP04  Nguồn cung và phép thử</text>
+<text x="50.00" y="326.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="400" fill="#51676d" text-anchor="start">Tuần 14 • 12h</text>
+<text x="50.00" y="344.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• MOQ, lead time, hạn nhận, chất lượng</text>
+<text x="50.00" y="357.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Giả thuyết, phép thử, chỉ số và ngưỡng</text>
+<text x="50.00" y="370.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Trần chi/tiền ứng; phạm vi và quyền</text>
+<text x="50.00" y="401.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="700" fill="#233c43" text-anchor="start">Đầu ra: Kế hoạch thử và cung ứng</text>
+<text x="50.00" y="415.89" font-family="Arial,sans-serif" font-size="8" font-weight="400" fill="#51676d" text-anchor="start">Nguồn: S13, S14, S15, S16, S27</text>
+<rect x="416.18" y="291.89" width="358.18372703412075" height="130" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="428.18" y="311.89" font-family="Arial,sans-serif" font-size="11.8" font-weight="700" fill="#176b63" text-anchor="start">SP05  Đo nhóm thử và học lại</text>
+<text x="428.18" y="326.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="400" fill="#51676d" text-anchor="start">Tuần 15 • 12h</text>
+<text x="428.18" y="344.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Bán ra, mua lại, trả/hủy và đóng góp</text>
+<text x="428.18" y="357.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Thu đã đến hạn; nhóm đủ thời gian</text>
+<text x="428.18" y="370.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Không bỏ kết quả kém hay dữ liệu thiếu</text>
+<text x="428.18" y="401.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="700" fill="#233c43" text-anchor="start">Đầu ra: Báo cáo kết quả và điều chưa biết</text>
+<text x="428.18" y="415.89" font-family="Arial,sans-serif" font-size="8" font-weight="400" fill="#51676d" text-anchor="start">Nguồn: S17, S27</text>
+<rect x="794.37" y="291.89" width="358.18372703412075" height="130" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="806.37" y="311.89" font-family="Arial,sans-serif" font-size="11.8" font-weight="700" fill="#176b63" text-anchor="start">SP06  Mở rộng, sửa, chờ hoặc dừng</text>
+<text x="806.37" y="326.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="400" fill="#51676d" text-anchor="start">Tuần 16 • 12h</text>
+<text x="806.37" y="344.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Kiểm cả danh mục và các lô chồng nhau</text>
+<text x="806.37" y="357.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Mở rộng theo tiền và năng lực thật</text>
+<text x="806.37" y="370.89" font-family="Arial,sans-serif" font-size="9.7" font-weight="400" fill="#233c43" text-anchor="start">• Dừng vẫn còn tồn, AR, AP và cam kết</text>
+<text x="806.37" y="401.89" font-family="Arial,sans-serif" font-size="9.6" font-weight="700" fill="#233c43" text-anchor="start">Đầu ra: Quyết định + kế hoạch 90 ngày</text>
+<text x="806.37" y="415.89" font-family="Arial,sans-serif" font-size="8" font-weight="400" fill="#51676d" text-anchor="start">Nguồn: S25, S28</text>
+<text x="38.00" y="454.89" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#163a43" text-anchor="start">VÒNG TIỀN CỦA PHƯƠNG ÁN SẢN PHẨM</text>
+<rect x="38.00" y="479.89" width="210.91023622047246" height="63" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="48.00" y="502.89" font-family="Arial,sans-serif" font-size="10.6" font-weight="700" fill="#176b63" text-anchor="start">Chuẩn bị</text>
+<text x="48.00" y="522.89" font-family="Arial,sans-serif" font-size="9.2" font-weight="400" fill="#233c43" text-anchor="start">Mẫu, thử, phí mở mới</text>
+<line x1="249.91023622047246" y1="510.8897637795277" x2="262.9102362204725" y2="510.8897637795277" stroke="#51676d" stroke-width=".75"/>
+<polygon points="262.9102362204725,510.8897637795277 259.50013813223444,508.79901486380504 259.50013813223444,512.9805126952504" fill="#51676d"/>
+<rect x="263.91" y="479.89" width="210.91023622047246" height="63" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="273.91" y="502.89" font-family="Arial,sans-serif" font-size="10.6" font-weight="700" fill="#176b63" text-anchor="start">Mua / nhận</text>
+<text x="273.91" y="522.89" font-family="Arial,sans-serif" font-size="9.2" font-weight="400" fill="#233c43" text-anchor="start">Cọc, MOQ, lịch trả</text>
+<line x1="475.82047244094497" y1="510.8897637795277" x2="488.82047244094497" y2="510.8897637795277" stroke="#51676d" stroke-width=".75"/>
+<polygon points="488.82047244094497,510.8897637795277 485.4103743527069,508.79901486380504 485.4103743527069,512.9805126952504" fill="#51676d"/>
+<rect x="489.82" y="479.89" width="210.91023622047246" height="63" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="499.82" y="502.89" font-family="Arial,sans-serif" font-size="10.6" font-weight="700" fill="#176b63" text-anchor="start">Tồn / giao bán</text>
+<text x="499.82" y="522.89" font-family="Arial,sans-serif" font-size="9.2" font-weight="400" fill="#233c43" text-anchor="start">Hạn dùng, hủy, phục vụ</text>
+<line x1="701.7307086614173" y1="510.8897637795277" x2="714.7307086614173" y2="510.8897637795277" stroke="#51676d" stroke-width=".75"/>
+<polygon points="714.7307086614173,510.8897637795277 711.3206105731794,508.79901486380504 711.3206105731794,512.9805126952504" fill="#51676d"/>
+<rect x="715.73" y="479.89" width="210.91023622047246" height="63" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="725.73" y="502.89" font-family="Arial,sans-serif" font-size="10.6" font-weight="700" fill="#176b63" text-anchor="start">Phải thu / thu tiền</text>
+<text x="725.73" y="522.89" font-family="Arial,sans-serif" font-size="9.2" font-weight="400" fill="#233c43" text-anchor="start">Hạn trả, giảm trừ, chậm thu</text>
+<line x1="927.6409448818898" y1="510.8897637795277" x2="940.6409448818898" y2="510.8897637795277" stroke="#51676d" stroke-width=".75"/>
+<polygon points="940.6409448818898,510.8897637795277 937.2308467936518,508.79901486380504 937.2308467936518,512.9805126952504" fill="#51676d"/>
+<rect x="941.64" y="479.89" width="210.91023622047246" height="63" rx="7" fill="#f1f6f5" stroke="#d5e1df" stroke-width=".6"/>
+<text x="951.64" y="502.89" font-family="Arial,sans-serif" font-size="10.6" font-weight="700" fill="#176b63" text-anchor="start">Tái nhập / kết thúc</text>
+<text x="951.64" y="522.89" font-family="Arial,sans-serif" font-size="9.2" font-weight="400" fill="#233c43" text-anchor="start">Vòng sau hoặc thu hồi vốn</text>
+<text x="38.00" y="561.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#51676d" text-anchor="start">Nhập vòng kế có thể xảy ra trước khi khách trả tiền vòng trước; cần thử lịch nhiều lô và nghĩa vụ chung.</text>
+<text x="38.00" y="591.89" font-family="Arial,sans-serif" font-size="10.7" font-weight="700" fill="#163a43" text-anchor="start">Tiền tích lũy từ 0 (triệu VND)</text>
+<line x1="75" y1="760.9220218440438" x2="655" y2="760.9220218440438" stroke="#d5e1df" stroke-width=".4"/>
+<text x="66.00" y="763.92" font-family="Arial,sans-serif" font-size="8.6" font-weight="400" fill="#51676d" text-anchor="end">-40</text>
+<line x1="75" y1="707.696215392431" x2="655" y2="707.696215392431" stroke="#d5e1df" stroke-width=".4"/>
+<text x="66.00" y="710.70" font-family="Arial,sans-serif" font-size="8.6" font-weight="400" fill="#51676d" text-anchor="end">-20</text>
+<line x1="75" y1="654.4704089408181" x2="655" y2="654.4704089408181" stroke="#d5e1df" stroke-width=".4"/>
+<text x="66.00" y="657.47" font-family="Arial,sans-serif" font-size="8.6" font-weight="400" fill="#51676d" text-anchor="end">0</text>
+<line x1="75" y1="614.5510541021083" x2="655" y2="614.5510541021083" stroke="#d5e1df" stroke-width=".4"/>
+<text x="66.00" y="617.55" font-family="Arial,sans-serif" font-size="8.6" font-weight="400" fill="#51676d" text-anchor="end">15</text>
+<text x="75.00" y="792.89" font-family="Arial,sans-serif" font-size="8.5" font-weight="400" fill="#51676d" text-anchor="middle">D0</text>
+<text x="145.00" y="792.89" font-family="Arial,sans-serif" font-size="8.5" font-weight="400" fill="#51676d" text-anchor="middle">D7</text>
+<text x="285.00" y="792.89" font-family="Arial,sans-serif" font-size="8.5" font-weight="400" fill="#51676d" text-anchor="middle">D21</text>
+<text x="355.00" y="792.89" font-family="Arial,sans-serif" font-size="8.5" font-weight="400" fill="#51676d" text-anchor="middle">D28</text>
+<text x="445.00" y="792.89" font-family="Arial,sans-serif" font-size="8.5" font-weight="400" fill="#51676d" text-anchor="middle">D37</text>
+<text x="655.00" y="792.89" font-family="Arial,sans-serif" font-size="8.5" font-weight="400" fill="#51676d" text-anchor="middle">D58</text>
+<polyline points="75.00,654.47 75.00,654.47 75.00,659.79 85.00,659.79 85.00,713.02 145.00,713.02 145.00,715.55 445.00,715.55 445.00,639.70 655.00,639.70 655.00,639.70" fill="none" stroke="#176b63" stroke-width="1.7" stroke-dasharray="4 2"/>
+<polyline points="75.00,654.47 75.00,654.47 75.00,659.79 85.00,659.79 85.00,713.02 145.00,713.02 145.00,715.55 285.00,715.55 285.00,768.77 355.00,768.77 355.00,771.30 445.00,771.30 445.00,695.45 655.00,695.45 655.00,619.61" fill="none" stroke="#163a43" stroke-width="1.7"/>
+<text x="362.00" y="762.30" font-family="Arial,sans-serif" font-size="9.2" font-weight="700" fill="#163a43" text-anchor="start">-43,90</text>
+<text x="720.00" y="603.89" font-family="Arial,sans-serif" font-size="11.5" font-weight="700" fill="#176b63" text-anchor="start">Một lô (nét đứt)</text>
+<text x="720.00" y="622.89" font-family="Arial,sans-serif" font-size="10.8" font-weight="400" fill="#233c43" text-anchor="start">Kết quả sau phí thử: +5,55</text>
+<text x="720.00" y="640.89" font-family="Arial,sans-serif" font-size="10.8" font-weight="400" fill="#233c43" text-anchor="start">Vốn ứng đỉnh: 22,95</text>
+<text x="720.00" y="672.89" font-family="Arial,sans-serif" font-size="11.5" font-weight="700" fill="#163a43" text-anchor="start">Hai lô chồng chu kỳ (nét liền)</text>
+<text x="720.00" y="691.89" font-family="Arial,sans-serif" font-size="10.8" font-weight="400" fill="#233c43" text-anchor="start">Kết quả sau phí thử: +13,10</text>
+<text x="720.00" y="709.89" font-family="Arial,sans-serif" font-size="10.8" font-weight="400" fill="#233c43" text-anchor="start">Vốn ứng đỉnh: 43,90</text>
+<text x="720.00" y="741.89" font-family="Arial,sans-serif" font-size="10.2" font-weight="400" fill="#233c43" text-anchor="start">Có lãi vẫn cần tài trợ khoảng âm trước khi thu.</text>
+<text x="720.00" y="761.89" font-family="Arial,sans-serif" font-size="10.2" font-weight="400" fill="#233c43" text-anchor="start">Ngân quỹ 30 → thiếu 13,90 ở điểm thấp nhất.</text>
+<text x="720.00" y="781.89" font-family="Arial,sans-serif" font-size="9.8" font-weight="400" fill="#51676d" text-anchor="start">Mức dự trữ và nghĩa vụ chung được tính thêm.</text>
+<text x="38.00" y="817.89" font-family="Arial,sans-serif" font-size="8.9" font-weight="400" fill="#51676d" text-anchor="start">Ví dụ mô phỏng, triệu VND; chưa gồm thuế, lãi vay và định phí chung. Xem giả định và bảng tính từng ngày trong roadmap.</text></svg>

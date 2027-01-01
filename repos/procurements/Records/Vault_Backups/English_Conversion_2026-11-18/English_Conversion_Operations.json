@@ -1,0 +1,353 @@
+[
+  {
+    "action": "preflight",
+    "all_non_config_files_match_snapshot": true,
+    "snapshot_files": 1018
+  },
+  {
+    "action": "obsidian_move",
+    "from": "00_Home/Cach su dung vault.md",
+    "to": "00_Home/How to Use This Vault.md",
+    "response": "Moved: 00_Home/Cach su dung vault.md -> 00_Home/How to Use This Vault.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "00_Home/Lo trinh A B C.md",
+    "to": "00_Home/ABC Learning Roadmap.md",
+    "response": "Moved: 00_Home/Lo trinh A B C.md -> 00_Home/ABC Learning Roadmap.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "00_Home/Ban do hoc tap.canvas",
+    "to": "00_Home/Learning Map.canvas",
+    "response": "Moved: 00_Home/Ban do hoc tap.canvas -> 00_Home/Learning Map.canvas"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "10_Curriculum/Danh muc 60 bai hoc.md",
+    "to": "10_Curriculum/Lesson Catalog.md",
+    "response": "Moved: 10_Curriculum/Danh muc 60 bai hoc.md -> 10_Curriculum/Lesson Catalog.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "10_Curriculum/Kiem tra G1 G2 G3.md",
+    "to": "10_Curriculum/Assessment Gates.md",
+    "response": "Moved: 10_Curriculum/Kiem tra G1 G2 G3.md -> 10_Curriculum/Assessment Gates.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "10_Curriculum/Workbook va du lieu.md",
+    "to": "10_Curriculum/Workbooks and Data.md",
+    "response": "Moved: 10_Curriculum/Workbook va du lieu.md -> 10_Curriculum/Workbooks and Data.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "20_Study/Tien do hoc tap.md",
+    "to": "20_Study/Learning Progress.md",
+    "response": "Moved: 20_Study/Tien do hoc tap.md -> 20_Study/Learning Progress.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "20_Study/Tien do hoc tap.base",
+    "to": "20_Study/Learning Progress.base",
+    "response": "Moved: 20_Study/Tien do hoc tap.base -> 20_Study/Learning Progress.base"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "30_Knowledge/Tu dien va kien thuc.md",
+    "to": "30_Knowledge/Concept Index.md",
+    "response": "Moved: 30_Knowledge/Tu dien va kien thuc.md -> 30_Knowledge/Concept Index.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "40_Projects/Nhat ky loi va bai hoc.md",
+    "to": "40_Projects/Error and Lessons Log.md",
+    "response": "Moved: 40_Projects/Nhat ky loi va bai hoc.md -> 40_Projects/Error and Lessons Log.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "40_Projects/Thuc hanh va ho so nang luc.md",
+    "to": "40_Projects/Practice Portfolio.md",
+    "response": "Moved: 40_Projects/Thuc hanh va ho so nang luc.md -> 40_Projects/Practice Portfolio.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "50_Reviews/On tap va tong ket.md",
+    "to": "50_Reviews/Review and Weekly Reflection.md",
+    "response": "Moved: 50_Reviews/On tap va tong ket.md -> 50_Reviews/Review and Weekly Reflection.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "90_Templates/Ghi chu bai hoc.md",
+    "to": "90_Templates/Lesson Notes.md",
+    "response": "Moved: 90_Templates/Ghi chu bai hoc.md -> 90_Templates/Lesson Notes.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "90_Templates/Nhat ky hoc tap.md",
+    "to": "90_Templates/Study Journal.md",
+    "response": "Moved: 90_Templates/Nhat ky hoc tap.md -> 90_Templates/Study Journal.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "90_Templates/Tong ket tuan.md",
+    "to": "90_Templates/Weekly Review.md",
+    "response": "Moved: 90_Templates/Tong ket tuan.md -> 90_Templates/Weekly Review.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "90_Templates/The kien thuc.md",
+    "to": "90_Templates/Concept Note.md",
+    "response": "Moved: 90_Templates/The kien thuc.md -> 90_Templates/Concept Note.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "90_Templates/Du an ung dung.md",
+    "to": "90_Templates/Applied Project.md",
+    "response": "Moved: 90_Templates/Du an ung dung.md -> 90_Templates/Applied Project.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "99_Vault/Bao cao kiem tra.md",
+    "to": "99_Vault/Verification Report.md",
+    "response": "Moved: 99_Vault/Bao cao kiem tra.md -> 99_Vault/Verification Report.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "99_Vault/Nguon va cap nhat.md",
+    "to": "99_Vault/Provenance and Updates.md",
+    "response": "Moved: 99_Vault/Nguon va cap nhat.md -> 99_Vault/Provenance and Updates.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "10_Curriculum/Modules/R0 - Nen tang so va du lieu.md",
+    "to": "10_Curriculum/Modules/R0 - Data and Business Foundations.md",
+    "response": "Moved: 10_Curriculum/Modules/R0 - Nen tang so va du lieu.md -> 10_Curriculum/Modules/R0 - Data and Business Foundations.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "10_Curriculum/Modules/R1 - Quy trinh va kiem soat.md",
+    "to": "10_Curriculum/Modules/R1 - Procurement Process and Controls.md",
+    "response": "Moved: 10_Curriculum/Modules/R1 - Quy trinh va kiem soat.md -> 10_Curriculum/Modules/R1 - Procurement Process and Controls.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "10_Curriculum/Modules/R2 - Yeu cau va pham vi cong viec.md",
+    "to": "10_Curriculum/Modules/R2 - Needs and Scope of Work.md",
+    "response": "Moved: 10_Curriculum/Modules/R2 - Yeu cau va pham vi cong viec.md -> 10_Curriculum/Modules/R2 - Needs and Scope of Work.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "10_Curriculum/Modules/R3 - Phan tich chi tieu va chi phi.md",
+    "to": "10_Curriculum/Modules/R3 - Spend and Cost Analysis.md",
+    "response": "Moved: 10_Curriculum/Modules/R3 - Phan tich chi tieu va chi phi.md -> 10_Curriculum/Modules/R3 - Spend and Cost Analysis.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "10_Curriculum/Modules/R4 - Thi truong va nha cung cap.md",
+    "to": "10_Curriculum/Modules/R4 - Supply Markets and Suppliers.md",
+    "response": "Moved: 10_Curriculum/Modules/R4 - Thi truong va nha cung cap.md -> 10_Curriculum/Modules/R4 - Supply Markets and Suppliers.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "10_Curriculum/Modules/R5 - RFx va lua chon nha cung cap.md",
+    "to": "10_Curriculum/Modules/R5 - RFx and Supplier Selection.md",
+    "response": "Moved: 10_Curriculum/Modules/R5 - RFx va lua chon nha cung cap.md -> 10_Curriculum/Modules/R5 - RFx and Supplier Selection.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "10_Curriculum/Modules/R6 - Dam phan.md",
+    "to": "10_Curriculum/Modules/R6 - Negotiation.md",
+    "response": "Moved: 10_Curriculum/Modules/R6 - Dam phan.md -> 10_Curriculum/Modules/R6 - Negotiation.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "10_Curriculum/Modules/R7 - Hop dong va trien khai.md",
+    "to": "10_Curriculum/Modules/R7 - Contracts and Mobilization.md",
+    "response": "Moved: 10_Curriculum/Modules/R7 - Hop dong va trien khai.md -> 10_Curriculum/Modules/R7 - Contracts and Mobilization.md"
+  },
+  {
+    "action": "obsidian_move",
+    "from": "10_Curriculum/Modules/R8 - P2P va xu ly ngoai le.md",
+    "to": "10_Curriculum/Modules/R8 - P2P and Exception Handling.md",
+    "response": "Moved: 10_Curriculum/Modules/R8 - P2P va xu ly ngoai le.md -> 10_Curriculum/Modules/R8 - P2P and Exception Handling.md"
+  },
+  {
+    "action": "archive_original_evidence",
+    "from": "99_Vault/CLI_Verification_2026-11-18/obsidian_base_all_native.json",
+    "to": "D:\\Workspace\\repos\\procurements\\Records\\Vault_Backups\\English_Conversion_2026-11-18\\Previous_Language_Evidence\\99_Vault\\CLI_Verification_2026-11-18\\obsidian_base_all_native.json",
+    "sha256": "92556d8e55e6e62e80f6da3063d6372e1436e351b793df6947ee1c81322e46e2"
+  },
+  {
+    "action": "archive_original_evidence",
+    "from": "99_Vault/CLI_Verification_2026-11-18/verification.json",
+    "to": "D:\\Workspace\\repos\\procurements\\Records\\Vault_Backups\\English_Conversion_2026-11-18\\Previous_Language_Evidence\\99_Vault\\CLI_Verification_2026-11-18\\verification.json",
+    "sha256": "b82973c1d9a47eae354271af6ad89b7ee714f320bf0f39ab1ae3e5b41200f1bb"
+  },
+  {
+    "action": "archive_original_evidence",
+    "from": "99_Vault/CLI_Verification_2026-11-18/obsidian_progress_loaded_cli.png",
+    "to": "D:\\Workspace\\repos\\procurements\\Records\\Vault_Backups\\English_Conversion_2026-11-18\\Previous_Language_Evidence\\99_Vault\\CLI_Verification_2026-11-18\\obsidian_progress_loaded_cli.png",
+    "sha256": "32e77ff9e62fac7b282628ac531f1dbbafbecd21d933e2787c10e59cc30ebccf"
+  },
+  {
+    "action": "archive_original_evidence",
+    "from": "99_Vault/CLI_Verification_2026-11-18/obsidian_canvas_cli.png",
+    "to": "D:\\Workspace\\repos\\procurements\\Records\\Vault_Backups\\English_Conversion_2026-11-18\\Previous_Language_Evidence\\99_Vault\\CLI_Verification_2026-11-18\\obsidian_canvas_cli.png",
+    "sha256": "75f622dc641d8b1870d00a8ccb5ad48455bdf88fb5c6ef55ff7c57d679c583c9"
+  },
+  {
+    "action": "archive_original_evidence",
+    "from": "99_Vault/CLI_Verification_2026-11-18/obsidian_home_cli.png",
+    "to": "D:\\Workspace\\repos\\procurements\\Records\\Vault_Backups\\English_Conversion_2026-11-18\\Previous_Language_Evidence\\99_Vault\\CLI_Verification_2026-11-18\\obsidian_home_cli.png",
+    "sha256": "76985f102ff8e7d265d7d2c3bda11bc9463508712eb78ee0df824295eaba3113"
+  },
+  {
+    "action": "archive_original_evidence",
+    "from": "99_Vault/Window_Visibility_Fix_2026-11-18.png",
+    "to": "D:\\Workspace\\repos\\procurements\\Records\\Vault_Backups\\English_Conversion_2026-11-18\\Previous_Language_Evidence\\99_Vault\\Window_Visibility_Fix_2026-11-18.png",
+    "sha256": "8563aa4d6a7ab899f0c173eadfcb3ea5f92856c3cf80fb2903e76275d63f18b4"
+  },
+  {
+    "action": "write_english_content",
+    "files": [
+      "00_Home/ABC Learning Roadmap.md",
+      "00_Home/How to Use This Vault.md",
+      "00_Home/Learning Map.canvas",
+      "10_Curriculum/Assessment Gates.md",
+      "10_Curriculum/Gates/G1.md",
+      "10_Curriculum/Gates/G2.md",
+      "10_Curriculum/Gates/G3.md",
+      "10_Curriculum/Lesson Catalog.md",
+      "10_Curriculum/Modules/R0 - Data and Business Foundations.md",
+      "10_Curriculum/Modules/R1 - Procurement Process and Controls.md",
+      "10_Curriculum/Modules/R2 - Needs and Scope of Work.md",
+      "10_Curriculum/Modules/R3 - Spend and Cost Analysis.md",
+      "10_Curriculum/Modules/R4 - Supply Markets and Suppliers.md",
+      "10_Curriculum/Modules/R5 - RFx and Supplier Selection.md",
+      "10_Curriculum/Modules/R6 - Negotiation.md",
+      "10_Curriculum/Modules/R7 - Contracts and Mobilization.md",
+      "10_Curriculum/Modules/R8 - P2P and Exception Handling.md",
+      "10_Curriculum/Part A.md",
+      "10_Curriculum/Part B.md",
+      "10_Curriculum/Part C.md",
+      "10_Curriculum/Workbooks and Data.md",
+      "20_Study/Learning Progress.base",
+      "20_Study/Learning Progress.md",
+      "20_Study/Lessons/B01.md",
+      "20_Study/Lessons/B02.md",
+      "20_Study/Lessons/B03.md",
+      "20_Study/Lessons/B04.md",
+      "20_Study/Lessons/B05.md",
+      "20_Study/Lessons/B06.md",
+      "20_Study/Lessons/B07.md",
+      "20_Study/Lessons/B08.md",
+      "20_Study/Lessons/B09.md",
+      "20_Study/Lessons/B10.md",
+      "20_Study/Lessons/B11.md",
+      "20_Study/Lessons/B12.md",
+      "20_Study/Lessons/B13.md",
+      "20_Study/Lessons/B14.md",
+      "20_Study/Lessons/B15.md",
+      "20_Study/Lessons/B16.md",
+      "20_Study/Lessons/B17.md",
+      "20_Study/Lessons/B18.md",
+      "20_Study/Lessons/B19.md",
+      "20_Study/Lessons/B20.md",
+      "20_Study/Lessons/B21.md",
+      "20_Study/Lessons/B22.md",
+      "20_Study/Lessons/B23.md",
+      "20_Study/Lessons/B24.md",
+      "20_Study/Lessons/C01.md",
+      "20_Study/Lessons/C02.md",
+      "20_Study/Lessons/C03.md",
+      "20_Study/Lessons/C04.md",
+      "20_Study/Lessons/C05.md",
+      "20_Study/Lessons/C06.md",
+      "20_Study/Lessons/C07.md",
+      "20_Study/Lessons/C08.md",
+      "20_Study/Lessons/C09.md",
+      "20_Study/Lessons/C10.md",
+      "20_Study/Lessons/C11.md",
+      "20_Study/Lessons/C12.md",
+      "20_Study/Lessons/C13.md",
+      "20_Study/Lessons/C14.md",
+      "20_Study/Lessons/C15.md",
+      "20_Study/Lessons/C16.md",
+      "20_Study/Lessons/C17.md",
+      "20_Study/Lessons/C18.md",
+      "20_Study/Lessons/C19.md",
+      "20_Study/Lessons/C20.md",
+      "20_Study/Lessons/L01.md",
+      "20_Study/Lessons/L02.md",
+      "20_Study/Lessons/L03.md",
+      "20_Study/Lessons/L04.md",
+      "20_Study/Lessons/L05.md",
+      "20_Study/Lessons/L06.md",
+      "20_Study/Lessons/L07.md",
+      "20_Study/Lessons/L08.md",
+      "20_Study/Lessons/L09.md",
+      "20_Study/Lessons/L10.md",
+      "20_Study/Lessons/L11.md",
+      "20_Study/Lessons/L12.md",
+      "20_Study/Lessons/L13.md",
+      "20_Study/Lessons/L14.md",
+      "20_Study/Lessons/L15.md",
+      "20_Study/Lessons/L16.md",
+      "30_Knowledge/Concept Index.md",
+      "30_Knowledge/Concepts/Acceptance.md",
+      "30_Knowledge/Concepts/Authority.md",
+      "30_Knowledge/Concepts/BATNA.md",
+      "30_Knowledge/Concepts/Conditional concession.md",
+      "30_Knowledge/Concepts/Economic TCO.md",
+      "30_Knowledge/Concepts/ERP.md",
+      "30_Knowledge/Concepts/Forecast benefit.md",
+      "30_Knowledge/Concepts/Goods receipt.md",
+      "30_Knowledge/Concepts/Hold.md",
+      "30_Knowledge/Concepts/KPI.md",
+      "30_Knowledge/Concepts/Master data.md",
+      "30_Knowledge/Concepts/Mobilization.md",
+      "30_Knowledge/Concepts/Obligation.md",
+      "30_Knowledge/Concepts/P2P.md",
+      "30_Knowledge/Concepts/PO.md",
+      "30_Knowledge/Concepts/PR.md",
+      "30_Knowledge/Concepts/RACI.md",
+      "30_Knowledge/Concepts/Reconciliation.md",
+      "30_Knowledge/Concepts/Reservation boundary.md",
+      "30_Knowledge/Concepts/Segregation of duties.md",
+      "30_Knowledge/Concepts/SLA.md",
+      "30_Knowledge/Concepts/Transition.md",
+      "30_Knowledge/Concepts/UOM.md",
+      "30_Knowledge/Concepts/Valid invoice clock.md",
+      "40_Projects/Error and Lessons Log.md",
+      "40_Projects/Practice Portfolio.md",
+      "50_Reviews/Review and Weekly Reflection.md",
+      "90_Templates/Applied Project.md",
+      "90_Templates/Concept Note.md",
+      "90_Templates/Lesson Notes.md",
+      "90_Templates/Study Journal.md",
+      "90_Templates/Weekly Review.md",
+      "99_Vault/CLI_Verification_2026-11-18.md",
+      "99_Vault/English_Conversion_Report.md",
+      "99_Vault/Latest_Check.json",
+      "99_Vault/Original_START_HERE.txt",
+      "99_Vault/Provenance and Updates.md",
+      "99_Vault/runtime_check.json",
+      "99_Vault/Vault_Recheck_2026-11-18.json",
+      "99_Vault/Vault_Recheck_2026-11-18.md",
+      "99_Vault/Verification Report.md",
+      "99_Vault/Window_Visibility_Fix_2026-11-18.md",
+      "Learning/Part_A_Word_Excel/10_conversion_qa/Historical_Source_Format_Statements.csv",
+      "Learning/Part_A_Word_Excel/10_conversion_qa/Table_Classification.csv",
+      "Learning/Part_A_Word_Excel_Downloads/Course_Cases_Templates_Quality.zip",
+      "Learning/Part_A_Word_Excel_Downloads/Procurement_Part_A_Word_Excel_Complete.zip",
+      "Records/Verification_Report.json",
+      "Sources/Procurement_Roadmap_V2_English.md",
+      "Sources/Procurement_Roadmap_V2_Mindmap.pdf",
+      "START_HERE.md",
+      ".obsidian/bookmarks.json",
+      ".obsidian/daily-notes.json",
+      ".obsidian/workspace.json"
+    ]
+  }
+]

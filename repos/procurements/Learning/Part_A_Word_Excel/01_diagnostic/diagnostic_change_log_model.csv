@@ -1,0 +1,11 @@
+row_id,field,original,corrected,source_ref,reason,simulation
+DQ03,quantity,ten,10,DSR03,Confirmed by diagnostic source card,SIMULATED
+DQ05,supplier_id, DS01 ,DS01,DSR05,Confirmed by diagnostic source card,SIMULATED
+DQ07,unit_price,"4,50",4.50,DSR07,Confirmed by diagnostic source card,SIMULATED
+DQ09,quantity,50,5,DSR09,Confirmed by diagnostic source card,SIMULATED
+DQ12,supplier_id, ds02 ,DS02,DSR12,Confirmed by diagnostic source card,SIMULATED
+DQ20,unit_price,18 USD,18,DSR20,Confirmed by diagnostic source card,SIMULATED
+DQ21,date,03/04/27,2027-03-04,DSR21,Confirmed by diagnostic source card,SIMULATED
+DQ24,quantity,-3,3,DSR24,Confirmed by diagnostic source card,SIMULATED
+DQ26,currency,usd,USD,DSR26,Confirmed by diagnostic source card,SIMULATED
+DQ28,currency,,USD,DSR28,Confirmed by diagnostic source card,SIMULATED

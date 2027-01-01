@@ -1,0 +1,53 @@
+filters:
+  and:
+    - or:
+        - id == "K-OPERATIONS-CASH"
+        - id == "K-FOOD-SUPPLY"
+        - id == "K-TCO"
+        - id == "K-PAYMENT-TIMING"
+        - id == "K-SUPPLY-PLAN"
+        - id == "K-INVOICE-MISMATCH"
+        - id == "K-PERFORMANCE"
+        - id == "K-OPERATING-HANDOVER"
+        - id == "KM-CASH-FORECAST"
+        - id == "KM-WORKING-CAPITAL"
+        - id == "KM-BUDGET-BRIDGE"
+        - id == "KM-PERISHABLE-FEFO"
+        - id == "KM-REPLENISHMENT"
+        - id == "KM-BATCH-CASH"
+        - id == "KM-PDCA-CADENCE"
+        - id == "PM-MOQ-DISCOUNT"
+        - id == "PM-COLD-HOLD"
+        - id == "PM-OPS-CADENCE"
+        - id == "CM-VN-DAIRY-01"
+        - id == "CM-OPS-GOVERNANCE"
+    - '!file.inFolder("90_Templates")'
+properties:
+  note.id:
+    displayName: ID
+  note.module:
+    displayName: Module
+  note.kpi_ids:
+    displayName: KPIs
+  note.requires:
+    displayName: Requires
+  note.constrains:
+    displayName: Constrains
+  note.produces:
+    displayName: Produces
+views:
+  - type: table
+    name: P2P to O2C Bridges
+    order:
+      - file.name
+      - id
+      - module
+      - kpi_ids
+      - requires
+      - constrains
+      - produces
+    sort:
+      - property: module
+        direction: ASC
+      - property: id
+        direction: ASC

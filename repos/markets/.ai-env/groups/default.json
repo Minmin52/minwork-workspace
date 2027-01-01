@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "plugins": [],
+  "skills": [
+    {
+      "name": "market-workflows",
+      "path": ".ai-env/skills/market-workflows"
+    }
+  ]
+}

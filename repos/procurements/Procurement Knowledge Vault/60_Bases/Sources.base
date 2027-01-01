@@ -1,0 +1,40 @@
+filters:
+  and:
+    - 'type == "source"'
+    - '!file.inFolder("90_Templates")'
+properties:
+  note.id:
+    displayName: "Source ID"
+  note.eligibility:
+    displayName: "AI Access"
+  note.domain:
+    displayName: "Domain"
+  note.review_status:
+    displayName: "Status"
+  note.last_verified:
+    displayName: "Verified"
+views:
+  - type: table
+    name: "All Sources"
+    order:
+      - file.name
+      - id
+      - eligibility
+      - review_status
+      - last_verified
+    sort:
+      - property: id
+        direction: ASC
+  - type: table
+    name: "By AI Access"
+    groupBy:
+      property: eligibility
+      direction: ASC
+    order:
+      - file.name
+      - id
+      - review_status
+      - last_verified
+    sort:
+      - property: id
+        direction: ASC

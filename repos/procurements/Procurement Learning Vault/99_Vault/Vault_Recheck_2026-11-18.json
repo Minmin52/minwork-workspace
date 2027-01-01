@@ -1,0 +1,79 @@
+{
+  "checked_at": "2026-11-18T14:44:59.955173+07:00",
+  "vault": "D:\\Workspace\\repos\\procurements\\Procurement Learning Vault",
+  "status": "passed",
+  "cli": {
+    "enabled": false,
+    "tested_outside_sandbox": true,
+    "response": "Command line interface is not enabled. Please turn it on in Settings > General > Advanced.",
+    "native_render_or_base_query_verified": false
+  },
+  "inventory": {
+    "files": 1197,
+    "markdown_notes": 507,
+    "lesson_pages": 60,
+    "module_pages": 9,
+    "design_hours": 300.0,
+    "part_counts": {
+      "B": 24,
+      "C": 20,
+      "A": 16
+    },
+    "workbooks": 81,
+    "word_files": 208
+  },
+  "links": {
+    "checked": 3918,
+    "missing_files": [],
+    "missing_headings": []
+  },
+  "base": {
+    "valid_json_and_yaml": true,
+    "views": [
+      "Overview",
+      "In Progress",
+      "Due for Review",
+      "By Part"
+    ],
+    "lesson_scope_count": 60,
+    "native_runtime_verified": false
+  },
+  "canvas": {
+    "nodes": 16,
+    "edges": 11,
+    "reference_checks_passed": true
+  },
+  "source_integrity": {
+    "manifest_files": 868,
+    "missing_imports": [],
+    "changed_imports": [],
+    "changed_originals": [],
+    "unchanged_imports": 868,
+    "unchanged_originals": 868
+  },
+  "learner_state_read_only": {
+    "statuses": {
+      "not-started": 60
+    },
+    "assessment_statuses": {
+      "G1": "UNASSESSED",
+      "G2": "UNASSESSED",
+      "G3": "UNASSESSED"
+    },
+    "actual_minutes_total": 0.0,
+    "learner_state_modified": false
+  },
+  "configuration": {
+    "json_files_checked": 10,
+    "required_core_plugins_enabled": true,
+    "vault_registered": true,
+    "prior_vault_paths_preserved": true
+  },
+  "errors": [],
+  "warnings": [],
+  "evidence_limits": [
+    "No native Obsidian Base query or visual rendering validation was possible while the CLI was disabled.",
+    "Local mounted-drive readback does not verify remote cloud synchronization.",
+    "Microsoft Office Desktop was not used to recalculate or render workbooks in this recheck."
+  ]
+}

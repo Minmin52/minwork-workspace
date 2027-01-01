@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "language": "en",
+    "slug": "TCO_Basics",
+    "title": "Total Cost of Ownership (TCO) Basics",
+    "subtitle": "Evaluate supplier bids beyond unit invoice price",
+    "eyebrow": "COACHING MODULE • PROCUREMENTS",
+    "author": "coach-studio",
+    "footer": "coach-studio • Source: procurements (read-only) • [SIMULATED DATA]",
+    "date": "2026-12-31"
+  },
+  "slides": [
+    {
+      "layout": "cover",
+      "eyebrow": "WORKSHOP • 45 MIN",
+      "title": "Total Cost of Ownership (TCO) Basics",
+      "subtitle": "Compare two suppliers using full lifecycle costs, not unit price alone.",
+      "hero_image": {
+        "learner": "D:/Workspace/local/coach-studio/packages/procurements/tco-basics-poc/learner/assets/tco_cover_hero_learner.png",
+        "coach": "D:/Workspace/local/coach-studio/packages/procurements/tco-basics-poc/coach/assets/tco_cover_hero_coach.png"
+      },
+      "tags": ["VectorCraft PoC", "45 min"],
+      "notes": "Welcome analysts. Ask: when did the lowest bid price cost more after delivery? (3 min)"
+    },
+    {
+      "layout": "objectives",
+      "title": "Lesson Objectives",
+      "items": [
+        { "label": "01", "heading": "Separate Unit Price from TCO", "detail": "Identify four hidden lifecycle cost groups below the bid line.", "focal": true },
+        { "label": "02", "heading": "Compare Two Supplier Bids", "detail": "Evaluate Supplier A and Supplier B using total cost per unit." },
+        { "label": "03", "heading": "Defend a Procurement Recommendation", "detail": "Link cost assumptions to delivery and quality risk controls." }
+      ],
+      "notes": "State the observable output: a 3-line supplier recommendation backed by TCO math."
+    },
+    {
+      "layout": "split_visual",
+      "title": "The TCO Iceberg Model",
+      "heading": "Look below the waterline",
+      "bullets": [
+        "Unit invoice price is only the visible tip.",
+        "Freight, customs, and storage add landed cost.",
+        "Quality defects trigger rework and returns.",
+        "Late deliveries create downtime and expediting fees."
+      ],
+      "visual_side": "right",
+      "image": {
+        "learner": "D:/Workspace/local/coach-studio/packages/procurements/tco-basics-poc/learner/assets/tco_iceberg_learner.png",
+        "coach": "D:/Workspace/local/coach-studio/packages/procurements/tco-basics-poc/coach/assets/tco_iceberg_coach.png"
+      },
+      "caption": "Editable VectorCraft master: tco_iceberg.vectorcraft [SIMULATED DATA]",
+      "callout": "The cheapest invoice price can hide the highest total lifecycle cost.",
+      "notes": "Point out that the coach visual layer reveals the 25-60% hidden-cost benchmark. Keep the learner handout free of this key until debrief."
+    },
+    {
+      "layout": "table",
+      "title": "Two-Supplier Bid Comparison [SIMULATED DATA]",
+      "headers": ["Cost Component ($/unit)", "Supplier A", "Supplier B"],
+      "rows": [
+        ["Unit invoice price", "$100.00", "$105.00"],
+        ["Freight & handling", "$8.00", "$2.00"],
+        ["Expected defect & rework cost", "$6.00", "$1.50"],
+        ["Late delivery risk buffer", "$4.00", "$1.00"],
+        { "cells": ["Total Cost of Ownership (TCO)", "$118.00", "$109.50"], "highlight": true }
+      ],
+      "note": "[SIMULATED DATA] Classroom example for teaching TCO comparison.",
+      "notes": "Ask learners to check which line flips the ranking from Supplier A to Supplier B."
+    },
+    {
+      "layout": "exercise",
+      "title": "Group Exercise: Recommend a Supplier",
+      "prompt": "Review the bid table and write a 3-line sourcing recommendation with one key risk to monitor.",
+      "deliverables": [
+        "State total cost savings per unit.",
+        "Identify the largest hidden cost driver.",
+        "Propose one SLA metric to track after award."
+      ],
+      "timebox": "10 min",
+      "notes": "Timebox tightly. Walk tables and prompt groups to justify defect-rate assumptions."
+    },
+    {
+      "layout": "summary",
+      "title": "Debrief Answer Key & Discussion Cues",
+      "coach_only": true,
+      "points": [
+        "Supplier B wins with TCO of $109.50 vs $118.00 ($8.50/unit lower).",
+        "Freight ($6.00 spread) and defects ($4.50 spread) outweigh the $5.00 unit price gap.",
+        "Recommended SLA: On-Time In-Full (OTIF) >= 98% and defect rate <= 1%."
+      ],
+      "notes": "COACH ONLY: Show this slide only after every group presents its recommendation."
+    }
+  ]
+}

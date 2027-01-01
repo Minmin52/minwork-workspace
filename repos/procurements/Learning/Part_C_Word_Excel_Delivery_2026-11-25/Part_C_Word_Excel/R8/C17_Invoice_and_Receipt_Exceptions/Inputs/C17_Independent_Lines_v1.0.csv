@@ -1,0 +1,4 @@
+﻿branch_id,case_id,supplier_id,PO_id,line,unit,ordered_quantity,physical_arrival_quantity,authorized_accepted_quantity,invoice_quantity,contract_unit_net,invoice_unit_net,currency,tax_rate,invoice_number,received_at,period,evidence,simulation
+C17-I1,NG-27,SIM-G103,PO-C-NG-01,10,EACH,20,20,20,20,525.00,529.00,EUR,0.10,C17-I1-INV,2027-01-08 10:00,NG-27,C17-I1-NGA01; per-serialtests,SIMULATED RAW INPUT; no resolvedreviewstatus
+C17-I2,NG-27,SIM-G103,PO-C-NG-01,10,EACH,20,19,18,20,525.00,525.00,EUR,0.10,C17-I2-INV,2027-01-06 14:00,NG-27,C17-I2-NGA01; failedG019; missingG020,SIMULATED RAW INPUT; no resolvedreviewstatus
+C17-I3,NS-27,SIM-S201,PO-C-NS-01,10,MONTH,12,,,1,1137.50,1137.50,USD,0.10,C17-I3-INV,2027-04-01 14:00,2027-03,22attendance/taskclaims; fullauthorizedacceptancenotsuppliedinitially,SIMULATED RAW INPUT; no resolvedreviewstatus

@@ -1,0 +1,61 @@
+{
+  "workbook": "Sources/Part_B_Learning_Library/07_workbooks/R3_TCO_Learner.xlsx",
+  "original_sha256": "3e298a1447d49feced678d7188c249a2298874a3527e3228f5bb06ac9170d156",
+  "office_edition_same_bytes": false,
+  "engine": "LibreOffice 26.2.4.2 0229ac93fcf0d7cbc6376066c6f35021cef002dc",
+  "engine_message": "LibreOffice --headless converted the disposable XLSX with Calc MS Excel 2007 XML; read back its formula caches",
+  "original_cells": {
+    "TCO!C18:F18": [
+      "BASE",
+      "20",
+      "3",
+      "1.1"
+    ],
+    "TCO!C23:F23": [
+      "FX-095",
+      "20",
+      "3",
+      "0.95"
+    ],
+    "TCO!G18:J18 and TCO!G23:J23": "Blank learner tasks in original workbook"
+  },
+  "derived_formula_run": {
+    "Assumptions!D4": 6,
+    "Assumptions!E4_observed_cache": "BASE",
+    "Assumptions!D28_observed_cache": "1.1",
+    "TCO!F23": "0.95",
+    "TCO!G18:J18": [
+      "19300",
+      "16550",
+      "17730",
+      "TCO-B"
+    ],
+    "TCO!G23:J23": [
+      "19300",
+      "16550",
+      "16185",
+      "TCO-C"
+    ],
+    "formula_cells": {
+      "G18": "($D18*SUM(Inputs!$D$9:$D$11)+Inputs!$D$12)+$D18*$E18*(Inputs!$D$13*Inputs!$D$14+Inputs!$D$15+Inputs!$D$16)+Inputs!$D$17*Inputs!$D$18+$D18*(Inputs!$D$19-Inputs!$D$22)",
+      "H18": "($D18*SUM(Inputs!$E$9:$E$11)+Inputs!$E$12)+$D18*$E18*(Inputs!$E$13*Inputs!$E$14+Inputs!$E$15+Inputs!$E$16)+Inputs!$E$17*Inputs!$E$18+$D18*(Inputs!$E$19-Inputs!$E$22)",
+      "I18": "($D18*SUM(Inputs!$F$9:$F$11)+Inputs!$F$12)*F18+$D18*$E18*(Inputs!$F$13*Inputs!$F$14+Inputs!$F$15+Inputs!$F$16)+Inputs!$F$17*Inputs!$F$18+$D18*(Inputs!$F$19-Inputs!$F$22)",
+      "J18": "IF(AND(G18<H18,G18<I18),\"TCO-A\",IF(AND(H18<G18,H18<I18),\"TCO-B\",IF(AND(I18<G18,I18<H18),\"TCO-C\",\"TIE\")))",
+      "G23": "($D23*SUM(Inputs!$D$9:$D$11)+Inputs!$D$12)+$D23*$E23*(Inputs!$D$13*Inputs!$D$14+Inputs!$D$15+Inputs!$D$16)+Inputs!$D$17*Inputs!$D$18+$D23*(Inputs!$D$19-Inputs!$D$22)",
+      "H23": "($D23*SUM(Inputs!$E$9:$E$11)+Inputs!$E$12)+$D23*$E23*(Inputs!$E$13*Inputs!$E$14+Inputs!$E$15+Inputs!$E$16)+Inputs!$E$17*Inputs!$E$18+$D23*(Inputs!$E$19-Inputs!$E$22)",
+      "I23": "($D23*SUM(Inputs!$F$9:$F$11)+Inputs!$F$12)*F23+$D23*$E23*(Inputs!$F$13*Inputs!$F$14+Inputs!$F$15+Inputs!$F$16)+Inputs!$F$17*Inputs!$F$18+$D23*(Inputs!$F$19-Inputs!$F$22)",
+      "J23": "IF(AND(G23<H23,G23<I23),\"TCO-A\",IF(AND(H23<G23,H23<I23),\"TCO-B\",IF(AND(I23<G23,I23<H23),\"TCO-C\",\"TIE\")))"
+    },
+    "break_even_usd_per_eur": "0.9854368932038834951456310680"
+  },
+  "p2p_cross_check": {
+    "case_id": "C17-W3",
+    "source_id": "S-C17",
+    "locator": "L61-L67",
+    "independent_engine": "Python Decimal and datetime",
+    "line_net_usd": "1287.50",
+    "tax_usd": "128.7500",
+    "gross_usd": "1416.2500",
+    "due_date_from_confirmed_march_1_basis": "2027-03-31"
+  }
+}

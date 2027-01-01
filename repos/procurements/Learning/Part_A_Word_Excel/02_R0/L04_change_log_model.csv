@@ -1,0 +1,12 @@
+row_id,field,original,corrected,evidence,reason,author,version,simulation
+D03,supplier_id, s01 ,S01,SR03,Confirmed by source correction notes,Model answer,1.0,SIMULATED
+D05,quantity,2 packs,2,SR05,Confirmed by source correction notes,Model answer,1.0,SIMULATED
+D07,unit_price,$700,700,SR07,Confirmed by source correction notes,Model answer,1.0,SIMULATED
+D09,currency,,USD,SR09,Confirmed by source correction notes,Model answer,1.0,SIMULATED
+D11,date,11/04/26,2026-11-04,SR11,Confirmed by source correction notes,Model answer,1.0,SIMULATED
+D13,purchase_uom,PACK,PACK5,SR13,Confirmed by source correction notes,Model answer,1.0,SIMULATED
+D15,unit_price,"1,200",1200,SR15,Confirmed by source correction notes,Model answer,1.0,SIMULATED
+D17,discount_pct,5%,5,SR17,Confirmed by source correction notes,Model answer,1.0,SIMULATED
+D19,supplier_id,S 02,S02,SR19,Confirmed by source correction notes,Model answer,1.0,SIMULATED
+D25,currency,usd,USD,SR25,Confirmed by source correction notes,Model answer,1.0,SIMULATED
+D26,supplier_id,,S02,SR26,Confirmed by source correction notes,Model answer,1.0,SIMULATED

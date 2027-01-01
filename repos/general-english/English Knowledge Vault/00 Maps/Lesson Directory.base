@@ -1,0 +1,91 @@
+filters: kind == "lesson"
+properties:
+  file.name:
+    displayName: Lesson
+  note.month:
+    displayName: Course month
+  note.level:
+    displayName: Teaching range
+  note.material_status:
+    displayName: Material
+views:
+  - type: table
+    name: All lessons
+    order:
+      - file.name
+      - month
+      - level
+      - material_status
+    sort:
+      - property: lesson
+        direction: ASC
+  - type: table
+    name: Month 1
+    filters: month == 1
+    order:
+      - file.name
+      - level
+      - material_status
+    sort:
+      - property: lesson
+        direction: ASC
+  - type: table
+    name: Month 2
+    filters: month == 2
+    order:
+      - file.name
+      - level
+      - material_status
+    sort:
+      - property: lesson
+        direction: ASC
+  - type: table
+    name: Month 3
+    filters: month == 3
+    order:
+      - file.name
+      - level
+      - material_status
+    sort:
+      - property: lesson
+        direction: ASC
+  - type: table
+    name: Month 4
+    filters: month == 4
+    order:
+      - file.name
+      - level
+      - material_status
+    sort:
+      - property: lesson
+        direction: ASC
+  - type: table
+    name: Month 5
+    filters: month == 5
+    order:
+      - file.name
+      - level
+      - material_status
+    sort:
+      - property: lesson
+        direction: ASC
+  - type: table
+    name: Month 6
+    filters: month == 6
+    order:
+      - file.name
+      - level
+      - material_status
+    sort:
+      - property: lesson
+        direction: ASC
+  - type: table
+    name: Checkpoints
+    filters: material_status == "assessment" || material_status == "roadmap-only"
+    order:
+      - file.name
+      - month
+      - material_status
+    sort:
+      - property: lesson
+        direction: ASC

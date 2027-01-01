@@ -1,0 +1,4 @@
+{
+  "$note": "Optional Antigravity-only MCP server overrides. Merged on top of core/mcp/servers.json for Antigravity.",
+  "servers": {}
+}

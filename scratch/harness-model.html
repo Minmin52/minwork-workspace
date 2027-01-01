@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harness Engineering — Interactive Model</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    :root {
+      --background: #f8fafc;
+      --content: #f1f5f9;
+      --card: #ffffff;
+      --border: #cbd5e1;
+      --card-border: #e2e8f0;
+      --foreground: #0f172a;
+      --muted-foreground: #475569;
+      --code-foreground: #1e293b;
+      --primary: #2563eb;
+      --primary-foreground: #ffffff;
+      --secondary: #e2e8f0;
+      --secondary-foreground: #0f172a;
+      --success: #16a34a;
+      --warning: #d97706;
+      --error: #dc2626;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #0b1120;
+        --content: #111827;
+        --card: #1e293b;
+        --border: #334155;
+        --card-border: #334155;
+        --foreground: #f8fafc;
+        --muted-foreground: #94a3b8;
+        --code-foreground: #e2e8f0;
+        --primary: #3b82f6;
+        --primary-foreground: #ffffff;
+        --secondary: #334155;
+        --secondary-foreground: #f8fafc;
+        --success: #22c55e;
+        --warning: #f59e0b;
+        --error: #ef4444;
+      }
+    }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .tab-active {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .tab-inactive {
+      background-color: var(--card);
+      color: var(--muted-foreground);
+      border-color: var(--border);
+    }
+    .layer-card {
+      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .layer-card:hover {
+      border-color: var(--primary);
+    }
+    .layer-selected {
+      border-color: var(--primary) !important;
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--primary) 25%, transparent);
+    }
+    .node-pulse {
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 35%, transparent);
+      border-color: var(--primary) !important;
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-5xl mx-auto p-4 sm:p-6 space-y-5">
+    <!-- Header & Core Equation -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+      <div class="flex flex-wrap items-start justify-between gap-3">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Interactive Concept Model</p>
+          <h1 class="text-xl sm:text-2xl font-bold text-[var(--foreground)] mt-0.5">Harness Engineering</h1>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)] mt-1">
+            Explore how an Agent Harness turns a stateless LLM into a reliable, observable system.
+          </p>
+        </div>
+        <div class="bg-[var(--content)] border border-[var(--border)] rounded-lg px-3 py-2 text-xs font-mono">
+          <span class="font-bold text-[var(--foreground)]">Agent</span>
+          <span class="text-[var(--muted-foreground)]"> = </span>
+          <span class="px-1.5 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">LLM</span>
+          <span class="text-[var(--muted-foreground)]"> + </span>
+          <span class="px-1.5 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold">Harness</span>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="flex gap-2 overflow-x-auto whitespace-nowrap pt-2 border-t border-[var(--card-border)]" role="tablist">
+        <button id="tab-arch" onclick="switchTab('arch')" class="tab-active px-3 py-1.5 rounded-lg border text-xs font-semibold cursor-pointer">
+          1. Architecture (5 Layers)
+        </button>
+        <button id="tab-workflows" onclick="switchTab('workflows')" class="tab-inactive px-3 py-1.5 rounded-lg border text-xs font-semibold cursor-pointer">
+          2. Workflow Simulator
+        </button>
+        <button id="tab-obs" onclick="switchTab('obs')" class="tab-inactive px-3 py-1.5 rounded-lg border text-xs font-semibold cursor-pointer">
+          3. Observability &amp; Trace
+        </button>
+      </nav>
+    </header>
+
+    <!-- PANEL 1: ARCHITECTURE -->
+    <section id="panel-arch" class="space-y-4">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- Left: Visual Layered Blueprint -->
+        <div class="lg:col-span-7 bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="text-sm font-bold text-[var(--foreground)]">Harness Scaffolding Blueprint</h2>
+            <span class="text-xs text-[var(--muted-foreground)]">Click any block to inspect</span>
+          </div>
+
+          <!-- User Task Entry -->
+          <div class="flex items-center justify-center">
+            <div class="px-3 py-1.5 rounded-full bg-[var(--content)] border border-[var(--border)] text-xs font-medium text-[var(--foreground)]">
+              User Goal / Complex Task
+            </div>
+          </div>
+
+          <div class="grid grid-cols-12 gap-2.5 items-stretch">
+            <!-- Main 5 Layers Column -->
+            <div class="col-span-10 space-y-2.5">
+              <!-- Orchestration -->
+              <button onclick="selectLayer('orchestration')" id="layer-orchestration" class="layer-card layer-selected w-full text-left bg-[var(--content)] border border-[var(--border)] rounded-lg p-3 cursor-pointer">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-bold text-[var(--foreground)]">1. Orchestration Layer</span>
+                  <span class="text-xs font-mono text-[var(--muted-foreground)]">orchestration/</span>
+                </div>
+                <p class="text-xs text-[var(--muted-foreground)] mt-1">Workflow loop, next-action router, sub-agent delegation, escalation.</p>
+              </button>
+
+              <!-- State + Evaluation Side by Side -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <button onclick="selectLayer('state')" id="layer-state" class="layer-card w-full text-left bg-[var(--content)] border border-[var(--border)] rounded-lg p-3 cursor-pointer">
+                  <div class="flex items-center justify-between gap-1">
+                    <span class="text-xs font-bold text-[var(--foreground)]">2. State Layer</span>
+                    <span class="text-xs font-mono text-[var(--muted-foreground)]">state/</span>
+                  </div>
+                  <p class="text-xs text-[var(--muted-foreground)] mt-1">Working memory, plan status, checkpoints, rollback.</p>
+                </button>
+
+                <button onclick="selectLayer('evaluation')" id="layer-evaluation" class="layer-card w-full text-left bg-[var(--content)] border border-[var(--border)] rounded-lg p-3 cursor-pointer">
+                  <div class="flex items-center justify-between gap-1">
+                    <span class="text-xs font-bold text-[var(--foreground)]">3. Evaluation Layer</span>
+                    <span class="text-xs font-mono text-[var(--muted-foreground)]">evaluation/</span>
+                  </div>
+                  <p class="text-xs text-[var(--muted-foreground)] mt-1">Linters, schema validators, unit tests, stage gates.</p>
+                </button>
+              </div>
+
+              <!-- Model Interface + Swappable LLM -->
+              <button onclick="selectLayer('model')" id="layer-model" class="layer-card w-full text-left bg-[var(--content)] border border-[var(--border)] rounded-lg p-3 cursor-pointer">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-bold text-[var(--foreground)]">4. Model Interface Layer</span>
+                  <span class="text-xs font-mono text-[var(--muted-foreground)]">model/</span>
+                </div>
+                <p class="text-xs text-[var(--muted-foreground)] mt-1">Prompt assembly, context window manager, retries, provider adapters.</p>
+                <div class="mt-2 flex flex-wrap gap-1.5">
+                  <span class="text-xs font-mono px-2 py-0.5 rounded bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)]">Swappable LLM: Claude / GPT / Gemini</span>
+                </div>
+              </button>
+
+              <!-- Tools & Skills + Self-Modification -->
+              <button onclick="selectLayer('tools')" id="layer-tools" class="layer-card w-full text-left bg-[var(--content)] border border-[var(--border)] rounded-lg p-3 cursor-pointer">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-bold text-[var(--foreground)]">5. Tools &amp; Skills Layer</span>
+                  <span class="text-xs font-mono text-[var(--muted-foreground)]">tools/</span>
+                </div>
+                <p class="text-xs text-[var(--muted-foreground)] mt-1">Modular registry, built-in tools, and sandboxed agent-authored tools.</p>
+                <div class="mt-2 flex flex-wrap gap-1.5">
+                  <span class="text-xs px-2 py-0.5 rounded bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)]">builtin/ (Trusted)</span>
+                  <span class="text-xs px-2 py-0.5 rounded bg-[var(--card)] border border-[var(--warning)] text-[var(--warning)]">custom/ (Sandboxed + Validated)</span>
+                </div>
+              </button>
+            </div>
+
+            <!-- Cross-cutting Observability Spine -->
+            <button onclick="selectLayer('observability')" id="layer-observability" class="layer-card col-span-2 bg-[var(--content)] border border-[var(--border)] rounded-lg p-2 flex flex-col items-center justify-center text-center cursor-pointer">
+              <span class="text-xs font-bold text-[var(--foreground)] [writing-mode:vertical-rl] rotate-180 tracking-wide">
+                OBSERVABILITY &amp; HUMAN REVIEW
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Layer Detail Inspector -->
+        <div class="lg:col-span-5 bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 flex flex-col justify-between space-y-4">
+          <div id="layer-detail" class="space-y-3"></div>
+
+          <!-- Self-Modification Guardrails Box -->
+          <div class="bg-[var(--content)] border border-[var(--border)] rounded-lg p-3 space-y-2">
+            <h3 class="text-xs font-bold text-[var(--foreground)]">Why Clean Boundaries Matter</h3>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+              Without strict separation of concerns, agents that edit their own harness create severe <strong>AI drift</strong> and technical debt. Clear scaffolding keeps the system legible to both humans and agents.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL 2: WORKFLOW SIMULATOR -->
+    <section id="panel-workflows" class="hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[var(--card-border)]">
+          <div class="flex flex-wrap gap-2">
+            <button onclick="selectWorkflow('react')" id="wf-react" class="tab-active px-3 py-1.5 rounded-lg border text-xs font-semibold cursor-pointer">ReAct</button>
+            <button onclick="selectWorkflow('plan')" id="wf-plan" class="tab-inactive px-3 py-1.5 rounded-lg border text-xs font-semibold cursor-pointer">Plan-then-Execute</button>
+            <button onclick="selectWorkflow('reflexion')" id="wf-reflexion" class="tab-inactive px-3 py-1.5 rounded-lg border text-xs font-semibold cursor-pointer">Reflexion</button>
+            <button onclick="selectWorkflow('subagents')" id="wf-subagents" class="tab-inactive px-3 py-1.5 rounded-lg border text-xs font-semibold cursor-pointer">Sub-agents</button>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="prevStep()" class="px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)] text-xs font-medium text-[var(--foreground)] cursor-pointer">Prev</button>
+            <button onclick="nextStep()" class="px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold cursor-pointer">Next Step</button>
+            <button onclick="toggleAutoPlay()" id="btn-autoplay" class="px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)] text-xs font-medium text-[var(--foreground)] cursor-pointer">Auto-Play</button>
+            <button onclick="resetWorkflow()" class="px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)] text-xs font-medium text-[var(--muted-foreground)] cursor-pointer">Reset</button>
+          </div>
+        </div>
+
+        <!-- Pattern Summary -->
+        <div id="wf-meta" class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs"></div>
+
+        <!-- Visual Flow Nodes -->
+        <div id="wf-diagram" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-1"></div>
+
+        <!-- Active Step Inspector -->
+        <div class="bg-[var(--content)] border border-[var(--border)] rounded-lg p-4 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span id="wf-step-badge" class="text-xs font-mono px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold"></span>
+            <span id="wf-step-layer" class="text-xs font-mono text-[var(--muted-foreground)]"></span>
+          </div>
+          <h3 id="wf-step-title" class="text-sm font-bold text-[var(--foreground)]"></h3>
+          <p id="wf-step-desc" class="text-xs text-[var(--muted-foreground)] leading-relaxed"></p>
+          <pre id="wf-step-payload" class="text-xs font-mono bg-[var(--card)] border border-[var(--border)] rounded-md p-3 overflow-x-auto text-[var(--code-foreground)]"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL 3: OBSERVABILITY & TRACE INSPECTOR -->
+    <section id="panel-obs" class="hidden space-y-4">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- Left: Span Timeline -->
+        <div class="lg:col-span-6 bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-[var(--card-border)]">
+            <div>
+              <h2 class="text-sm font-bold text-[var(--foreground)]">Structured Trace: <span class="font-mono">trace_00121</span></h2>
+              <p class="text-xs text-[var(--muted-foreground)]">Every model call, tool call, and state transition is logged.</p>
+            </div>
+            <select id="trace-filter" onchange="renderTraceList()" class="bg-[var(--content)] border border-[var(--border)] rounded-md px-2 py-1 text-xs text-[var(--foreground)]">
+              <option value="all">All Events</option>
+              <option value="success">Success Only</option>
+              <option value="error">Errors / Retries</option>
+            </select>
+          </div>
+          <div id="trace-list" class="space-y-2"></div>
+        </div>
+
+        <!-- Right: JSON Payload + Human Review Loop -->
+        <div class="lg:col-span-6 space-y-4">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2">
+            <div class="flex items-center justify-between">
+              <h3 class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Selected Span Payload (JSON)</h3>
+              <span id="span-status-pill" class="text-xs font-mono px-2 py-0.5 rounded"></span>
+            </div>
+            <pre id="trace-json" class="text-xs font-mono bg-[var(--content)] border border-[var(--border)] rounded-lg p-3 overflow-x-auto text-[var(--code-foreground)] leading-relaxed"></pre>
+          </div>
+
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Human Review Loop Controls</h3>
+            <div class="grid grid-cols-2 gap-2">
+              <button onclick="setReviewAction('watch')" class="text-left p-2.5 rounded-lg bg-[var(--content)] border border-[var(--border)] hover:border-[var(--primary)] cursor-pointer">
+                <div class="text-xs font-bold text-[var(--foreground)]">Watch Live</div>
+                <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Stream reasoning &amp; tool calls</div>
+              </button>
+              <button onclick="setReviewAction('pause')" class="text-left p-2.5 rounded-lg bg-[var(--content)] border border-[var(--border)] hover:border-[var(--primary)] cursor-pointer">
+                <div class="text-xs font-bold text-[var(--foreground)]">Pause Mid-Task</div>
+                <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Inspect context &amp; state</div>
+              </button>
+              <button onclick="setReviewAction('replay')" class="text-left p-2.5 rounded-lg bg-[var(--content)] border border-[var(--border)] hover:border-[var(--primary)] cursor-pointer">
+                <div class="text-xs font-bold text-[var(--foreground)]">Step Replay</div>
+                <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Reconstruct failure path</div>
+              </button>
+              <button onclick="setReviewAction('flag')" class="text-left p-2.5 rounded-lg bg-[var(--content)] border border-[var(--border)] hover:border-[var(--primary)] cursor-pointer">
+                <div class="text-xs font-bold text-[var(--foreground)]">Flag Behavior</div>
+                <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Annotate &amp; add to evals/</div>
+              </button>
+            </div>
+            <div id="review-feedback" class="text-xs text-[var(--muted-foreground)] bg-[var(--content)] border border-[var(--border)] rounded-lg p-2.5">
+              Select a Human Review control above to see how engineers intervene in probabilistic agent runs.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // ---------- DATA: ARCHITECTURE LAYERS ----------
+    const LAYERS = {
+      orchestration: {
+        title: '1. Orchestration Layer',
+        path: 'orchestration/ (loop.py, router.py, subagents.py)',
+        role: 'Holds the workflow logic. Decides the current stage, whether to call a tool, spawn a sub-agent, checkpoint state, or escalate to a human.',
+        files: ['loop.py — Core execution loop', 'router.py — Next-action decision logic', 'subagents.py — Delegation and coordination'],
+        without: 'You are stuck with a naive 50-line while-loop that drifts off track on complex tasks.'
+      },
+      state: {
+        title: '2. State Layer',
+        path: 'state/ (memory.py, plan.py)',
+        role: 'Tracks working memory, accumulated context, structured plans, completed steps, artifacts, and rollback checkpoints.',
+        files: ['memory.py — Working memory, checkpointing, rollback', 'plan.py — Plan steps and completion tracking'],
+        without: 'The agent forgets earlier decisions, loses track of multi-step progress, and cannot recover from bad edits.'
+      },
+      evaluation: {
+        title: '3. Evaluation Layer',
+        path: 'evaluation/ (linters.py, validators.py) & evals/',
+        role: 'Gates transitions between workflow stages. Runs unit tests, custom linters, schema checks, or second-model reviews.',
+        files: ['linters.py — Automated structural and style checks', 'validators.py — Schema, test, and output verification', 'evals/ — Benchmark regression suite'],
+        without: 'Hallucinated outputs and broken code pass silently into downstream stages.'
+      },
+      model: {
+        title: '4. Model Interface Layer',
+        path: 'model/ (interface.py, context.py, providers/)',
+        role: 'Clean boundary between the harness and the stateless LLM. Handles prompt construction, token counting, summarization, retries, and provider quirks.',
+        files: ['interface.py — Unified model API', 'context.py — Context window management', 'providers/ — Swappable adapters (OpenAI, Anthropic, Gemini)'],
+        without: 'Swapping models forces rewrites across the entire codebase, and context windows overflow silently.'
+      },
+      tools: {
+        title: '5. Tools & Skills Layer (Self-Modifying)',
+        path: 'tools/ (registry.py, builtin/, custom/)',
+        role: 'Defines self-contained tools with strict schemas. Supports safe self-modification: agents can author new tools in custom/ without touching core harness code.',
+        files: ['registry.py — Dynamic lookup and schema validation', 'builtin/ — Trusted human-authored tools', 'custom/ — Sandboxed, validated agent-authored tools'],
+        without: 'Hardcoded tools block extensibility, or unsandboxed agent scripts expose credentials and break the harness.'
+      },
+      observability: {
+        title: 'Observability & Human Review',
+        path: 'observability/ (tracer.py, metrics.py)',
+        role: 'Records every model call, tool call, and state transition in structured parent-child JSON traces. Tracks cost, latency, retries, and success rate.',
+        files: ['tracer.py — Structured span logging', 'metrics.py — Cost, latency, and failure telemetry', 'Human Loop — Live watch, pause, replay, flag'],
+        without: 'The agent is an undebuggable black box; you cannot pinpoint why probabilistic failures occur.'
+      }
+    };
+
+    function selectLayer(key) {
+      Object.keys(LAYERS).forEach(k => {
+        const el = document.getElementById('layer-' + k);
+        if (el) el.classList.toggle('layer-selected', k === key);
+      });
+      const d = LAYERS[key];
+      document.getElementById('layer-detail').innerHTML = `
+        <div class="space-y-1">
+          <span class="text-xs font-mono text-[var(--primary)]">${d.path}</span>
+          <h3 class="text-base font-bold text-[var(--foreground)]">${d.title}</h3>
+        </div>
+        <p class="text-xs text-[var(--foreground)] leading-relaxed">${d.role}</p>
+        <div class="space-y-1.5">
+          <div class="text-xs font-semibold text-[var(--muted-foreground)]">Key Components</div>
+          <ul class="space-y-1">
+            ${d.files.map(f => `<li class="text-xs font-mono bg-[var(--content)] border border-[var(--border)] rounded px-2.5 py-1.5 text-[var(--foreground)]">${f}</li>`).join('')}
+          </ul>
+        </div>
+        <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--error)]">
+          <div class="text-xs font-bold text-[var(--error)]">Failure Mode Without This Layer</div>
+          <p class="text-xs text-[var(--muted-foreground)] mt-0.5">${d.without}</p>
+        </div>
+      `;
+    }
+
+    // ---------- DATA: WORKFLOW SIMULATOR ----------
+    const WORKFLOWS = {
+      react: {
+        bestFor: 'Simple, short-horizon tasks',
+        strength: 'Simple loop interleaving reasoning and tool use.',
+        limit: 'Linear execution; no memory or backtracking when it takes a wrong turn.',
+        steps: [
+          { node: 'Thought', layer: 'Model Interface', title: 'Reason about current state', desc: 'The model reads the user prompt and decides what information it needs first.', payload: 'Thought: "I need to inspect auth.py to see how tokens are validated."' },
+          { node: 'Action', layer: 'Tools Layer', title: 'Invoke a tool', desc: 'The harness parses the tool call and executes it in the environment.', payload: 'Action: read_file(path="src/auth.py")' },
+          { node: 'Observation', layer: 'Orchestration', title: 'Feed tool output back', desc: 'The harness appends the raw tool result to messages and loops.', payload: 'Observation: "Line 42 uses deprecated verify_v1(). Tests failing in test_auth.py."' },
+          { node: 'Repeat / Risk', layer: 'Context Window', title: 'Continue linearly until done', desc: 'If the agent guesses a wrong fix, ReAct often digs deeper down the wrong path as context degrades.', payload: 'Next Thought -> Action -> Observation (no structured plan or rollback)' }
+        ]
+      },
+      plan: {
+        bestFor: 'Complex multi-file engineering tasks',
+        strength: 'Separates exploration and design from execution with explicit checkpoints.',
+        limit: 'Requires upfront exploration tokens before writing code.',
+        steps: [
+          { node: '1. Explore', layer: 'Tools + Model', title: 'Map repository & dependencies', desc: 'Agent reads docs, tests, and call sites before changing any file.', payload: 'Scanned 18 files -> Found 4 callers of verify_v1() + 2 integration tests.' },
+          { node: '2. Plan', layer: 'State Layer (plan.py)', title: 'Produce structured plan', desc: 'Agent writes a step-by-step plan stored in the harness state layer.', payload: 'Plan:\n  [ ] 1. Update verify_v1 -> verify_v2\n  [ ] 2. Update 4 callers\n  [ ] 3. Run auth test suite' },
+          { node: '3. Checkpoint', layer: 'Evaluation / Human', title: 'Review & gate the plan', desc: 'Plan is verified by a human, validator, or self-review before execution starts.', payload: 'Checkpoint: APPROVED (all 4 callers accounted for, backward-compatible).' },
+          { node: '4. Execute', layer: 'Orchestration', title: 'Step-by-step tracked execution', desc: 'Harness injects current step context and tracks completion in state/plan.py.', payload: 'Step 1/3 DONE -> Step 2/3 DONE -> Step 3/3 PASSED (12/12 tests).' }
+        ]
+      },
+      reflexion: {
+        bestFor: 'Tasks with verifiable tests or evaluators',
+        strength: 'Verbal self-reflection on failure boosts accuracy (e.g., 80% -> 91% on HumanEval) with the same LLM.',
+        limit: 'Needs a reliable evaluator signal and retry budget.',
+        steps: [
+          { node: '1. Attempt', layer: 'Model + Tools', title: 'Generate initial solution', desc: 'Agent implements the auth refactor and submits the change.', payload: 'Edited src/auth.py -> switched to verify_v2(token).' },
+          { node: '2. Evaluate', layer: 'Evaluation Layer', title: 'Run automated tests', desc: 'Harness runs the test suite and captures the exact failure trace.', payload: 'FAIL test_expired_token: expected TokenExpiredError, got ValueError.' },
+          { node: '3. Reflect', layer: 'State Layer (memory.py)', title: 'Generate verbal reflection', desc: 'Model diagnoses why it failed and stores the lesson in memory.', payload: 'Reflection: "verify_v2 raises ValueError on expiry; I must map it to TokenExpiredError."' },
+          { node: '4. Revise', layer: 'Orchestration', title: 'Retry with reflection in context', desc: 'Agent tries again using the stored reflection and passes evaluation.', payload: 'Revised src/auth.py -> Re-run tests -> PASS (12/12 tests green).' }
+        ]
+      },
+      subagents: {
+        bestFor: 'Large tasks decomposable into independent scopes',
+        strength: 'Isolated context windows, clear ownership, and failure isolation.',
+        limit: 'Depends on supervisor decomposition quality and clean interface contracts.',
+        steps: [
+          { node: '1. Decompose', layer: 'Supervisor (Orchestration)', title: 'Split task with scope boundaries', desc: 'Supervisor defines clear ownership and structured input/output contracts.', payload: 'Subtask A (Backend Agent): update auth.py\nSubtask B (Test Agent): update test_auth.py' },
+          { node: '2. Delegate', layer: 'Sub-agents (Isolated)', title: 'Run with independent context', desc: 'Each sub-agent receives only the files and tools needed for its scope.', payload: 'Backend Agent context: 3 files only (not the full 200-file repo).' },
+          { node: '3. Isolate Failure', layer: 'Evaluation + Router', title: 'Contain & retry bad output', desc: 'If Subtask B fails, supervisor retries or reassigns without contaminating Subtask A.', payload: 'Subtask A: OK | Subtask B: Retry #1 -> OK (isolated failure).' },
+          { node: '4. Synthesize', layer: 'Supervisor', title: 'Merge & verify final output', desc: 'Supervisor combines validated sub-agent outputs into the final deliverable.', payload: 'Merged A + B -> Full integration test suite PASSED.' }
+        ]
+      }
+    };
+
+    let currentWf = 'react';
+    let currentStep = 0;
+    let autoPlayTimer = null;
+
+    function selectWorkflow(wf) {
+      stopAutoPlay();
+      currentWf = wf;
+      currentStep = 0;
+      ['react', 'plan', 'reflexion', 'subagents'].forEach(k => {
+        const btn = document.getElementById('wf-' + k);
+        btn.className = (k === wf ? 'tab-active' : 'tab-inactive') + ' px-3 py-1.5 rounded-lg border text-xs font-semibold cursor-pointer';
+      });
+      renderWorkflow();
+    }
+
+    function renderWorkflow() {
+      const wf = WORKFLOWS[currentWf];
+      document.getElementById('wf-meta').innerHTML = `
+        <div class="bg-[var(--content)] border border-[var(--border)] rounded-lg p-2.5">
+          <div class="font-bold text-[var(--foreground)]">Best For</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">${wf.bestFor}</div>
+        </div>
+        <div class="bg-[var(--content)] border border-[var(--border)] rounded-lg p-2.5">
+          <div class="font-bold text-[var(--success)]">Strength</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">${wf.strength}</div>
+        </div>
+        <div class="bg-[var(--content)] border border-[var(--border)] rounded-lg p-2.5">
+          <div class="font-bold text-[var(--warning)]">Trade-off</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">${wf.limit}</div>
+        </div>
+      `;
+
+      document.getElementById('wf-diagram').innerHTML = wf.steps.map((s, idx) => {
+        const active = idx === currentStep;
+        const done = idx < currentStep;
+        return `
+          <button onclick="jumpStep(${idx})" class="text-left p-3 rounded-lg border cursor-pointer transition ${active ? 'node-pulse bg-[var(--content)]' : 'bg-[var(--card)] border-[var(--border)]'}">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-xs font-bold text-[var(--foreground)]">${s.node}</span>
+              <span class="text-xs font-mono ${active ? 'text-[var(--primary)] font-bold' : done ? 'text-[var(--success)]' : 'text-[var(--muted-foreground)]'}">
+                ${active ? 'ACTIVE' : done ? 'DONE' : 'WAIT'}
+              </span>
+            </div>
+            <div class="text-xs text-[var(--muted-foreground)] mt-1">${s.title}</div>
+          </button>
+        `;
+      }).join('');
+
+      const st = wf.steps[currentStep];
+      document.getElementById('wf-step-badge').textContent = `Step ${currentStep + 1} / ${wf.steps.length}: ${st.node}`;
+      document.getElementById('wf-step-layer').textContent = `Active Layer: ${st.layer}`;
+      document.getElementById('wf-step-title').textContent = st.title;
+      document.getElementById('wf-step-desc').textContent = st.desc;
+      document.getElementById('wf-step-payload').textContent = st.payload;
+    }
+
+    function jumpStep(idx) {
+      currentStep = idx;
+      renderWorkflow();
+    }
+    function nextStep() {
+      const len = WORKFLOWS[currentWf].steps.length;
+      currentStep = (currentStep + 1) % len;
+      renderWorkflow();
+    }
+    function prevStep() {
+      const len = WORKFLOWS[currentWf].steps.length;
+      currentStep = (currentStep - 1 + len) % len;
+      renderWorkflow();
+    }
+    function resetWorkflow() {
+      stopAutoPlay();
+      currentStep = 0;
+      renderWorkflow();
+    }
+    function toggleAutoPlay() {
+      if (autoPlayTimer) {
+        stopAutoPlay();
+      } else {
+        document.getElementById('btn-autoplay').textContent = 'Stop';
+        autoPlayTimer = setInterval(nextStep, 2200);
+      }
+    }
+    function stopAutoPlay() {
+      if (autoPlayTimer) {
+        clearInterval(autoPlayTimer);
+        autoPlayTimer = null;
+      }
+      const btn = document.getElementById('btn-autoplay');
+      if (btn) btn.textContent = 'Auto-Play';
+    }
+
+    // ---------- DATA: OBSERVABILITY TRACES ----------
+    const TRACES = [
+      {
+        schema_version: '1.0', event_id: 'evt_000040', trace_id: 'trace_00121', task_id: 'task_001',
+        session_id: 'session_007', parent_event_id: null, sequence: 40,
+        timestamp: '2026-10-23T16:00:00.100Z', event_type: 'workflow.plan', component: 'orchestration',
+        status: 'success', duration_ms: 410,
+        input: { goal: 'Refactor auth token verification' },
+        output: { steps: 3, checkpoint: 'approved' },
+        metadata: { retry: 0, worker_id: 'supervisor', tags: ['plan-then-execute'] }, error: null
+      },
+      {
+        schema_version: '1.0', event_id: 'evt_000041', trace_id: 'trace_00121', task_id: 'task_001',
+        session_id: 'session_007', parent_event_id: 'evt_000040', sequence: 41,
+        timestamp: '2026-10-23T16:00:00.520Z', event_type: 'tool.call', component: 'tools_layer',
+        status: 'error', duration_ms: 195,
+        input: { tool: 'run_pytest', args: ['tests/test_auth.py'] },
+        output: { passed: 11, failed: 1 },
+        metadata: { retry: 1, worker_id: 'worker_01', tags: ['evaluation'] },
+        error: 'AssertionError: expected TokenExpiredError, got ValueError'
+      },
+      {
+        schema_version: '1.0', event_id: 'evt_000042', trace_id: 'trace_00121', task_id: 'task_001',
+        session_id: 'session_007', parent_event_id: 'evt_000041', sequence: 42,
+        timestamp: '2026-10-23T16:00:01.234Z', event_type: 'model.call', component: 'agent_runtime',
+        status: 'success', duration_ms: 842,
+        input: { stage: 'reflexion', failure_event: 'evt_000041' },
+        output: { reflection: 'Map ValueError to TokenExpiredError in verify_v2 wrapper' },
+        metadata: { retry: 0, worker_id: 'worker_01', tags: ['reflexion'] }, error: null
+      },
+      {
+        schema_version: '1.0', event_id: 'evt_000043', trace_id: 'trace_00121', task_id: 'task_001',
+        session_id: 'session_007', parent_event_id: 'evt_000042', sequence: 43,
+        timestamp: '2026-10-23T16:00:02.310Z', event_type: 'tool.call', component: 'tools_layer',
+        status: 'success', duration_ms: 210,
+        input: { tool: 'run_pytest', args: ['tests/test_auth.py'] },
+        output: { passed: 12, failed: 0 },
+        metadata: { retry: 0, worker_id: 'worker_01', tags: ['evaluation', 'gate-passed'] }, error: null
+      }
+    ];
+
+    let selectedTraceId = 'evt_000042';
+
+    function renderTraceList() {
+      const filter = document.getElementById('trace-filter').value;
+      const items = TRACES.filter(t => filter === 'all' ? true : t.status === filter);
+      document.getElementById('trace-list').innerHTML = items.map(t => {
+        const isSelected = t.event_id === selectedTraceId;
+        const indent = t.parent_event_id ? 'ml-4' : '';
+        const statusColor = t.status === 'error' ? 'text-[var(--error)]' : 'text-[var(--success)]';
+        return `
+          <button onclick="selectTrace('${t.event_id}')" class="${indent} w-[calc(100%-${t.parent_event_id ? '1rem' : '0rem'})] text-left p-2.5 rounded-lg border cursor-pointer transition ${isSelected ? 'layer-selected bg-[var(--content)]' : 'bg-[var(--content)] border-[var(--border)]'}">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-mono font-bold text-[var(--foreground)]">${t.event_type}</span>
+              <span class="text-xs font-mono ${statusColor}">${t.status.toUpperCase()} (${t.duration_ms}ms)</span>
+            </div>
+            <div class="flex items-center justify-between gap-2 mt-1 text-xs text-[var(--muted-foreground)] font-mono">
+              <span>${t.event_id} · ${t.component}</span>
+              <span>retry=${t.metadata.retry}</span>
+            </div>
+          </button>
+        `;
+      }).join('');
+      renderSelectedTrace();
+    }
+
+    function selectTrace(id) {
+      selectedTraceId = id;
+      renderTraceList();
+    }
+
+    function renderSelectedTrace() {
+      const t = TRACES.find(x => x.event_id === selectedTraceId) || TRACES[0];
+      const pill = document.getElementById('span-status-pill');
+      pill.textContent = `${t.status.toUpperCase()} · ${t.duration_ms}ms`;
+      pill.className = 'text-xs font-mono px-2 py-0.5 rounded border ' + (t.status === 'error'
+        ? 'border-[var(--error)] text-[var(--error)]'
+        : 'border-[var(--success)] text-[var(--success)]');
+      document.getElementById('trace-json').textContent = JSON.stringify(t, null, 2);
+    }
+
+    const REVIEW_MSGS = {
+      watch: 'Watch Live: Stream every model prompt, reasoning token, and tool call in real time to catch drift early.',
+      pause: 'Pause Mid-Task: Freeze orchestration before the next tool call to inspect working memory and context utilization.',
+      replay: 'Step-by-Step Replay: Re-run trace_00121 locally from evt_000040 to evt_000043 to diagnose why evt_000041 failed.',
+      flag: 'Flag Behavior: Tag evt_000041 as a regression case and promote it into evals/ so future harness changes never repeat it.'
+    };
+
+    function setReviewAction(act) {
+      document.getElementById('review-feedback').textContent = REVIEW_MSGS[act];
+    }
+
+    // ---------- TAB SWITCHING ----------
+    function switchTab(tab) {
+      stopAutoPlay();
+      ['arch', 'workflows', 'obs'].forEach(t => {
+        document.getElementById('panel-' + t).classList.toggle('hidden', t !== tab);
+        document.getElementById('tab-' + t).className = (t === tab ? 'tab-active' : 'tab-inactive') + ' px-3 py-1.5 rounded-lg border text-xs font-semibold cursor-pointer';
+      });
+    }
+
+    // Init
+    selectLayer('orchestration');
+    renderWorkflow();
+    renderTraceList();
+  </script>
+</body>
+</html>

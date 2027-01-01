@@ -1,0 +1,53 @@
+{
+  "name": "ai-env-93109def42c8bb78",
+  "plugins": [
+    {
+      "name": "coach-office-kit",
+      "source": {
+        "source": "local",
+        "path": "./.ai-env/runtime/codex/coach-office-kit"
+      },
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "coach-pedagogy",
+      "source": {
+        "source": "local",
+        "path": "./.ai-env/runtime/codex/coach-pedagogy"
+      },
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "coach-vector-kit",
+      "source": {
+        "source": "local",
+        "path": "./.ai-env/runtime/codex/coach-vector-kit"
+      },
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "repo-continuity",
+      "source": {
+        "source": "local",
+        "path": "./.ai-env/runtime/codex/repo-continuity"
+      },
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

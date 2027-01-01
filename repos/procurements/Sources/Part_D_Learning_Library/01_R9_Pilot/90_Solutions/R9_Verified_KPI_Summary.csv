@@ -1,0 +1,19 @@
+branch_id,period_id,contract_id,supplier_id,metric_id,eligible_denominator,pass_numerator,excluded_rows,missing_rows,result_pct,evidence_state,owner,action_or_escalation,simulation_status
+R9-PILOT-01,P1_2027-03,C-CON-NG-01 v1.0,SIM-G103,G-ACK,0,0,1,0,N/A,N/A,Nia Cole,No eligible warranty tickets (D9-INQ-01 excluded),SIMULATED
+R9-PILOT-01,P1_2027-03,C-CON-NG-01 v1.0,SIM-G103,G-UPD,0,0,0,0,N/A,N/A,Nia Cole,No open full-day warranty tickets,SIMULATED
+R9-PILOT-01,P1_2027-03,C-CON-NS-01 v1.0,SIM-S201,S-VISIT,22,22,1,0,100.00,VERIFIED,Cora,All scheduled ordinary visits delivered (2027-03-15 closed),SIMULATED
+R9-PILOT-01,P1_2027-03,C-CON-NS-01 v1.0,SIM-S201,S-FIRST,110,107,0,0,97.27,VERIFIED,Cora,Above 95% trigger; 3 initial failures retained,SIMULATED
+R9-PILOT-01,P1_2027-03,C-CON-NS-01 v1.0,SIM-S201,S-REWORK,3,3,0,0,100.00,VERIFIED,Cora,3/3 rechecks on time by 12:00; 3/3 retests passed,SIMULATED
+R9-PILOT-01,P1_2027-03,C-CON-NS-01 v1.0,SIM-S201,S-ACCESS,44,44,0,0,100.00,VERIFIED,Cora,All entries had valid prior individual permission,SIMULATED
+R9-PILOT-01,P2_2027-04,C-CON-NG-01 v1.0,SIM-G103,G-ACK,3,2,1,0,66.67,VERIFIED,Nia Cole,Escalate D9-WT-02 (285 min > 240); D9-INQ-02 excluded; CAPA-R9-02,SIMULATED
+R9-PILOT-01,P2_2027-04,C-CON-NG-01 v1.0,SIM-G103,G-UPD,5,3,0,1,60.00,UNVERIFIED,Nia Cole,1 late (17:20) and 1 missing log (2027-04-14); CAPA-R9-02,SIMULATED
+R9-PILOT-01,P2_2027-04,C-CON-NS-01 v1.0,SIM-S201,S-VISIT,21,19,1,0,90.48,VERIFIED,Cora,2 missed (no-show + gate refusal STF-M05); CAPA-R9-01,SIMULATED
+R9-PILOT-01,P2_2027-04,C-CON-NS-01 v1.0,SIM-S201,S-FIRST,95,81,0,5,90.00,UNVERIFIED,Cora,D9-MISS-01 missing 5 checks; 81/90 evidenced below 95% trigger; CAPA-R9-01,SIMULATED
+R9-PILOT-01,P2_2027-04,C-CON-NS-01 v1.0,SIM-S201,S-REWORK,9,7,1,0,77.78,VERIFIED,Cora,2 late rechecks (12:25, 12:40); D9-INC-S01 excluded as UNSAFE; CAPA-R9-01,SIMULATED
+R9-PILOT-01,P2_2027-04,C-CON-NS-01 v1.0,SIM-S201,S-ACCESS,38,37,0,1,97.37,UNVERIFIED,Cora,STF-M04 missing prior induction proof; gate refused STF-M05; CAPA-R9-01,SIMULATED
+R9-PILOT-01,P3_2027-05,C-CON-NG-01 v1.0,SIM-G103,G-ACK,2,2,0,0,100.00,VERIFIED,Nia Cole,Both eligible tickets ack within 240 business minutes,SIMULATED
+R9-PILOT-01,P3_2027-05,C-CON-NG-01 v1.0,SIM-G103,G-UPD,4,4,0,0,100.00,VERIFIED,Nia Cole,All 4 open full-day weekdays updated by 17:00,SIMULATED
+R9-PILOT-01,P3_2027-05,C-CON-NS-01 v1.0,SIM-S201,S-VISIT,20,20,1,0,100.00,VERIFIED,Cora,20/20 delivered incl. 2 planned relief shifts (STF-M05),SIMULATED
+R9-PILOT-01,P3_2027-05,C-CON-NS-01 v1.0,SIM-S201,S-FIRST,100,97,0,0,97.00,VERIFIED,Cora,Recovered above 95% trigger; 3 initial failures retained,SIMULATED
+R9-PILOT-01,P3_2027-05,C-CON-NS-01 v1.0,SIM-S201,S-REWORK,3,3,0,0,100.00,VERIFIED,Cora,3/3 rechecks on time by 12:00; 3/3 retests passed,SIMULATED
+R9-PILOT-01,P3_2027-05,C-CON-NS-01 v1.0,SIM-S201,S-ACCESS,40,40,0,0,100.00,VERIFIED,Cora,All entries had valid prior individual permission,SIMULATED

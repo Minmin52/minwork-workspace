@@ -1,0 +1,1485 @@
+{
+  "scope": "Selected protected review inputs: old roadmap non-raster sources/outputs; Part A/B Markdown/CSV; procurement mindmap. Not a hash audit of all native Word/Excel/archive files.",
+  "files": [
+    {
+      "file": "Management_Roadmap_2026-11-09/_build/build.py",
+      "bytes": 20698,
+      "sha256": "a39f8283e1c67268a25e34e17a99d94b01804127831ede91d89617716982c885"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/_build/build_checks.json",
+      "bytes": 2008,
+      "sha256": "7f3d8975373da0b84616b4f7b579601ea327a83972c8a4152fba2c819bedd689"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/_build/content.json",
+      "bytes": 94126,
+      "sha256": "441d9145af2b44118571f353d96299d78fc710b10fa583b055d17daca325b1f9"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/_build/finalize.py",
+      "bytes": 5010,
+      "sha256": "b0fdc9e2185d4a1039a4c4576fe2a5d78f733ecd353c50be69f37dfd19a3b4ea"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/_build/nodes.json",
+      "bytes": 5219,
+      "sha256": "0ba7147f74ccfd0bb2f0ed898c59973efbdb091b1ddb290bf7b3872107c394cc"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/_build/original_files_baseline.json",
+      "bytes": 124303,
+      "sha256": "56238f105eab706aca4080a5228693577b34e8878fa03d751412358a41dca212"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/_build/render.py",
+      "bytes": 2074,
+      "sha256": "efe00e5950b0a0ba0bee98e3497d48c0fe5780f8a942a0f75ad818ab45126f99"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/_build/render_checks.json",
+      "bytes": 803,
+      "sha256": "528304674d22f7cac970e1bb7fc8ec32a84f11a89c8e281ef08fadd920887d35"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/File_Manifest.csv",
+      "bytes": 842,
+      "sha256": "13e1b04b8b57fb8afe1ff437a04cf821ee846f78b52e3a75ade0a1769aabf552"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/Mindmap_Quan_Ly.md",
+      "bytes": 8175,
+      "sha256": "e73ecd5dfbe8dfa9b30a2b934538ddefe855feabbceef03456bc96f4fb920576"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/Mindmap_Quan_Ly.mmd",
+      "bytes": 3072,
+      "sha256": "4a57f17a6803817251e743631b0fc83f19cab7b078879ee6915f025cc62bef32"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/Mindmap_Quan_Ly.svg",
+      "bytes": 18393,
+      "sha256": "36b0a8a8d63e28a9b3afc4d20b6d96013f7a77fa1dc2ae1ec9b0080a13e39dcb"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/Mindmap_Quan_Ly_Tong_Hop.pdf",
+      "bytes": 88648,
+      "sha256": "033f2038a2af846eaf0d6f0caddb2d817ebdae6d8ceb2bee8e1015a2e9a70377"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/Nguon_Hoc.csv",
+      "bytes": 9434,
+      "sha256": "096c8d023db3685d7eda512d7bc30db47ee6ad0182ebc48ff26642bf4da7a5b5"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/QA_Delivery.json",
+      "bytes": 3510,
+      "sha256": "516a9dfa71b5f1e0b4792bcf1457615767a8cfd30b2d50e0d373eb2c4d570bd1"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/README.md",
+      "bytes": 1460,
+      "sha256": "d66f870a047cb5bb725bf026e4537d9efb762876bc792fe6861b1b1728e23a46"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/Roadmap_Quan_Ly.md",
+      "bytes": 84841,
+      "sha256": "c43045b0ff058361408f2d83b5b63e45ae3b08bfea171da57e26938c7d778e87"
+    },
+    {
+      "file": "Management_Roadmap_2026-11-09/Roadmap_Quan_Ly_16_Tuan.pdf",
+      "bytes": 195700,
+      "sha256": "f350ac4d7ed5a7ce45318d285dc0ef6e677a72d06b6d23bb6d1441ffb189f98d"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/_build/base_renderer.py",
+      "bytes": 20698,
+      "sha256": "a39f8283e1c67268a25e34e17a99d94b01804127831ede91d89617716982c885"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/_build/build_checks.json",
+      "bytes": 1572,
+      "sha256": "95e764561eb60af9751b2b712973979064cf38abc7b181aac5da0e9a68d97d46"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/_build/build_v2.py",
+      "bytes": 20557,
+      "sha256": "a8939445dd4f59d620c2a0e68c0c3ceb03c3b764506cbced72f00d7833c2a9a0"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/_build/content.json",
+      "bytes": 131111,
+      "sha256": "044fc8a9e3fc706544f05436957ae21bf8ddc39f034b73877a6867f36bc2f508"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/_build/finalize_v2.py",
+      "bytes": 6492,
+      "sha256": "7af852e13e6ea9c81c345fa5d3a34cbd3f73fe16e09137ffc0a1a3a568f33783"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/_build/nodes.json",
+      "bytes": 8765,
+      "sha256": "7805f910021fa10e6f67839d5a522181bdedc68d3536db1d50696d18ca43c712"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/_build/render_checks.json",
+      "bytes": 1497,
+      "sha256": "71187661ef8a8f0f6938bbdf5c853941a6f23017f1c35743bcae1f31c896a990"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/_build/render_v2.py",
+      "bytes": 2166,
+      "sha256": "65070af2c0c3fcf42c644e8306a91df3820bc6461ae6107d598288829247111e"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/_build/section_pages.json",
+      "bytes": 787,
+      "sha256": "440b110f6b1012c103c2bbc7568a7c3bfce27c5c139a91481eabb57fbfaf2bda"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/File_Manifest_V2.csv",
+      "bytes": 1137,
+      "sha256": "b3822c4e49990ef28dda0616518fe2b97478163de3c9155562248f7707390ac4"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/Mindmap_Quan_Ly_V2.md",
+      "bytes": 8934,
+      "sha256": "32de207457f0209689c1f60e0bf0666912fd3ef308722f32dc831a914e398df8"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/Mindmap_Quan_Ly_V2.mmd",
+      "bytes": 4365,
+      "sha256": "a4c6b53af01ae356779ee7023d084e7fd55ef69913f2516704f048de87daeb97"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/Mindmap_Quan_Ly_V2.pdf",
+      "bytes": 95497,
+      "sha256": "8841af079c383e609b47a522737b52ac28d0570141870244e6918c5cf4592e20"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/Mindmap_V2_San_Pham_Dong_Tien.svg",
+      "bytes": 19023,
+      "sha256": "94806c11abeb2534dc34ff8a253a0e91ba6dffcb1ee0464e68edd793f9dbca9d"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/Mindmap_V2_Tong_Quan.svg",
+      "bytes": 18238,
+      "sha256": "f5e868ec2f0e9fcd1a6f387949d508b5dfb9b616492bf98e9a233d3fa9f98e05"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/Nguon_Hoc_V2.csv",
+      "bytes": 11447,
+      "sha256": "2806bdcd33b2c3d9934c68f752e5b994ea97219a0c1d5311868a3e53ae0ac90a"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/QA_Delivery_V2.json",
+      "bytes": 4830,
+      "sha256": "1e178eebef5ec2994eb59193fb158739389a96a13447423eae50688b6de4b7d8"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/README.md",
+      "bytes": 1358,
+      "sha256": "c54bbbd35c44f00accb953b019ef732157c1194fe395d6201a6719042e4ce6ad"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/Roadmap_Quan_Ly_V2.md",
+      "bytes": 119213,
+      "sha256": "f49ea69c397c14c6a500aaee25979ded85333e4e608fc1e3730a2e37d40e5e26"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/Roadmap_Quan_Ly_V2_20_Tuan.pdf",
+      "bytes": 243669,
+      "sha256": "05dcd63dbfde2fe997801c4381966f8e270dc9dc05995a77bdaf1c7a94fb4e78"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/Vi_Du_1_Lo.csv",
+      "bytes": 241,
+      "sha256": "60c01d02107887e5176bfaa95ddc71e1a92618e475ffa70e6be08e890859c055"
+    },
+    {
+      "file": "Management_Roadmap_V2_Product_Cash_2026-11-09/Vi_Du_2_Lo.csv",
+      "bytes": 358,
+      "sha256": "e5ea46284ef45f1d7cd05c84a248567f796fe7f87909768721aea57f35cfc667"
+    },
+    {
+      "file": "Part_A_Learning_Library/00_course/course_guide.md",
+      "bytes": 15249,
+      "sha256": "7bdc8961916fe3dda34e4b4affc1a102cccb44e7c495a1c21190212d6bc070e2"
+    },
+    {
+      "file": "Part_A_Learning_Library/00_course/coverage_matrix.md",
+      "bytes": 52951,
+      "sha256": "e4686e501b8c013e5d89ad9742f33060160421dd099a6cf73d623d39a480bc6e"
+    },
+    {
+      "file": "Part_A_Learning_Library/00_course/eight_week_schedule.md",
+      "bytes": 2108,
+      "sha256": "6670d37bd2715c8bbb1f42c2f77f4a8c191c9219f028e84a6e5b9e81fc6d252c"
+    },
+    {
+      "file": "Part_A_Learning_Library/00_course/lesson_index.md",
+      "bytes": 2800,
+      "sha256": "929ba16612fb8ce2fe32b0025c4217272c1599c21dab51b9fb0743366bc9d031"
+    },
+    {
+      "file": "Part_A_Learning_Library/01_diagnostic/diagnostic.md",
+      "bytes": 6877,
+      "sha256": "fd222852016b717b4ccf3f24927a5e96d740948992423af916ef3358ebebd68a"
+    },
+    {
+      "file": "Part_A_Learning_Library/01_diagnostic/diagnostic_change_log_model.csv",
+      "bytes": 834,
+      "sha256": "fcde7127a51de6171c9e11c384eb0f09a0ab63d4cc7ae2fdc46498419862a072"
+    },
+    {
+      "file": "Part_A_Learning_Library/01_diagnostic/diagnostic_solutions.md",
+      "bytes": 8160,
+      "sha256": "fda388334fce2644f8740ca9be6ef64663c076cae9fd578c450c52c8fe6eda66"
+    },
+    {
+      "file": "Part_A_Learning_Library/01_diagnostic/diagnostic_transactions_model.csv",
+      "bytes": 3304,
+      "sha256": "a4aad869ab7e6a94b91240fdb2b2c11c6c35d775fc78b5c405dee8d18a7fede5"
+    },
+    {
+      "file": "Part_A_Learning_Library/02_R0/L01_lesson.md",
+      "bytes": 14320,
+      "sha256": "9f057de456f76fc88ff03fd846c25dbddb01cfdc56d9c783b1d14f11bb596dba"
+    },
+    {
+      "file": "Part_A_Learning_Library/02_R0/L01_solutions.md",
+      "bytes": 6964,
+      "sha256": "a6d5a3b5a389f7205b7aa1a0e0861f8737305e432432d0ecd2243d34f51d9b9a"
+    },
+    {
+      "file": "Part_A_Learning_Library/02_R0/L02_lesson.md",
+      "bytes": 15286,
+      "sha256": "4b908a1bf6e64e74f5fb84701c4c7433be28d76cbd696980fa25d21e20e1a2c4"
+    },
+    {
+      "file": "Part_A_Learning_Library/02_R0/L02_solutions.md",
+      "bytes": 8460,
+      "sha256": "7cc60a893850f583956a6a4ab9633f08d265617566741fc96e246c81b90536c5"
+    },
+    {
+      "file": "Part_A_Learning_Library/02_R0/L03_lesson.md",
+      "bytes": 16548,
+      "sha256": "ddcb6f7206dc334203febfb784bd0060f8aa8a8feb962a0a4e688a79ff28c69c"
+    },
+    {
+      "file": "Part_A_Learning_Library/02_R0/L03_solutions.md",
+      "bytes": 8151,
+      "sha256": "90f59fb2ce2775ffc2486c7945a3afa01932075f1cba140a8a16572a64acce96"
+    },
+    {
+      "file": "Part_A_Learning_Library/02_R0/L04_change_log_model.csv",
+      "bytes": 1110,
+      "sha256": "7135ecced184737bd974714a0f02c3dffcd0077285b0eb3bb21daf2598c05358"
+    },
+    {
+      "file": "Part_A_Learning_Library/02_R0/L04_lesson.md",
+      "bytes": 17828,
+      "sha256": "2909da9446e46e288989a8fcaf7b4833873dc4f79e8d24fad63e58b572f7c87e"
+    },
+    {
+      "file": "Part_A_Learning_Library/02_R0/L04_solutions.md",
+      "bytes": 10855,
+      "sha256": "6b8a3bdfcc79458e4908cab61fce6e14c0997e383c8586ced738a7f85b57197a"
+    },
+    {
+      "file": "Part_A_Learning_Library/02_R0/L04_transactions_model.csv",
+      "bytes": 3589,
+      "sha256": "5423f71fab1ae6a59b648a07e997021cf6ef520cf8cc418161192eda57746430"
+    },
+    {
+      "file": "Part_A_Learning_Library/03_R1/L05_lesson.md",
+      "bytes": 15462,
+      "sha256": "5d7767c8f516b65bd6bbfe8820767a806002a24d32fa8084fdf676b55712634e"
+    },
+    {
+      "file": "Part_A_Learning_Library/03_R1/L05_solutions.md",
+      "bytes": 9008,
+      "sha256": "0518eb16516233e088d0dc3c79f4974bbd5e9da8ee43e32fbd267506f5747f1e"
+    },
+    {
+      "file": "Part_A_Learning_Library/03_R1/L06_lesson.md",
+      "bytes": 14242,
+      "sha256": "137ee5eb159bb345108d290bf9d730c993eecd5ce75f3c1b77d4428be28c123c"
+    },
+    {
+      "file": "Part_A_Learning_Library/03_R1/L06_solutions.md",
+      "bytes": 8860,
+      "sha256": "0e397af3d9d07a91ac75d0a04a32fad9dffa1e97fe4330cc83c879b5e59e4533"
+    },
+    {
+      "file": "Part_A_Learning_Library/03_R1/L07_lesson.md",
+      "bytes": 14382,
+      "sha256": "a8cfb8bd14a49292b1ef3a34d3b84cfee4fd2955395c372a41123f6263ac42ec"
+    },
+    {
+      "file": "Part_A_Learning_Library/03_R1/L07_solutions.md",
+      "bytes": 9128,
+      "sha256": "f4c615a8db6d00c06c9f76842ebcc7b58aa4f752e934bfd44c129a4821a5dc1e"
+    },
+    {
+      "file": "Part_A_Learning_Library/03_R1/L08_lesson.md",
+      "bytes": 14196,
+      "sha256": "ac889c9180e912282f5107ad6b93e99956859e95fe0bc63bcbc23fda4dfbb939"
+    },
+    {
+      "file": "Part_A_Learning_Library/03_R1/L08_solutions.md",
+      "bytes": 7952,
+      "sha256": "e691e068d35888845083838d1a20cade1e382833e44b22e32fa4cfd6d5f629b6"
+    },
+    {
+      "file": "Part_A_Learning_Library/03_R1/L09_lesson.md",
+      "bytes": 14757,
+      "sha256": "77e1f89be1951b2f542a48baf5be8c80d3cc9c73ba7ac606a7a29d09806e9390"
+    },
+    {
+      "file": "Part_A_Learning_Library/03_R1/L09_solutions.md",
+      "bytes": 8893,
+      "sha256": "cba6e6b696b21a7511e61c1d3d078839ec954ec59e71241bfeaea6a7120c2324"
+    },
+    {
+      "file": "Part_A_Learning_Library/03_R1/L10_lesson.md",
+      "bytes": 14920,
+      "sha256": "448a452278fbbc053ae00f35478698f17bbd7d22c323eb671cbcaba259bd80b7"
+    },
+    {
+      "file": "Part_A_Learning_Library/03_R1/L10_solutions.md",
+      "bytes": 13482,
+      "sha256": "e14a30cdcf933fc29ad587ffb54324c0922fdac2071842a51dd246731d028bf0"
+    },
+    {
+      "file": "Part_A_Learning_Library/04_R2/L11_lesson.md",
+      "bytes": 14763,
+      "sha256": "955fe6ef049f39b94bafd03405a27a2d5ecce7fbd48bd7336be9d30cc3961941"
+    },
+    {
+      "file": "Part_A_Learning_Library/04_R2/L11_solutions.md",
+      "bytes": 11230,
+      "sha256": "de8513104a5857fe2940e5448906708801587a1cbe03f11697f062a8632da46b"
+    },
+    {
+      "file": "Part_A_Learning_Library/04_R2/L12_lesson.md",
+      "bytes": 14566,
+      "sha256": "5a76e125b0722d6276297fed32b187899e6bf96e980abd4d4aeb82fdae6f3956"
+    },
+    {
+      "file": "Part_A_Learning_Library/04_R2/L12_solutions.md",
+      "bytes": 10502,
+      "sha256": "212b19607434e2b322e2449bebbf10e6f1f1aeec246a743686341f86ee7deee8"
+    },
+    {
+      "file": "Part_A_Learning_Library/04_R2/L13_lesson.md",
+      "bytes": 14305,
+      "sha256": "27cda7b2d50256f7bd1f07b544a74ef71835b0f1febbd2e26a3cecb7cb678490"
+    },
+    {
+      "file": "Part_A_Learning_Library/04_R2/L13_solutions.md",
+      "bytes": 9744,
+      "sha256": "656c76eaa0e63d7eba11eeacf10b1bc850b46bf7b35b4ae9956a5aed7dd337df"
+    },
+    {
+      "file": "Part_A_Learning_Library/04_R2/L14_lesson.md",
+      "bytes": 14791,
+      "sha256": "5ab96d24feab91f69559d496686088aebc7e2d5ad5ed19099a8df81d9977647f"
+    },
+    {
+      "file": "Part_A_Learning_Library/04_R2/L14_solutions.md",
+      "bytes": 11448,
+      "sha256": "72312b721f960fd0075a088b0dbd91dabda398c9a3aefa63cceae85186636f6f"
+    },
+    {
+      "file": "Part_A_Learning_Library/04_R2/L15_lesson.md",
+      "bytes": 22091,
+      "sha256": "2becc11f6deb0ab2d855e5f7989a0f21ab09a4e04f4cdd49909fd719c1a55bd2"
+    },
+    {
+      "file": "Part_A_Learning_Library/04_R2/L15_solutions.md",
+      "bytes": 23833,
+      "sha256": "55ded96b22f998be6652d42657cefd2eea5688054af62ecd5e819a20f305f708"
+    },
+    {
+      "file": "Part_A_Learning_Library/04_R2/L16_lesson.md",
+      "bytes": 23623,
+      "sha256": "587b0995ae4bd1c119b3984cf22e0c90b0e8381c548b8d6cd6a0d8f0177fc64f"
+    },
+    {
+      "file": "Part_A_Learning_Library/04_R2/L16_solutions.md",
+      "bytes": 18529,
+      "sha256": "18f17ca1a81e5b4d9bb4e0a5ba8ab9a389f8618ed6aa7e812436fde172a33482"
+    },
+    {
+      "file": "Part_A_Learning_Library/05_shared/acceptance_evidence.md",
+      "bytes": 3562,
+      "sha256": "08f78489d259719dfc1190c6637b15b16aaf6b2f0d78d3199b09081bdab0d9ac"
+    },
+    {
+      "file": "Part_A_Learning_Library/05_shared/case_brief.md",
+      "bytes": 12130,
+      "sha256": "6d77cfc6d36eca50ce0404b369b69899dbb84b7a3a20fcaaea9d01c5cade21b2"
+    },
+    {
+      "file": "Part_A_Learning_Library/05_shared/policy_and_frameworks.md",
+      "bytes": 11919,
+      "sha256": "2d01f00dd544d9fb2725894b9ddfc208599efef49c938b2a6fa5b3a19738588a"
+    },
+    {
+      "file": "Part_A_Learning_Library/05_shared/quote_correspondence.md",
+      "bytes": 2515,
+      "sha256": "4949984ef598af7692ba502390318fcd6fdd740ca49c54df70b7f9fda227f9cf"
+    },
+    {
+      "file": "Part_A_Learning_Library/06_datasets/annex_cleaning_observations.csv",
+      "bytes": 1501,
+      "sha256": "12da94042570e3384b859471567c8e65d6359263e13ea0d074537c0a3cc8c589"
+    },
+    {
+      "file": "Part_A_Learning_Library/06_datasets/annex_closure_calendar.csv",
+      "bytes": 637,
+      "sha256": "0a862e39edcb3af06f17981edd50144f1bbba8c4b893864add17379e67939fd2"
+    },
+    {
+      "file": "Part_A_Learning_Library/06_datasets/annex_evidence_dictionary.md",
+      "bytes": 2387,
+      "sha256": "b5dd2f2f024862acd57565228ff86d9451f46490461c037e43138f0a49366dcd"
+    },
+    {
+      "file": "Part_A_Learning_Library/06_datasets/data_dictionary.md",
+      "bytes": 6006,
+      "sha256": "79ff4c4d344488e854ad167bc45da8e7ddfdcff49593e457e4624f446b75a6b0"
+    },
+    {
+      "file": "Part_A_Learning_Library/06_datasets/dataset_catalog.md",
+      "bytes": 3285,
+      "sha256": "762f2736cd7cf922e2668300f3635254c63ccce6b028b82d3e227b2ac02e03f1"
+    },
+    {
+      "file": "Part_A_Learning_Library/06_datasets/diagnostic_transactions_raw.csv",
+      "bytes": 2050,
+      "sha256": "ae3da260c6a465d8cb09e17281819ac5bf3930f0def69be50b02e884587999d4"
+    },
+    {
+      "file": "Part_A_Learning_Library/06_datasets/fx_rates.csv",
+      "bytes": 178,
+      "sha256": "ef95739d906be9b034ba3bb472301e7614df29daf176b47e58a03051024804d0"
+    },
+    {
+      "file": "Part_A_Learning_Library/06_datasets/item_master.csv",
+      "bytes": 211,
+      "sha256": "1bbbc619f0bc8765f8005b86a6b80b84bb52a622f8c14d6fa581d48e7df5ccda"
+    },
+    {
+      "file": "Part_A_Learning_Library/06_datasets/practice_quotes.csv",
+      "bytes": 692,
+      "sha256": "caf1ac45c79d3d814e1b7eb2a20a48d961b13d25acaf69c1ca638eb1b26cefcb"
+    },
+    {
+      "file": "Part_A_Learning_Library/06_datasets/practice_transactions_raw.csv",
+      "bytes": 2020,
+      "sha256": "1d66cad78f45c14539aba19fc78b8b2f1bcab488db7515cc55cbf29b43e9594f"
+    },
+    {
+      "file": "Part_A_Learning_Library/06_datasets/supplier_master.csv",
+      "bytes": 136,
+      "sha256": "63326e36025238b6bb565c4773e0fd7b378b7d1123704d1c01381e9d89bcea0a"
+    },
+    {
+      "file": "Part_A_Learning_Library/06_datasets/transaction_source_notes.md",
+      "bytes": 5295,
+      "sha256": "564078357e4b026bdc14951a8b98d7fd5b3c23e7eb99b230da2081372a18d6aa"
+    },
+    {
+      "file": "Part_A_Learning_Library/07_templates/T01_quotes_and_data_quality.md",
+      "bytes": 6852,
+      "sha256": "9a6c9a91a892187b32e6ed220ef2bdab06b21f67f9938277d1806d8e14c03baa"
+    },
+    {
+      "file": "Part_A_Learning_Library/07_templates/T02_clarification.md",
+      "bytes": 4974,
+      "sha256": "f9aceaa49790dd018ee4451cf0d4eb156a2fd70326050cff68ade180f2139138"
+    },
+    {
+      "file": "Part_A_Learning_Library/07_templates/T03_process_raci_authority.md",
+      "bytes": 6771,
+      "sha256": "6406e9dbde886cf2465c6b01dc91a8e01c977d60a2e16ba5e0a800d6a2102090"
+    },
+    {
+      "file": "Part_A_Learning_Library/07_templates/T04_request_and_order.md",
+      "bytes": 6691,
+      "sha256": "d6f7361ed257ef327d18709d00af59214d6012c3c4ac4a8f3bc6fac6966b7ab5"
+    },
+    {
+      "file": "Part_A_Learning_Library/07_templates/T05_receipt_acceptance_invoice.md",
+      "bytes": 6930,
+      "sha256": "98272a09c61436258abd5d071157c7c50d31974bd23b3a340c33a9b4c036fa90"
+    },
+    {
+      "file": "Part_A_Learning_Library/07_templates/T06_exception_decision_risk_change.md",
+      "bytes": 6788,
+      "sha256": "0259352345231ff0125acc017de751e1e456423f8b0fa12a2f75269ea07818c7"
+    },
+    {
+      "file": "Part_A_Learning_Library/07_templates/T07_need_and_stakeholders.md",
+      "bytes": 6696,
+      "sha256": "95f78c3612ec85ecb02c615c3a5bed38920584351b4a6e6e5679d0ac2ecb967a"
+    },
+    {
+      "file": "Part_A_Learning_Library/07_templates/T08_specification_and_sow.md",
+      "bytes": 8292,
+      "sha256": "dbb744c047254e709fb344f2813a48cff00c813c38cc42ed52c5f03c410dd5dc"
+    },
+    {
+      "file": "Part_A_Learning_Library/07_templates/T09_acceptance_kpi_timeline.md",
+      "bytes": 8136,
+      "sha256": "3e0b7b7ec78644cce1384953aab176c7a47cc669c0ef266f99079d8cf00e7330"
+    },
+    {
+      "file": "Part_A_Learning_Library/07_templates/T10_feedback_revision.md",
+      "bytes": 4982,
+      "sha256": "7dcd6b1b63864fcd8fafba19d03da0231e6c95bf70bce63af4b1b67799b697ca"
+    },
+    {
+      "file": "Part_A_Learning_Library/07_templates/template_library.md",
+      "bytes": 3280,
+      "sha256": "c83085be6e3413da41c891223b39c3f3917af2197de89b3304b718b05fdf8b92"
+    },
+    {
+      "file": "Part_A_Learning_Library/08_G1/G1_assessment.md",
+      "bytes": 4112,
+      "sha256": "f2435e9d4e0c520950f741a336f81fcb7a1f7c87f854fba6bf23e0d4f3c0051e"
+    },
+    {
+      "file": "Part_A_Learning_Library/08_G1/G1_inputs.md",
+      "bytes": 7467,
+      "sha256": "f9a413e8361d3fcfbef0ffc5e632051c6ce2e0e825c33ea611247696bd08ccdd"
+    },
+    {
+      "file": "Part_A_Learning_Library/08_G1/G1_solutions.md",
+      "bytes": 10005,
+      "sha256": "5aee47e3e2ffb6f28cae25415b261eb7f0c1c31cc3fadec4c52333ed95dac381"
+    },
+    {
+      "file": "Part_A_Learning_Library/08_G1/reassessment.md",
+      "bytes": 4126,
+      "sha256": "4cd3c3e971be43e10e89daeb630070618d04e32bfb7f384354224cdc07b6698b"
+    },
+    {
+      "file": "Part_A_Learning_Library/08_G1/reassessment_inputs.md",
+      "bytes": 7425,
+      "sha256": "13ae7bfcda7911d17aa7e16613ab9e1cc5294d7f59a87325033081f388a593b4"
+    },
+    {
+      "file": "Part_A_Learning_Library/08_G1/reassessment_solutions.md",
+      "bytes": 9956,
+      "sha256": "40944b4da0b22659480f68a77114ec27941154df66e02da285b18314a8adb116"
+    },
+    {
+      "file": "Part_A_Learning_Library/08_G1/rubric_and_remediation.md",
+      "bytes": 9607,
+      "sha256": "a19e8bbb4ecc2eaf3257aabb65b8fcc9787a29182045ff728cc05d63d51550be"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/assessment_actual_review.md",
+      "bytes": 16227,
+      "sha256": "9d0edcf14ea8eae66d6d3aadf33295bc5e77816fffa433f831d2296d06cfe6e9"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/assessment_copyedit_checks.md",
+      "bytes": 3196,
+      "sha256": "90d081612c13282a9a0ee2258cf14022fd1a6d05af7a743e445719376d44b72c"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/assessment_design_review.md",
+      "bytes": 8150,
+      "sha256": "e46d7495ec7b41ffbd4c223e52b4371329ad63b509406bee20d5cdc54ab39f36"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/completion_audit.md",
+      "bytes": 12779,
+      "sha256": "decebe467c18c78830bfee7db13dc7828c10b712aaae95f1adfe88f7610dcdf1"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/coverage_independent_review.md",
+      "bytes": 23904,
+      "sha256": "f2e03570b8551d481c1a833e86d06cfccecc86f7fbd3513e7e7a94f8e9d92431"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/design_decisions.md",
+      "bytes": 2259,
+      "sha256": "ee4ae6a178161c226642ba3aff185ed2e62c8ce51e4a2db96a6377669b13cc01"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/final_r2_independent_review.md",
+      "bytes": 37554,
+      "sha256": "cf291c8e27e7610bc75c5ac67ab7eed87934760ce97c3f05f4e2b211431de7f1"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/planning_review.md",
+      "bytes": 12442,
+      "sha256": "800985592079a9a663a867369da544088dedacf93cb41c5119990d3559ed72de"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/progress_tracker.md",
+      "bytes": 7977,
+      "sha256": "ed4aa17c554c1b3c63c83ff7c459c81b2abcc1ac9d8bd3c735f2e90e4cfc6b96"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/quality_report.md",
+      "bytes": 8353,
+      "sha256": "80fc61176cfa07c928d946bf361bb812507d88a1963e1010d9e460cb2bd33570"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/r0_independent_review.md",
+      "bytes": 14331,
+      "sha256": "7048c804884ba8628e9fa30d87d0a41098356effe4c6b647fe7767b775b7aaa7"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/r0_package_checks.md",
+      "bytes": 6442,
+      "sha256": "c1667c7db8cf74ca0c21e5e819bbe4c51d1e465a9d5000808fe0280d1f3952ff"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/r1_independent_review.md",
+      "bytes": 25982,
+      "sha256": "58edf7d968f546636f6ed3e4865d077ee5087b3a7444daff139471d20f6d0407"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/r1_package_checks.md",
+      "bytes": 7561,
+      "sha256": "7d49570dea27ecff9938793bcef7d057804d8e3b8b31a430e88a28e8926461f1"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/r2_independent_review.md",
+      "bytes": 9445,
+      "sha256": "1e9cb78c3c34a9f27f3ec4a49d39b0a9327694e69ade6d14dd4db35489d7ad09"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/r2_package_checks.md",
+      "bytes": 9873,
+      "sha256": "6295e409600e6f49a537e3686ea91c89a66b266941c976bc4cfa642187dd9c39"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/research_r0.md",
+      "bytes": 15234,
+      "sha256": "26722a020316d7ed50e53281139e07f0cb9195d61f04d89bb3d173ec87bc9de3"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/research_r1.md",
+      "bytes": 19182,
+      "sha256": "b397f139ff1ecebf02830240e89cb8f36e16c0d3d0d350d726b2bb813b0436ad"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/research_r2.md",
+      "bytes": 16183,
+      "sha256": "465020ab9875833477c0eadc006d6574344b90a4dd96b520cf41b5d78f705ab4"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/shared_input_review.md",
+      "bytes": 7167,
+      "sha256": "9c85fc8b0900532793a17ad5d3870a651de62bfe1b8e920efcef7552aa9c332f"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/source_register.md",
+      "bytes": 1861,
+      "sha256": "1c930f774487b796e76688a7e0a7ff4aa2110963ead76bc386cba1dc946383e2"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/source_register_final_check.md",
+      "bytes": 4942,
+      "sha256": "9a789dd96ff0ada8b7f5153d2f2cd73b91c633520d38ee8d9ee0aa69c0abf974"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/template_independent_review.md",
+      "bytes": 11034,
+      "sha256": "fefdb0693f9da054e1342140554f49e4d735576a348316c5be80cfe4a4df40d1"
+    },
+    {
+      "file": "Part_A_Learning_Library/09_quality/template_package_checks.md",
+      "bytes": 1550,
+      "sha256": "94958d4687458fda869299322ba40460577e731868578bf6b5ea741cf44c487e"
+    },
+    {
+      "file": "Part_A_Learning_Library/file_index.md",
+      "bytes": 11228,
+      "sha256": "4d2afa134189ced5742937aa03202158301d4aa72ab9c285459b8df91f170c42"
+    },
+    {
+      "file": "Part_A_Learning_Library/README.md",
+      "bytes": 2785,
+      "sha256": "52b367b4ce9e8a970336f936d8230b7c76487b3854cff0d736eb59abbc1ec5bb"
+    },
+    {
+      "file": "Part_B_Learning_Library/00_course/12_week_schedule.md",
+      "bytes": 2831,
+      "sha256": "e1c8973d5f04bf8c32ff74224b89cb8e19f5b98eb8eb4aa9e7250d3f32d8f978"
+    },
+    {
+      "file": "Part_B_Learning_Library/00_course/course_guide.md",
+      "bytes": 8163,
+      "sha256": "348c4f6ebe13eb8c9f3ccdb22ab8e6cbea9993da306fa2d4df5d871ec5b9d22d"
+    },
+    {
+      "file": "Part_B_Learning_Library/00_course/coverage_matrix.csv",
+      "bytes": 37761,
+      "sha256": "2cb15baac26a595a16aeead63aa4779701689a54e86dc35bd43763bf5b615a21"
+    },
+    {
+      "file": "Part_B_Learning_Library/00_course/coverage_matrix.md",
+      "bytes": 24848,
+      "sha256": "8a3ea9ac80c2d22b992808eddee7000f8a9ba7e36b4aea1b0d73629bba55c0ea"
+    },
+    {
+      "file": "Part_B_Learning_Library/00_course/learner_index.md",
+      "bytes": 3486,
+      "sha256": "e0f04e10c0ca09dd7cac7f46fd9c1dbe1944b85c5f72457bae4b84339965929b"
+    },
+    {
+      "file": "Part_B_Learning_Library/00_course/Part_C_handover.md",
+      "bytes": 5377,
+      "sha256": "493e2cf09927318a91a18be2ef56f194266b98c17aa9bd76770fed23eaabdd10"
+    },
+    {
+      "file": "Part_B_Learning_Library/00_course/readiness_check.md",
+      "bytes": 5616,
+      "sha256": "839b1bceaa96b72256590386b34a527697924e61bf49053e813da9d85e4b6bda"
+    },
+    {
+      "file": "Part_B_Learning_Library/00_course/readiness_solutions.md",
+      "bytes": 7086,
+      "sha256": "48a37394b901041f148305690f42729aeb2f0e72acdfdc27637bd968291673c0"
+    },
+    {
+      "file": "Part_B_Learning_Library/00_course/requirement_clause_audit.csv",
+      "bytes": 323065,
+      "sha256": "1499e4bd407421e3cc9e0c2bdf417f3c8105171cb353068b355dc21fcf8af027"
+    },
+    {
+      "file": "Part_B_Learning_Library/00_course/solutions_index.md",
+      "bytes": 2648,
+      "sha256": "7995c47da4d105ff0ffbd4c3f1e887e2cb7bc8db794279679f8ec1e53ad46f5e"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B01_lesson.md",
+      "bytes": 13770,
+      "sha256": "b7b68291c24c5f8ee02f09e162756abb4bf2b38292c12020011ad6f45ef21aa9"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B01_solutions.md",
+      "bytes": 7864,
+      "sha256": "5a3c1a36b4a05bc86e653606b646a63ae6f5916f9b4e6de7c744f0083e090842"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B02_lesson.md",
+      "bytes": 14621,
+      "sha256": "8649ed83a1a2960069a7444b0c628a3a00a968e5ce7af38fef58c5f9e4748f9e"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B02_solutions.md",
+      "bytes": 6610,
+      "sha256": "ad1206113c1f4d7b401282bd4098209500ea1bda5003e601c9f684768a88bc6f"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B03_lesson.md",
+      "bytes": 13284,
+      "sha256": "c335629a1bacff911e9dfb454cb72abba93af39f4141b9db2021ce57776a273a"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B03_solutions.md",
+      "bytes": 6041,
+      "sha256": "48987e62aabe4944504c62f4067869a202a699ba4e5f589b12bc54b921854739"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B04_lesson.md",
+      "bytes": 13000,
+      "sha256": "d5f43cab096b43583708490e8e0855bedbc6dd1b26e4ff81dce29d11568b4ae9"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B04_solutions.md",
+      "bytes": 5786,
+      "sha256": "6937f7c2a0dd7e1a37a332d6b0b6c29930354b651f39be3cc1357eff0d741399"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B05_lesson.md",
+      "bytes": 13541,
+      "sha256": "8c5aedd7d08154b109366f542a1e9c8685008303d0d2a8a80eebe6cf392deca3"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B05_solutions.md",
+      "bytes": 5467,
+      "sha256": "eac8e2861f7573ce1a10a38a2b8a58cbaef069d52e08fdb603cdae895b02030d"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B06_lesson.md",
+      "bytes": 12988,
+      "sha256": "6454bb7b49ba741f1f41d74f687952512dc23ffd98d868a4532ecc0e38854c40"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B06_solutions.md",
+      "bytes": 5533,
+      "sha256": "5fd19c4f6f40886558b10b6fa1ea0e8ae11ad187ac9f2c989f2cc527cecf24a3"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B07_lesson.md",
+      "bytes": 14464,
+      "sha256": "58f61fd37c01a6737290f2dd4bc47f786e3873bd7ca19c29cab0595962de0ab1"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B07_solutions.md",
+      "bytes": 6443,
+      "sha256": "1b62096884e87e7383500f4e71977cb54af58e6415d03f01e8d21b7c604e9864"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B08_lesson.md",
+      "bytes": 17728,
+      "sha256": "9041baa903d251e31294ca2f8f25a44ce669d0f9bba79b22238872faeb3daad6"
+    },
+    {
+      "file": "Part_B_Learning_Library/01_R3/B08_solutions.md",
+      "bytes": 9313,
+      "sha256": "df40a6ba9f676f862d3404314952146cdba58ea97bf1bdefbae100b0e9f8c153"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B09_lesson.md",
+      "bytes": 14280,
+      "sha256": "87f9f1459cb657b3d4132c4a91eb8d989d1510dcd6950725fdeff5b9d0f77dff"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B09_solutions.md",
+      "bytes": 12269,
+      "sha256": "8857a6598ef3cc01ebaa5f39ee3742db541813d91972de20aa2715d345816ef9"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B10_lesson.md",
+      "bytes": 12561,
+      "sha256": "9174551191e0a223305c4dd25383182a2ef42b8457849c1dba3cb8ce95247c22"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B10_solutions.md",
+      "bytes": 12102,
+      "sha256": "b51b4650558568a8fb840472a7ab68fbbca63eccbe978cbed4f68ac564253ca0"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B11_lesson.md",
+      "bytes": 12685,
+      "sha256": "93bb7274c3d904ca81e822d1ecf0d452c376fe54a0136077b631e528e56cd784"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B11_solutions.md",
+      "bytes": 10918,
+      "sha256": "7f7ab7d1ed5d474f7c9eb5bedf45d702297f8b790e4e69e58e9c4bc8a8a2da3b"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B12_lesson.md",
+      "bytes": 13113,
+      "sha256": "e936d4ed8461f82a5c232d26f8e94bc76a7e3030a68da1316e71eb3a156b6e41"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B12_solutions.md",
+      "bytes": 11715,
+      "sha256": "60fbf7618abce9e240c6656d2213cd55f1bd550299b8735156b0358bbd538513"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B13_lesson.md",
+      "bytes": 13612,
+      "sha256": "91636d4732130b617e328ff4b3ef0fdd4455cb23fa4a93dd34d7d211f0c64074"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B13_solutions.md",
+      "bytes": 11867,
+      "sha256": "838f311f70e886fa9205c04d8441151f0c01080498206355b5484166e38396a3"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B14_lesson.md",
+      "bytes": 13259,
+      "sha256": "6077056f3beff0bb3311277fe1cab0bb11da95c25bb1074813e66d84efebff9c"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B14_solutions.md",
+      "bytes": 15988,
+      "sha256": "7b37ce1a0a6c6c7873c5d89f23cae7d5a4960773b60575e416b7fd12d44908fc"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B15_lesson.md",
+      "bytes": 13837,
+      "sha256": "ce72c8f19eef453ac9f3adc1361392032f89c4956c78e61e855ade5e2bb54072"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B15_solutions.md",
+      "bytes": 13938,
+      "sha256": "fcb4d763eb0873f5e9284132e605db9cd3f1fb415631c57c5113efe2c12d5f03"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B16_lesson.md",
+      "bytes": 15597,
+      "sha256": "ad9da721e8ce3bc912787e1c180a210fad8f7f451a6c50827e4d94ffb7631c83"
+    },
+    {
+      "file": "Part_B_Learning_Library/02_R4/B16_solutions.md",
+      "bytes": 19184,
+      "sha256": "844f298b477530f401689941e7d192a67b292b1490ba6d39b2741b4cca5e225c"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B17_lesson.md",
+      "bytes": 12512,
+      "sha256": "4d29e71c038402152a52bf524153f1cf23b66860668505dafe76f07b79413723"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B17_solutions.md",
+      "bytes": 9241,
+      "sha256": "410f9174ac7a8fc666be799eba5a5134c61b5f329400441a9cf6742d11e68e69"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B18_lesson.md",
+      "bytes": 13220,
+      "sha256": "763c2cbb68ee3b551c47df50e34ff8a367e753deb6759f4fa2537cec2e3a2748"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B18_solutions.md",
+      "bytes": 11560,
+      "sha256": "280d0c028ec6c98bcefca1158f15923eeb6a65fa1f805ae9a48656512867bae8"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B19_lesson.md",
+      "bytes": 12364,
+      "sha256": "be54371e5d56278ccd4ce9257c21ba0c83acf82dd8bf10c9e504dea6a127c613"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B19_solutions.md",
+      "bytes": 10741,
+      "sha256": "dfd4487d564ab0e759c541157490019beab3257611c46a54680ba56a506a3262"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B20_lesson.md",
+      "bytes": 12963,
+      "sha256": "033c6546a4b99eacd33160c5d4a525920f1e2bb7c3a551596136d2fcd6453d99"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B20_solutions.md",
+      "bytes": 7971,
+      "sha256": "0b807ff22452c9a8d22f5bab6a6737588812b0b71571728502f4cb34291cd3a0"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B21_lesson.md",
+      "bytes": 12218,
+      "sha256": "a0cc804115d5b70548ad5d8e0f5409ee416b75316061f1ca8c9ed42ef6a6d365"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B21_solutions.md",
+      "bytes": 10760,
+      "sha256": "a137e3ceeec4bb27f93807f92823c00ca487722ea729434405132308cf49980d"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B22_lesson.md",
+      "bytes": 11645,
+      "sha256": "a5bd0eb735c96038d029fb17f74f2df4ab88c1fe314a2168fccab7edbd589fbd"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B22_solutions.md",
+      "bytes": 9861,
+      "sha256": "bae0e87567bb315f9366b3b2112d121cc47872d106460651736a46a1e4e345c1"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B23_lesson.md",
+      "bytes": 13533,
+      "sha256": "cc101d26d15a11df127060ffee7a368e14ef94d054d89a1edd477e8db43bdfcf"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B23_solutions.md",
+      "bytes": 13193,
+      "sha256": "78b65f3499c7fd425c1b58303ccb9dce230f36fd07655fb97200fd9303633b0d"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B24_lesson.md",
+      "bytes": 16140,
+      "sha256": "5742baad6fe397b3dccdb6214e8807f94990411db07a6300c6df32ff896928f0"
+    },
+    {
+      "file": "Part_B_Learning_Library/03_R5/B24_solutions.md",
+      "bytes": 10802,
+      "sha256": "a77f171b432fab9abfa95f679560ed69eede515ca87153ad238f5b07b2a279f8"
+    },
+    {
+      "file": "Part_B_Learning_Library/04_G2/G2_inputs.md",
+      "bytes": 36126,
+      "sha256": "19e423729e1bd6f62c547a91feeead2583b33b5385044c320ce9f440149c0e75"
+    },
+    {
+      "file": "Part_B_Learning_Library/04_G2/G2_learner.md",
+      "bytes": 11383,
+      "sha256": "ebeec1cbbe15a031da0254c760e27d3bd6837d7f5ca46135d5c25c5ad64fca9d"
+    },
+    {
+      "file": "Part_B_Learning_Library/04_G2/G2_reassessment_inputs.md",
+      "bytes": 36469,
+      "sha256": "b27379d328202ac9b1df8d7f3e88af212939d2f2f47274febec2992cf465c329"
+    },
+    {
+      "file": "Part_B_Learning_Library/04_G2/G2_reassessment_learner.md",
+      "bytes": 7787,
+      "sha256": "8c6a0128489da11528faf1b9932d431f36e7faa80fc8e60e37acac56964cf377"
+    },
+    {
+      "file": "Part_B_Learning_Library/04_G2/G2_reassessment_solutions_assessor.md",
+      "bytes": 28058,
+      "sha256": "825ab2525daa03db97990b0a5878a243a43dd755e22f08db418a385b3f18c75f"
+    },
+    {
+      "file": "Part_B_Learning_Library/04_G2/G2_remediation.md",
+      "bytes": 13067,
+      "sha256": "1f39cb35c9f5275f842b3152d2468accb066cf09b70a3b6eaeb29984ae9a30a5"
+    },
+    {
+      "file": "Part_B_Learning_Library/04_G2/G2_rubric.md",
+      "bytes": 8326,
+      "sha256": "af77c1bc862701ddedf9be62b9282ed3cf9f76837d6e30b95ccbf6a8f9556ce4"
+    },
+    {
+      "file": "Part_B_Learning_Library/04_G2/G2_solutions_assessor.md",
+      "bytes": 27537,
+      "sha256": "3c10d0a4906e54c1ba15734019181ef3dc85d7b49ba73991a0944e808a850b5f"
+    },
+    {
+      "file": "Part_B_Learning_Library/05_shared/benefits_planning_memo.md",
+      "bytes": 2349,
+      "sha256": "816fa45e07124821cfbac7fe76525d2fed55c885a313f4b54ef5e3905350876a"
+    },
+    {
+      "file": "Part_B_Learning_Library/05_shared/goods_supplier_dossiers.md",
+      "bytes": 47015,
+      "sha256": "381f5c79f1645ac372f4d7388fbc1e1636278c82eeb94b14c15e7a2ff07e7c85"
+    },
+    {
+      "file": "Part_B_Learning_Library/05_shared/market_evidence_pack.md",
+      "bytes": 13687,
+      "sha256": "e83a09e1534bd5ca57426f06cc08f006bbdd570f1214ad1d2fe5397889269db4"
+    },
+    {
+      "file": "Part_B_Learning_Library/05_shared/market_input_dictionary.md",
+      "bytes": 2952,
+      "sha256": "aa36c408721d5d9ebd4f6450d4269b1ace28b2332599fc52efe6c2f5f2d91642"
+    },
+    {
+      "file": "Part_B_Learning_Library/05_shared/part_a_bridge.md",
+      "bytes": 5326,
+      "sha256": "389cd6ccc4958b70dd14533a9517e968f29588e44e9d6727eb968895bf84a7e3"
+    },
+    {
+      "file": "Part_B_Learning_Library/05_shared/R4_supporting_records.md",
+      "bytes": 39703,
+      "sha256": "18b62ba2884366e26050daf13e731ad1edcb1eeb10dcf6935cf6f4330ecc7359"
+    },
+    {
+      "file": "Part_B_Learning_Library/05_shared/R5_correspondence.md",
+      "bytes": 18949,
+      "sha256": "0f95a4df45234c8e9af7315e498486c17e085c4753dfdbd29799b2ea21ec6ed1"
+    },
+    {
+      "file": "Part_B_Learning_Library/05_shared/R5_goods_offers.md",
+      "bytes": 17873,
+      "sha256": "736a30a01dd443a221779ed392d8dfaca111c64f48ded59b381e6f5350ac611e"
+    },
+    {
+      "file": "Part_B_Learning_Library/05_shared/R5_release_and_method.md",
+      "bytes": 23263,
+      "sha256": "0bc3f0cd1957acf38dcd7b4e96b8d4ddcbf32f4ba7a64b6270a19191dc1838d1"
+    },
+    {
+      "file": "Part_B_Learning_Library/05_shared/R5_services_offers.md",
+      "bytes": 16459,
+      "sha256": "86f13765d74b99b4dbc2987daef18de1c1355b06f52875d4dc30b3ac3e4c3b25"
+    },
+    {
+      "file": "Part_B_Learning_Library/05_shared/RFx_goods_pack.md",
+      "bytes": 10826,
+      "sha256": "4ec7994fd0fa64e8529ac618c72bc835da46dc1b22340ccd63b2d35c067b8fa0"
+    },
+    {
+      "file": "Part_B_Learning_Library/05_shared/RFx_services_pack.md",
+      "bytes": 11279,
+      "sha256": "219ad798affcd083a66f2f2b426966b4a79b0c70c0462eb3d9d4e1e616c5cdc3"
+    },
+    {
+      "file": "Part_B_Learning_Library/05_shared/services_supplier_dossiers.md",
+      "bytes": 25815,
+      "sha256": "5003af55efc1694955af0a7db4640649fca2105954a7fcf5f7ca485f07a241e9"
+    },
+    {
+      "file": "Part_B_Learning_Library/05_shared/SG1_review_and_closure.md",
+      "bytes": 15287,
+      "sha256": "f49599458e965a75536e562b405ab0d190dca8d8378d6cdbbde20005d164be8e"
+    },
+    {
+      "file": "Part_B_Learning_Library/05_shared/sourcing_policy.md",
+      "bytes": 14609,
+      "sha256": "6bd5364940f1594f2f381b847320377183185f2131467aa341b8aab7f8c8a3e0"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/annex_closure_calendar_r4.csv",
+      "bytes": 637,
+      "sha256": "0a862e39edcb3af06f17981edd50144f1bbba8c4b893864add17379e67939fd2"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/cash_terms_inputs.csv",
+      "bytes": 520,
+      "sha256": "cf1fa5e19bd7954db97aa19914fefb2022b6e8f3974a04d2fd9b03915312fd44"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/data_dictionary.md",
+      "bytes": 6992,
+      "sha256": "6d151d2398aa22909bcca3aed0473a43bb9ef559b70b3754e03d6877ef4f1557"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/fx_assumptions.csv",
+      "bytes": 276,
+      "sha256": "21cb21b1e1b63c30c5aad15af93bd10bea788942961033d887b1fb68c3b2f98a"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/g2_goods_offer_inputs.csv",
+      "bytes": 1289,
+      "sha256": "1cf9fd4fed5433f22ca7cf244b9b3f724895070ae2576a9384122a0d43abe903"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/g2_reassessment_goods_offer_inputs.csv",
+      "bytes": 1401,
+      "sha256": "af6a2eaf0b1f2f85c78950cb34cd64cfdd583733c516ddc56785f3cffa2ceec7"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/g2_reassessment_services_offer_inputs.csv",
+      "bytes": 1163,
+      "sha256": "80be29cf2d834051bbb2415da2bf78acc564c0eb6d778f2adc20c88027cb35a5"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/g2_reassessment_tco_assumptions.csv",
+      "bytes": 4398,
+      "sha256": "c166a63fde333acb2cc987b42326848f1184f2079a934b6257da7dd86835907d"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/g2_services_offer_inputs.csv",
+      "bytes": 1087,
+      "sha256": "9b509d8b28b027c3cc57fe44f4ce5565c284f013168117e4cc3c4cffb47d712a"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/g2_tco_assumptions.csv",
+      "bytes": 4151,
+      "sha256": "8a429878fb940f122a9d280d02123321a9460cec4ba195ca800dbc8c6747d5d4"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/goods_estimate_ranges.csv",
+      "bytes": 4923,
+      "sha256": "fe4cc1060ecab690f807ca5c473004db1b7e9ed0a3142bed0f65e1410145cf82"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/goods_price_breakdown.csv",
+      "bytes": 613,
+      "sha256": "25f436b8fcf7a5bc1493bd3c9080461fbc6e7081d53634c7fc5f2499ef5814ae"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/goods_tco_inputs.csv",
+      "bytes": 3746,
+      "sha256": "748384cf05a517663fa31a6144b93ffbe24cf9e014c6d61ce6edbf0fc046f283"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/model/benefits_baseline_model.csv",
+      "bytes": 1982,
+      "sha256": "68d66e9f98e7a7b040db66f289459f3e173f02a9e501faf1906b72c56404025e"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/model/goods_acquisition_cash_baseline.csv",
+      "bytes": 978,
+      "sha256": "199c4685b58b0b38ba06f79bd144c1aba5091cb393f894957bd50c700aabbbc2"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/model/goods_acquisition_cash_schedule.csv",
+      "bytes": 1988,
+      "sha256": "315ebc6cd15456bfa7fba306013e3f865d86783b0d2a7b2f19e7e19ba7b7e362"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/model/goods_project_cash_forecast.csv",
+      "bytes": 2384,
+      "sha256": "b1d35a29a3ffeb6c91525f0666c6fe47cbdf521da739b54db6e499985dcceb36"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/model/goods_sensitivity_expected_results.csv",
+      "bytes": 8126,
+      "sha256": "dd9678eb496398b11d1f9d4935e2b6f33e77e39cea70f1b56600115f1118954a"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/model/goods_tco_expected_results.csv",
+      "bytes": 1211,
+      "sha256": "14f4f2741824f2692404342adb2bd853bb612979492778b333c265c0c34f69a6"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/model/spend_controls.csv",
+      "bytes": 381,
+      "sha256": "a01237c86e81d6821a69e222c90bda53d555d8a6dfe99ede118868836e4aa583"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/model/spend_correction_log_model.csv",
+      "bytes": 44499,
+      "sha256": "b2a21d0cce6bf1466130fe6727a9b8966265fd78fac3da69dba1a34a9ba17186"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/model/spend_dispositions_model.csv",
+      "bytes": 23471,
+      "sha256": "77f04a53c646849618e3cfa67e3a65625286e77f737149e97fa0b7f5cb0dbfa6"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/model/spend_summary_model.csv",
+      "bytes": 4256,
+      "sha256": "4f93682976be76cbe0ff82005a87d23953647a34de781b539f66011029e710da"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/r4_candidate_register.csv",
+      "bytes": 1797,
+      "sha256": "7075090dfdf648ebc0f327c893677306ea10e1f20a6c74e8d4e19e02d13a5145"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/r4_capacity_inputs.csv",
+      "bytes": 2238,
+      "sha256": "c7a9047ac9b3545ed9d6a627ee3b92aa428cbdca281836963bc5dba3244eb821"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/r4_financial_extracts.csv",
+      "bytes": 4058,
+      "sha256": "b46b7311db394867146af8f5648250087159b3701c94980730c0e08ffba3a192"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/r4_service_unit_metadata.csv",
+      "bytes": 793,
+      "sha256": "894504bbc03d922dc86065ae60945e22b44ddd6ee9b9c0a0c47d9e11beaa1ac9"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/r5_goods_offer_inputs.csv",
+      "bytes": 1127,
+      "sha256": "6c9b3e381cf1612652be13f6d93d8ef74a94a2c5e815faf0a0cf30240786799d"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/r5_services_offer_inputs.csv",
+      "bytes": 1121,
+      "sha256": "7a9cef7c73140fa399677d534b80d586c6027c6d979e75e4defe2438c4bb87ac"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/r5_tco_assumptions.csv",
+      "bytes": 4650,
+      "sha256": "ba46f6ecdaba71d864de06890b5e192dd7b2f184d2c8f752209944b67279a13e"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/source_records/benefits_evidence.csv",
+      "bytes": 1517,
+      "sha256": "c6ba9e9bd1dc7336c062db62a5635123874c48c5313d7deeeaa2ae0bac4832cc"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/source_records/category_map.csv",
+      "bytes": 614,
+      "sha256": "c4fbb952c4d1fcf556765e518c70ecd94da3877077142c1db1f5483a33539890"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/source_records/import_events.csv",
+      "bytes": 8393,
+      "sha256": "db48d7e38f8a7887a3592a46a47aa26f242c135ce795891e83be12eefe9d6223"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/source_records/invoice_extracts.csv",
+      "bytes": 17975,
+      "sha256": "84df3fe4888067558c497d7a4e2b424535e16a0885881abc7d71d9ef4a8900ef"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/source_records/raw_source_control_totals.csv",
+      "bytes": 313,
+      "sha256": "dfb50f0e5f17b852df67ede7263ca732c7f7766f3ca21f3c55c55abda04e14f9"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/source_records/supplier_alias_map.csv",
+      "bytes": 3680,
+      "sha256": "361ad37ab625839bd2e8467eb1b6e6973663c813cf80d4f369becd915e51fbcb"
+    },
+    {
+      "file": "Part_B_Learning_Library/06_datasets/spend_raw_100.csv",
+      "bytes": 19694,
+      "sha256": "55ce782c15dfe6d1cae1671f1645d49c15a4483295359187d1e91975cc28ef81"
+    },
+    {
+      "file": "Part_B_Learning_Library/07_workbooks/README.md",
+      "bytes": 3462,
+      "sha256": "20ba18eb45e15b72c10fd7d683860716f406c533d60a47d2093c40acd2a88abd"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/model/T01_spend_controls_example.md",
+      "bytes": 5006,
+      "sha256": "621bf81877c406021ef356ca6443aeb9692422ed656b8456d17756d179ecab7f"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/model/T02_cost_TCO_sensitivity_example.md",
+      "bytes": 5758,
+      "sha256": "e1d63569cb53777f2ef6b2f7c82ffa564cf5f3800d6da63f58d58aa23cdfd5fd"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/model/T03_benefits_baseline_example.md",
+      "bytes": 4340,
+      "sha256": "6e5f0a4df619a7f6c73db178bfc7ee45be4851e9cdacba198b16ea6fe0d21093"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/model/T04_market_review_example.md",
+      "bytes": 9229,
+      "sha256": "c0209cb20f3926b76ef9c80cada44ab99e147142b95c7862c138094d24cc88ac"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/model/T05_due_diligence_example.md",
+      "bytes": 9248,
+      "sha256": "f53ed595ebcceb52cb3b177d992729a62596927f3ad9a281494e50571c3a29dd"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/model/T06_sourcing_controls_example.md",
+      "bytes": 13024,
+      "sha256": "598ca6bf3ebc675e1dcbd5a1bcc453839daea79a84566f530d3191bdf3c86206"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/model/T07_sourcing_plan_example.md",
+      "bytes": 13188,
+      "sha256": "0a53da4b093536776759c2dad4b4aedd7f5757b2d39e7612f3747c11dd747672"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/model/T08_rfx_and_response_example.md",
+      "bytes": 9484,
+      "sha256": "051bb89e403da706110bbf9a6fcfe98f13e3129bc5edc5bc1e3da3bbe4a7dce6"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/model/T09_evaluation_and_moderation_example.md",
+      "bytes": 13588,
+      "sha256": "7a1e6e1572c9228d10761e87ed471daf2c380c5aedffff3945ace96de7243fdc"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/model/T10_recommendation_and_handover_example.md",
+      "bytes": 13373,
+      "sha256": "46e7c841600103e5c65380b77224ca3fcf9a0d97bf3b70df67b1ce9d3f9a1b1b"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/T01_spend_controls.md",
+      "bytes": 4955,
+      "sha256": "fcf9778e5bc64ece32c78688d22e8857af27e3a5fd632817019be5c8d9838718"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/T02_cost_TCO_sensitivity.md",
+      "bytes": 6009,
+      "sha256": "250d6ecab928561617b7bc0f0c8ab3587e4a6c7a18f577b619bac884edae72ac"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/T03_benefits_baseline.md",
+      "bytes": 4660,
+      "sha256": "ffbe06a24c0779f9c43e8b041c9f2126e035530fd7f2d3a00ebdba00e932f531"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/T04_market_review.md",
+      "bytes": 4755,
+      "sha256": "f4b9f0d284fdc2ad6583c3d05c9a9c56c620e9d8b93b5cbe249b4207202ca8dc"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/T05_due_diligence.md",
+      "bytes": 5872,
+      "sha256": "3a5c3a8b8334dc794d1c3d399fc244a8c6684faafc38c8fbafee543f3deb4b8b"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/T06_sourcing_controls.md",
+      "bytes": 5187,
+      "sha256": "ab9ce3b44adb63672307af209a0482ffd321c80da7df088c27ed554b5668f84a"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/T07_sourcing_plan.md",
+      "bytes": 5274,
+      "sha256": "67569e8914af60bb2157122c7a07e1aad4ffb0f68c962c1fdfc8fe8bb8075b4b"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/T08_rfx_and_response.md",
+      "bytes": 6548,
+      "sha256": "aa9c838dfc920472bdf9be56a2e510738f6be22e40bce676f40f40d4f08ecafd"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/T09_evaluation_and_moderation.md",
+      "bytes": 5753,
+      "sha256": "87a7cbc96d40a79647bf7b7b0cbbd4e9c47d94daaec481e1ccf81403bc08b4a8"
+    },
+    {
+      "file": "Part_B_Learning_Library/08_templates/T10_recommendation_and_handover.md",
+      "bytes": 4770,
+      "sha256": "5b75857f36bb9e7cd2ad5985b2b8fc866522e6791fab856b15d34ee76139255c"
+    },
+    {
+      "file": "Part_B_Learning_Library/09_quality/assumptions_and_changes.md",
+      "bytes": 10207,
+      "sha256": "77b9cba0a0bc46f73962cc1aeacf256e763941687e00d930bdbd30d3229a2566"
+    },
+    {
+      "file": "Part_B_Learning_Library/09_quality/file_manifest.csv",
+      "bytes": 19036,
+      "sha256": "008cedb5e95f4ca956b0d25f6365be8b55b37b7ff9c608494763148d07a10800"
+    },
+    {
+      "file": "Part_B_Learning_Library/09_quality/final_coverage_audit.md",
+      "bytes": 4434,
+      "sha256": "218d5c33281d7e5877c1f0a4b8aeb58f8e3e1b16152cf35e126f2e4bba8ee34f"
+    },
+    {
+      "file": "Part_B_Learning_Library/09_quality/G2_acceptance.md",
+      "bytes": 2263,
+      "sha256": "ecf687620cbadcd4d00a1d3173a5122954198ce8cecca5eb7fa35505aa566c3f"
+    },
+    {
+      "file": "Part_B_Learning_Library/09_quality/progress_tracker.md",
+      "bytes": 11969,
+      "sha256": "7a29b143258aa1d26e43bd1f70a0105e74060166421679e052d692c4c80c09bb"
+    },
+    {
+      "file": "Part_B_Learning_Library/09_quality/quality_report.md",
+      "bytes": 7006,
+      "sha256": "b1747f1af33637f9ab763097cde44d666d4fc5c55e90b455881081c49368c266"
+    },
+    {
+      "file": "Part_B_Learning_Library/09_quality/R3_acceptance.md",
+      "bytes": 2554,
+      "sha256": "6478c0f64e0f4ebb1e331d7cc05db403d7225fdcd0b078e3c4e009467dae9e10"
+    },
+    {
+      "file": "Part_B_Learning_Library/09_quality/R4_acceptance.md",
+      "bytes": 2539,
+      "sha256": "d5cadf20f4dd23999efe8a9cee01b86feae8f6cf7b76b795a81aa119b571177d"
+    },
+    {
+      "file": "Part_B_Learning_Library/09_quality/R5_practice_acceptance.md",
+      "bytes": 1789,
+      "sha256": "6bd8ec37b41265c0b159595d1bc717541ab77afc17e82c8a2ef85e46f9175187"
+    },
+    {
+      "file": "Part_B_Learning_Library/09_quality/source_register.csv",
+      "bytes": 60232,
+      "sha256": "d0da34fe543dbcdbe4a23e7cfdfa28d12783f35809d5beeb546e72233506a23c"
+    },
+    {
+      "file": "Part_B_Learning_Library/09_quality/source_register.md",
+      "bytes": 71898,
+      "sha256": "2988e964b8a1c55eb1ea997b78b4c16914159a303a3420623c5791030a5cf8d4"
+    },
+    {
+      "file": "Part_B_Learning_Library/09_quality/supplementary_source_checks.md",
+      "bytes": 2985,
+      "sha256": "93fc8163c63938309a8cb9de37bb753990f5504d62b6b6cdd6e27efcdee8fa37"
+    },
+    {
+      "file": "Part_B_Learning_Library/file_index.md",
+      "bytes": 22531,
+      "sha256": "9e02fbb9e8aa84b11bc03390268e6b74d5b199d27f5ea49cc489e0efaae738ba"
+    },
+    {
+      "file": "Part_B_Learning_Library/README.md",
+      "bytes": 2539,
+      "sha256": "1dc5d73c88cbf3ccbd2aae8399955c9d3198fa9847e891f56442fcc39b970730"
+    },
+    {
+      "file": "Procurement_Roadmap_V2_Mindmap.pdf",
+      "bytes": 119148,
+      "sha256": "23a644af428d54810e0ade1bba2debaa493a31488e685138342bfe3d12e19257"
+    }
+  ]
+}

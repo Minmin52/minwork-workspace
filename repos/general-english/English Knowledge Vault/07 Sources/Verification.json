@@ -1,0 +1,377 @@
+{
+  "review_date": "2026-11-24",
+  "project_sources_visible": 18,
+  "project_markdown": 4,
+  "project_md_hash_matches": 4,
+  "originals_inventory": 478,
+  "original_source_hashes_rechecked": 147,
+  "graphify": {
+    "nodes": 103,
+    "edges": 1049,
+    "communities": 6,
+    "provenance": "exact Obsidian wikilinks with source line",
+    "inferred_edges": 0,
+    "cli_spot_check": {
+      "path": "Future Forms -> L23 Making Arrangements (1 hop)",
+      "explain": "For and Since (15 connections with line evidence)"
+    },
+    "html_bytes": 320401,
+    "html_inline_scripts_syntax_checked": 3,
+    "html_renderer": "vis-network 9.1.6 via CDN",
+    "html_browser_render": "unverified; Edge headless produced no DOM for inspection"
+  },
+  "listening_current_checks": 10,
+  "playback": "unverified",
+  "exact_recording_durations": "unverified",
+  "learner_results": "unassessed",
+  "remote_drive_sync": "unverified",
+  "evidence_files": {
+    "assets": {
+      "Materials/Month 1/L01 - Student.pdf": {
+        "source": "Tempo 2/Month 01/1. Student Versions/1. GeneralEnglish_SentenceFoundationDiagnostic.pdf",
+        "sha256": "92993a3a515f95bcb7e4a36bef38e5818d49c30096fa8ba8cceb47e301cf8b0e",
+        "bytes": 137281,
+        "role": "lesson-student"
+      },
+      "Materials/Month 1/L02 - Student.docx": {
+        "source": "Tempo 2/Month 01/1. Student Versions/2. GeneralEnglish_NounsArticlesQuantifiers.docx",
+        "sha256": "54ea6c1664e30b40f3b1a890ae1074a903e9221f2c3c55d76bae7f85e20c6f1c",
+        "bytes": 67144,
+        "role": "lesson-student"
+      },
+      "Materials/Month 1/L03 - Student.pdf": {
+        "source": "Tempo 2/Month 01/1. Student Versions/3 .GeneralEnglish_VocabularyIPA_POS_PresentContinuous.pdf",
+        "sha256": "3a5c25c140bc03abbefbb356de8fcd2115fe69efb55646f6552d3b33531ee8b4",
+        "bytes": 173597,
+        "role": "lesson-student"
+      },
+      "Materials/Month 1/L04 - Student.pdf": {
+        "source": "Tempo 2/Month 01/1. Student Versions/4. GeneralEnglish_PresentSimple_DailyRoutines.pdf",
+        "sha256": "6ace86fbc12a7fbef52430d34e5154300a790d6f518ed66e3ef022ce38ee5637",
+        "bytes": 128636,
+        "role": "lesson-student"
+      },
+      "Materials/Month 1/L05 - Student.pdf": {
+        "source": "Tempo 2/Month 01/1. Student Versions/5. GeneralEnglish_HabitOrNow.pdf",
+        "sha256": "665227c5e689bd6def29b3b9790bf2d92e13641e733aa6e08c135cffb0bea8f3",
+        "bytes": 177907,
+        "role": "lesson-student"
+      },
+      "Materials/Month 1/L06 - Student.pdf": {
+        "source": "Tempo 2/Month 01/1. Student Versions/6. GeneralEnglish_PastEventsAndSequencing.pdf",
+        "sha256": "75008bf7e2c462a53a5f5eb43a5b3d20571317e21f7c18a6cb70321deb66776f",
+        "bytes": 205624,
+        "role": "lesson-student"
+      },
+      "Materials/Month 1/L07 - Student.pdf": {
+        "source": "Tempo 2/Month 01/1. Student Versions/7. GeneralEnglish_LifeExperiencesAndFinishedDetails.pdf",
+        "sha256": "03b2c8bfeb4132315fe1ab85e828ed85810e071996122026ebcf523c1b02070c",
+        "bytes": 202031,
+        "role": "lesson-student"
+      },
+      "Materials/Month 1/L08 - Student.pdf": {
+        "source": "Tempo 2/Month 01/1. Student Versions/8. GeneralEnglish_FutureSimpleAndTensePractice.pdf",
+        "sha256": "ba1580620621fe83a9eb45041a02c1a9fde3307ea9cdbd940a5b71833391c4dc",
+        "bytes": 205041,
+        "role": "lesson-student"
+      },
+      "Materials/Month 1/L09 - Student.pdf": {
+        "source": "Tempo 2/Month 01/1. Student Versions/9. GeneralEnglish_RecentActionsAndFuturePlans.pdf",
+        "sha256": "a98e47e338b4bb4415f1e85a0fdcf3af7bb5c4ddf591792a6d7fa345ff86a0c3",
+        "bytes": 217825,
+        "role": "lesson-student"
+      },
+      "Materials/Month 1/L10 - Student.pdf": {
+        "source": "Tempo 2/Month 02/1. Student Versions/10. GeneralEnglish_ComprehensiveFoundationTest_Student_v1.pdf",
+        "sha256": "e0af20843dac7f0a1f55a9eddc8fb0f587da18666156f7ad7fc5f350e38d6911",
+        "bytes": 231259,
+        "role": "lesson-student"
+      },
+      "Materials/Month 2/L11 - Student.pdf": {
+        "source": "Tempo 2/Month 02/1. Student Versions/11. GeneralEnglish_QuestionsAndMemberInterview.pdf",
+        "sha256": "e34f262eff902bd13b8fb2430031a39966aed0715dfd44704dd5cb4dce1c63a0",
+        "bytes": 177782,
+        "role": "lesson-student"
+      },
+      "Materials/Month 2/L12 - Student.pdf": {
+        "source": "Tempo 2/Month 02/1. Student Versions/12. GeneralEnglish_RoomDescriptionsAndFindingObjects.pdf",
+        "sha256": "c8bdf842f3a890df9bd42dabeec955beb79f58e12a938d035f70f1222bcd39b1",
+        "bytes": 288207,
+        "role": "lesson-student"
+      },
+      "Materials/Month 2/L13 - Student.pdf": {
+        "source": "Tempo 2/Month 02/1. Student Versions/13. GeneralEnglish_ReturningMisplacedItems.pdf",
+        "sha256": "0da81cf063cf12cc6759066194b8913fddfc9496a97f5798726dd329e439c508",
+        "bytes": 212609,
+        "role": "lesson-student"
+      },
+      "Materials/Month 2/L14 - Student.pdf": {
+        "source": "Tempo 2/Month 02/1. Student Versions/14. GeneralEnglish_AskingAboutServices.pdf",
+        "sha256": "44651de466bac0d9381ffb9b6056c821255a4aee6c20adae7e8810c35cb3c131",
+        "bytes": 227973,
+        "role": "lesson-student"
+      },
+      "Materials/Month 2/L15 - Student.pdf": {
+        "source": "Tempo 2/Month 02/1. Student Versions/15. GeneralEnglish_ComparingOptionsAndChoices.pdf",
+        "sha256": "4325515dfe22cccb58954c0da09c7f8058b2a8f0decf425ded7fa9c960dec188",
+        "bytes": 227733,
+        "role": "lesson-student"
+      },
+      "Materials/Month 2/L16 - Student.pdf": {
+        "source": "Tempo 2/Month 02/1. Student Versions/16. GeneralEnglish_ResolvingAServiceProblem.pdf",
+        "sha256": "adf3c8a3efc03736a9210810a10a631b747e5dd2e96f77b8dd91c8f16dda2347",
+        "bytes": 232951,
+        "role": "lesson-student"
+      },
+      "Materials/Month 2/L17 - Student.pdf": {
+        "source": "Tempo 2/Month 02/1. Student Versions/17. GeneralEnglish_ExplainingWhatHappened.pdf",
+        "sha256": "d8ce5ad85f336734396a8bd83fe424faa885d58a252a3a82901a37d0c54604be",
+        "bytes": 219480,
+        "role": "lesson-student"
+      },
+      "Materials/Month 2/L18 - Student.pdf": {
+        "source": "Tempo 2/Month 02/1. Student Versions/18. GeneralEnglish_GivingPracticalAdvice.pdf",
+        "sha256": "92c932acf464e5cac7ce6bf5e096e7dc2a9f042535d3e6008a756ba07c1935f1",
+        "bytes": 243921,
+        "role": "lesson-student"
+      },
+      "Materials/Month 2/L19 - Student.pdf": {
+        "source": "Tempo 2/Month 02/1. Student Versions/19. GeneralEnglish_MakingAndAdjustingPlans.pdf",
+        "sha256": "ebe7c90def702e6d53e8f2585ea85285db92945c0fae696c45406a44e7981889",
+        "bytes": 267217,
+        "role": "lesson-student"
+      },
+      "Materials/Month 3/L21 - Student.pdf": {
+        "source": "Tempo 2/Month 03/02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L01_GettingAround_Student_v1.pdf",
+        "sha256": "cd162681d16e8dcdce1e2fbed8e0dc6bea27ce49c80fdc9694adaf5d843b47fd",
+        "bytes": 144113,
+        "role": "lesson-student"
+      },
+      "Materials/Month 3/L22 - Student.pdf": {
+        "source": "Tempo 2/Month 03/02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L02_ChoosingPlaces_Student_v1.pdf",
+        "sha256": "3b340fa858861632f7addba3de8d1aa78fd8b00437ebbe170aea41cb5ec2bb2c",
+        "bytes": 143772,
+        "role": "lesson-student"
+      },
+      "Materials/Month 3/L23 - Student.pdf": {
+        "source": "Tempo 2/Month 03/02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L03_MakingArrangements_Student_v1.pdf",
+        "sha256": "9669bffbb1157db6b30ab1e82b1076e1089bdd16e39e89a4ddb8af0c533fa7f0",
+        "bytes": 143936,
+        "role": "lesson-student"
+      },
+      "Materials/Month 3/L24 - Student.pdf": {
+        "source": "Tempo 2/Month 03/02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L04_UnexpectedEvents_Student_v1.pdf",
+        "sha256": "036fa06e33fe290451895c23a5071f90d5d3c899380ca692d0aefa822427fb1b",
+        "bytes": 143705,
+        "role": "lesson-student"
+      },
+      "Materials/Month 3/L25 - Student.pdf": {
+        "source": "Tempo 2/Month 03/02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L05_EverydayProblems_Student_v1.pdf",
+        "sha256": "f63fe558b0d8bf625d10a75165c598537711d338a19fb2f67a7554b05d947c0d",
+        "bytes": 130670,
+        "role": "lesson-student"
+      },
+      "Materials/Month 3/L26 - Student.pdf": {
+        "source": "Tempo 2/Month 03/02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L06_LifeUpToNow_Student_v1.pdf",
+        "sha256": "8b604386af5e7c446c80937b73bbce431b1dc3fe9597246398d913d38880f002",
+        "bytes": 131707,
+        "role": "lesson-student"
+      },
+      "Materials/Month 3/L27 - Student.pdf": {
+        "source": "Tempo 2/Month 03/02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L07_BackupPlans_Student_v1.pdf",
+        "sha256": "0df46604a443b90dca3d039df13ec49d3cbc2b89d107cd20ae02635fed7486ea",
+        "bytes": 131468,
+        "role": "lesson-student"
+      },
+      "Materials/Month 3/L28 - Student.pdf": {
+        "source": "Tempo 2/Month 03/02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L08_PlanningAVisit_Student_v1.pdf",
+        "sha256": "e8e20ff7291189e6a6cd8f3f5154df736831e6645493b627bc133c3e28bb68ad",
+        "bytes": 130596,
+        "role": "lesson-student"
+      },
+      "Materials/Month 3/L29 - Student.pdf": {
+        "source": "Tempo 2/Month 03/02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L09_IndependentReview_Student_v1.pdf",
+        "sha256": "76e191a3ce223b9e33acfdc83d1d3915c9c67f3a1195cab0323c56e86be81877",
+        "bytes": 132116,
+        "role": "lesson-student"
+      },
+      "Materials/Month 3/L30 - Student.pdf": {
+        "source": "Tempo 2/Month 03/02 Student Lessons/261021_GeneralEnglish_A1-A2_M03_L10_CumulativeTest_Student_v1.pdf",
+        "sha256": "e0a042ba0ec88fbd3b3a240c18a604fe506ac242d3e58495ad9f59fead55ec07",
+        "bytes": 134618,
+        "role": "lesson-student"
+      },
+      "Materials/Month 2/Vocabulary Pack 1.pdf": {
+        "source": "Tempo 2/Month 02/3. Vocab Packs/11. GeneralEnglish_A1-A2_VocabularyPack01_PeoplePlacesActivities_v1.pdf",
+        "sha256": "77fee61d2aa2c1ca430ed7b7b66309146a1be8aeb2e0c437632f707e7db0c9a0",
+        "bytes": 158472,
+        "role": "vocabulary-pack"
+      },
+      "Materials/Month 2/Vocabulary Pack 2.pdf": {
+        "source": "Tempo 2/Month 02/3. Vocab Packs/14. GeneralEnglish_A1-A2_VocabularyPack02_ServicesRequestsChoices_v1.pdf",
+        "sha256": "a51d1b0975cb3d7e6a6ef0102a011e326ef18edf07e69fc7adcc5e54d60111a7",
+        "bytes": 156482,
+        "role": "vocabulary-pack"
+      },
+      "Materials/Month 2/Vocabulary Pack 3.pdf": {
+        "source": "Tempo 2/Month 02/3. Vocab Packs/16. GeneralEnglish_A1-A2_VocabularyPack03_EventsProblemsAdvice_v1.pdf",
+        "sha256": "cfd877c0e447ec08623b7647844d961655dd83949400e26372c02641ed4fecdb",
+        "bytes": 157615,
+        "role": "vocabulary-pack"
+      },
+      "Materials/Month 2/Vocabulary Pack 4.pdf": {
+        "source": "Tempo 2/Month 02/3. Vocab Packs/19. GeneralEnglish_A1-A2_VocabularyPack04_PlansArrangements_v1.pdf",
+        "sha256": "76ccc14a232ea55babc3671ee848971d52d8e7f9e460123198add9c6b744ec27",
+        "bytes": 154705,
+        "role": "vocabulary-pack"
+      },
+      "Materials/Month 3/Vocabulary Pack 1.pdf": {
+        "source": "Tempo 2/Month 03/03 Vocabulary Packs/261021_GeneralEnglish_A1-A2_M03_W01_Vocabulary_Student_v1.pdf",
+        "sha256": "246a22ea32078744e88d4cbd6e52a982e0e72c2122db5199b4cc127a63e27e85",
+        "bytes": 168975,
+        "role": "vocabulary-pack"
+      },
+      "Materials/Month 3/Vocabulary Pack 2.pdf": {
+        "source": "Tempo 2/Month 03/03 Vocabulary Packs/261021_GeneralEnglish_A1-A2_M03_W02_Vocabulary_Student_v1.pdf",
+        "sha256": "da330a631afb6fbc3037edec31b7cec6133675d7f5668d6259715496172dbc78",
+        "bytes": 160226,
+        "role": "vocabulary-pack"
+      },
+      "Materials/Month 3/Vocabulary Pack 3.pdf": {
+        "source": "Tempo 2/Month 03/03 Vocabulary Packs/261021_GeneralEnglish_A1-A2_M03_W03_Vocabulary_Student_v1.pdf",
+        "sha256": "7228d87ae50f7646d65cf7d5ab37c42aa4673c7348760e803e6f2f6cbcb4d815",
+        "bytes": 165196,
+        "role": "vocabulary-pack"
+      },
+      "Materials/Month 3/Vocabulary Pack 4.pdf": {
+        "source": "Tempo 2/Month 03/03 Vocabulary Packs/261021_GeneralEnglish_A1-A2_M03_W04_Vocabulary_Student_v1.pdf",
+        "sha256": "8e7dc35a61a40efd1f75568f29d2349bfba5be84bc0309b58ab1d4629dd73801",
+        "bytes": 162909,
+        "role": "vocabulary-pack"
+      },
+      "Materials/Reviewers/Grammar Reviewer.xlsx": {
+        "source": "Grammar Reviewer.xlsx",
+        "sha256": "30ab6dd352fc7653ae1b11feab55db9665a15c26ee03bd2165224c94d842b85f",
+        "bytes": 21044,
+        "role": "reviewer"
+      },
+      "Materials/Reviewers/E07. Grammar Reviewer.xlsx": {
+        "source": "E07. Grammar Reviewer.xlsx",
+        "sha256": "d91aab58eb92193816ec10fd2d022904b2756a912a767c7076c9259881c0125a",
+        "bytes": 19232,
+        "role": "reviewer"
+      },
+      "Materials/Month 1/1st Month_Tempo2_General.pdf": {
+        "source": "Tempo 2/Month 01/1st Month_Tempo2_General.pdf",
+        "sha256": "7e75ec634d3fe467754694a3101512e8a3c98f6ba83c5892558f806fafe303e2",
+        "bytes": 150383,
+        "role": "roadmap"
+      },
+      "Materials/Month 1/1st Month_Tempo2_Excel Visual.pdf": {
+        "source": "Tempo 2/Month 01/1st Month_Tempo2_Excel Visual.pdf",
+        "sha256": "ce310d71543c576dbf4bbfe84431ab2066750c19b9443145b368895c15bf772a",
+        "bytes": 65074,
+        "role": "roadmap"
+      },
+      "Materials/Month 2/2nd Month_Tempo2_Excel Visual.pdf": {
+        "source": "Tempo 2/Month 02/2nd Month_Tempo2_Excel Visual.pdf",
+        "sha256": "c767f52cae866fcdc5f0f8068577d74ccfdd797d04b5a5fd4d56225efec2cb47",
+        "bytes": 231829,
+        "role": "roadmap"
+      },
+      "Materials/Month 2/Month02_RoadmapVisual_v1.xlsx": {
+        "source": "Tempo 2/Month 02/Month02_RoadmapVisual_v1.xlsx",
+        "sha256": "4dd53983a72aa7192076f17a01810f12f003727e7f3467bc533137789b0171c4",
+        "bytes": 15913,
+        "role": "roadmap"
+      },
+      "Materials/Month 3/261021_GeneralEnglish_A1-A2_M03_RoadmapDetailed_v1.pdf": {
+        "source": "Tempo 2/Month 03/01 Roadmap/261021_GeneralEnglish_A1-A2_M03_RoadmapDetailed_v1.pdf",
+        "sha256": "901e78955630c32283795f35c79e21eb4af760aab1883e037f128a7166c689d6",
+        "bytes": 175249,
+        "role": "roadmap"
+      },
+      "Materials/Month 3/261021_GeneralEnglish_A1-A2_M03_RoadmapVisual_v1.pdf": {
+        "source": "Tempo 2/Month 03/01 Roadmap/261021_GeneralEnglish_A1-A2_M03_RoadmapVisual_v1.pdf",
+        "sha256": "8fe50e4d94e5056e63778eacc62b8c0c0e3311a0c46534ce2cd1e4b0b38a6979",
+        "bytes": 124884,
+        "role": "roadmap"
+      },
+      "Materials/Month 1/Project Curriculum Mindmap.docx": {
+        "project_source": "260922_GeneralEnglish_A1-A2_CurriculumMindmap_9Lessons_v1.docx",
+        "sha256": "e7ae9174a4b0eecfe3bf33f30211b3f19a065bdc12277786d19e802b05b23407",
+        "bytes": 46986,
+        "role": "roadmap"
+      }
+    },
+    "project": {
+      "260920_EnglishGeneral_SourceRegistry_v1.md": {
+        "sha256": "db70b4940d71a916eeb76a5187c7a90c16ba1ba80b70a7b73e34bfcf5e4a9a0e",
+        "drive_mirror": "Tempo 2/Resources/EnglishGeneral_SourceRegistry.md",
+        "drive_same_hash": true
+      },
+      "MasterIELTS_AIWorkflow_FullInstruction.md": {
+        "sha256": "1674d76b249b34aabcd40151dc6cf7f9ab9136fe968a262877720e3f0785ae92",
+        "drive_mirror": "Tempo 2/Resources/MasterIELTS_AIWorkflow_FullInstruction.md",
+        "drive_same_hash": true
+      },
+      "StructuredThinking_TBLT_Methods.md": {
+        "sha256": "ddd2ea77bbe028b267134fc0b4236ca4b98e244f003496b2b4123f5c3e03ffbb",
+        "drive_mirror": "Tempo 2/Resources/StructuredThinking_TBLT_Methods.md",
+        "drive_same_hash": true
+      },
+      "Student_Error_Log_Template.md": {
+        "sha256": "89e31c5711cc0a9a3b009c82a60fbed69a8beb02929be91ef293625b60c368e1",
+        "drive_mirror": "Tempo 2/Resources/Student_Error_Log_Template.md",
+        "drive_same_hash": true
+      },
+      "260922_GeneralEnglish_A1-A2_CurriculumMindmap_9Lessons_v1.docx": {
+        "sha256": "e7ae9174a4b0eecfe3bf33f30211b3f19a065bdc12277786d19e802b05b23407"
+      }
+    }
+  },
+  "markdown_notes": 103,
+  "note_kinds": {
+    "lesson": 30,
+    "grammar": 26,
+    "skill": 4,
+    "pronunciation": 4,
+    "vocabulary": 8,
+    "practice": 6,
+    "home": 1,
+    "map": 6,
+    "guide": 4,
+    "source": 9,
+    "instructor": 2,
+    "module": 3
+  },
+  "wikilinks": 1110,
+  "unresolved_links": 0,
+  "lesson_entries": 30,
+  "student_materials": 29,
+  "vault_asset_snapshots": 46,
+  "original_file_links": 87,
+  "web_urls": 67,
+  "web_pages_and_pdfs_read": 57,
+  "web_publisher_index_checks": 10,
+  "canvas_nodes": 12,
+  "canvas_edges": 11,
+  "base_views": 5,
+  "delivery_readback": "passed, including vault asset and project source hashes after Desktop check",
+  "obsidian_desktop": {
+    "version": "1.15.1",
+    "registered": true,
+    "opened_note": "Start Here.md",
+    "unresolved_links": 0,
+    "base_rows": {
+      "All lessons": 30,
+      "Month 1": 10,
+      "Month 2": 10,
+      "Month 3": 10,
+      "Checkpoints": 3
+    },
+    "canvas_nodes": 12,
+    "canvas_edges": 11,
+    "listed_markdown_including_graph_report": 104
+  }
+}

@@ -1,0 +1,223 @@
+node_id,record_id,title,path,case_id,source_id,source_version,source_location
+s_l01,S-L01,"S-L01 · L01 - Units, packs, ratios, and percentages",40_Sources/S-L01.md,,S-L01,1.0,L1-L1
+s_l02,S-L02,S-L02 · L02 - Comparable quotations and changing assumptions,40_Sources/S-L02.md,,S-L02,1.0,L1-L1
+s_l03,S-L03,"S-L03 · L03 - Cost, profit, cash flow, and working capital",40_Sources/S-L03.md,,S-L03,1.0,L1-L1
+s_l04,S-L04,S-L04 · L04 - Clean data and check spreadsheet analysis,40_Sources/S-L04.md,,S-L04,1.0,L1-L1
+s_l05,S-L05,S-L05 · L05 - The procurement lifecycle and process map,40_Sources/S-L05.md,,S-L05,1.0,L1-L1
+s_l06,S-L06,"S-L06 · L06 - Responsibilities, authority and control design",40_Sources/S-L06.md,,S-L06,1.0,L1-L1
+s_l07,S-L07,S-L07 · L07 - From approved request to framework purchase order,40_Sources/S-L07.md,,S-L07,1.0,L1-L1
+s_l08,S-L08,"S-L08 · L08 - Goods receipt, service acceptance and invoice review",40_Sources/S-L08.md,,S-L08,1.0,L1-L1
+s_l09,S-L09,"S-L09 · L09 - Ethics, confidentiality and payment-detail changes",40_Sources/S-L09.md,,S-L09,1.0,L1-L1
+s_l10,S-L10,S-L10 · L10 - Duplicate invoices and the controlled transaction pack,40_Sources/S-L10.md,,S-L10,1.0,L1-L1
+s_l11,S-L11,S-L11 · L11 - Clarify needs and involve stakeholders,40_Sources/S-L11.md,,S-L11,1.0,L1-L1
+s_l12,S-L12,S-L12 · L12 - Write measurable computer requirements,40_Sources/S-L12.md,,S-L12,1.0,L1-L1
+s_l13,S-L13,S-L13 · L13 - Write a cleaning Scope of Work,40_Sources/S-L13.md,,S-L13,1.0,L1-L1
+s_l14,S-L14,"S-L14 · L14 - Demand, lead time, options and the initial timeline",40_Sources/S-L14.md,,S-L14,1.0,L1-L1
+s_l15,S-L15,"S-L15 · L15 - Acceptance, introductory KPIs, and urgent change",40_Sources/S-L15.md,,S-L15,1.0,L1-L1
+s_l16,S-L16,"S-L16 · L16 - Integrate, explain, assess, and revise at G1",40_Sources/S-L16.md,,S-L16,1.0,L1-L1
+s_case_fa,S-CASE-FA,S-CASE-FA · Northstar Learning Services: continuing cases,40_Sources/S-CASE-FA.md,,S-CASE-FA,Part A 1.0,L1-L2
+s_abtoc,S-ABTOC,S-ABTOC · A/B-to-C handover,40_Sources/S-ABTOC.md,,S-ABTOC,"1.0 November 13, 2026",L1-L1
+s_b01,S-B01,"S-B01 · B01 — Spend questions, readiness and source controls",40_Sources/S-B01.md,,S-B01,1.0,L1-L1
+s_b02,S-B02,S-B02 · B02 — Clean and reconcile the 100-row spend file,40_Sources/S-B02.md,,S-B02,1.0,L1-L1
+s_b03,S-B03,S-B03 · B03 — Classify spend and investigate concentration,40_Sources/S-B03.md,,S-B03,1.0,L1-L1
+s_b04,S-B04,S-B04 · B04 — Explain cost drivers and price breakdowns,40_Sources/S-B04.md,,S-B04,1.0,L1-L1
+s_b05,S-B05,S-B05 · B05 — Compare three options over three years,40_Sources/S-B05.md,,S-B05,1.0,L1-L1
+s_b06,S-B06,"S-B06 · B06 — Test volume, useful life and exchange rates",40_Sources/S-B06.md,,S-B06,1.0,L1-L1
+s_b07,S-B07,S-B07 · B07 — Explain payment timing and cash requirements,40_Sources/S-B07.md,,S-B07,1.0,L1-L1
+s_b08,S-B08,S-B08 · B08 — Establish and validate a benefits baseline,40_Sources/S-B08.md,,S-B08,1.0,L1-L1
+s_b09,S-B09,S-B09 · B09 — Frame a supply-market investigation,40_Sources/S-B09.md,,S-B09,Explicit edition unstated; catalog and byte pin,L1-L1
+s_b10,S-B10,"S-B10 · B10 — Test competition, capacity and alternatives",40_Sources/S-B10.md,,S-B10,Explicit edition unstated; catalog and byte pin,L1-L1
+s_b11,S-B11,S-B11 · B11 — Check supplier identity and financial condition,40_Sources/S-B11.md,,S-B11,Explicit edition unstated; catalog and byte pin,L1-L1
+s_b12,S-B12,"S-B12 · B12 — Evaluate capability, capacity and quality evidence",40_Sources/S-B12.md,,S-B12,Explicit edition unstated; catalog and byte pin,L1-L1
+s_b13,S-B13,S-B13 · B13 — Investigate responsible-business and data risks,40_Sources/S-B13.md,,S-B13,Explicit edition unstated; catalog and byte pin,L1-L1
+s_b14,S-B14,S-B14 · B14 — Build a justified shortlist and use Kraljic carefully,40_Sources/S-B14.md,,S-B14,Explicit edition unstated; catalog and byte pin,L1-L1
+s_b15,S-B15,"S-B15 · B15 — Choose a sourcing route, lots and contingencies",40_Sources/S-B15.md,,S-B15,Explicit edition unstated; catalog and byte pin,L1-L1
+s_b16,S-B16,S-B16 · B16 — Complete the sourcing plan before RFx release,40_Sources/S-B16.md,,S-B16,Explicit edition unstated; catalog and byte pin,L1-L1
+s_b17,S-B17,"S-B17 · B17 — Choose RFI, RFQ or RFP for the decision",40_Sources/S-B17.md,,S-B17,Explicit edition unstated; catalog and byte pin,L1-L1
+s_b18,S-B18,S-B18 · B18 — Build the RFx and freeze the evaluation method,40_Sources/S-B18.md,,S-B18,Explicit edition unstated; catalog and byte pin,L1-L1
+s_b19,S-B19,"S-B19 · B19 — Control clarifications, submissions and ethics",40_Sources/S-B19.md,,S-B19,Explicit edition unstated; catalog and byte pin,L1-L1
+s_b20,S-B20,S-B20 · B20 — Normalize the commercial offers,40_Sources/S-B20.md,,S-B20,Explicit edition unstated; catalog and byte pin,L1-L1
+s_b21,S-B21,"S-B21 · B21 — Score, moderate and document evaluation",40_Sources/S-B21.md,,S-B21,Explicit edition unstated; catalog and byte pin,L1-L1
+s_b22,S-B22,S-B22 · B22 — Test robustness and transfer evaluation to services,40_Sources/S-B22.md,,S-B22,Explicit edition unstated; catalog and byte pin,L1-L1
+s_b23,S-B23,S-B23 · B23 — Defend the recommendation and prepare the handover,40_Sources/S-B23.md,,S-B23,Explicit edition unstated; catalog and byte pin,L1-L1
+s_b24,S-B24,"S-B24 · B24 — G2 supplier-selection defense, feedback and revision",40_Sources/S-B24.md,,S-B24,Explicit edition unstated; catalog and byte pin,L1-L1
+s_rfx_method,S-RFX-METHOD,"S-RFX-METHOD · R5 release, frozen method and simulation controls",40_Sources/S-RFX-METHOD.md,,S-RFX-METHOD,R5-METHOD-01 v1.0,L1-L1
+s_c01,S-C01,"S-C01 · C01 — Readiness, interests, and negotiation authority",40_Sources/S-C01.md,,S-C01,1.0,L1-L1
+s_c02,S-C02,"S-C02 · C02 — Targets, reservation limits, and feasible alternatives",40_Sources/S-C02.md,,S-C02,1.0,L1-L1
+s_c03,S-C03,S-C03 · C03 — Conditional concessions and whole-package value,40_Sources/S-C03.md,,S-C03,1.0,L1-L1
+s_c04,S-C04,"S-C04 · C04 — Questioning, listening, ethics, and round one",40_Sources/S-C04.md,,S-C04,1.0,L1-L1
+s_c05,S-C05,"S-C05 · C05 — Changed seller terms, round two, and concession control",40_Sources/S-C05.md,,S-C05,1.0,L1-L1
+s_c06,S-C06,S-C06 · C06 — Negotiated package defense and contracting handover,40_Sources/S-C06.md,,S-C06,1.0,L1-L1
+s_c07,S-C07,S-C07 · C07 — Reconcile the evidence before release,40_Sources/S-C07.md,,S-C07,1.0,L1-L1
+s_c08,S-C08,"S-C08 · C08 — Scope, price, delivery and controlled change",40_Sources/S-C08.md,,S-C08,1.0,L1-L1
+s_c09,S-C09,"S-C09 · C09 — Acceptance, payment, warranty and measurable evidence",40_Sources/S-C09.md,,S-C09,1.0,L1-L1
+s_c10,S-C10,S-C10 · C10 — Specialist contract review without unsupported legal conclusions,40_Sources/S-C10.md,,S-C10,1.0,L1-L1
+s_c11,S-C11,S-C11 · C11 — Turn terms into accountable work,40_Sources/S-C11.md,,S-C11,1.0,L1-L1
+s_c12,S-C12,S-C12 · C12 — Make the changeover workable,40_Sources/S-C12.md,,S-C12,1.0,L1-L1
+s_c13,S-C13,S-C13 · C13 — Define measurement before operation,40_Sources/S-C13.md,,S-C13,1.0,L1-L1
+s_c14,S-C14,S-C14 · C14 — Rehearse implementation and hand over an honest state,40_Sources/S-C14.md,,S-C14,1.0,L1-L1
+s_c15,S-C15,S-C15 · C15 — Understand the process before the screen,40_Sources/S-C15.md,,S-C15,1.0,L1-L1
+s_c16,S-C16,"S-C16 · C16 — One requirement, connected evidence",40_Sources/S-C16.md,,S-C16,1.0,L1-L1
+s_c17,S-C17,"S-C17 · C17 — A discrepancy needs evidence, an owner and a traceable resolution",40_Sources/S-C17.md,,S-C17,1.0,L1-L1
+s_c18,S-C18,S-C18 · C18 — Preserve the evidence and count each liability once,40_Sources/S-C18.md,,S-C18,1.0,L1-L1
+s_c19,S-C19,S-C19 · C19 — Show an integrated decision trail,40_Sources/S-C19.md,,S-C19,1.0,L1-L1
+s_c20,S-C20,"S-C20 · C20 — Defend what the evidence supports, then improve it visibly",40_Sources/S-C20.md,,S-C20,1.0,L1-L1
+s_case_base,S-CASE-BASE,S-CASE-BASE · Part C continuing practice baseline,40_Sources/S-CASE-BASE.md,,S-CASE-BASE,C-PRACTICE-BASE-01 v1.0,L1-L1
+s_mandate,S-MANDATE,S-MANDATE · Part C process decision and negotiation mandates,40_Sources/S-MANDATE.md,,S-MANDATE,C-PROC-DEC-01 / negotiation mandates v1.0,L1-L1
+s_r7_draft,S-R7-DRAFT,S-R7-DRAFT · R7 mock contract extract — source-consistent review draft,40_Sources/S-R7-DRAFT.md,,S-R7-DRAFT,v1.0 source-consistent review draft,L1-L1
+s_r8_branch,S-R8-BRANCH,S-R8-BRANCH · R8 branches and evidence boundaries,40_Sources/S-R8-BRANCH.md,,S-R8-BRANCH,Part C v1.0 branch guide,L1-L1
+s_r8_contact,S-R8-CONTACT,"S-R8-CONTACT · R8 supplier, item and trusted-contact records",40_Sources/S-R8-CONTACT.md,,S-R8-CONTACT,Part C v1.0 trusted-contact packet,L1-L1
+s_mgmt_v3,S-MGMT-V3,S-MGMT-V3 · Operations Manager Roadmap V3,40_Sources/S-MGMT-V3.md,,S-MGMT-V3,"V3, November 10, 2026",L390-L411
+s_wb_tco,S-WB-TCO,S-WB-TCO · R3_TCO_Learner.xlsx,40_Sources/S-WB-TCO.md,,S-WB-TCO,R3 learner edition; byte pin,Assumptions!C4:E4
+s_wb_r8,S-WB-R8,S-WB-R8 · R8_Transaction_Learner.xlsx,40_Sources/S-WB-R8.md,,S-WB-R8,Part C 1.0 learner edition,Transaction review!A8:O13
+s_t_tco,S-T-TCO,"S-T-TCO · T02 — Price breakdown, three-year TCO and sensitivity",40_Sources/S-T-TCO.md,,S-T-TCO,"Part B library, byte pin",L1-L1
+s_t_eval,S-T-EVAL,"S-T-EVAL · T09 — Eligibility, scoring, moderation, and decision log",40_Sources/S-T-EVAL.md,,S-T-EVAL,"Part B library, byte pin",L1-L1
+s_t_handover,S-T-HANDOVER,"S-T-HANDOVER · T10 — Award recommendation, conditions, and Part C handover",40_Sources/S-T-HANDOVER.md,,S-T-HANDOVER,"Part B library, byte pin",L1-L1
+s_t_accept,S-T-ACCEPT,"S-T-ACCEPT · T05 - Receipt, service acceptance and invoice review",40_Sources/S-T-ACCEPT.md,,S-T-ACCEPT,Part A 1.0 template library,L1-L1
+s_spend,S-SPEND,S-SPEND · spend_raw_100.csv,40_Sources/S-SPEND.md,,S-SPEND,R3 100-row learner input; byte pin,L1-L101
+k_units,K-UNITS,Put packs and eaches on a common basis,10_Knowledge/Put packs and eaches on a common basis.md,,S-L01,1.0,L30-L39
+k_quote,K-QUOTE,Normalize supplier offers before comparing price,10_Knowledge/Normalize supplier offers before comparing price.md,,S-L02,1.0,L30-L37
+k_cash_basics,K-CASH-BASICS,"Separate cost, profit, cash, and working capital","10_Knowledge/Separate cost, profit, cash, and working capital.md",,S-L03,1.0,L30-L39
+k_data,K-DATA,Keep raw data and reconcile a clean analysis,10_Knowledge/Keep raw data and reconcile a clean analysis.md,,S-L04,1.0,L30-L37
+k_lifecycle,K-LIFECYCLE,Map procurement from need through closeout,10_Knowledge/Map procurement from need through closeout.md,,S-L05,1.0,L30-L37
+k_authority,K-AUTHORITY,Confirm decision authority for the whole exposure,10_Knowledge/Confirm decision authority for the whole exposure.md,,S-L06,1.0,L30-L37
+k_framework,K-FRAMEWORK,Release an order under an existing framework,10_Knowledge/Release an order under an existing framework.md,,S-L07,1.0,L30-L37
+k_accept,K-ACCEPT,Distinguish physical receipt from acceptance,10_Knowledge/Distinguish physical receipt from acceptance.md,,S-L08,1.0,L30-L37
+k_ethics,K-ETHICS,Disclose conflicts and protect supplier information,10_Knowledge/Disclose conflicts and protect supplier information.md,,S-L09,1.0,L30-L35
+k_duplicate,K-DUPLICATE,Investigate a suspected duplicate invoice,10_Knowledge/Investigate a suspected duplicate invoice.md,,S-L10,1.0,L30-L37
+k_needs,K-NEEDS,Clarify the need before selecting the solution,10_Knowledge/Clarify the need before selecting the solution.md,,S-L11,1.0,L32-L43
+k_goods_spec,K-GOODS-SPEC,Specify complete goods and the acceptance test,10_Knowledge/Specify complete goods and the acceptance test.md,,S-L12,1.0,L32-L39
+k_service_sow,K-SERVICE-SOW,Write a service scope that can be accepted,10_Knowledge/Write a service scope that can be accepted.md,,S-L13,1.0,L32-L41
+k_supply_plan,K-SUPPLY-PLAN,Plan usable supply and work backward from need,10_Knowledge/Plan usable supply and work backward from need.md,,S-L14,1.0,L30-L37
+k_change,K-CHANGE,Assess an urgent change before updating commitments,10_Knowledge/Assess an urgent change before updating commitments.md,,S-L15,1.0,L44-L51
+k_decision_trace,K-DECISION-TRACE,Defend and revise a decision from evidence,10_Knowledge/Defend and revise a decision from evidence.md,,S-L16,1.0,L38-L51
+k_spend_scope,K-SPEND-SCOPE,Define the spend question and control total,10_Knowledge/Define the spend question and control total.md,,S-B01,1.0,L25-L38
+k_spend_clean,K-SPEND-CLEAN,Clean and reconcile the spend ledger,10_Knowledge/Clean and reconcile the spend ledger.md,,S-B02,1.0,L21-L34
+k_spend_patterns,K-SPEND-PATTERNS,Classify spend and test concentration,10_Knowledge/Classify spend and test concentration.md,,S-B03,1.0,L21-L34
+k_cost_drivers,K-COST-DRIVERS,Explain a price with a cost-driver bridge,10_Knowledge/Explain a price with a cost-driver bridge.md,,S-B04,1.0,L21-L34
+k_tco,K-TCO,Compare total cost over an equivalent service period,10_Knowledge/Compare total cost over an equivalent service period.md,,S-B05,1.0,L21-L38
+k_fx,K-FX,Find why an exchange rate reverses a TCO ranking,10_Knowledge/Find why an exchange rate reverses a TCO ranking.md,,S-B06,1.0,L29-L34
+k_payment_timing,K-PAYMENT-TIMING,Model when cash is needed,10_Knowledge/Model when cash is needed.md,,S-B07,1.0,L21-L36
+k_benefits,K-BENEFITS,Verify a benefits claim against the right baseline,10_Knowledge/Verify a benefits claim against the right baseline.md,,S-B08,1.0,L21-L41
+k_market_scope,K-MARKET-SCOPE,Turn market research into a sourcing decision,10_Knowledge/Turn market research into a sourcing decision.md,,S-B09,Explicit edition unstated; catalog and byte pin,L23-L30
+k_market_capacity,K-MARKET-CAPACITY,Test competition and deliverable capacity,10_Knowledge/Test competition and deliverable capacity.md,,S-B10,Explicit edition unstated; catalog and byte pin,L19-L26
+k_supplier_id,K-SUPPLIER-ID,Confirm supplier identity and financial evidence,10_Knowledge/Confirm supplier identity and financial evidence.md,,S-B11,Explicit edition unstated; catalog and byte pin,L19-L24
+k_capability,K-CAPABILITY,"Check capability, availability, and quality evidence","10_Knowledge/Check capability, availability, and quality evidence.md",,S-B12,Explicit edition unstated; catalog and byte pin,L19-L26
+k_responsible,K-RESPONSIBLE,Investigate responsible-business and data risks,10_Knowledge/Investigate responsible-business and data risks.md,,S-B13,Explicit edition unstated; catalog and byte pin,L19-L28
+k_shortlist,K-SHORTLIST,Build a shortlist and use Kraljic at category level,10_Knowledge/Build a shortlist and use Kraljic at category level.md,,S-B14,Explicit edition unstated; catalog and byte pin,L19-L26
+k_sourcing_route,K-SOURCING-ROUTE,"Choose competition, lots, and fallback deliberately","10_Knowledge/Choose competition, lots, and fallback deliberately.md",,S-B15,Explicit edition unstated; catalog and byte pin,L19-L28
+k_sourcing_plan,K-SOURCING-PLAN,Complete the sourcing plan before issuing the request,10_Knowledge/Complete the sourcing plan before issuing the request.md,,S-B16,Explicit edition unstated; catalog and byte pin,L21-L28
+k_rfx,K-RFX,"Choose RFI, RFQ, or RFP for the open decision","10_Knowledge/Choose RFI, RFQ, or RFP for the open decision.md",,S-B17,Explicit edition unstated; catalog and byte pin,L23-L34
+k_rfx_freeze,K-RFX-FREEZE,Freeze a traceable RFx and evaluation method,10_Knowledge/Freeze a traceable RFx and evaluation method.md,,S-B18,Explicit edition unstated; catalog and byte pin,L23-L36
+k_clarify,K-CLARIFY,"Control clarifications, submissions, and late changes","10_Knowledge/Control clarifications, submissions, and late changes.md",,S-B19,Explicit edition unstated; catalog and byte pin,L23-L34
+k_score,K-SCORE,"Score, moderate, and document supplier evaluation","10_Knowledge/Score, moderate, and document supplier evaluation.md",,S-B21,Explicit edition unstated; catalog and byte pin,L23-L36
+k_robustness,K-ROBUSTNESS,Test whether an evaluation recommendation is robust,10_Knowledge/Test whether an evaluation recommendation is robust.md,,S-B22,Explicit edition unstated; catalog and byte pin,L23-L34
+k_recommend,K-RECOMMEND,Hand over the award recommendation with open conditions,10_Knowledge/Hand over the award recommendation with open conditions.md,,S-B23,Explicit edition unstated; catalog and byte pin,L23-L38
+k_negotiation_mandate,K-NEGOTIATION-MANDATE,Establish what a negotiator may propose,10_Knowledge/Establish what a negotiator may propose.md,,S-C01,1.0,L11-L18
+k_alternatives,K-ALTERNATIVES,Check BATNA feasibility before comparing packages,10_Knowledge/Check BATNA feasibility before comparing packages.md,,S-C02,1.0,L11-L25
+k_concession,K-CONCESSION,Evaluate a concession as a whole package,10_Knowledge/Evaluate a concession as a whole package.md,,S-C03,1.0,L11-L28
+k_negotiation_record,K-NEGOTIATION-RECORD,Conduct and record a negotiation meeting,10_Knowledge/Conduct and record a negotiation meeting.md,,S-C04,1.0,L19-L26
+k_revised_offer,K-REVISED-OFFER,Route a changed seller offer through the proper gate,10_Knowledge/Route a changed seller offer through the proper gate.md,,S-C05,1.0,L17-L24
+k_package_handover,K-PACKAGE-HANDOVER,Reconcile a negotiated package for contracting,10_Knowledge/Reconcile a negotiated package for contracting.md,,S-C06,1.0,L13-L20
+k_req_to_terms,K-REQ-TO-TERMS,"Trace requirements through offers, minutes, and contract terms","10_Knowledge/Trace requirements through offers, minutes, and contract terms.md",,S-C07,1.0,L13-L20
+k_contract_scope,K-CONTRACT-SCOPE,"Check scope, price adjustment, and delivery before release","10_Knowledge/Check scope, price adjustment, and delivery before release.md",,S-C08,1.0,L11-L18
+k_contract_pay,K-CONTRACT-PAY,"Connect acceptance, warranty, invoice clocks, and service evidence","10_Knowledge/Connect acceptance, warranty, invoice clocks, and service evidence.md",,S-C09,1.0,L11-L18
+k_specialist,K-SPECIALIST,"Refer confidentiality, license, liability, and exit terms","10_Knowledge/Refer confidentiality, license, liability, and exit terms.md",,S-C10,1.0,L13-L22
+k_obligations,K-OBLIGATIONS,Create an obligation and dependency register,10_Knowledge/Create an obligation and dependency register.md,,S-C11,1.0,L9-L16
+k_mobilize,K-MOBILIZE,Confirm mobilization and incumbent transition evidence,10_Knowledge/Confirm mobilization and incumbent transition evidence.md,,S-C12,1.0,L9-L16
+k_performance,K-PERFORMANCE,Define a usable supplier performance measure,10_Knowledge/Define a usable supplier performance measure.md,,S-C13,1.0,L9-L14
+k_contract_release,K-CONTRACT-RELEASE,Verify the contract release state before ordering,10_Knowledge/Verify the contract release state before ordering.md,,S-C14,1.0,L9-L16
+k_p2p_chain,K-P2P-CHAIN,Follow the purchase order line through Finance,10_Knowledge/Follow the purchase order line through Finance.md,,S-C15,1.0,L11-L18
+k_invoice_mismatch,K-INVOICE-MISMATCH,Hold and reconcile an invoice discrepancy,10_Knowledge/Hold and reconcile an invoice discrepancy.md,,S-C17,1.0,L11-L16
+k_returns,K-RETURNS,Reconcile returns and signed credits to the original invoice,10_Knowledge/Reconcile returns and signed credits to the original invoice.md,,S-C18,1.0,L19-L24
+k_bank,K-BANK,Independently verify a supplier or bank detail change,10_Knowledge/Independently verify a supplier or bank detail change.md,,S-L09,1.0,L48-L55
+k_operating_handover,K-OPERATING-HANDOVER,Transfer the verified baseline and open operating evidence,10_Knowledge/Transfer the verified baseline and open operating evidence.md,,S-C20,1.0,L25-L32
+k_operations_cash,K-OPERATIONS-CASH,Connect procurement commitments to cash and service,10_Knowledge/Connect procurement commitments to cash and service.md,,S-MGMT-V3,"V3, November 10, 2026",L555-L577
+k_food_supply,K-FOOD-SUPPLY,Define receiving evidence for food supply in Vietnam,10_Knowledge/Define receiving evidence for food supply in Vietnam.md,,S-MGMT-V3,"V3, November 10, 2026",L662-L684
+k_ai_ap,K-AI-AP,Pilot AI document extraction with Finance controls,10_Knowledge/Pilot AI document extraction with Finance controls.md,,S-C15,1.0,L11-L18
+t_tco,T-TCO,Run the R3 TCO learner workbook,20_Playbooks_and_Tools/Run the R3 TCO learner workbook.md,,S-WB-TCO,R3 learner edition; byte pin,Assumptions!C4:E4
+t_spend,T-SPEND,Read the R3 100-row spend input and reconcile it,20_Playbooks_and_Tools/Read the R3 100-row spend input and reconcile it.md,,S-SPEND,R3 100-row learner input; byte pin,L1-L101
+t_evaluate,T-EVALUATE,Record evaluation evidence and moderation,20_Playbooks_and_Tools/Record evaluation evidence and moderation.md,,S-T-EVAL,"Part B library, byte pin",L1-L1
+t_recommend,T-RECOMMEND,Prepare a recommendation and controlled handover,20_Playbooks_and_Tools/Prepare a recommendation and controlled handover.md,,S-T-HANDOVER,"Part B library, byte pin",L1-L1
+t_p2p,T-P2P,Inspect the R8 transaction review workbook,20_Playbooks_and_Tools/Inspect the R8 transaction review workbook.md,,S-WB-R8,Part C 1.0 learner edition,Transaction review!A8:O13
+t_receipt,T-RECEIPT,"Record receipt, service acceptance, and invoice review","20_Playbooks_and_Tools/Record receipt, service acceptance, and invoice review.md",,S-T-ACCEPT,Part A 1.0 template library,L1-L1
+c_fa_g01,C-FA-G01,Existing-site Cedar computer framework,30_Cases/Existing-site Cedar computer framework.md,FA-G01,S-CASE-FA,Part A 1.0,L24-L31
+c_fa_s01,C-FA-S01,Existing-site ClearPath cleaning framework,30_Cases/Existing-site ClearPath cleaning framework.md,FA-S01,S-CASE-FA,Part A 1.0,L24-L31
+c_ng_27,C-NG-27,New-annex goods RFQ and conditional recommendation,30_Cases/New-annex goods RFQ and conditional recommendation.md,NG-27,S-CASE-BASE,C-PRACTICE-BASE-01 v1.0,L17-L50
+c_ns_27,C-NS-27,New-annex cleaning RFP and conditional recommendation,30_Cases/New-annex cleaning RFP and conditional recommendation.md,NS-27,S-CASE-BASE,C-PRACTICE-BASE-01 v1.0,L51-L77
+c_b06_fx095,C-B06-FX095,B06 FX ranking reversal at 0.95 USD per EUR,30_Cases/B06 FX ranking reversal at 0.95 USD per EUR.md,FX-095,S-B06,1.0,L29-L34
+c_c03_trade,C-C03-TRADE,C03 conditional discount with a noncomparable package,30_Cases/C03 conditional discount with a noncomparable package.md,C03 public illustration,S-C03,1.0,L39-L46
+c_c16_base,C-C16-BASE,Released continuing practice and C16 transaction chain,30_Cases/Released continuing practice and C16 transaction chain.md,C16-BASE,S-C16,1.0,L11-L18
+c_c17_w3,C-C17-W3,C17-W3 service acceptance and invoice hold,30_Cases/C17-W3 service acceptance and invoice hold.md,C17-W3,S-C17,1.0,L61-L68
+c_c18_wbank,C-C18-WBANK,C18-WBANK verification of a proposed payee change,30_Cases/C18-WBANK verification of a proposed payee change.md,C18-WBANK,S-C18,1.0,L45-L52
+d_release_rfx,D-RELEASE-RFX,Decide if an RFx is ready to send,20_Playbooks_and_Tools/Decide if an RFx is ready to send.md,,S-B17,Explicit edition unstated; catalog and byte pin,L23-L34
+d_accept_offer,D-ACCEPT-OFFER,Decide whether a revised offer can proceed,20_Playbooks_and_Tools/Decide whether a revised offer can proceed.md,,S-C01,1.0,L37-L48
+d_p2p_exception,D-P2P-EXCEPTION,Resolve a mismatched receipt and invoice,20_Playbooks_and_Tools/Resolve a mismatched receipt and invoice.md,,S-C17,1.0,L17-L22
+d_handover,D-HANDOVER,Carry the contract into operating review,20_Playbooks_and_Tools/Carry the contract into operating review.md,,S-C07,1.0,L35-L47
+cm_ar_recon,CM-AR-RECON,"M02 AR change, unallocated cash, and net-zero reconciliation traps","30_Cases/M02 AR change, unallocated cash, and net-zero reconciliation traps.md",,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+cm_budget_bridge,CM-BUDGET-BRIDGE,M04 higher sales with lower profit variance bridge,30_Cases/M04 higher sales with lower profit variance bridge.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+cm_cohort_attrib,CM-COHORT-ATTRIB,M06 pilot cohort maturity and multi-SKU invoice cash attribution,30_Cases/M06 pilot cohort maturity and multi-SKU invoice cash attribution.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+cm_ops_governance,CM-OPS-GOVERNANCE,"M07-M09 cross-functional trade-off, SOP control, and AI verification gate","30_Cases/M07-M09 cross-functional trade-off, SOP control, and AI verification gate.md",MGMT-GOV-01,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+cm_product_batch,CM-PRODUCT-BATCH,M06 one-batch profit versus two-batch peak funding gap,30_Cases/M06 one-batch profit versus two-batch peak funding gap.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+cm_replenish_cap,CM-REPLENISH-CAP,M05 periodic-review lead-time trap and capacity shortage,30_Cases/M05 periodic-review lead-time trap and capacity shortage.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+cm_role_benchmark,CM-ROLE-BENCHMARK,M10 Vietnam Operations Manager readiness and JD evidence benchmark,30_Cases/M10 Vietnam Operations Manager readiness and JD evidence benchmark.md,MGMT-ROLE-01,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+cm_vn_dairy_01,CM-VN-DAIRY-01,Vietnam chilled dairy distribution P2P to O2C simulation,30_Cases/Vietnam chilled dairy distribution P2P to O2C simulation.md,CASE-VN-DAIRY-01,S-B05,1.0,Use pinned learner headings and line numbers
+dm_ar_baseline,DM-AR-BASELINE,Build a reconciled 30-day AR baseline,20_Playbooks_and_Tools/Build a reconciled 30-day AR baseline.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+dm_budget_review,DM-BUDGET-REVIEW,Conduct a monthly flexed budget and variance review,20_Playbooks_and_Tools/Conduct a monthly flexed budget and variance review.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+dm_cash_review,DM-CASH-REVIEW,Run a weekly 13-week rolling cash review,20_Playbooks_and_Tools/Run a weekly 13-week rolling cash review.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+dm_ops_plan,DM-OPS-PLAN,"Run an integrated 14-day demand, stock, and capacity plan","20_Playbooks_and_Tools/Run an integrated 14-day demand, stock, and capacity plan.md",,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+dm_product_gate,DM-PRODUCT-GATE,Evaluate a product stage gate from SP01 to SP06,20_Playbooks_and_Tools/Evaluate a product stage gate from SP01 to SP06.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_ar_cutoff,KM-AR-CUTOFF,"Model receivables, allocations, and as-of cutoff snapshots","10_Knowledge/Model receivables, allocations, and as-of cutoff snapshots.md",,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_assortment,KM-ASSORTMENT,Review existing SKU assortment using relevant costs and cannibalization,10_Knowledge/Review existing SKU assortment using relevant costs and cannibalization.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_batch_cash,KM-BATCH-CASH,Model whole-batch economics and overlapping peak funding,10_Knowledge/Model whole-batch economics and overlapping peak funding.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_budget_bridge,KM-BUDGET-BRIDGE,Explain budget variance using flexed budget and price-volume-cost bridge,10_Knowledge/Explain budget variance using flexed budget and price-volume-cost bridge.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_capacity_otif,KM-CAPACITY-OTIF,Balance operational capacity load against OTIF service targets,10_Knowledge/Balance operational capacity load against OTIF service targets.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_cash_forecast,KM-CASH-FORECAST,Build a 13-week rolling cash forecast with daily minimum checks,10_Knowledge/Build a 13-week rolling cash forecast with daily minimum checks.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_coaching_perf,KM-COACHING-PERF,Diagnose performance gaps before coaching or escalating,10_Knowledge/Diagnose performance gaps before coaching or escalating.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_cross_func,KM-CROSS-FUNC,"Align Sales, Finance, Quality, and Operations on shared trade-offs","10_Knowledge/Align Sales, Finance, Quality, and Operations on shared trade-offs.md",,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_data_grain,KM-DATA-GRAIN,"Define table grain, unique keys, and data quality dimensions","10_Knowledge/Define table grain, unique keys, and data quality dimensions.md",,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_delegation,KM-DELEGATION,"Delegate outcomes with decision rights, checkpoints, and skills matrix","10_Knowledge/Delegate outcomes with decision rights, checkpoints, and skills matrix.md",,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_fin_statements,KM-FIN-STATEMENTS,"Read P&L, balance sheet, and cash flow as one linked system","10_Knowledge/Read P&L, balance sheet, and cash flow as one linked system.md",,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_pdca_cadence,KM-PDCA-CADENCE,"Run WBR, MBR, root-cause analysis, PDCA, and continuity drills","10_Knowledge/Run WBR, MBR, root-cause analysis, PDCA, and continuity drills.md",,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_perishable_fefo,KM-PERISHABLE-FEFO,"Control perishable lots with FEFO, quality hold, and recall readiness","10_Knowledge/Control perishable lots with FEFO, quality hold, and recall readiness.md",,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_pilot_cohort,KM-PILOT-COHORT,Design product pilots with stop rules and cohort maturity readouts,10_Knowledge/Design product pilots with stop rules and cohort maturity readouts.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_product_prop,KM-PRODUCT-PROP,Validate customer need and product proposition before sourcing,10_Knowledge/Validate customer need and product proposition before sourcing.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_recon_controls,KM-RECON-CONTROLS,Run key-level reconciliation beyond net-zero variance,10_Knowledge/Run key-level reconciliation beyond net-zero variance.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_replenishment,KM-REPLENISHMENT,Plan replenishment using periodic review protection period and MOQ,10_Knowledge/Plan replenishment using periodic review protection period and MOQ.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_scale_exit,KM-SCALE-EXIT,"Decide whether to scale, change, hold, or stop a product","10_Knowledge/Decide whether to scale, change, hold, or stop a product.md",,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_sop_controls,KM-SOP-CONTROLS,"Turn recurring work into auditable SOPs, RACI, and control matrices","10_Knowledge/Turn recurring work into auditable SOPs, RACI, and control matrices.md",,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_strategy_exec,KM-STRATEGY-EXEC,Translate operational evidence into a 90-day plan and business case,10_Knowledge/Translate operational evidence into a 90-day plan and business case.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_unit_economics,KM-UNIT-ECONOMICS,Calculate SKU and channel contribution margin with cost-to-serve,10_Knowledge/Calculate SKU and channel contribution margin with cost-to-serve.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+km_working_capital,KM-WORKING-CAPITAL,"Manage working capital drivers DSO, DIO, and DPO on valid bases","10_Knowledge/Manage working capital drivers DSO, DIO, and DPO on valid bases.md",,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+pm_cold_hold,PM-COLD-HOLD,Resolve a cold-chain delivery mismatch before payment,20_Playbooks_and_Tools/Resolve a cold-chain delivery mismatch before payment.md,,S-L08,1.0,Use pinned learner headings and line numbers
+pm_fin_readout,PM-FIN-READOUT,"Prepare a comparable financial readout across P&L, balance sheet, and cash","20_Playbooks_and_Tools/Prepare a comparable financial readout across P&L, balance sheet, and cash.md",,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+pm_moq_discount,PM-MOQ-DISCOUNT,"Evaluate a supplier discount with MOQ, shelf-life, and payment trade-offs","20_Playbooks_and_Tools/Evaluate a supplier discount with MOQ, shelf-life, and payment trade-offs.md",,S-B05,1.0,Use pinned learner headings and line numbers
+pm_ops_cadence,PM-OPS-CADENCE,Run WBR and MBR cadences with an auditable SOP and risk log,20_Playbooks_and_Tools/Run WBR and MBR cadences with an auditable SOP and risk log.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+pm_team_coach,PM-TEAM-COACH,"Delegate work with a skills matrix, checkpoints, and coaching log","20_Playbooks_and_Tools/Delegate work with a skills matrix, checkpoints, and coaching log.md",,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+tm_excel_erp_ctrl,TM-EXCEL-ERP-CTRL,"Control Excel, Power Query, and ERP-assisted workflows","20_Playbooks_and_Tools/Control Excel, Power Query, and ERP-assisted workflows.md",,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+tm_manager_portfolio,TM-MANAGER-PORTFOLIO,Assemble a verified manager evidence portfolio and JD match,20_Playbooks_and_Tools/Assemble a verified manager evidence portfolio and JD match.md,,S-MGMT-V3,"V3, November 10, 2026","Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+p_acca_flex,P-ACCA-FLEX,"P-ACCA-FLEX · All about budgeting, part 1",40_Sources/P-ACCA-FLEX.md,,P-ACCA-FLEX,Public technical article (F5/PM); Management V3 `S33`,"Flexible budgeting, flexible vs flexed budget, fixed/variabl"
+p_acca_wc,P-ACCA-WC,P-ACCA-WC · Working capital management,40_Sources/P-ACCA-WC.md,,P-ACCA-WC,Public technical article,Cash operating cycle
+p_asq_pdca,P-ASQ-PDCA,P-ASQ-PDCA · ASQ Plan-Do-Check-Act Cycle and Five Whys,40_Sources/P-ASQ-PDCA.md,,P-ASQ-PDCA,Public quality resources; Management V3 `S17`–`S18`,PDCA procedure and Five Whys / Five Hows root-cause question
+p_cipd_perf,P-CIPD-PERF,P-CIPD-PERF · CIPD Five Elements of Good Performance Checklist,40_Sources/P-CIPD-PERF.md,,P-CIPD-PERF,2025 checklist PDF (3 pages); Management V3 `S32`,"Role clarity, competence, feedback, opportunity, and motivat"
+p_cips_cycle,P-CIPS-CYCLE,P-CIPS-CYCLE · Procurement and Supply Cycle,40_Sources/P-CIPS-CYCLE.md,,P-CIPS-CYCLE,Public web edition,"Documentation, criteria, tender, evaluation and contract sta"
+p_cmi_std,P-CMI-STD,P-CMI-STD · CMI Professional Standard and Organisational Performance,40_Sources/P-CMI-STD.md,,P-CMI-STD,Public standards overview; Management V3 `S29`–`S30`,"Experience Matrix Stage 3 (Middle Manager), managing resourc"
+p_codex_egg,P-CODEX-EGG,P-CODEX-EGG · Code of Hygienic Practice for Eggs and Egg Products,40_Sources/P-CODEX-EGG.md,,P-CODEX-EGG,CXC 15-1976,"PDF p. 12, shell egg handling; p. 19, egg-product storage an"
+p_codex_milk,P-CODEX-MILK,P-CODEX-MILK · Code of Hygienic Practice for Milk and Milk Products,40_Sources/P-CODEX-MILK.md,,P-CODEX-MILK,CXC 57-2004,"Section 3.3, printed page 17, and 3.3.4.3, printed page 19"
+p_codex_veg,P-CODEX-VEG,P-CODEX-VEG · Code of Hygienic Practice for Fresh Fruits and Vegetables,40_Sources/P-CODEX-VEG.md,,P-CODEX-VEG,CXC 53-2003,"Section 5.7, printed page 17, grower, packer and lot records"
+p_fao_ghp,P-FAO-GHP,P-FAO-GHP · GHP and HACCP Toolbox: Control of operation,40_Sources/P-FAO-GHP.md,,P-FAO-GHP,2023; Management V3 `S36`,"Control, monitoring, corrective action, SOP, training, and t"
+p_gsa_rfx,P-GSA-RFX,"P-GSA-RFX · Understand common federal contracting terms: RFIs, RFQs, and RFPs",40_Sources/P-GSA-RFX.md,,P-GSA-RFX,"May 5, 2026",Sections 1–3; U.S. federal context
+p_ism_ethics,P-ISM-ETHICS,P-ISM-ETHICS · Principles and Standards of Ethical Supply Management Conduct with Guidelines,40_Sources/P-ISM-ETHICS.md,,P-ISM-ETHICS,Public PDF edition,Sections 2–5 and 7
+p_log_fefo,P-LOG-FEFO,P-LOG-FEFO · General Storage Guidelines (Food Items and FEFO),40_Sources/P-LOG-FEFO.md,,P-LOG-FEFO,Public operational guide; Management V3 `S15`,"Food Items section: batch, expiry, and eligible FEFO release"
+p_mit_inv,P-MIT-INV,P-MIT-INV · MIT OCW Supply Chain Planning and Inventory Management,40_Sources/P-MIT-INV.md,,P-MIT-INV,ESD.260J Lecture 11 and 15.763J Summary; Management V3 `S34`–`S35`,"ESD.260J PDF pages 5–9 (inventory position, review policies,"
+p_nist_ai,P-NIST-AI,P-NIST-AI · NIST AI 600-1: Generative Artificial Intelligence Profile,40_Sources/P-NIST-AI.md,,P-NIST-AI,NIST AI 600-1; Management V3 `S22`,"Confabulation section, output verification, monitoring, and "
+p_nist_lcc,P-NIST-LCC,P-NIST-LCC · Life Cycle Costing Manual for the Federal Energy Management Program,40_Sources/P-NIST-LCC.md,,P-NIST-LCC,HB 135e2025,Sections 2.4.2 and 8.2–8.3; use method in its source context
+p_openstax_cost,P-OPENSTAX-COST,P-OPENSTAX-COST · OpenStax Principles of Managerial Accounting (Relevant Costs and CVP),40_Sources/P-OPENSTAX-COST.md,,P-OPENSTAX-COST,"Online textbook sections 3.2, 10.1, and 10.4; Management V3 `S04`, `S05`, `S28`","Break-even assumptions (3.2), relevant/sunk/opportunity cost"
+p_sap_iv,P-SAP-IV,P-SAP-IV · Entering an Invoice for Stock Material,40_Sources/P-SAP-IV.md,,P-SAP-IV,S/4HANA course web edition,Invoice verification and payment blocking dependent on confi
+p_vn_trace,P-VN-TRACE,P-VN-TRACE · Thông tư 17/2021/TT-BNNPTNT,40_Sources/P-VN-TRACE.md,,P-VN-TRACE,"December 20, 2021","Published scope and original effective date February 2, 2022"
+s_ai_ap,S-AI-AP,S-AI-AP · AI_Research_Report_2026-11-02.md,40_Sources/S-AI-AP.md,,S-AI-AP,"November 2, 2026",Invoice-processing illustration at original lines 567–575; a
+s_c16_pack,S-C16-PACK,S-C16-PACK · C16-INPUT-01 — transaction source pack,40_Sources/S-C16-PACK.md,,S-C16-PACK,C16-INPUT-01 v1.0,C16-BASE learner source packet; check opening sequence
+s_ctod,S-CTOD,S-CTOD · Part C-to-D handover — implemented baseline and operational evidence,40_Sources/S-CTOD.md,,S-CTOD,C-D-HANDOVER-MODEL-01 v1.0,Standardized model; use C20 learner section 5 for general ha
+s_mgmt_cases,S-MGMT-CASES,"S-MGMT-CASES · Management V3 Validation Cases, Audit Register, and Role Evidence",40_Sources/S-MGMT-CASES.md,,S-MGMT-CASES,"V3, November 10, 2026",Validation_Cases_V3.csv (VAL01-VAL23); V2_Audit_Register.csv
+s_mgmt_metrics,S-MGMT-METRICS,"S-MGMT-METRICS · Management V3 Metric Dictionary, Template Blueprints, and Knowledge Map",40_Sources/S-MGMT-METRICS.md,,S-MGMT-METRICS,"V3, November 10, 2026",Metric_Dictionary_V3.csv (K01-K12); Template_Fields_V3.csv (
+s_mgmt_read,S-MGMT-READ,S-MGMT-READ · Operations Manager Roadmap & Mindmap V3,40_Sources/S-MGMT-READ.md,,S-MGMT-READ,"V3 package, November 10, 2026","Current version, content, and Procurement scope"

@@ -1,0 +1,114 @@
+{
+  "nodes": [
+    {
+      "id": "1111111111110001",
+      "type": "file",
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 150,
+      "file": "10_Knowledge/Design sales roles coverage models and territory sizing.md"
+    },
+    {
+      "id": "1111111111110002",
+      "type": "file",
+      "x": 420,
+      "y": 0,
+      "width": 360,
+      "height": 150,
+      "file": "10_Knowledge/Manage pipeline stages qualification and sales velocity.md"
+    },
+    {
+      "id": "1111111111110003",
+      "type": "file",
+      "x": 840,
+      "y": -100,
+      "width": 360,
+      "height": 150,
+      "file": "10_Knowledge/Run consultative B2B deals and milestone deposit terms.md"
+    },
+    {
+      "id": "1111111111110004",
+      "type": "file",
+      "x": 840,
+      "y": 120,
+      "width": 360,
+      "height": 150,
+      "file": "10_Knowledge/Govern key account plans and trade promotion ROI.md"
+    },
+    {
+      "id": "1111111111110005",
+      "type": "file",
+      "x": 1260,
+      "y": 120,
+      "width": 360,
+      "height": 150,
+      "file": "10_Knowledge/Align quotas margin-protected commissions and discount ethics.md"
+    },
+    {
+      "id": "1111111111110006",
+      "type": "file",
+      "x": 1680,
+      "y": 0,
+      "width": 360,
+      "height": 150,
+      "file": "10_Knowledge/Drive customer retention NRR and S&OP demand commits.md"
+    }
+  ],
+  "edges": [
+    {
+      "id": "2222222222220001",
+      "fromNode": "1111111111110001",
+      "fromSide": "right",
+      "toNode": "1111111111110002",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "coverage"
+    },
+    {
+      "id": "2222222222220002",
+      "fromNode": "1111111111110002",
+      "fromSide": "right",
+      "toNode": "1111111111110003",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "B2B deals"
+    },
+    {
+      "id": "2222222222220003",
+      "fromNode": "1111111111110002",
+      "fromSide": "right",
+      "toNode": "1111111111110004",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "KAM"
+    },
+    {
+      "id": "2222222222220004",
+      "fromNode": "1111111111110004",
+      "fromSide": "right",
+      "toNode": "1111111111110005",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "pocket margin"
+    },
+    {
+      "id": "2222222222220005",
+      "fromNode": "1111111111110005",
+      "fromSide": "right",
+      "toNode": "1111111111110006",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "retention"
+    },
+    {
+      "id": "2222222222220006",
+      "fromNode": "1111111111110003",
+      "fromSide": "right",
+      "toNode": "1111111111110006",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "deposit handover"
+    }
+  ]
+}

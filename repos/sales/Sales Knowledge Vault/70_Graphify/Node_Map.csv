@@ -1,0 +1,28 @@
+node_id,record_id,title,path,case_id,source_id,source_version,source_location
+ks_terr_cov,KS-TERR-COV,"KS-TERR-COV · Design Sales Roles, Coverage Models, and Territory Sizing",10_Knowledge/Design sales roles coverage models and territory sizing.md,,P-SLS-01,1.0,L1-L40
+ks_pipe_vel,KS-PIPE-VEL,"KS-PIPE-VEL · Manage Pipeline Stages, Qualification, and Sales Velocity",10_Knowledge/Manage pipeline stages qualification and sales velocity.md,,P-SLS-03,1.0,L1-L40
+ks_b2b_deal,KS-B2B-DEAL,KS-B2B-DEAL · Run Consultative B2B Deals and Milestone Deposit Terms,10_Knowledge/Run consultative B2B deals and milestone deposit terms.md,,P-SLS-03,1.0,L1-L40
+ks_kam_promo,KS-KAM-PROMO,KS-KAM-PROMO · Govern Key Account Plans and Trade Promotion ROI,10_Knowledge/Govern key account plans and trade promotion ROI.md,,P-SLS-05,1.0,L1-L40
+ks_comp_gov,KS-COMP-GOV,"KS-COMP-GOV · Align Quotas, Margin-Protected Commissions, and Discount Ethics",10_Knowledge/Align quotas margin-protected commissions and discount ethics.md,,P-SLS-02,1.0,L1-L40
+ks_nrr_snop,KS-NRR-SNOP,"KS-NRR-SNOP · Drive Customer Retention, NRR, and S&OP Demand Commits",10_Knowledge/Drive customer retention NRR and S&OP demand commits.md,,P-SLS-08,1.0,L1-L40
+ps_g1_pipe_gate,PS-G1-PIPE-GATE,PS-G1-PIPE-GATE · Run Gate G1 Territory and Pipeline Coverage Audit,20_Playbooks_and_Tools/Run Gate G1 territory and pipeline coverage audit.md,,P-SLS-02,1.0,L1-L40
+ps_g2_deposit_deal,PS-G2-DEPOSIT-DEAL,PS-G2-DEPOSIT-DEAL · Negotiate Upfront Deposits on Long-Cycle B2B Service Deals,20_Playbooks_and_Tools/Negotiate upfront deposits on long-cycle B2B service deals.md,,P-SLS-03,1.0,L1-L40
+ps_comp_clawback,PS-COMP-CLAWBACK,PS-COMP-CLAWBACK · Design Margin-Protected Commissions and Bad-Debt Clawbacks,20_Playbooks_and_Tools/Design margin-protected commissions and bad-debt clawbacks.md,,P-SLS-02,1.0,L1-L40
+ps_g3_o2c_fin_handover,PS-G3-O2C-FIN-HANDOVER,"PS-G3-O2C-FIN-HANDOVER · Hand Over Bookings, Deposits, and S&OP Commits to Operations and Finance",20_Playbooks_and_Tools/Hand over bookings deposits and S&OP commits to operations and finance.md,,P-SLS-08,1.0,L1-L40
+cs_vn_dairy_sales,CS-VN-DAIRY-SALES,CS-VN-DAIRY-SALES · Vietnam Chilled Dairy Territory Quota and Commission Trap Case,30_Cases/Vietnam chilled dairy territory quota and commission trap case.md,CASE-VN-DAIRY-SALES-01,P-SLS-02,1.0,L1-L40
+cs_b2b_svc_sales,CS-B2B-SVC-SALES,CS-B2B-SVC-SALES · B2B Cold-Chain QA Service Deposit and NRR Cohort Case,30_Cases/B2B cold-chain QA service deposit and NRR cohort case.md,CASE-B2B-SVC-SALES-01,P-SLS-03,1.0,L1-L40
+p_sls_01,P-SLS-01,P-SLS-01 · Principles of Marketing - 15.2 Classifications of Salespeople Involved in Personal Selling,40_Sources/P-SLS-01.md,,P-SLS-01,2023-01-25,L1-L25
+p_sls_02,P-SLS-02,P-SLS-02 · Principles of Marketing - 15.4 Management of the Sales Force,40_Sources/P-SLS-02.md,,P-SLS-02,2023-01-25,L1-L25
+p_sls_03,P-SLS-03,P-SLS-03 · Principles of Marketing - 15.3 Steps in the Personal Selling Process,40_Sources/P-SLS-03.md,,P-SLS-03,2023-01-25,L1-L25
+p_sls_04,P-SLS-04,P-SLS-04 · Entrepreneurship - 8.6 Sales and Customer Service,40_Sources/P-SLS-04.md,,P-SLS-04,2020-01-16,L1-L25
+p_sls_05,P-SLS-05,P-SLS-05 · Principles of Marketing - 15.5 Sales Promotion and Its Role in the Promotion Mix,40_Sources/P-SLS-05.md,,P-SLS-05,2023-01-25,L1-L25
+p_sls_06,P-SLS-06,P-SLS-06 · Principles of Marketing - 15.6 Main Types of Sales Promotion,40_Sources/P-SLS-06.md,,P-SLS-06,2023-01-25,L1-L25
+p_sls_07,P-SLS-07,P-SLS-07 · Principles of Marketing - 15.7 Ethical Issues in Personal Selling and Sales Promotion,40_Sources/P-SLS-07.md,,P-SLS-07,2023-01-25,L1-L25
+p_sls_08,P-SLS-08,P-SLS-08 · Principles of Marketing - 1.6 Customer Relationship Management (CRM),40_Sources/P-SLS-08.md,,P-SLS-08,2023-01-25,L1-L25
+p_sls_09,P-SLS-09,P-SLS-09 · Entrepreneurship - 11.2 Designing the Business Model,40_Sources/P-SLS-09.md,,P-SLS-09,2020-01-16,L1-L25
+p_sls_10,P-SLS-10,P-SLS-10 · Commercial Law No. 36/2005/QH11 and Consumer Rights Law No. 19/2023/QH15 (Statutory Summary),40_Sources/P-SLS-10.md,,P-SLS-10,2023-06-20,L1-L25
+s_sls_roadmap,S-SLS-ROADMAP,S-SLS-ROADMAP · Sales Execution and Revenue Operations Roadmap V1,40_Sources/S-SLS-ROADMAP.md,,S-SLS-ROADMAP,1.0,L1-L25
+s_sls_metrics,S-SLS-METRICS,S-SLS-METRICS · Sales Metric Dictionary V1 (SL-K01 to SL-K12),40_Sources/S-SLS-METRICS.md,,S-SLS-METRICS,1.0,L1-L25
+s_sls_val,S-SLS-VAL,S-SLS-VAL · Sales Simulated Validation Cases V1 (SL-VAL01 to SL-VAL10),40_Sources/S-SLS-VAL.md,,S-SLS-VAL,1.0,L1-L25
+s_case_dairy_sales,S-CASE-DAIRY-SALES,S-CASE-DAIRY-SALES · Simulated Vietnam Chilled Dairy Sales Dataset,40_Sources/S-CASE-DAIRY-SALES.md,,S-CASE-DAIRY-SALES,1.0,L1-L25
+s_case_b2b_svc_sales,S-CASE-B2B-SVC-SALES,S-CASE-B2B-SVC-SALES · Simulated B2B Cold-Chain QA Service Sales Dataset,40_Sources/S-CASE-B2B-SVC-SALES.md,,S-CASE-B2B-SVC-SALES,1.0,L1-L25

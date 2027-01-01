@@ -1,0 +1,4 @@
+﻿branch_id,invoice_number,supplier_id,PO_id,supplier_PO_version_reference,line,invoice_quantity,purchase_unit,unit_net,currency,tax_rate,invoice_period,received_at,simulation
+C16-BASE,CB-270108-01,SIM-G103,PO-C-NG-01,1,10,20,EACH,525.00,EUR,0.10,NG-27,2027-01-08 10:00,SIMULATED SUPPLIER INPUT; no learnerreviewstatus
+C16-BASE,MFS-270301-01,SIM-S201,PO-C-NS-01,1,10,1,MONTH,1137.50,USD,0.10,2027-02,2027-03-01 14:00,SIMULATED SUPPLIER INPUT; no learnerreviewstatus
+C16-BASE,MFS-270301-01,SIM-S201,PO-C-NS-01,1,20,1,ONE-OFF,150.00,USD,0.10,2027-02,2027-03-01 14:00,SIMULATED SUPPLIER INPUT; no learnerreviewstatus

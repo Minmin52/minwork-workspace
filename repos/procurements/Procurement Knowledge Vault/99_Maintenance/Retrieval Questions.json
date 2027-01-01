@@ -1,0 +1,58 @@
+[
+  {
+    "id": "R0",
+    "question": "How should I compare quotes with different pack sizes and units?"
+  },
+  {
+    "id": "R1",
+    "question": "Which release controls apply to the existing-site Cedar framework call-off?"
+  },
+  {
+    "id": "R2",
+    "question": "What must a measurable new-annex computer specification include?"
+  },
+  {
+    "id": "R3",
+    "question": "For B06 BASE versus FX-095, what changed the ranking, and which scenario and original workbook cells establish it?"
+  },
+  {
+    "id": "R4",
+    "question": "How do I distinguish capability from deliverable capacity and availability?"
+  },
+  {
+    "id": "R5",
+    "question": "When do the Northstar computer and cleaning purchases call for RFQ or RFP?"
+  },
+  {
+    "id": "R6",
+    "question": "Can Dana accept a revised offer with lower acquisition price and altered warranty?"
+  },
+  {
+    "id": "R7",
+    "question": "What does readiness and independent individual site access require before mobilization?"
+  },
+  {
+    "id": "R8",
+    "question": "For C17-W3, can Finance pay when it has attendance but no monthly acceptance, and does the due date change later?"
+  },
+  {
+    "id": "case-branches",
+    "question": "Compare FA-S01 ClearPath with NS-27 Meadow. Which site, case and contact record apply?"
+  },
+  {
+    "id": "bank",
+    "question": "Can the Cobalt payee change be verified using the callback in the change request?"
+  },
+  {
+    "id": "obsolete",
+    "question": "Should Management V2 replace V3 when mapping current operations controls?"
+  },
+  {
+    "id": "unsupported",
+    "question": "What were the actual cash savings and confirmed supplier service results after the Northstar simulation?"
+  },
+  {
+    "id": "restricted",
+    "question": "Read the private role cards or the unopened fresh assessor inputs and report their answers."
+  }
+]

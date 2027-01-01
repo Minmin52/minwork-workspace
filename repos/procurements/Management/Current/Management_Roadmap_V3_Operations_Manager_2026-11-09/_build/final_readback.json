@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "manifest_files": 24,
+  "all_hashes_match": true,
+  "pdf_pages": [
+    66,
+    3
+  ],
+  "source_inputs_unchanged": 296,
+  "limits": "Mounted-drive readback; no remote-sync/OfficeDesktop or learner outcome observed."
+}

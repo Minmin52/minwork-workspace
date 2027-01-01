@@ -1,0 +1,8 @@
+branch_id,period_id,contract_id,supplier_id,ticket_id,serial_id,category,eligible_g_ack,exclusion_reason,reported_at_utc7,ack_at_utc7,security_review_flag,evidence_source,owner,simulation_status
+R9-PILOT-01,P1_2027-03,C-CON-NG-01 v1.0,SIM-G103,D9-INQ-01,N/A,Optional display mount inquiry,NO,Non-warranty enquiry for excluded buyer-owned display accessory,2027-03-11 10:15,2027-03-11 12:00,NO,SIM-MAIL-G03-01,Nia Cole,SIMULATED
+R9-PILOT-01,P2_2027-04,C-CON-NG-01 v1.0,SIM-G103,D9-WT-01,C16-G004,Cooling fan noise,YES,,2027-04-05 10:00,2027-04-05 12:30,NO,SIM-TKT-G04-01,Nia Cole,SIMULATED
+R9-PILOT-01,P2_2027-04,C-CON-NG-01 v1.0,SIM-G103,D9-WT-02,C16-G011,Non-booting SSD,YES,,2027-04-08 14:00,2027-04-09 10:45,YES_DATA_CUSTODY_PRE_RMA,SIM-TKT-G04-02,Nia Cole,SIMULATED
+R9-PILOT-01,P2_2027-04,C-CON-NG-01 v1.0,SIM-G103,D9-WT-03,C16-G017,Power adapter failure,YES,,2027-04-16 15:30,2027-04-19 11:00,NO,SIM-TKT-G04-03,Nia Cole,SIMULATED
+R9-PILOT-01,P2_2027-04,C-CON-NG-01 v1.0,SIM-G103,D9-INQ-02,N/A,Extra spare-unit pricing query,NO,Commercial enquiry outside warranty scope,2027-04-22 09:30,2027-04-22 14:00,NO,SIM-MAIL-G04-02,Nia Cole,SIMULATED
+R9-PILOT-01,P3_2027-05,C-CON-NG-01 v1.0,SIM-G103,D9-WT-04,C16-G008,Keyboard key fault,YES,,2027-05-06 09:30,2027-05-06 11:30,NO,SIM-TKT-G05-01,Nia Cole,SIMULATED
+R9-PILOT-01,P3_2027-05,C-CON-NG-01 v1.0,SIM-G103,D9-WT-05,C16-G014,USB-C adapter fault,YES,,2027-05-19 15:45,2027-05-20 11:00,NO,SIM-TKT-G05-02,Nia Cole,SIMULATED

@@ -1,0 +1,7 @@
+data_label,case_id,month,stakeholder_focus,buying_center_role,buy_class,cash_receipt_vnd,delivery_outflow_vnd,net_cash_flow_vnd,cumulative_cash_vnd
+[SIMULATED],CASE-B2B-SVC-GTM-01,1,Cold-Chain QA Lead,Initiator_and_User,Systems_Selling,0,70000000,-70000000,-70000000
+[SIMULATED],CASE-B2B-SVC-GTM-01,2,Plant Engineering Head,Technical_Influencer,Systems_Selling,0,70000000,-70000000,-140000000
+[SIMULATED],CASE-B2B-SVC-GTM-01,3,Procurement Specialist,Buyer_and_Gatekeeper,Systems_Selling,0,70000000,-70000000,-210000000
+[SIMULATED],CASE-B2B-SVC-GTM-01,4,Operations Director,Decider,Systems_Selling,0,70000000,-70000000,-280000000
+[SIMULATED],CASE-B2B-SVC-GTM-01,5,Finance Controller,Financial_Influencer,Systems_Selling,400000000,70000000,330000000,50000000
+[SIMULATED],CASE-B2B-SVC-GTM-01,6,Operations Director,Decider,Systems_Selling,200000000,70000000,130000000,180000000

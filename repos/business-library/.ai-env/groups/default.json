@@ -1,0 +1,10 @@
+{
+  "plugins": [],
+  "schemaVersion": 2,
+  "skills": [
+    {
+      "name": "business-library-workflows",
+      "path": ".ai-env/skills/business-library-workflows"
+    }
+  ]
+}

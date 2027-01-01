@@ -1,0 +1,42 @@
+# Plaintext secrets & local keys MUST NEVER be committed
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+keys.txt
+auth.json
+secrets/*.plain.yaml
+secrets/*.plain.json
+secrets/keys.txt
+
+# Machine-local overrides & backups
+*.local.json
+*.local.toml
+*.local.yaml
+*.bak
+*.bak.*
+*.tmp
+*.log
+
+# Syncthing & portable bundles
+.stfolder/
+.stignore
+minwork-workspace-*.zip
+
+# Runtime & generated caches
+.ai-env/runtime/
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store

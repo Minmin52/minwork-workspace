@@ -1,0 +1,25 @@
+scenario,batch_id,day,event_type,units_ordered,units_accepted,units_sold,units_scrapped,unit_price_vnd,cash_delta_vnd,cumulative_cash_vnd,notes
+ALPHA_NET30,INIT,0,OPENING_CASH,0,0,0,0,0,30000000,30000000,SIMULATED opening unrestricted cash pool
+ALPHA_NET30,B1,0,PO_RELEASE,900,0,0,0,25000,0,30000000,PO-VN-001 ordered for 9-day protection period (L=2 R=7)
+ALPHA_NET30,B1,2,GOODS_ACCEPTANCE,0,900,0,0,25000,0,30000000,900 cartons accepted at 4C; Net 30 AP due Day 32
+ALPHA_NET30,B2,7,PO_RELEASE,900,0,0,0,25000,0,30000000,PO-VN-002 ordered at weekly review
+ALPHA_NET30,B2,9,GOODS_ACCEPTANCE,0,900,0,0,25000,0,30000000,Baseline full acceptance; see EXCEPTION_B2 for 40-carton cold-chain hold
+ALPHA_NET30,B1,11,HANDLING_OUTFLOW,0,0,900,0,3000,-2700000,27300000,900 cartons sold Days 3-11 under FEFO; 0 scrap
+ALPHA_NET30,OPS,15,FIXED_OVERHEAD,0,0,0,0,0,-4000000,23300000,Monthly fixed cold-room and staff overhead
+ALPHA_NET30,B2,20,HANDLING_OUTFLOW,0,0,900,0,3000,-2700000,20600000,900 cartons sold Days 12-20 under FEFO; cash trough +20.6M (Peak Funding 9.4M)
+ALPHA_NET30,B1,30,AR_COLLECTION,0,0,0,0,35000,31500000,52100000,Customer payment for B1 (Day 5 invoice + DSO 25 days)
+ALPHA_NET30,B1,32,AP_PAYMENT,0,0,0,0,25000,-22500000,29600000,Supplier Alpha B1 payment (Day 2 acceptance + Net 30)
+BETA_NET15,INIT,0,OPENING_CASH,0,0,0,0,0,30000000,30000000,SIMULATED opening unrestricted cash pool
+BETA_NET15,B1,0,PO_RELEASE,1200,0,0,0,23500,0,30000000,Forced MOQ 1200 exceeds 900 protection demand and 1000 shelf-life cap
+BETA_NET15,B1,2,GOODS_ACCEPTANCE,0,1200,0,0,23500,0,30000000,1200 cartons accepted; Net 15 AP due Day 17
+BETA_NET15,B2,7,PO_RELEASE,1200,0,0,0,23500,0,30000000,Second forced MOQ 1200 ordered at weekly review
+BETA_NET15,B2,9,GOODS_ACCEPTANCE,0,1200,0,0,23500,0,30000000,1200 cartons accepted; Net 15 AP due Day 24
+BETA_NET15,B1,12,HANDLING_OUTFLOW,0,0,1000,0,3000,-3000000,27000000,1000 cartons sold Days 3-12 at 100/day shelf-life cap
+BETA_NET15,B1,13,SPOILAGE_WRITEOFF,0,0,0,200,23500,0,27000000,K05 Recognised Scrap = 200 x 23500 = 4700000 VND (non-cash write-off; cash paid on AP date)
+BETA_NET15,OPS,15,FIXED_OVERHEAD,0,0,0,0,0,-4000000,23000000,Monthly fixed cold-room and staff overhead
+BETA_NET15,B1,17,AP_PAYMENT,0,0,0,0,23500,-28200000,-5200000,Supplier Beta B1 payment (Day 2 + Net 15) creates -5.2M shortfall
+BETA_NET15,B2,22,HANDLING_OUTFLOW,0,0,1000,0,3000,-3000000,-8200000,1000 cartons sold Days 13-22; 200 cartons expire Day 23
+BETA_NET15,B2,23,SPOILAGE_WRITEOFF,0,0,0,200,23500,0,-8200000,K05 Recognised Scrap B2 = 4700000 VND
+BETA_NET15,B2,24,AP_PAYMENT,0,0,0,0,23500,-28200000,-36400000,Supplier Beta B2 payment (Day 9 + Net 15); cash trough -36.4M (Peak Funding 66.4M)
+BETA_NET15,B1,30,AR_COLLECTION,0,0,0,0,35000,35000000,-1400000,Customer payment for B1 (Day 5 invoice + DSO 25 days)
+EXCEPTION_B2,B2,9,COLD_CHAIN_HOLD,900,860,0,0,25000,0,27300000,PO-VN-002: 860 accepted at 4C; 40 warm at 11C placed in Quality Hold; INV-ALPHA-002 held (1000000 VND variance)

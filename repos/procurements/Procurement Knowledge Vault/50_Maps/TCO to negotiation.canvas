@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"card02","type":"file","file":"10_Knowledge/Compare total cost over an equivalent service period.md","x":115,"y":48,"width":480,"height":96,"color":"4"},
+		{"id":"card01","type":"file","file":"10_Knowledge/Normalize supplier offers before comparing price.md","x":-430,"y":-160,"width":430,"height":110,"color":"4"},
+		{"id":"card03","type":"file","file":"10_Knowledge/Find why an exchange rate reverses a TCO ranking.md","x":820,"y":-100,"width":460,"height":100,"color":"4"},
+		{"id":"card04","type":"file","file":"10_Knowledge/Evaluate a concession as a whole package.md","x":595,"y":220,"width":390,"height":100,"color":"4"},
+		{"id":"card05","type":"file","file":"10_Knowledge/Establish what a negotiator may propose.md","x":-60,"y":400,"width":415,"height":100,"color":"5"},
+		{"id":"card06","type":"file","file":"10_Knowledge/Reconcile a negotiated package for contracting.md","x":840,"y":540,"width":420,"height":100,"color":"5"}
+	],
+	"edges":[
+		{"id":"edge01","fromNode":"card01","fromSide":"right","toNode":"card02","toSide":"left","label":"common basis"},
+		{"id":"edge02","fromNode":"card02","fromSide":"right","toNode":"card03","toSide":"left","label":"FX test"},
+		{"id":"edge03","fromNode":"card03","fromSide":"bottom","toNode":"card04","toSide":"right","label":"inform"},
+		{"id":"edge04","fromNode":"card05","fromSide":"right","toNode":"card04","toSide":"left","label":"authority"},
+		{"id":"edge05","fromNode":"card04","fromSide":"bottom","toNode":"card06","toSide":"left","label":"handover"}
+	]
+}

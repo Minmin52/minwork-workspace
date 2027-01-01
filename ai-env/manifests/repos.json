@@ -1,0 +1,47 @@
+{
+  "$note": "Git repositories to keep synced under D:\\Workspace\\repos on both minwork and oaoa.",
+  "repos": [
+    {
+      "name": "example-project",
+      "url": "https://github.com/your-username/example-project.git",
+      "branch": "main",
+      "enabled": false
+    },
+    {
+      "name": "procurements",
+      "url": "https://github.com/minwork/procurements.git",
+      "branch": "main",
+      "enabled": true
+    },
+    {
+      "name": "general-english",
+      "url": "https://github.com/minwork/general-english.git",
+      "branch": "main",
+      "enabled": true
+    },
+    {
+      "name": "markets",
+      "url": "https://github.com/minwork/markets.git",
+      "branch": "main",
+      "enabled": true
+    },
+    {
+      "name": "sales",
+      "url": "https://github.com/minwork/sales.git",
+      "branch": "main",
+      "enabled": true
+    },
+    {
+      "name": "finance",
+      "url": "https://github.com/minwork/finance.git",
+      "branch": "main",
+      "enabled": true
+    },
+    {
+      "name": "business-library",
+      "url": "https://github.com/minwork/business-library.git",
+      "branch": "main",
+      "enabled": true
+    }
+  ]
+}

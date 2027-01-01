@@ -1,0 +1,21 @@
+PROCUREMENT PART B — WORD AND EXCEL DELIVERY
+
+Scope: R3, weeks 9–12, 40 hours; R4, weeks 13–16, 40 hours; R5, weeks 17–20, 40 hours. Total: 120 hours. G2: defend a supplier-selection recommendation. Existing Markdown was authoritative. This is a faithful conversion; no later-module curriculum was added.
+
+Contents: 113 source-based Word documents, one generated navigation guide, 24 Excel workbooks and 47 unchanged original CSV/JSON supporting files. B01–B24 each have separate learner and solution documents. Original filename stems, case IDs, source values and learner/model separation are retained. Word references identify the exact workbook, worksheet and range for operational tables. The index contains 192 original-source rows, including 14 excluded operating-system metadata files, plus six new operational-workbook rows and one navigation-guide row.
+
+Verification: all 114 Word documents and all 644 current rendered pages were actually inspected. Source comparison checked 9,737 source blocks and 894 moved table cells. Native recalculation checked 24 workbooks, 143 worksheets and 9,564 formula cells, plus 1,091 exact moved/companion table cells, with no unexpected formula errors or mismatches.
+
+Important scenarios, weights, gates and invalid-input behavior in the original 18 workbooks are supported by exact current preservation of prior independently tested calculation regions. Fresh checks for the new operational model used 11 numeric assertions covering input changes and restoration. Genuine native PivotTable refresh tests were also performed. Prior tests are not presented as new runs.
+
+Start with 00_Start_Here.docx. Keep the folder structure intact. Use 00_Source_to_Output_Index.csv to locate a source and its converted output. Attempt learner documents and workbooks before opening the separate Solutions, Model or model-example files.
+
+Downloads: the full ZIP is the easiest complete installation. The R3, R4, R5, G2 and Shared_Resources ZIPs partition the same package. To use those five smaller ZIPs, extract ALL FIVE into the same destination so they merge into one Part_B_Word_Excel folder. Cross-module links require the combined package; a single smaller ZIP does not contain all dependencies. The shared ZIP also contains the top-level guide, index, these notes and the file-hash manifest.
+
+Source integrity: the live readback at 2026-11-05T23:22:56.643452+00:00 confirmed all 178 content files and 14 metadata files unchanged. The original Part_B_Learning_Library folder is separate from this delivery.
+
+Conversion issues: nine paired Markdown bold delimiters needed formatting-only recovery into native Word bold. Exact original/converted text is recorded in Shared_Resources/Conversion_Verification/Format_Recoveries.csv. No substantive source claim or calculation was silently repaired. No missing in-scope source inputs or unresolved essential conversion findings remain after the acceptance gate. Historical source-quality findings and evidence limits remain visible in the converted Source_Quality materials.
+
+Verification environment: LibreOffice Writer/Calc 26.2.6.3. Microsoft Word Desktop and Excel Desktop were not opened. Word layout can vary with another editor or installed fonts. Original external citations, access dates and source claims were preserved; they were not newly researched in this conversion. All case evidence remains simulated. File production and QA do not establish learner pass, supplier verification, approval, commitment, payment, realized savings or professional competence.
+
+No PDF exports are delivered. Temporary renders remain internal QA artifacts. Conversion checks and the progress checklist are in Shared_Resources/Conversion_Verification. The file 00_File_Hashes.csv records every package file except itself.

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="480" viewBox="0 0 640 480">
+  <title>tmp8p3wb7x0.svg</title>
+  <g id="background">
+    <rect x="0" y="0" width="640" height="480" fill="#1b365d"/>
+  </g>
+  <g id="structure">
+    <path d="M52 38 L588 38 C595.732 38 602 44.268 602 52 L602 428 C602 435.732 595.732 442 588 442 L52 442 C44.268 442 38 435.732 38 428 L38 52 C38 44.268 44.268 38 52 38 Z" fill="#102440" stroke="#5a77a0" stroke-width="1.5"/>
+    <circle cx="320" cy="222" r="138" fill="none" stroke="#5a77a0" stroke-width="1.5"/>
+    <path d="M416 222 C416 275.019 373.019 318 320 318 C266.981 318 224 275.019 224 222 C224 168.981 266.981 126 320 126 C373.019 126 416 168.981 416 222 Z" fill="none" stroke="#5a77a0" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <line x1="120" y1="222" x2="520" y2="222" fill="none" stroke="#5a77a0" stroke-width="1.4" stroke-dasharray="6 5"/>
+    <polygon points="248,222 320,118 392,222" fill="#dce6f2"/>
+    <polygon points="248,222 392,222 436,336 204,336" fill="#1b365d" stroke="#5a77a0" stroke-width="1.2"/>
+  </g>
+  <g id="focal">
+    <path d="M192 366 L448 366 C449.105 366 450 366.895 450 368 L450 368 C450 369.105 449.105 370 448 370 L192 370 C190.895 370 190 369.105 190 368 L190 368 C190 366.895 190.895 366 192 366 Z" fill="#b34a1c"/>
+  </g>
+  <g id="labels">
+    <text transform="matrix(1 0 0 1 320 400)" x="0" y="0" xml:space="preserve" font-family="&apos;Segoe UI&apos;, sans-serif" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="0" y="0">TCO</tspan></text>
+    <text transform="matrix(1 0 0 1 320 422)" x="0" y="0" xml:space="preserve" font-family="&apos;Segoe UI&apos;, sans-serif" font-size="10" font-weight="600" fill="#dce6f2" text-anchor="middle"><tspan x="0" y="0">TOTAL COST OF OWNERSHIP</tspan></text>
+  </g>
+</svg>

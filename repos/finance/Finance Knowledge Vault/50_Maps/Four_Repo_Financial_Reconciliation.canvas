@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"7777777777770001","type":"text","x":0,"y":-100,"width":280,"height":110,"text":"**markets**\nPocket Rev: 17.621B VND\nRebates: 1.347B VND"},
+		{"id":"7777777777770002","type":"text","x":0,"y":50,"width":280,"height":110,"text":"**sales**\n8% Comm: 319.82M VND\n30% Deposit: 180M VND"},
+		{"id":"7777777777770003","type":"text","x":0,"y":200,"width":280,"height":110,"text":"**procurements**\nCOGS: 11.88B | CTS: 1.744B\nM02-M05 Controls"},
+		{"id":"7777777777770004","type":"file","x":380,"y":50,"width":380,"height":140,"file":"30_Cases/Vietnam chilled dairy P&L tax bridge and cold-room CapEx case.md"}
+	],
+	"edges":[
+		{"id":"8888888888880001","fromNode":"7777777777770001","fromSide":"right","toNode":"7777777777770004","toSide":"left","toEnd":"arrow","label":"VAS 511/521"},
+		{"id":"8888888888880002","fromNode":"7777777777770002","fromSide":"right","toNode":"7777777777770004","toSide":"left","toEnd":"arrow","label":"commissions"},
+		{"id":"8888888888880003","fromNode":"7777777777770003","fromSide":"right","toNode":"7777777777770004","toSide":"left","toEnd":"arrow","label":"COGS & CTS"}
+	]
+}

@@ -1,0 +1,68 @@
+{
+  "artifact": "D-R9-PILOT-01",
+  "version": "1.0",
+  "branch_id": "R9-PILOT-01",
+  "simulation_status": "SIMULATED",
+  "calendar_check_ns_cal_01": {
+    "P1_2027-03": 22,
+    "P2_2027-04": 21,
+    "P3_2027-05": 20
+  },
+  "warranty_business_minutes": {
+    "D9-INQ-01": {
+      "eligible": "NO",
+      "minutes": 105,
+      "pass": true
+    },
+    "D9-WT-01": {
+      "eligible": "YES",
+      "minutes": 150,
+      "pass": true
+    },
+    "D9-WT-02": {
+      "eligible": "YES",
+      "minutes": 285,
+      "pass": false
+    },
+    "D9-WT-03": {
+      "eligible": "YES",
+      "minutes": 210,
+      "pass": true
+    },
+    "D9-INQ-02": {
+      "eligible": "NO",
+      "minutes": 270,
+      "pass": false
+    },
+    "D9-WT-04": {
+      "eligible": "YES",
+      "minutes": 120,
+      "pass": true
+    },
+    "D9-WT-05": {
+      "eligible": "YES",
+      "minutes": 195,
+      "pass": true
+    }
+  },
+  "kpi_rows_matched": 18,
+  "incident_trace_artifacts_present": [
+    "AUD-R9-01-A",
+    "AUD-R9-01-B",
+    "CUST-R9-01",
+    "D9-CHG-01",
+    "D9-INC-S01",
+    "D9-MISS-01",
+    "PERM-R9-04",
+    "PERM-R9-05"
+  ],
+  "benefits_reconciliation_usd": {
+    "finance_qualifying_service_variance": "187.50",
+    "pending_goods_cash_confirmation": "275.00",
+    "april_disqualified_held": "0.00",
+    "unrealized_tco_excluded": "0.00",
+    "internal_capacity_non_cash": "-480.00",
+    "extra_cash_outlay": "0.00"
+  },
+  "status": "PASS"
+}

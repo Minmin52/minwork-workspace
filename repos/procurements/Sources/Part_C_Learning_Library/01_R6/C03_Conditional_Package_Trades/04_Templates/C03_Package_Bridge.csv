@@ -1,0 +1,11 @@
+﻿bridge_id,case_id,proposal_id,component,units_or_currency,original_value,proposed_value,change_formula_or_working,input_source_version,assumption_or_missing_evidence,interpretation,independent_check
+,,,Complete native acquisition,EUR net,,,,,,,
+,,,USD acquisition,USD net,,,,,,,
+,,,Other included economic components,USD over stated horizon,,,,,,,
+,,,Economic total,USD over stated horizon,,,,,,,
+,,,Noncash capacity component,USD over stated horizon,,,,,,,
+,,,Modeled net project cash total,USD over stated horizon,,,,,,,
+,,,Gross acquisition cash,USD cash including teaching tax,,,,,,,
+,,,Annual service outcome,USD net over12months,,,,,,,
+,,,First service-month allocation,USD net,,,,,,,
+,,,Gross service cash,USD cash including teaching tax,,,,,,,

@@ -1,0 +1,4 @@
+option_id,currency,hardware_per_each,license_per_each,accessories_per_each,complete_each,quantity,delivery_fixed_native,native_net_delivered,source,meaning
+TCO-A,USD,580,30,10,620,20,200,12600.00,OPT-TCO-A-v1.0,"SIMULATED offered-price decomposition, not verified supplier production cost or profit margin"
+TCO-B,USD,640,30,10,680,20,250,13850.00,OPT-TCO-B-v1.0,"SIMULATED offered-price decomposition, not verified supplier production cost or profit margin"
+TCO-C,EUR,450,30,10,490,20,500,10300.00,OPT-TCO-C-v1.0,"SIMULATED offered-price decomposition, not verified supplier production cost or profit margin"

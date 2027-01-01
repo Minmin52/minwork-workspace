@@ -1,0 +1,14 @@
+data_label,case_id,line_item,vas_account,amount_vnd,notes
+[SIMULATED],CASE-VN-DAIRY-FIN-01,Gross Revenue before Deductions (VAS 511 / Net Invoice),511,19097820000,"Matches markets net invoice revenue (49,500 cases)"
+[SIMULATED],CASE-VN-DAIRY-FIN-01,Trade Rebate Deductions (VAS 521 / Off-Invoice Rebates),521,-1346940000,Requires Decree 123/2020 & 70/2025 adjustment e-invoice
+[SIMULATED],CASE-VN-DAIRY-FIN-01,Accounting Net Revenue (VAS / IFRS),Net 511,17750880000,"Equals economic pocket revenue + 129,496,800 VND implicit financing"
+[SIMULATED],CASE-VN-DAIRY-FIN-01,Memo: Implicit Credit-Term Financing Cost (Economic Bridge),Memo,-129496800,"Bridges accounting net revenue to markets pocket revenue (17,621,383,200)"
+[SIMULATED],CASE-VN-DAIRY-FIN-01,Variable Cost of Goods Sold (COGS),632,-11880000000,"49,500 cases * 240,000 VND/case"
+[SIMULATED],CASE-VN-DAIRY-FIN-01,Channel Variable Cost-to-Serve (CTS),641-Var,-1743600000,GT 470.4M + MT 735.0M + HoReCa 538.2M
+[SIMULATED],CASE-VN-DAIRY-FIN-01,Sales Commissions (8% Margin-Protected Pocket CM),641-Comm,-319822656,Matches sales CASE-VN-DAIRY-SALES-01 approved plan
+[SIMULATED],CASE-VN-DAIRY-FIN-01,Fixed Factory & Cold-Chain Overhead,627-Fix,-1200000000,Annual fixed plant and chilled storage depreciation
+[SIMULATED],CASE-VN-DAIRY-FIN-01,Fixed G&A Overhead,642-Fix,-960000000,"Annual finance, legal, IT, and admin overhead"
+[SIMULATED],CASE-VN-DAIRY-FIN-01,Operating Profit (EBIT),EBIT,1647457344,"17,750.88M - 11,880.00M - 1,743.60M - 319.82M - 1,200.00M - 960.00M"
+[SIMULATED],CASE-VN-DAIRY-FIN-01,Non-Deductible Penalty / Undocumented Add-Back,Tax-Adj,100000000,Permanent difference under Vietnam CIT rules
+[SIMULATED],CASE-VN-DAIRY-FIN-01,Corporate Income Tax (20% Standard Rate),8211,-349491469,Effective CIT rate 21.21% on EBIT
+[SIMULATED],CASE-VN-DAIRY-FIN-01,Net Income After Tax,421,1297965875,Accrual profit; reconcile to cash via CCC changes

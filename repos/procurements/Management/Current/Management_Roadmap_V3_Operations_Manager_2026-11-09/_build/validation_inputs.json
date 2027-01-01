@@ -1,0 +1,418 @@
+{
+  "note": "All inputs are simulated. Expected values are independent teaching checks; not learner/company validation.",
+  "finance": {
+    "opening_cash": 100,
+    "purchase": 80,
+    "credit_sale": 60,
+    "cogs": 40,
+    "expected": {
+      "closing_cash": 20,
+      "profit": 20,
+      "inventory": 40,
+      "ar": 60,
+      "assets": 120,
+      "equity": 120
+    }
+  },
+  "eggs": {
+    "purchased": 100,
+    "cost": 25000,
+    "sold": 90,
+    "price": 32000,
+    "selling": 1000,
+    "scrap": 10,
+    "expected": {
+      "contribution": 290000,
+      "naive": 540000,
+      "omitted_loss": 250000
+    }
+  },
+  "ar": {
+    "t0": "2026-11-30",
+    "t1": "2026-12-07",
+    "invoices": [
+      {
+        "id": "A",
+        "customer": "A",
+        "post": "2026-11-01",
+        "due": "2026-11-20",
+        "amount": 12
+      },
+      {
+        "id": "B",
+        "customer": "B",
+        "post": "2026-11-01",
+        "due": "2026-11-30",
+        "amount": 8
+      },
+      {
+        "id": "C",
+        "customer": "C",
+        "post": "2026-11-01",
+        "due": "2026-12-10",
+        "amount": 5
+      },
+      {
+        "id": "D",
+        "customer": "D",
+        "post": "2026-12-01",
+        "due": "2026-12-14",
+        "amount": 6
+      }
+    ],
+    "receipts": [
+      {
+        "id": "R1",
+        "post": "2026-11-10",
+        "amount": 5
+      },
+      {
+        "id": "R2",
+        "post": "2026-11-10",
+        "amount": 3
+      },
+      {
+        "id": "R3",
+        "post": "2026-11-10",
+        "amount": 1.5
+      },
+      {
+        "id": "R4",
+        "post": "2026-12-02",
+        "amount": 2
+      }
+    ],
+    "allocations": [
+      {
+        "id": "A1",
+        "receipt": "R1",
+        "invoice": "A",
+        "date": "2026-11-10",
+        "amount": 5
+      },
+      {
+        "id": "A2",
+        "receipt": "R2",
+        "invoice": "B",
+        "date": "2026-11-10",
+        "amount": 3
+      },
+      {
+        "id": "A3",
+        "receipt": "R4",
+        "invoice": "A",
+        "date": "2026-12-02",
+        "amount": 2
+      }
+    ],
+    "credits": [
+      {
+        "invoice": "B",
+        "post": "2026-11-20",
+        "amount": 0.5
+      }
+    ],
+    "expected_t0": {
+      "open": 16.5,
+      "unallocated": 1.5,
+      "net": 15,
+      "overdue": 7,
+      "days_past_due_A": 10
+    },
+    "expected_t1": {
+      "open": 20.5,
+      "unallocated": 1.5,
+      "net": 19,
+      "overdue": 9.5
+    },
+    "old_receipt_allocation": {
+      "id": "A4",
+      "receipt": "R3",
+      "invoice": "B",
+      "date": "2026-12-07",
+      "amount": 1.5,
+      "expected_open": 19,
+      "expected_unallocated": 0,
+      "expected_net": 19
+    }
+  },
+  "asof": {
+    "cutoff": "2026-11-30",
+    "invoice": 100,
+    "receipts": 80,
+    "allocations": [
+      {
+        "date": "2026-11-28",
+        "amount": 60
+      },
+      {
+        "date": "2026-12-02",
+        "amount": 10
+      }
+    ],
+    "expected": {
+      "open": 40,
+      "unallocated": 20,
+      "net": 20
+    }
+  },
+  "refund": {
+    "receipt": 100,
+    "allocated": 70,
+    "refund": 10,
+    "expected_unallocated": 20,
+    "invalid_refund": 40,
+    "expected_invalid": "REJECT_REFUND_GREATER_THAN_UNALLOCATED"
+  },
+  "netting": {
+    "differences": [
+      50,
+      -50
+    ],
+    "expected": {
+      "net": 0,
+      "absolute": 100,
+      "unmatched": 2
+    }
+  },
+  "join": {
+    "invoice_id": "I1",
+    "lines": [
+      60,
+      40
+    ],
+    "allocations": [
+      20,
+      10,
+      20
+    ],
+    "expected": {
+      "rows": 6,
+      "wrong_sales": 300,
+      "wrong_cash": 100,
+      "correct_sales": 100,
+      "correct_cash": 50
+    }
+  },
+  "budget": {
+    "plan_qty": 1000,
+    "actual_qty": 1200,
+    "plan_price": 30000,
+    "actual_price": 29000,
+    "plan_vc": 20000,
+    "actual_vc": 21000,
+    "plan_fixed": 5000000,
+    "actual_fixed": 5400000,
+    "expected": {
+      "plan_profit": 5000000,
+      "flexed_profit": 7000000,
+      "actual_profit": 4200000,
+      "volume": 2000000,
+      "price": -1200000,
+      "unit_cost": -1200000,
+      "fixed": -400000,
+      "total_variance": -800000,
+      "plan_cost": 25000000,
+      "flexed_cost": 29000000,
+      "actual_cost": 30600000,
+      "activity_cost_effect": 4000000,
+      "performance_cost_effect": 1600000
+    }
+  },
+  "inventory": {
+    "daily_demand": 100,
+    "lead_time": 2,
+    "review_period": 7,
+    "initial": 200,
+    "expected": {
+      "protection_period": 9,
+      "target": 900,
+      "order": 700,
+      "naive_order": 0,
+      "correct_shortage": 0,
+      "naive_shortage": 700
+    }
+  },
+  "capacity": {
+    "lines": 600,
+    "minutes": 2,
+    "people": 3,
+    "productive_hours": 6,
+    "expected": {
+      "required": 20,
+      "available": 18,
+      "gap": 2
+    }
+  },
+  "product": {
+    "units": 1000,
+    "cost": 20000,
+    "sold": 950,
+    "price": 30000,
+    "scrap": 50,
+    "sell_vc": 1000,
+    "setup": 2000000,
+    "one": [
+      {
+        "day": 0,
+        "label": "Setup",
+        "amount": -2000000
+      },
+      {
+        "day": 1,
+        "label": "Batch 1 purchase",
+        "amount": -20000000
+      },
+      {
+        "day": 7,
+        "label": "Batch 1 selling",
+        "amount": -950000
+      },
+      {
+        "day": 37,
+        "label": "Batch 1 receipt",
+        "amount": 28500000
+      }
+    ],
+    "two": [
+      {
+        "day": 0,
+        "label": "Setup",
+        "amount": -2000000
+      },
+      {
+        "day": 1,
+        "label": "Batch 1 purchase",
+        "amount": -20000000
+      },
+      {
+        "day": 7,
+        "label": "Batch 1 selling",
+        "amount": -950000
+      },
+      {
+        "day": 21,
+        "label": "Batch 2 purchase",
+        "amount": -20000000
+      },
+      {
+        "day": 28,
+        "label": "Batch 2 selling",
+        "amount": -950000
+      },
+      {
+        "day": 37,
+        "label": "Batch 1 receipt",
+        "amount": 28500000
+      },
+      {
+        "day": 58,
+        "label": "Batch 2 receipt",
+        "amount": 28500000
+      }
+    ],
+    "budget": 30000000,
+    "reserve": 0,
+    "expected": {
+      "sales": 28500000,
+      "cogs": 19000000,
+      "scrap_cost": 1000000,
+      "contribution": 7550000,
+      "trial": 5550000,
+      "peak_one": 22950000,
+      "peak_two": 43900000,
+      "end_two": 13100000,
+      "gap_two": 13900000,
+      "delay14_two_peak": 43900000
+    },
+    "remaining_variant": {
+      "scrap": 30,
+      "ending_units": 20,
+      "expected_inventory": 400000,
+      "expected_trial": 5950000,
+      "expected_cash": 5550000
+    }
+  },
+  "weighted": {
+    "revenues": [
+      100,
+      900
+    ],
+    "contributions": [
+      50,
+      90
+    ],
+    "expected": {
+      "weighted": 0.14,
+      "naive_mean": 0.3
+    }
+  },
+  "repeat": {
+    "total": 15,
+    "eligible": 10,
+    "repeated": 6,
+    "expected": {
+      "rate": 0.6,
+      "coverage": 0.6666666666666666,
+      "incorrect_rate": 0.4
+    }
+  },
+  "sku_cash": {
+    "invoice": 10,
+    "lines": [
+      6,
+      4
+    ],
+    "receipt": 5,
+    "expected_allocations": [
+      3,
+      2
+    ],
+    "expected_total": 5,
+    "wrong_total": 10
+  },
+  "due": {
+    "cutoff": "2026-11-30",
+    "items": [
+      {
+        "due": null,
+        "amount": 100
+      },
+      {
+        "due": "2026-11-30",
+        "amount": 50
+      },
+      {
+        "due": "2026-11-29",
+        "amount": 40
+      },
+      {
+        "due": "2026-12-10",
+        "amount": 30
+      }
+    ],
+    "expected": {
+      "unknown": 100,
+      "current": 80,
+      "overdue": 40
+    }
+  },
+  "intraday": {
+    "opening": 10,
+    "events": [
+      {
+        "day": 2,
+        "amount": -20
+      },
+      {
+        "day": 3,
+        "amount": 20
+      }
+    ],
+    "expected": {
+      "week_end": 10,
+      "min_cash": -10,
+      "funding_gap": 10
+    }
+  }
+}

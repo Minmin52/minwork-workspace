@@ -1,0 +1,65 @@
+﻿{
+  "revision": "2026-12-22.85e7695ba015",
+  "endpoints": [
+    {
+      "node_id": "k_needs",
+      "record_id": "K-NEEDS",
+      "title": "Clarify the need before selecting the solution",
+      "path": "10_Knowledge/Clarify the need before selecting the solution.md",
+      "case_id": "",
+      "source_id": "S-L11",
+      "source_version": "1.0",
+      "source_location": "L32-L43"
+    },
+    {
+      "node_id": "k_rfx_freeze",
+      "record_id": "K-RFX-FREEZE",
+      "title": "Freeze a traceable RFx and evaluation method",
+      "path": "10_Knowledge/Freeze a traceable RFx and evaluation method.md",
+      "case_id": "",
+      "source_id": "S-B18",
+      "source_version": "Explicit edition unstated; catalog and byte pin",
+      "source_location": "L23-L36"
+    }
+  ],
+  "status": 0,
+  "graphify_output": "Shortest path (3 hops):\n  Clarify the need before selecting the solution --produces [EXTRACTED]--> Specify complete goods and the acceptance test --constrains [EXTRACTED]--> Choose RFI, RFQ, or RFP for the open decision --constrains [EXTRACTED]--> Freeze a traceable RFx and evaluation method\nPath confidence: EXTRACTED (weakest hop 1: produces) (weakest of 2 equal-length routes)",
+  "reviewed_hops": [
+    {
+      "source_record": "K-NEEDS",
+      "target_record": "K-GOODS-SPEC",
+      "relation": "produces",
+      "source_id": "S-L12",
+      "source_version": "1.0",
+      "locator": "L32-L47",
+      "case_id": "NG-27",
+      "provenance": "EXTRACTED",
+      "review_status": "source_checked_for_scope",
+      "scope_reason": "A measurable goods requirement and usable acceptance evidence follow need discovery."
+    },
+    {
+      "source_record": "K-GOODS-SPEC",
+      "target_record": "K-RFX",
+      "relation": "constrains",
+      "source_id": "S-B17",
+      "source_version": "Explicit edition unstated; catalog and byte pin",
+      "locator": "L23-L31",
+      "case_id": "NG-27",
+      "provenance": "EXTRACTED",
+      "review_status": "source_checked_for_scope",
+      "scope_reason": "The defined 20-item goods requirement supports a quotation request."
+    },
+    {
+      "source_record": "K-RFX",
+      "target_record": "K-RFX-FREEZE",
+      "relation": "constrains",
+      "source_id": "S-B17",
+      "source_version": "Explicit edition unstated; catalog and byte pin",
+      "locator": "L29-L35",
+      "case_id": "NG-27 and NS-27",
+      "provenance": "EXTRACTED",
+      "review_status": "source_checked_for_scope",
+      "scope_reason": "SG2 pre-release approval constrains releasing the RFx and frozen evaluation method."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+	"nodes":[
+		{"id":"72fd01d20b3a4f53","type":"group","x":200,"y":660,"width":1440,"height":980,"color":"6","label":"4. Cross-Functional Decision Gates and SIMULATED Vietnam Chilled Dairy Case"},
+		{"id":"990751c4fd9bb40b","type":"group","x":1880,"y":-200,"width":900,"height":1060,"color":"2","label":"3. Finance Working Capital and Cash Funding (Part A-B / M01-M03, M06)"},
+		{"id":"4cdfa6c414189afa","type":"group","x":-600,"y":-400,"width":1040,"height":900,"color":"4","label":"1. Procurement and Commercial Economics (Part A-B / M04, M06)"},
+		{"id":"98066579f9b346c4","type":"group","x":680,"y":-620,"width":820,"height":1120,"color":"5","label":"2. Operations Inventory and Cold-Chain Controls (Part A, C / M02, M05, M08)"},
+		{"id":"41d9d89e8c2389c5","type":"file","file":"20_Decision_Models/Evaluate a supplier discount with MOQ and payment trade-offs.md","x":240,"y":1130,"width":340,"height":330,"color":"3"},
+		{"id":"a2beebaa2d7e2ec0","type":"file","file":"10_Knowledge/Size replenishment across protection period and shelf life.md","x":760,"y":-540,"width":460,"height":380,"color":"5"},
+		{"id":"0a61b90563a4a1fe","type":"file","file":"10_Knowledge/Protect payables and cash during receiving discrepancies.md","x":960,"y":50,"width":440,"height":380,"color":"5"},
+		{"id":"867ee4f971b2556e","type":"file","file":"10_Knowledge/Test payment terms against batch peak funding.md","x":2280,"y":400,"width":440,"height":420,"color":"2"},
+		{"id":"1c79094bca9505dc","type":"file","file":"10_Knowledge/Link P2P commitments to O2C cash conversion.md","x":1960,"y":-147,"width":440,"height":360,"color":"2"},
+		{"id":"1fc1104f2a16f84a","type":"file","file":"30_Cases/Vietnam chilled dairy distribution P2P to O2C simulation.md","x":720,"y":960,"width":340,"height":340,"color":"6"},
+		{"id":"c2ef4025dd622bd7","type":"file","file":"20_Decision_Models/Resolve a cold-chain delivery mismatch before payment.md","x":1180,"y":740,"width":340,"height":305,"color":"3"},
+		{"id":"05235d3238ed6a24","type":"file","file":"10_Knowledge/Reconcile procurement price and volume in flexible budgets.md","x":-540,"y":-80,"width":420,"height":410,"color":"4"},
+		{"id":"fd36933e91eb109a","type":"file","file":"10_Knowledge/Translate TCO and MOQ into perishable lot economics.md","x":-40,"y":-320,"width":420,"height":370,"color":"4"}
+	],
+	"edges":[
+		{"id":"8b5cc4df7eec7d32","fromNode":"a2beebaa2d7e2ec0","fromSide":"left","toNode":"fd36933e91eb109a","toSide":"right","label":"shelf-life cap constrains MOQ"},
+		{"id":"ac0f09c0f8bf5e7a","fromNode":"fd36933e91eb109a","fromSide":"left","toNode":"05235d3238ed6a24","toSide":"top","label":"unit rate feeds flexed budget"},
+		{"id":"cef7fc13a3818093","fromNode":"a2beebaa2d7e2ec0","fromSide":"right","toNode":"1c79094bca9505dc","toSide":"left","label":"cycle stock sets DIO"},
+		{"id":"449777124b1466a8","fromNode":"1c79094bca9505dc","fromSide":"bottom","toNode":"867ee4f971b2556e","toSide":"top","label":"DPO vs DSO sets cash trough"},
+		{"id":"43700797e2f9d4ad","fromNode":"0a61b90563a4a1fe","fromSide":"right","toNode":"867ee4f971b2556e","toSide":"left","label":"invoice hold protects K03 cash"},
+		{"id":"f33422b95e3b9831","fromNode":"a2beebaa2d7e2ec0","fromSide":"bottom","toNode":"0a61b90563a4a1fe","toSide":"top","label":"FEFO & temperature gate acceptance"},
+		{"id":"f3e2e400523c5068","fromNode":"fd36933e91eb109a","fromSide":"bottom","toNode":"41d9d89e8c2389c5","toSide":"left","label":"Gate 2 usable TCO"},
+		{"id":"c33352e36a529830","fromNode":"867ee4f971b2556e","fromSide":"bottom","toNode":"41d9d89e8c2389c5","toSide":"bottom","label":"Gate 3 peak funding"},
+		{"id":"0b227dd238234a0b","fromNode":"0a61b90563a4a1fe","fromSide":"bottom","toNode":"c2ef4025dd622bd7","toSide":"top","label":"K08a-c discrepancy workflow"},
+		{"id":"c996ee030afc07d5","fromNode":"41d9d89e8c2389c5","fromSide":"right","toNode":"1fc1104f2a16f84a","toSide":"left","label":"Alpha vs Beta proof"},
+		{"id":"13a37e89af2d5a28","fromNode":"c2ef4025dd622bd7","fromSide":"bottom","toNode":"1fc1104f2a16f84a","toSide":"right","label":"40-carton cold hold proof"}
+	]
+}

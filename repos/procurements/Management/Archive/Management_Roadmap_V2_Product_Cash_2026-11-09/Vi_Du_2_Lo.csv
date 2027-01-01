@@ -1,0 +1,8 @@
+﻿relative_day,event,incremental_cash_million_vnd,cumulative_cash_million_vnd,simulation
+0,Chuẩn bị,-2.00,-2.00,SIMULATED
+1,Nhập lô 1,-20.00,-22.00,SIMULATED
+7,Giao lô 1,-0.95,-22.95,SIMULATED
+21,Nhập lô 2,-20.00,-42.95,SIMULATED
+28,Giao lô 2,-0.95,-43.90,SIMULATED
+37,Thu lô 1,28.50,-15.40,SIMULATED
+58,Thu lô 2,28.50,13.10,SIMULATED

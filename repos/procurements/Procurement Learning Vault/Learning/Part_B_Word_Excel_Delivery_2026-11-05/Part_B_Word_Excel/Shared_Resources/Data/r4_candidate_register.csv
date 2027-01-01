@@ -1,0 +1,10 @@
+supplier_alias,legal_name,identity_id,stream,response_date,commercial_model,reported_dependency,identity_source,dossier_file,simulation
+G-A,Maple Systems Ltd,SIM-G101,goods,2026-11-30,complete-computer purchase,Elm Distribution,G-A-ID-01,../05_shared/goods_supplier_dossiers.md,SIMULATED
+G-B,Harbor Computing Ltd,SIM-G102,goods,2026-11-30,complete-computer purchase,Elm Distribution,G-B-ID-01,../05_shared/goods_supplier_dossiers.md,SIMULATED
+G-C,Cobalt Technical Systems Ltd,SIM-G103,goods,2026-11-30,complete-computer purchase,Birch Wholesale,G-C-ID-01,../05_shared/goods_supplier_dossiers.md,SIMULATED
+G-D,QuickByte Traders Ltd,SIM-G104,goods,2026-11-30,complete-computer purchase,Elm/Birch spot stock,G-D-ID-01,../05_shared/goods_supplier_dossiers.md,SIMULATED
+G-E,FieldNet Solutions Ltd,SIM-G105,goods,2026-11-30,complete-computer purchase,Supplier-managed configuration center and labor agency,G-E-ID-01,../05_shared/goods_supplier_dossiers.md,SIMULATED
+G-F,Aster Leasing Ltd,SIM-G106,goods,2026-11-30,36-month lease alternative; retained title; no purchase offer,Larch Asset Warehouse; ReturnLeaf Processing,G-F-ID-01,../05_shared/goods_supplier_dossiers.md,SIMULATED
+S-A,Meadow Facility Services Ltd,SIM-S201,services,2026-11-30,12-month ordinary cleaning,Direct employees; fictional Cleanleaf Supplies,S-A-ID-01,../05_shared/services_supplier_dossiers.md,SIMULATED
+S-B,Stonebridge Cleaning Ltd,SIM-S202,services,2026-11-30,12-month ordinary cleaning,Direct regular staff; fictional Reed Relief Agency,S-B-ID-01,../05_shared/services_supplier_dossiers.md,SIMULATED
+S-C,Riverbend Support Services Ltd,SIM-S203,services,2026-11-30,12-month ordinary cleaning,Direct staff; fictional FlowRoster application if activated,S-C-ID-01,../05_shared/services_supplier_dossiers.md,SIMULATED

@@ -1,0 +1,61 @@
+source_record,target_record,relation,source_id,source_version,locator,case_id,provenance,review_status,scope_reason
+KF-ACCRUAL-REV,KF-COST-IAS2,produces,P-FIN-01,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-ACCRUAL-REV produces input for KF-COST-IAS2.
+KF-ACCRUAL-REV,P-FIN-01,supported_by,P-FIN-01,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-ACCRUAL-REV cites P-FIN-01.
+KF-ACCRUAL-REV,P-FIN-02,supported_by,P-FIN-02,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-ACCRUAL-REV cites P-FIN-02.
+KF-ACCRUAL-REV,P-FIN-03,supported_by,P-FIN-03,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-ACCRUAL-REV cites P-FIN-03.
+KF-ACCRUAL-REV,P-FIN-04,supported_by,P-FIN-04,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-ACCRUAL-REV cites P-FIN-04.
+KF-ACCRUAL-REV,P-FIN-10,supported_by,P-FIN-10,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-ACCRUAL-REV cites P-FIN-10.
+KF-ACCRUAL-REV,KF-COST-IAS2,enables_prerequisite,P-FIN-04,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-ACCRUAL-REV precedes KF-COST-IAS2.
+KF-COST-IAS2,KF-FPA-VAR,produces,P-FIN-04,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-COST-IAS2 produces input for KF-FPA-VAR.
+KF-COST-IAS2,P-FIN-04,supported_by,P-FIN-04,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-COST-IAS2 cites P-FIN-04.
+KF-COST-IAS2,S-FIN-METRICS,supported_by,S-FIN-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-COST-IAS2 cites S-FIN-METRICS.
+KF-COST-IAS2,KF-FPA-VAR,enables_prerequisite,P-FIN-05,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-COST-IAS2 precedes KF-FPA-VAR.
+KF-FPA-VAR,KF-CCC-LIQ,produces,P-FIN-05,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-FPA-VAR produces input for KF-CCC-LIQ.
+KF-FPA-VAR,P-FIN-05,supported_by,P-FIN-05,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-FPA-VAR cites P-FIN-05.
+KF-FPA-VAR,S-FIN-METRICS,supported_by,S-FIN-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-FPA-VAR cites S-FIN-METRICS.
+KF-FPA-VAR,KF-CCC-LIQ,enables_prerequisite,P-FIN-06,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-FPA-VAR precedes KF-CCC-LIQ.
+KF-CCC-LIQ,KF-CAPEX-NPV,produces,P-FIN-06,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-CCC-LIQ produces input for KF-CAPEX-NPV.
+KF-CCC-LIQ,P-FIN-06,supported_by,P-FIN-06,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-CCC-LIQ cites P-FIN-06.
+KF-CCC-LIQ,S-FIN-METRICS,supported_by,S-FIN-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-CCC-LIQ cites S-FIN-METRICS.
+KF-CCC-LIQ,KF-CAPEX-NPV,enables_prerequisite,P-FIN-07,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-CCC-LIQ precedes KF-CAPEX-NPV.
+KF-CAPEX-NPV,PF-G3-CAPEX,produces,P-FIN-07,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-CAPEX-NPV produces input for PF-G3-CAPEX.
+KF-CAPEX-NPV,P-FIN-07,supported_by,P-FIN-07,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-CAPEX-NPV cites P-FIN-07.
+KF-CAPEX-NPV,P-FIN-08,supported_by,P-FIN-08,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-CAPEX-NPV cites P-FIN-08.
+KF-CAPEX-NPV,S-FIN-METRICS,supported_by,S-FIN-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-CAPEX-NPV cites S-FIN-METRICS.
+KF-ACCRUAL-REV,KF-COSO-TAX,enables_prerequisite,P-FIN-09,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-ACCRUAL-REV precedes KF-COSO-TAX.
+KF-COSO-TAX,PF-TAX-EINVOICE,produces,P-FIN-09,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-COSO-TAX produces input for PF-TAX-EINVOICE.
+KF-COSO-TAX,P-FIN-09,supported_by,P-FIN-09,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-COSO-TAX cites P-FIN-09.
+KF-COSO-TAX,P-FIN-10,supported_by,P-FIN-10,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-COSO-TAX cites P-FIN-10.
+KF-COSO-TAX,S-FIN-METRICS,supported_by,S-FIN-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-COSO-TAX cites S-FIN-METRICS.
+KF-ACCRUAL-REV,PF-G1-CLOSE,enables_prerequisite,P-FIN-01,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-ACCRUAL-REV precedes PF-G1-CLOSE.
+PF-G1-CLOSE,CF-VN-DAIRY-FIN,produces,P-FIN-01,1.0,YAML+Body,general,EXTRACTED,source_checked,PF-G1-CLOSE produces input for CF-VN-DAIRY-FIN.
+PF-G1-CLOSE,P-FIN-01,supported_by,P-FIN-01,1.0,YAML+Body,general,EXTRACTED,source_checked,PF-G1-CLOSE cites P-FIN-01.
+PF-G1-CLOSE,P-FIN-02,supported_by,P-FIN-02,1.0,YAML+Body,general,EXTRACTED,source_checked,PF-G1-CLOSE cites P-FIN-02.
+PF-G1-CLOSE,P-FIN-10,supported_by,P-FIN-10,1.0,YAML+Body,general,EXTRACTED,source_checked,PF-G1-CLOSE cites P-FIN-10.
+KF-CCC-LIQ,PF-G2-CASH-STRESS,enables_prerequisite,P-FIN-06,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-CCC-LIQ precedes PF-G2-CASH-STRESS.
+PF-G2-CASH-STRESS,CF-B2B-SVC-FIN,produces,P-FIN-06,1.0,YAML+Body,general,EXTRACTED,source_checked,PF-G2-CASH-STRESS produces input for CF-B2B-SVC-FIN.
+PF-G2-CASH-STRESS,P-FIN-06,supported_by,P-FIN-06,1.0,YAML+Body,general,EXTRACTED,source_checked,PF-G2-CASH-STRESS cites P-FIN-06.
+PF-G2-CASH-STRESS,S-FIN-METRICS,supported_by,S-FIN-METRICS,1.0,YAML+Body,general,EXTRACTED,source_checked,PF-G2-CASH-STRESS cites S-FIN-METRICS.
+KF-CAPEX-NPV,PF-G3-CAPEX,enables_prerequisite,P-FIN-07,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-CAPEX-NPV precedes PF-G3-CAPEX.
+PF-G3-CAPEX,CF-VN-DAIRY-FIN,produces,P-FIN-07,1.0,YAML+Body,general,EXTRACTED,source_checked,PF-G3-CAPEX produces input for CF-VN-DAIRY-FIN.
+PF-G3-CAPEX,P-FIN-07,supported_by,P-FIN-07,1.0,YAML+Body,general,EXTRACTED,source_checked,PF-G3-CAPEX cites P-FIN-07.
+PF-G3-CAPEX,P-FIN-08,supported_by,P-FIN-08,1.0,YAML+Body,general,EXTRACTED,source_checked,PF-G3-CAPEX cites P-FIN-08.
+KF-COSO-TAX,PF-TAX-EINVOICE,enables_prerequisite,P-FIN-09,1.0,YAML+Body,general,EXTRACTED,source_checked,KF-COSO-TAX precedes PF-TAX-EINVOICE.
+PF-TAX-EINVOICE,P-FIN-09,supported_by,P-FIN-09,1.0,YAML+Body,general,EXTRACTED,source_checked,PF-TAX-EINVOICE cites P-FIN-09.
+PF-TAX-EINVOICE,P-FIN-10,supported_by,P-FIN-10,1.0,YAML+Body,general,EXTRACTED,source_checked,PF-TAX-EINVOICE cites P-FIN-10.
+KF-ACCRUAL-REV,CF-VN-DAIRY-FIN,enables_prerequisite,P-FIN-04,1.0,YAML+Body,CASE-VN-DAIRY-FIN-01,EXTRACTED,source_checked,KF-ACCRUAL-REV precedes CF-VN-DAIRY-FIN.
+KF-CAPEX-NPV,CF-VN-DAIRY-FIN,enables_prerequisite,P-FIN-04,1.0,YAML+Body,CASE-VN-DAIRY-FIN-01,EXTRACTED,source_checked,KF-CAPEX-NPV precedes CF-VN-DAIRY-FIN.
+CF-VN-DAIRY-FIN,PF-TAX-EINVOICE,produces,P-FIN-04,1.0,YAML+Body,CASE-VN-DAIRY-FIN-01,EXTRACTED,source_checked,CF-VN-DAIRY-FIN produces input for PF-TAX-EINVOICE.
+CF-VN-DAIRY-FIN,P-FIN-04,supported_by,P-FIN-04,1.0,YAML+Body,CASE-VN-DAIRY-FIN-01,EXTRACTED,source_checked,CF-VN-DAIRY-FIN cites P-FIN-04.
+CF-VN-DAIRY-FIN,P-FIN-06,supported_by,P-FIN-06,1.0,YAML+Body,CASE-VN-DAIRY-FIN-01,EXTRACTED,source_checked,CF-VN-DAIRY-FIN cites P-FIN-06.
+CF-VN-DAIRY-FIN,P-FIN-08,supported_by,P-FIN-08,1.0,YAML+Body,CASE-VN-DAIRY-FIN-01,EXTRACTED,source_checked,CF-VN-DAIRY-FIN cites P-FIN-08.
+CF-VN-DAIRY-FIN,P-FIN-10,supported_by,P-FIN-10,1.0,YAML+Body,CASE-VN-DAIRY-FIN-01,EXTRACTED,source_checked,CF-VN-DAIRY-FIN cites P-FIN-10.
+CF-VN-DAIRY-FIN,S-FIN-VAL,supported_by,S-FIN-VAL,1.0,YAML+Body,CASE-VN-DAIRY-FIN-01,EXTRACTED,source_checked,CF-VN-DAIRY-FIN cites S-FIN-VAL.
+CF-VN-DAIRY-FIN,S-CASE-DAIRY-FIN,supported_by,S-CASE-DAIRY-FIN,1.0,YAML+Body,CASE-VN-DAIRY-FIN-01,EXTRACTED,source_checked,CF-VN-DAIRY-FIN cites S-CASE-DAIRY-FIN.
+KF-CCC-LIQ,CF-B2B-SVC-FIN,enables_prerequisite,P-FIN-03,1.0,YAML+Body,CASE-B2B-SVC-FIN-01,EXTRACTED,source_checked,KF-CCC-LIQ precedes CF-B2B-SVC-FIN.
+CF-B2B-SVC-FIN,PF-G2-CASH-STRESS,produces,P-FIN-03,1.0,YAML+Body,CASE-B2B-SVC-FIN-01,EXTRACTED,source_checked,CF-B2B-SVC-FIN produces input for PF-G2-CASH-STRESS.
+CF-B2B-SVC-FIN,P-FIN-03,supported_by,P-FIN-03,1.0,YAML+Body,CASE-B2B-SVC-FIN-01,EXTRACTED,source_checked,CF-B2B-SVC-FIN cites P-FIN-03.
+CF-B2B-SVC-FIN,P-FIN-04,supported_by,P-FIN-04,1.0,YAML+Body,CASE-B2B-SVC-FIN-01,EXTRACTED,source_checked,CF-B2B-SVC-FIN cites P-FIN-04.
+CF-B2B-SVC-FIN,P-FIN-06,supported_by,P-FIN-06,1.0,YAML+Body,CASE-B2B-SVC-FIN-01,EXTRACTED,source_checked,CF-B2B-SVC-FIN cites P-FIN-06.
+CF-B2B-SVC-FIN,S-FIN-VAL,supported_by,S-FIN-VAL,1.0,YAML+Body,CASE-B2B-SVC-FIN-01,EXTRACTED,source_checked,CF-B2B-SVC-FIN cites S-FIN-VAL.
+CF-B2B-SVC-FIN,S-CASE-B2B-SVC-FIN,supported_by,S-CASE-B2B-SVC-FIN,1.0,YAML+Body,CASE-B2B-SVC-FIN-01,EXTRACTED,source_checked,CF-B2B-SVC-FIN cites S-CASE-B2B-SVC-FIN.

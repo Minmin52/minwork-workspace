@@ -1,0 +1,58 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:10_Knowledge",
+      "color": {
+        "a": 1,
+        "rgb": 4169844
+      }
+    },
+    {
+      "query": "path:20_Playbooks_and_Tools",
+      "color": {
+        "a": 1,
+        "rgb": 14451754
+      }
+    },
+    {
+      "query": "path:30_Cases",
+      "color": {
+        "a": 1,
+        "rgb": 15029044
+      }
+    },
+    {
+      "query": "path:40_Sources",
+      "color": {
+        "a": 1,
+        "rgb": 8684676
+      }
+    },
+    {
+      "query": "path:00_Indexes",
+      "color": {
+        "a": 1,
+        "rgb": 10053335
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": -0.5,
+  "nodeSizeMultiplier": 1.05,
+  "lineSizeMultiplier": 0.9,
+  "collapse-forces": true,
+  "centerStrength": 0.45,
+  "repelStrength": 12,
+  "linkStrength": 0.9,
+  "linkDistance": 220,
+  "scale": 0.15610730582360569,
+  "close": false
+}

@@ -1,0 +1,56 @@
+{
+  "mounted_project": "D:\\Workspace\\repos\\procurements",
+  "access_date": "2026-11-24",
+  "catalog_lessons": 60,
+  "mapped_modules": {
+    "R0": 4,
+    "R1": 6,
+    "R2": 6,
+    "R3": 8,
+    "R4": 8,
+    "R5": 8,
+    "R6": 6,
+    "R7": 8,
+    "R8": 6
+  },
+  "part_totals": {
+    "A": 16,
+    "B": 24,
+    "C": 20
+  },
+  "designed_hours": 300,
+  "catalog_sha256_matches": 43,
+  "catalog_sha256_differences": [
+    "S-C04",
+    "S-C05",
+    "S-C06",
+    "S-C07",
+    "S-C08",
+    "S-C09",
+    "S-C10",
+    "S-C11",
+    "S-C12",
+    "S-C13",
+    "S-C14",
+    "S-C15",
+    "S-C16",
+    "S-C17",
+    "S-C18",
+    "S-C19",
+    "S-C20"
+  ],
+  "inventory_scope_counts": {
+    "Sources": 516,
+    "Learning": 350,
+    "Archive": 2,
+    "Records": 13,
+    "Management/Current": 149
+  },
+  "inventory_state_counts": {
+    "pinned-for-review": 73,
+    "not-allowlisted": 443,
+    "restricted-candidate": 247,
+    "reference-only-candidate": 267
+  },
+  "originals_pinned": 77
+}

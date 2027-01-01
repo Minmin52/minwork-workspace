@@ -1,0 +1,26 @@
+{
+  "notes": 507,
+  "lesson_plans": 60,
+  "design_hours": 300,
+  "part_counts": {
+    "B": 24,
+    "C": 20,
+    "A": 16
+  },
+  "resolved_wikilinks": 3917,
+  "missing_link_targets": 0,
+  "missing_heading_targets": 0,
+  "imported_manifest_files": 868,
+  "unchanged_non_markdown_files": 478,
+  "canvas_nodes": 16,
+  "canvas_edges": 11,
+  "base_views": 4,
+  "all_lesson_progress_unstarted": true,
+  "all_gates_unassessed": true,
+  "date": "2026-11-18",
+  "stage": "C:\\Users\\saigo\\AppData\\Local\\Temp\\procurement_obsidian_20261118\\Procurement Learning Vault",
+  "target": "D:\\Workspace\\repos\\procurements\\Procurement Learning Vault",
+  "status": "passed",
+  "source_link_adaptations": 2623,
+  "source_markdown_files_adapted": 281
+}

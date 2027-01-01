@@ -1,0 +1,9 @@
+{
+  "verified_date": "2026-12-30",
+  "vault_revision": "2026-12-30.54fc2849a5f2",
+  "ste_lint_hard_violations": 0,
+  "primary_sources": { "register": "Sources/01_Shared/Master_Source_Register.csv", "count": 10, "method": "csv.DictReader + knap template re-render (comma-split bug fixed)" },
+  "quantitative_checks": { "metrics_defined": 12, "validation_cases_passed": 10, "gates_status": "UNASSESSED" },
+  "obsidian_and_graphify": { "curated_notes": 12, "source_records": 15, "bases": 5, "canvases": 2, "graphify_nodes": 27, "graphify_edges": 72, "graphify_communities": 7, "dangling_edges": 0 },
+  "diagnostics_present": ["G1_Diagnostic_Learner.md", "G2_Diagnostic_Learner.md", "G3_Diagnostic_Learner.md"]
+}

@@ -1,0 +1,65 @@
+﻿{
+  "revision": "2026-12-22.85e7695ba015",
+  "endpoints": [
+    {
+      "node_id": "k_tco",
+      "record_id": "K-TCO",
+      "title": "Compare total cost over an equivalent service period",
+      "path": "10_Knowledge/Compare total cost over an equivalent service period.md",
+      "case_id": "",
+      "source_id": "S-B05",
+      "source_version": "1.0",
+      "source_location": "L21-L38"
+    },
+    {
+      "node_id": "km_cash_forecast",
+      "record_id": "KM-CASH-FORECAST",
+      "title": "Build a 13-week rolling cash forecast with daily minimum checks",
+      "path": "10_Knowledge/Build a 13-week rolling cash forecast with daily minimum checks.md",
+      "case_id": "",
+      "source_id": "S-MGMT-V3",
+      "source_version": "V3, November 10, 2026",
+      "source_location": "Full roadmap L1-L1896 (M01-M10, SP01-SP06, K01-K12, S01-S44)"
+    }
+  ],
+  "status": 0,
+  "graphify_output": "Shortest path (3 hops):\n  Compare total cost over an equivalent service period --uses_input [EXTRACTED]--> Evaluate a supplier discount with MOQ, shelf-life, and payment trade-offs --produces [EXTRACTED]--> Model whole-batch economics and overlapping peak funding --produces [EXTRACTED]--> Build a 13-week rolling cash forecast with daily minimum checks\nPath confidence: EXTRACTED (weakest hop 1: uses_input)",
+  "reviewed_hops": [
+    {
+      "source_record": "K-TCO",
+      "target_record": "PM-MOQ-DISCOUNT",
+      "relation": "uses_input",
+      "source_id": "S-MGMT-V3",
+      "source_version": "V3, November 10, 2026",
+      "locator": "L839-L895",
+      "case_id": "P2P-O2C",
+      "provenance": "EXTRACTED",
+      "review_status": "source_checked_for_scope",
+      "scope_reason": "Whole-life TCO basis enters MOQ discount, shelf-life, and payment trade-off evaluation."
+    },
+    {
+      "source_record": "PM-MOQ-DISCOUNT",
+      "target_record": "KM-BATCH-CASH",
+      "relation": "produces",
+      "source_id": "S-MGMT-V3",
+      "source_version": "V3, November 10, 2026",
+      "locator": "L839-L895",
+      "case_id": "P2P-O2C / CASE-VN-DAIRY-01",
+      "provenance": "EXTRACTED",
+      "review_status": "source_checked_for_scope",
+      "scope_reason": "MOQ batch timing and payment terms produce the overlapping batch peak-funding curve."
+    },
+    {
+      "source_record": "KM-BATCH-CASH",
+      "target_record": "KM-CASH-FORECAST",
+      "relation": "produces",
+      "source_id": "S-MGMT-V3",
+      "source_version": "V3, November 10, 2026",
+      "locator": "L839-L895",
+      "case_id": "SP03 / VAL23",
+      "provenance": "EXTRACTED",
+      "review_status": "source_checked_for_scope",
+      "scope_reason": "Overlapping two-batch cash troughs feed the 13-week rolling cash forecast."
+    }
+  ]
+}

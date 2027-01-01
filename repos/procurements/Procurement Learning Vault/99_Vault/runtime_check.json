@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-18",
+  "obsidian_version": "1.15.1",
+  "vault_registered": true,
+  "prior_vault_paths_preserved": true,
+  "home_open_confirmed_by_window_title": "START_HERE - Procurement Learning Vault - Obsidian 1.15.1",
+  "progress_page_open_confirmed_by_window_title": "Learning Progress - Procurement Learning Vault - Obsidian 1.15.1",
+  "cli_enabled": false,
+  "cli_response": "Command line interface is not enabled. Please turn it on in Settings > General > Advanced.",
+  "native_visual_render_verified": false,
+  "native_base_runtime_verified": false,
+  "screenshot_result": "Native window capture produced black images; these images are not treated as visual verification.",
+  "remaining_evidence_limit": "The file structure, links, source copies, Bases definition and initial learner state passed validation. Native visual rendering and native Bases queries were not verified.",
+  "original_start_page_unchanged": true,
+  "final_file_validation": {
+    "notes": 507,
+    "lesson_plans": 60,
+    "design_hours": 300,
+    "part_counts": {
+      "B": 24,
+      "C": 20,
+      "A": 16
+    },
+    "resolved_wikilinks": 3918,
+    "missing_link_targets": 0,
+    "missing_heading_targets": 0,
+    "imported_manifest_files": 868,
+    "unchanged_non_markdown_files": 478,
+    "canvas_nodes": 16,
+    "canvas_edges": 11,
+    "base_views": 4,
+    "all_lesson_progress_unstarted": true,
+    "all_gates_unassessed": true
+  },
+  "original_manifest_files_unchanged": 868
+}

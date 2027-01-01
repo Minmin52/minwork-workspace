@@ -1,0 +1,15 @@
+# OS and cloud metadata
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Office temporary lock files
+~$*
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Obsidian machine-local workspace state (keep vault settings and plugins tracked)
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json

@@ -1,0 +1,96 @@
+{
+  "nodes": [
+    {
+      "id": "c000000000000001",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 300,
+      "height": 130,
+      "text": "**CASE-VN-DAIRY (markets)**\n49,500 cases | Gross 20.79B\nNet Invoice 19.098B | Rebate 1.347B"
+    },
+    {
+      "id": "c000000000000002",
+      "type": "text",
+      "x": 380,
+      "y": 0,
+      "width": 300,
+      "height": 130,
+      "text": "**CASE-VN-DAIRY (sales)**\n8% Pocket-CM Comm: 319.82M\n(Blocks 238.14M MT trap)"
+    },
+    {
+      "id": "c000000000000003",
+      "type": "text",
+      "x": 760,
+      "y": 0,
+      "width": 300,
+      "height": 130,
+      "text": "**CASE-VN-DAIRY (finance)**\nVAS Net 511: 17.751B | EBIT: 1.647B\nCIT 20%: 349.49M | NPV: 330.36M"
+    },
+    {
+      "id": "c000000000000004",
+      "type": "text",
+      "x": 0,
+      "y": 200,
+      "width": 300,
+      "height": 130,
+      "text": "**CASE-B2B-SVC (markets)**\n600M contract | 420M cost\nMonth-4 trough: -280M VND"
+    },
+    {
+      "id": "c000000000000005",
+      "type": "text",
+      "x": 380,
+      "y": 200,
+      "width": 300,
+      "height": 130,
+      "text": "**CASE-B2B-SVC (sales)**\n30% deposit (180M VND)\nCuts trough to -100M | NRR 105%"
+    },
+    {
+      "id": "c000000000000006",
+      "type": "text",
+      "x": 760,
+      "y": 200,
+      "width": 300,
+      "height": 130,
+      "text": "**CASE-B2B-SVC (finance)**\n400M contract asset (no dep)\nSaves 4.75M interest @10%/yr"
+    }
+  ],
+  "edges": [
+    {
+      "id": "d000000000000001",
+      "fromNode": "c000000000000001",
+      "fromSide": "right",
+      "toNode": "c000000000000002",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "reconciles"
+    },
+    {
+      "id": "d000000000000002",
+      "fromNode": "c000000000000002",
+      "fromSide": "right",
+      "toNode": "c000000000000003",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "reconciles"
+    },
+    {
+      "id": "d000000000000003",
+      "fromNode": "c000000000000004",
+      "fromSide": "right",
+      "toNode": "c000000000000005",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "reconciles"
+    },
+    {
+      "id": "d000000000000004",
+      "fromNode": "c000000000000005",
+      "fromSide": "right",
+      "toNode": "c000000000000006",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "reconciles"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+	"nodes":[
+		{"id":"ad3cb128b8f77f8d","type":"group","label":"Procurement & TCO Inputs","x":-40,"y":-60,"width":380,"height":620,"color":"4"},
+		{"id":"fe71bfb284bcf780","type":"group","label":"VN Dairy & MOQ Trade-Offs","x":400,"y":-60,"width":380,"height":620,"color":"3"},
+		{"id":"4a6804505f29e76b","type":"group","label":"Operations, FEFO & Hold Controls","x":840,"y":-60,"width":380,"height":620,"color":"2"},
+		{"id":"cfc3eeb2d6539c3f","type":"group","label":"Cash Forecast & Reconciliation","x":1280,"y":-60,"width":380,"height":620,"color":"5"},
+		{"id":"477ab3d78a7b8ab9","type":"file","file":"10_Knowledge/Compare total cost over an equivalent service period.md","x":0,"y":20,"width":300,"height":90,"color":"4"},
+		{"id":"e181548781668ade","type":"file","file":"10_Knowledge/Plan usable supply and work backward from need.md","x":0,"y":160,"width":300,"height":90,"color":"4"},
+		{"id":"cdca744500b98038","type":"file","file":"10_Knowledge/Connect acceptance, warranty, invoice clocks, and service evidence.md","x":0,"y":300,"width":300,"height":90,"color":"4"},
+		{"id":"a594ed94921cf7cc","type":"file","file":"10_Knowledge/Hold and reconcile an invoice discrepancy.md","x":0,"y":440,"width":300,"height":90,"color":"4"},
+		{"id":"1f4dbb7c1be4cae4","type":"file","file":"20_Playbooks_and_Tools/Evaluate a supplier discount with MOQ, shelf-life, and payment trade-offs.md","x":440,"y":20,"width":300,"height":90,"color":"3"},
+		{"id":"ac9537b1af0832cd","type":"file","file":"30_Cases/Vietnam chilled dairy distribution P2P to O2C simulation.md","x":440,"y":230,"width":300,"height":90,"color":"3"},
+		{"id":"f9503a8fd1187472","type":"file","file":"30_Cases/C03 conditional discount with a noncomparable package.md","x":440,"y":440,"width":300,"height":90,"color":"3"},
+		{"id":"a673c7627f2f3fac","type":"file","file":"10_Knowledge/Model whole-batch economics and overlapping peak funding.md","x":880,"y":20,"width":300,"height":90,"color":"2"},
+		{"id":"2ffa6d84a0410644","type":"file","file":"10_Knowledge/Plan replenishment using periodic review protection period and MOQ.md","x":880,"y":160,"width":300,"height":90,"color":"2"},
+		{"id":"eb03174eed135be7","type":"file","file":"10_Knowledge/Control perishable lots with FEFO, quality hold, and recall readiness.md","x":880,"y":300,"width":300,"height":90,"color":"2"},
+		{"id":"8cf35746b729aa40","type":"file","file":"20_Playbooks_and_Tools/Resolve a cold-chain delivery mismatch before payment.md","x":880,"y":440,"width":300,"height":90,"color":"2"},
+		{"id":"5d4990b9010e5adb","type":"file","file":"10_Knowledge/Build a 13-week rolling cash forecast with daily minimum checks.md","x":1320,"y":80,"width":300,"height":90,"color":"5"},
+		{"id":"5fb929d98939fd7a","type":"file","file":"20_Playbooks_and_Tools/Run a weekly 13-week rolling cash review.md","x":1320,"y":240,"width":300,"height":90,"color":"5"},
+		{"id":"c7ad955dfebae8f2","type":"file","file":"10_Knowledge/Run key-level reconciliation beyond net-zero variance.md","x":1320,"y":440,"width":300,"height":90,"color":"5"}
+	],
+	"edges":[
+		{"id":"c88451197ace4595","fromNode":"477ab3d78a7b8ab9","fromSide":"right","toNode":"1f4dbb7c1be4cae4","toSide":"left","label":"uses_input","color":"4"},
+		{"id":"aa28e10aba24dd7c","fromNode":"1f4dbb7c1be4cae4","fromSide":"right","toNode":"a673c7627f2f3fac","toSide":"left","label":"produces","color":"3"},
+		{"id":"45bd1723624ec6f9","fromNode":"a673c7627f2f3fac","fromSide":"right","toNode":"5d4990b9010e5adb","toSide":"left","label":"produces","color":"2"},
+		{"id":"56e6bac47684aae5","fromNode":"cdca744500b98038","fromSide":"right","toNode":"5d4990b9010e5adb","toSide":"left","label":"uses_input","color":"4"},
+		{"id":"fc3c84f6374a9682","fromNode":"1f4dbb7c1be4cae4","fromSide":"right","toNode":"5fb929d98939fd7a","toSide":"left","label":"uses_input","color":"3"},
+		{"id":"00fd6807bcc08774","fromNode":"5d4990b9010e5adb","fromSide":"right","toNode":"5fb929d98939fd7a","toSide":"left","label":"uses_input","color":"5"},
+		{"id":"c4fd365a8270fe96","fromNode":"e181548781668ade","fromSide":"right","toNode":"2ffa6d84a0410644","toSide":"left","label":"produces","color":"4"},
+		{"id":"6e5d434e8d956972","fromNode":"2ffa6d84a0410644","fromSide":"right","toNode":"eb03174eed135be7","toSide":"left","label":"constrains","color":"2"},
+		{"id":"f7c876fa39e9678a","fromNode":"a594ed94921cf7cc","fromSide":"right","toNode":"8cf35746b729aa40","toSide":"left","label":"produces","color":"4"},
+		{"id":"61537cfc8feccdd5","fromNode":"8cf35746b729aa40","fromSide":"right","toNode":"c7ad955dfebae8f2","toSide":"left","label":"produces","color":"2"},
+		{"id":"6af658ee306e4a9f","fromNode":"ac9537b1af0832cd","fromSide":"right","toNode":"1f4dbb7c1be4cae4","toSide":"left","label":"uses_input","color":"3"},
+		{"id":"59a44b03db8c6df7","fromNode":"ac9537b1af0832cd","fromSide":"right","toNode":"8cf35746b729aa40","toSide":"left","label":"uses_input","color":"3"},
+		{"id":"bfefed43c18f30b3","fromNode":"ac9537b1af0832cd","fromSide":"right","toNode":"2ffa6d84a0410644","toSide":"left","label":"uses_input","color":"3"},
+		{"id":"05234befefcb1f44","fromNode":"f9503a8fd1187472","fromSide":"right","toNode":"ac9537b1af0832cd","toSide":"left","label":"analogy","color":"1"}
+	]
+}

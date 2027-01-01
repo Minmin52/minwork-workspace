@@ -1,0 +1,551 @@
+{
+  "core": [
+    {
+      "id": "M01",
+      "title": "Management Diagnosis & Financial Foundations",
+      "short": "Financial Foundations",
+      "weeks": [
+        1,
+        1
+      ],
+      "hours": 12,
+      "pre": [],
+      "topics": [
+        "Manager scope & evidence",
+        "P&L, Balance Sheet, Cash Flow",
+        "Units, ratios, cutoff",
+        "Profit vs Cash; control totals"
+      ],
+      "out": "E01 Financial Readout",
+      "sources": [
+        "S01",
+        "S29"
+      ],
+      "proc": "L01-L03"
+    },
+    {
+      "id": "M02",
+      "title": "Data Governance & Receivables Control",
+      "short": "Data & Receivables",
+      "weeks": [
+        2,
+        4
+      ],
+      "hours": 36,
+      "pre": [
+        "M01"
+      ],
+      "topics": [
+        "Grain, Keys, Quality, Ownership",
+        "Invoice–Receipt–Allocation",
+        "Aging, Snapshot, Reconciliation",
+        "Excel Tables, Pivot, Power Query"
+      ],
+      "out": "E02 Reconciled AR Pack",
+      "sources": [
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "proc": "L04; B01-B03"
+    },
+    {
+      "id": "M03",
+      "title": "Cash Flow & Working Capital Management",
+      "short": "Cash Flow & Working Capital",
+      "weeks": [
+        5,
+        6
+      ],
+      "hours": 24,
+      "pre": [
+        "M01",
+        "M02"
+      ],
+      "topics": [
+        "13-week Rolling Cash Forecast",
+        "AR, AP, PO, payroll, tax, debt",
+        "Scenario, Minimum Cash, funding",
+        "DSO/DIO/DPO with valid bases"
+      ],
+      "out": "E03 Cash Decision Pack",
+      "sources": [
+        "S02",
+        "S03"
+      ],
+      "proc": "L03; B07"
+    },
+    {
+      "id": "M04",
+      "title": "Unit Economics & Budget Control",
+      "short": "Economics & Budget Control",
+      "weeks": [
+        7,
+        9
+      ],
+      "hours": 36,
+      "pre": [
+        "M01",
+        "M02",
+        "M03"
+      ],
+      "topics": [
+        "SKU/Channel Contribution",
+        "Relevant Cost; Cost-to-Serve",
+        "Budget, Flexed Budget, Actual",
+        "Price/Volume/Mix; action bridge"
+      ],
+      "out": "E04 Budget Review Pack",
+      "sources": [
+        "S04",
+        "S05",
+        "S14",
+        "S33",
+        "S37"
+      ],
+      "proc": "B04-B08"
+    },
+    {
+      "id": "M05",
+      "title": "Demand, Inventory, Capacity & Service",
+      "short": "Inventory, Capacity & Service",
+      "weeks": [
+        10,
+        12
+      ],
+      "hours": 36,
+      "pre": [
+        "M02",
+        "M03",
+        "M04"
+      ],
+      "topics": [
+        "Lot, FEFO, Quality Hold, Recall",
+        "Forecast, Review Period, MOQ",
+        "Inventory Position; cash limits",
+        "Capacity, bottleneck, OTIF, claims"
+      ],
+      "out": "E05 Integrated Operating Plan",
+      "sources": [
+        "S13",
+        "S15",
+        "S16",
+        "S34",
+        "S35",
+        "S36"
+      ],
+      "proc": "L14-L15; B10/B12/B15"
+    },
+    {
+      "id": "M06",
+      "title": "Product & Category Management",
+      "short": "Product & Category Management",
+      "weeks": [
+        13,
+        18
+      ],
+      "hours": 72,
+      "pre": [
+        "M02",
+        "M03",
+        "M04",
+        "M05"
+      ],
+      "topics": [
+        "SP01 Assortment Review",
+        "SP02 Customer Need & Proposition",
+        "SP03 Economics & Peak Funding",
+        "SP04–SP06 Pilot, Review, Decision"
+      ],
+      "out": "E06 Product Decision Pack",
+      "sources": [
+        "S05",
+        "S17",
+        "S19",
+        "S20",
+        "S25",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "proc": "L11-L15; B03-B23"
+    },
+    {
+      "id": "M07",
+      "title": "People & Cross-functional Management",
+      "short": "People & Stakeholder Management",
+      "weeks": [
+        19,
+        21
+      ],
+      "hours": 36,
+      "pre": [
+        "M01",
+        "M02",
+        "M04",
+        "M05"
+      ],
+      "topics": [
+        "Goals, Delegation, Decision Rights",
+        "Coaching, Feedback, Performance",
+        "Skills Matrix; Onboarding; backup",
+        "Sales–Finance–Ops alignment"
+      ],
+      "out": "E07 Team Management Pack",
+      "sources": [
+        "S29",
+        "S30",
+        "S31",
+        "S32"
+      ],
+      "proc": "L06; L11; B08/B23"
+    },
+    {
+      "id": "M08",
+      "title": "Operating System, Controls & Improvement",
+      "short": "Operating System & Improvement",
+      "weeks": [
+        22,
+        24
+      ],
+      "hours": 36,
+      "pre": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07"
+      ],
+      "topics": [
+        "SOP, RACI, Control, Exception",
+        "KPI, WBR, MBR, Decision Log",
+        "PDCA, Root Cause, Change Project",
+        "Supplier Review; Risk; Continuity"
+      ],
+      "out": "E08 Controlled Workflow",
+      "sources": [
+        "S13",
+        "S17",
+        "S18",
+        "S21",
+        "S30",
+        "S36",
+        "S38"
+      ],
+      "proc": "L05-L10; B12-B16/B23"
+    },
+    {
+      "id": "M09",
+      "title": "Data Tools & Applied AI",
+      "short": "Systems, Automation & AI",
+      "weeks": [
+        25,
+        26
+      ],
+      "hours": 24,
+      "pre": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M08"
+      ],
+      "topics": [
+        "Excel control & ERP literacy",
+        "Trigger–Condition–Action",
+        "Grounded AI; test set; approval",
+        "Logging, duplicate guard, recovery"
+      ],
+      "out": "E09 Tested Assistant",
+      "sources": [
+        "S07",
+        "S08",
+        "S10",
+        "S21",
+        "S22"
+      ],
+      "proc": "L04/L09-L10; proposed R11"
+    },
+    {
+      "id": "M10",
+      "title": "Strategy Execution & Manager Portfolio",
+      "short": "Execution & Manager Portfolio",
+      "weeks": [
+        27,
+        28
+      ],
+      "hours": 24,
+      "pre": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09"
+      ],
+      "topics": [
+        "90-day Plan & Business Case",
+        "Evidence, trade-offs, follow-up",
+        "JD Match; Case Interview; English",
+        "Portfolio & team handover"
+      ],
+      "out": "E10 Manager Evidence Pack",
+      "sources": [
+        "S29",
+        "S30",
+        "S39",
+        "S40",
+        "S42",
+        "S43",
+        "S44"
+      ],
+      "proc": "B08/B23; proposed R12"
+    }
+  ],
+  "product": [
+    {
+      "id": "SP01",
+      "title": "Existing Assortment",
+      "week": 13,
+      "module": "M06",
+      "anchor": "sp01",
+      "topics": [
+        "SKU × Channel × Customer",
+        "Contribution, Stock, AR, Service",
+        "Relevant / Avoidable Costs",
+        "Cannibalization & portfolio effect",
+        "Keep / change / investigate"
+      ],
+      "out": "Assortment Scorecard",
+      "sources": [
+        "S05",
+        "S28"
+      ]
+    },
+    {
+      "id": "SP02",
+      "title": "Customer Need & Proposition",
+      "week": 14,
+      "module": "M06",
+      "anchor": "sp02",
+      "topics": [
+        "Jobs, Pains, Current Alternatives",
+        "SKU / Pack / Price / Channel / Terms",
+        "Measurable Specification",
+        "Desirability • Feasibility • Viability",
+        "Evidence & assumptions"
+      ],
+      "out": "Product Opportunity Brief",
+      "sources": [
+        "S19",
+        "S20",
+        "S26"
+      ]
+    },
+    {
+      "id": "SP03",
+      "title": "Economics & Cash",
+      "week": 15,
+      "module": "M06",
+      "anchor": "sp03-economics",
+      "topics": [
+        "Net Sales, COGS, cost scope",
+        "Sold / Scrap / Ending Inventory",
+        "Cash Calendar & Peak Funding",
+        "Overlapping batches / downside",
+        "Company Cash Forecast link"
+      ],
+      "out": "Business Case + Cash Model",
+      "sources": [
+        "S02",
+        "S03",
+        "S04",
+        "S37"
+      ]
+    },
+    {
+      "id": "SP04",
+      "title": "Feasibility & Pilot",
+      "week": 16,
+      "module": "M06",
+      "anchor": "sp04",
+      "topics": [
+        "Supplier / Quality / Acceptance",
+        "MOQ, Lead Time, shelf life, capacity",
+        "Hypothesis, Metric, Window, Threshold",
+        "Cash cap / Stop Rule / Approval",
+        "Dry-run O2C + P2P"
+      ],
+      "out": "Approved / Proposed Pilot Plan",
+      "sources": [
+        "S13",
+        "S17",
+        "S27",
+        "S36"
+      ]
+    },
+    {
+      "id": "SP05",
+      "title": "Pilot Readout",
+      "week": 17,
+      "module": "M06",
+      "anchor": "sp05",
+      "topics": [
+        "Actual vs locked Plan",
+        "Eligible Cohort / Repeat Purchase",
+        "Sell-in vs Sell-through",
+        "AR due / Allocations / Cash",
+        "Observed • Pending • Uncertain"
+      ],
+      "out": "Pilot Evidence Readout",
+      "sources": [
+        "S17",
+        "S27"
+      ]
+    },
+    {
+      "id": "SP06",
+      "title": "Portfolio Decision",
+      "week": 18,
+      "module": "M06",
+      "anchor": "sp06",
+      "topics": [
+        "Scale / Change / Hold / Stop",
+        "Cash + Quality + Capacity gates",
+        "Next batches & Cannibalization",
+        "Exit: Stock / PO / AR / AP tail",
+        "Owner, approval, next review"
+      ],
+      "out": "Decision Memo + Follow-up",
+      "sources": [
+        "S25",
+        "S28"
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "P01",
+      "title": "People & Delegation",
+      "module": "M07",
+      "anchor": "m07-people",
+      "topics": [
+        "Role Clarity & Goals",
+        "Outcome / Authority / Checkpoints",
+        "Skills Matrix / Training / Backup",
+        "Coaching / Feedback / Review",
+        "Evidence of independent work"
+      ],
+      "out": "E07 Team Management Pack",
+      "sources": [
+        "S29",
+        "S31",
+        "S32"
+      ]
+    },
+    {
+      "id": "P02",
+      "title": "Cross-functional Alignment",
+      "module": "M07",
+      "anchor": "m07-stakeholders",
+      "topics": [
+        "Sales / Finance / Quality / Ops",
+        "Shared Data & Assumptions",
+        "Options / trade-offs / decision",
+        "Decision Rights / Escalation",
+        "English executive readout"
+      ],
+      "out": "Decision + owner + due date",
+      "sources": [
+        "S29",
+        "S30"
+      ]
+    },
+    {
+      "id": "P03",
+      "title": "Controls & Exceptions",
+      "module": "M08",
+      "anchor": "m08-sop",
+      "topics": [
+        "O2C / P2P Process Map",
+        "SOP / RACI / audit trail",
+        "Prevent / Detect / Review",
+        "Reconcile: Net + Count + Absolute",
+        "Handover & exception test"
+      ],
+      "out": "E08 Controlled Workflow",
+      "sources": [
+        "S06",
+        "S13",
+        "S30"
+      ]
+    },
+    {
+      "id": "P04",
+      "title": "Performance Review",
+      "module": "M04",
+      "anchor": "m04-budget",
+      "topics": [
+        "Budget / Flexed / Actual / Forecast",
+        "Profit / Cash / Service / Quality",
+        "Daily Huddle • WBR • MBR",
+        "Driver analysis + Action Log",
+        "Check effect, not only activity"
+      ],
+      "out": "E04 + E08 Business Review",
+      "sources": [
+        "S33",
+        "S30"
+      ]
+    },
+    {
+      "id": "P05",
+      "title": "Improvement & Continuity",
+      "module": "M08",
+      "anchor": "m08-improve",
+      "topics": [
+        "Problem → Evidence → Root Cause",
+        "PDCA / small Change Project",
+        "Adoption / benefits / rework",
+        "Supplier Review / Risk Register",
+        "Contingency / restore / recall drill"
+      ],
+      "out": "Tested change + response plan",
+      "sources": [
+        "S17",
+        "S18",
+        "S30",
+        "S36"
+      ]
+    },
+    {
+      "id": "P06",
+      "title": "Execution & Role Evidence",
+      "module": "M10",
+      "anchor": "m10-portfolio",
+      "topics": [
+        "90-day priorities & Business Case",
+        "Resource / Budget / Cash limits",
+        "Five cases with source & scope",
+        "Must-have vs Preferred in JD",
+        "Explain / Perform / Lead & Sustain"
+      ],
+      "out": "E10 Manager Evidence Pack",
+      "sources": [
+        "S29",
+        "S30",
+        "S42",
+        "S43",
+        "S44"
+      ]
+    }
+  ]
+}

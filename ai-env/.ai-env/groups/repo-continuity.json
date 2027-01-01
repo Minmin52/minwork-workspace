@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "skills": [],
+  "plugins": [
+    {
+      "id": "repo-continuity",
+      "version": "0.2.1",
+      "client": "portable",
+      "packagePath": "pilot/plugins/repo-continuity",
+      "marketplacePath": "pilot"
+    }
+  ]
+}

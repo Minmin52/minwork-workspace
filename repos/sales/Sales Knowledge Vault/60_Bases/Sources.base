@@ -1,0 +1,25 @@
+filters:
+  and:
+    - 'file.inFolder("40_Sources")'
+    - 'file.ext == "md"'
+properties:
+  note.id:
+    displayName: "Source ID"
+  note.publisher:
+    displayName: "Publisher"
+  note.eligibility:
+    displayName: "Eligibility"
+  note.verification_status:
+    displayName: "Verification"
+views:
+  - type: table
+    name: "Verified Sales Sources"
+    sort:
+      - property: id
+        direction: ASC
+    order:
+      - file.name
+      - id
+      - publisher
+      - eligibility
+      - verification_status

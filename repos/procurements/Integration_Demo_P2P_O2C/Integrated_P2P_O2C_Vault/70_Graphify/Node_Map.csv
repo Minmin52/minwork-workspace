@@ -1,0 +1,23 @@
+record_id,node_id,kind,domain,title,vault_relative_path
+INT-P2P-O2C,int_p2p_o2c,theory,Working capital and cash,Link P2P commitments to O2C cash conversion,10_Knowledge/Link P2P commitments to O2C cash conversion.md
+INT-TCO-MOQ,int_tco_moq,theory,Commercial and lot economics,Translate TCO and MOQ into perishable lot economics,10_Knowledge/Translate TCO and MOQ into perishable lot economics.md
+INT-REPLENISH-FEFO,int_replenish_fefo,theory,Supply and inventory,Size replenishment across protection period and shelf life,10_Knowledge/Size replenishment across protection period and shelf life.md
+INT-CASH-PEAK,int_cash_peak,theory,Working capital and cash,Test payment terms against batch peak funding,10_Knowledge/Test payment terms against batch peak funding.md
+INT-BUDGET-BRIDGE,int_budget_bridge,theory,Commercial and lot economics,Reconcile procurement price and volume in flexible budgets,10_Knowledge/Reconcile procurement price and volume in flexible budgets.md
+INT-P2P-HOLD,int_p2p_hold,theory,Receiving and P2P controls,Protect payables and cash during receiving discrepancies,10_Knowledge/Protect payables and cash during receiving discrepancies.md
+MOD-MOQ-GATE,mod_moq_gate,decision_model,Commercial and lot economics,Evaluate a supplier discount with MOQ and payment trade-offs,20_Decision_Models/Evaluate a supplier discount with MOQ and payment trade-offs.md
+MOD-COLD-HOLD,mod_cold_hold,decision_model,Receiving and P2P controls,Resolve a cold-chain delivery mismatch before payment,20_Decision_Models/Resolve a cold-chain delivery mismatch before payment.md
+CASE-VN-DAIRY-01,case_vn_dairy_01,case,Simulated Vietnam case,Vietnam chilled dairy distribution P2P to O2C simulation,30_Cases/Vietnam chilled dairy distribution P2P to O2C simulation.md
+S-PROC-CASH,s_proc_cash,source,obsidian_lookup_extract,"Procurement Knowledge Vault - Cash, Working Capital, and Payment Timing",40_Sources/S-PROC-CASH.md
+S-PROC-TCO,s_proc_tco,source,obsidian_lookup_extract,"Procurement Knowledge Vault - Cost Drivers, TCO, and Benefits Baselines",40_Sources/S-PROC-TCO.md
+S-PROC-PLAN,s_proc_plan,source,obsidian_lookup_extract,Procurement Knowledge Vault - Usable Supply Planning and Vietnam Food Evidence,40_Sources/S-PROC-PLAN.md
+S-PROC-C17,s_proc_c17,source,obsidian_lookup_extract,"Procurement Knowledge Vault - Receipt, Acceptance, and Invoice Discrepancy Hold",40_Sources/S-PROC-C17.md
+S-MGMT-V3-PDF,s_mgmt_v3_pdf,source,markitdown_local,Operations Manager Roadmap V3 (PDF via markitdown),40_Sources/S-MGMT-V3-PDF.md
+S-MGMT-METRICS-CSV,s_mgmt_metrics_csv,source,markitdown_local,Management V3 Metric Dictionary K01 to K12 (CSV via markitdown),40_Sources/S-MGMT-METRICS-CSV.md
+S-MGMT-VAL-CSV,s_mgmt_val_csv,source,markitdown_local,Management V3 Validation Cases VAL01 to VAL23 (CSV via markitdown),40_Sources/S-MGMT-VAL-CSV.md
+S-EXT-ACCA-WC,s_ext_acca_wc,source,markitdown_web_research,ACCA - Working Capital Management (HTML via markitdown),40_Sources/S-EXT-ACCA-WC.md
+S-EXT-ACCA-FLEX,s_ext_acca_flex,source,markitdown_web_research,ACCA - All About Budgeting Part 1 (HTML via markitdown),40_Sources/S-EXT-ACCA-FLEX.md
+S-EXT-OPENSTAX-COST,s_ext_openstax_cost,source,markitdown_web_research,OpenStax - Identify Relevant Information for Decision-Making (HTML via markitdown),40_Sources/S-EXT-OPENSTAX-COST.md
+S-EXT-MIT-INV,s_ext_mit_inv,source,markitdown_web_research,MIT OCW - Supply Chain Planning Summary (PDF via markitdown),40_Sources/S-EXT-MIT-INV.md
+S-EXT-FAO-IAS2,s_ext_fao_ias2,source,markitdown_web_research,IFRS Foundation - IAS 2 Inventories Overview (HTML via markitdown),40_Sources/S-EXT-FAO-IAS2.md
+S-EXT-FAO-FEFO,s_ext_fao_fefo,source,markitdown_web_research,Logistics Cluster - General Storage Guidelines for Perishable Food (HTML via markitdown),40_Sources/S-EXT-FAO-FEFO.md

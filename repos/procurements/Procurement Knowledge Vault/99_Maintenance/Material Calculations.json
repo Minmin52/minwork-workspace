@@ -1,0 +1,156 @@
+[
+  {
+    "check": "Goods opening net EUR",
+    "case_id": "NG-27, REC-NGNS-01",
+    "source_id": "S-ABTOC",
+    "version": "1.0 November 13, 2026",
+    "locator": "L15-L20",
+    "formula": "20 EACH × 515 EUR/EACH + 450 EUR freight",
+    "result": "10750",
+    "engine": "Python Decimal",
+    "status": "verified"
+  },
+  {
+    "check": "Goods opening net reporting USD",
+    "case_id": "NG-27, REC-NGNS-01",
+    "source_id": "S-ABTOC",
+    "version": "1.0 November 13, 2026",
+    "locator": "L15-L20",
+    "formula": "10,750 EUR × 1.10 USD/EUR",
+    "result": "11825.00",
+    "engine": "Python Decimal",
+    "status": "verified"
+  },
+  {
+    "check": "Goods opening gross acquisition cash USD",
+    "case_id": "NG-27, REC-NGNS-01",
+    "source_id": "S-ABTOC",
+    "version": "1.0 November 13, 2026",
+    "locator": "L15-L20",
+    "formula": "11,825 USD × 1.10 gross factor including simulated 10% recoverable tax",
+    "result": "13007.50",
+    "engine": "Python Decimal",
+    "status": "verified"
+  },
+  {
+    "check": "Service opening annual net USD",
+    "case_id": "NS-27, REC-NGNS-01",
+    "source_id": "S-ABTOC",
+    "version": "1.0 November 13, 2026",
+    "locator": "L17-L22",
+    "formula": "12 MONTH × 1,150 USD/MONTH + 300 USD one-off",
+    "result": "14100",
+    "engine": "Python Decimal",
+    "status": "verified"
+  },
+  {
+    "check": "Service annual labor hours",
+    "case_id": "NS-27, scope plan",
+    "source_id": "S-ABTOC",
+    "version": "1.0 November 13, 2026",
+    "locator": "L17-L22",
+    "formula": "2 workers × 2 hours/visit × 250 visits",
+    "result": "1000",
+    "engine": "Python Decimal",
+    "status": "verified"
+  },
+  {
+    "check": "Service elapsed hours",
+    "case_id": "NS-27, scope plan",
+    "source_id": "S-ABTOC",
+    "version": "1.0 November 13, 2026",
+    "locator": "L17-L22",
+    "formula": "2 hours/visit × 250 visits",
+    "result": "500",
+    "engine": "Python Decimal",
+    "status": "verified"
+  },
+  {
+    "check": "Revised goods net EUR",
+    "case_id": "R7 review draft, NG-27",
+    "source_id": "S-R7-DRAFT",
+    "version": "v1.0 source-consistent review draft",
+    "locator": "L17-L22",
+    "formula": "20 EACH × 525 EUR/EACH delivered",
+    "result": "10500",
+    "engine": "Python Decimal",
+    "status": "verified"
+  },
+  {
+    "check": "Revised service net USD",
+    "case_id": "R7 review draft, NS-27",
+    "source_id": "S-R7-DRAFT",
+    "version": "v1.0 source-consistent review draft",
+    "locator": "L39-L44",
+    "formula": "12 MONTH × 1,137.50 USD/MONTH + 150 USD one-off",
+    "result": "13800.00",
+    "engine": "Python Decimal",
+    "status": "verified"
+  },
+  {
+    "check": "C03 acquisition decrease USD",
+    "case_id": "C03 public illustration",
+    "source_id": "S-C03",
+    "version": "1.0",
+    "locator": "L82-L89",
+    "formula": "11,825 USD × 3%",
+    "result": "354.75",
+    "engine": "Python Decimal",
+    "status": "verified"
+  },
+  {
+    "check": "C03 scenario economic TCO USD",
+    "case_id": "C03 public illustration",
+    "source_id": "S-C03",
+    "version": "1.0",
+    "locator": "L82-L89",
+    "formula": "16,085 − 354.75 + sensitivity exposure 600 USD",
+    "result": "16330.25",
+    "engine": "Python Decimal",
+    "status": "verified"
+  },
+  {
+    "check": "C03 modeled increase USD",
+    "case_id": "C03 public illustration",
+    "source_id": "S-C03",
+    "version": "1.0",
+    "locator": "L82-L89",
+    "formula": "16,330.25 − 16,085 USD",
+    "result": "245.25",
+    "engine": "Python Decimal",
+    "status": "verified"
+  },
+  {
+    "check": "R5 goods weights total",
+    "case_id": "SG2-DEC-01 v1.0, NG-27",
+    "source_id": "S-RFX-METHOD",
+    "version": "R5-METHOD-01 v1.0",
+    "locator": "L11-L16",
+    "formula": "45 + 25 + 15 + 15 points",
+    "result": "100",
+    "engine": "Python Decimal",
+    "status": "verified"
+  },
+  {
+    "check": "R5 service weights total",
+    "case_id": "SG2-DEC-01 v1.0, NS-27",
+    "source_id": "S-RFX-METHOD",
+    "version": "R5-METHOD-01 v1.0",
+    "locator": "L11-L16",
+    "formula": "45 + 25 + 20 + 10 points",
+    "result": "100",
+    "engine": "Python Decimal",
+    "status": "verified"
+  },
+  {
+    "check": "C17 W3 gross USD",
+    "case_id": "C17-W3",
+    "source_id": "S-C17",
+    "version": "1.0",
+    "locator": "L61-L67",
+    "formula": "(1 × 1,137.50 + 150) × 1.10 tax gross factor",
+    "result": "1416.2500",
+    "engine": "Python Decimal",
+    "status": "verified"
+  }
+]

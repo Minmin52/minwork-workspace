@@ -1,0 +1,33 @@
+filters:
+  and:
+    - 'review_status != null'
+    - '!file.inFolder("90_Templates")'
+properties:
+  note.id:
+    displayName: "ID"
+  note.type:
+    displayName: "Type"
+  note.module:
+    displayName: "Module"
+  note.domain:
+    displayName: "Domain"
+  note.review_status:
+    displayName: "Status"
+  note.last_verified:
+    displayName: "Verified"
+views:
+  - type: table
+    name: "Review Status"
+    order:
+      - file.name
+      - id
+      - type
+      - module
+      - domain
+      - review_status
+      - last_verified
+    sort:
+      - property: last_verified
+        direction: DESC
+      - property: file.name
+        direction: ASC

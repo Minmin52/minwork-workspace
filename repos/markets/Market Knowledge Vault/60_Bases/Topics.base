@@ -1,0 +1,40 @@
+filters:
+  and:
+    - 'file.inFolder("10_Knowledge")'
+    - 'file.ext == "md"'
+
+properties:
+  note.id:
+    displayName: "Note ID"
+  note.module:
+    displayName: "Module"
+  note.domain:
+    displayName: "Domain"
+  note.deliverable_id:
+    displayName: "Deliverable"
+  note.review_status:
+    displayName: "Review Status"
+
+views:
+  - type: table
+    name: "Knowledge Modules (MK01-MK06)"
+    sort:
+      - property: module
+        direction: ASC
+    order:
+      - file.name
+      - id
+      - module
+      - domain
+      - deliverable_id
+      - review_status
+  - type: cards
+    name: "Knowledge Cards"
+    sort:
+      - property: module
+        direction: ASC
+    order:
+      - file.name
+      - module
+      - domain
+      - kpi_ids

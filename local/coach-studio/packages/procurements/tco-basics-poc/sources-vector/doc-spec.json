@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "language": "en",
+    "slug": "TCO_Basics",
+    "title": "Total Cost of Ownership (TCO) Basics",
+    "subtitle": "Supplier bid comparison guide and classroom worksheet",
+    "eyebrow": "COACHING HANDOUT • PROCUREMENTS",
+    "header": "coach-studio • TCO Basics",
+    "footer": "Source: procurements (read-only) • [SIMULATED DATA]",
+    "date": "2026-12-31"
+  },
+  "sections": [
+    { "type": "heading", "level": 1, "text": "1. Core Concept" },
+    { "type": "paragraph", "text": "Total Cost of Ownership (TCO) measures every direct and indirect cost of buying, operating, and exiting a supplier contract. It prevents teams from choosing a low unit price that causes high downstream expense." },
+    {
+      "type": "callout",
+      "variant": "info",
+      "title": "TCO Formula",
+      "text": "TCO = Unit Price + Freight & Storage + Quality/Defect Cost + Delivery Risk Buffer."
+    },
+    {
+      "type": "figure",
+      "image": {
+        "learner": "D:/Workspace/local/coach-studio/packages/procurements/tco-basics-poc/learner/assets/tco_iceberg_learner.png",
+        "coach": "D:/Workspace/local/coach-studio/packages/procurements/tco-basics-poc/coach/assets/tco_iceberg_coach.png"
+      },
+      "width_inches": 6.1,
+      "caption": "Figure 1: Visible bid price compared with submerged lifecycle costs.",
+      "source_note": "VectorCraft master: tco_iceberg.vectorcraft | [SIMULATED DATA]",
+      "alt_text": "TCO iceberg visual metaphor"
+    },
+    { "type": "heading", "level": 1, "text": "2. Bid Comparison [SIMULATED DATA]" },
+    {
+      "type": "table",
+      "headers": ["Cost Component ($/unit)", "Supplier A", "Supplier B"],
+      "rows": [
+        ["Unit invoice price", "$100.00", "$105.00"],
+        ["Freight & handling", "$8.00", "$2.00"],
+        ["Expected defect & rework cost", "$6.00", "$1.50"],
+        ["Late delivery risk buffer", "$4.00", "$1.00"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "exercise",
+      "title": "Worksheet Task (10 min)",
+      "text": "Calculate the total TCO for both suppliers and fill in the recommendation table below."
+    },
+    {
+      "type": "table",
+      "headers": ["Prompt", "Your Response"],
+      "rows": [
+        ["Supplier A vs B total TCO", "Supplier A = $118.00/unit; Supplier B = $109.50/unit (B saves $8.50/unit)."],
+        ["Recommended supplier and reason", "Select Supplier B because lower freight and defects offset the $5.00 unit price gap."],
+        ["One SLA metric to track", "Track On-Time In-Full (OTIF) >= 98% and defect rate <= 1%."]
+      ],
+      "blank_columns_in_learner": [1]
+    },
+    {
+      "type": "callout",
+      "variant": "answer",
+      "coach_only": true,
+      "title": "Facilitator Debrief Note",
+      "text": "Confirm that learners add every hidden cost row before comparing totals. Probe how a higher defect rate changes the break-even unit price."
+    },
+    {
+      "type": "rubric",
+      "coach_only": true,
+      "title": "Scoring Rubric",
+      "rows": [
+        ["TCO Calculation", "Exact totals ($118.00 vs $109.50) with all 4 rows included", "Compares unit price only or misses hidden rows", "40%"],
+        ["Decision Rationale", "Links savings to freight, quality, and SLA control", "Generic preference without cost evidence", "60%"]
+      ]
+    }
+  ]
+}

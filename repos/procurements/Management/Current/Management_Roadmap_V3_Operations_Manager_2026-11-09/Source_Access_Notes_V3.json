@@ -1,0 +1,301 @@
+{
+  "research_window": "09-10Nov2026",
+  "v2_sources_revisited": 28,
+  "total_sources": 44,
+  "new_learning_sources": 10,
+  "full_job_descriptions_read": [
+    "S42",
+    "S43",
+    "S44"
+  ],
+  "team_pages_not_JDs": [
+    "S39",
+    "S40"
+  ],
+  "indexed_extract_only": [
+    "S41"
+  ],
+  "gated_detail_not_claimed_read": [
+    "S31"
+  ],
+  "excluded_from_core_evidence": [
+    "Blocked Codex PDF direct links; FAO accessible GHP page used instead",
+    "ASCM SCOR page/PDF with access limitations; not used to substantiate core claims",
+    "Unrelated/future-looking/expired job snippets not used as current vacancy listings"
+  ],
+  "target_company_sample_limit": "No employer in reference sample verified simultaneously at50-200staff and50-300bVND revenue; no prevalence or hiring-probability estimate.",
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Giải thích nền tảng; không thay chế độ kế toán và thuế tại Việt Nam."
+    },
+    {
+      "id": "S02",
+      "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f9/technical-articles/wcm.html",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Không lấy tỷ số trong ví dụ thi làm chuẩn ngành trứng, sữa."
+    },
+    {
+      "id": "S03",
+      "url": "https://www.british-business-bank.co.uk/business-guidance/guidance-articles/finance/how-to-create-a-cash-flow-forecast-in-4-steps",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "13 tuần là lựa chọn thiết kế của roadmap; kéo dài nếu chu kỳ tiền dài hơn."
+    },
+    {
+      "id": "S04",
+      "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Chỉ dùng trong khoảng hoạt động và cơ cấu sản phẩm đã giả định."
+    },
+    {
+      "id": "S05",
+      "url": "https://openstax.org/books/principles-managerial-accounting/pages/10-1-identify-relevant-information-for-decision-making",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Quyết định còn cần xem năng lực, chất lượng, khách hàng và dòng tiền."
+    },
+    {
+      "id": "S06",
+      "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Áp dụng nguyên tắc phù hợp mục đích; đây không phải quy định Việt Nam."
+    },
+    {
+      "id": "S07",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "PivotTable không tự kiểm tra đúng dữ liệu gốc."
+    },
+    {
+      "id": "S08",
+      "url": "https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Kiểm tra tính năng trong phiên bản Excel thực tế đang dùng."
+    },
+    {
+      "id": "S09",
+      "url": "https://learn.microsoft.com/en-us/power-query/data-profiling-tools",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Mặc định chỉ khảo sát 1.000 dòng đầu; chuyển sang toàn bộ dữ liệu."
+    },
+    {
+      "id": "S10",
+      "url": "https://learn.microsoft.com/en-us/power-query/merge-queries-overview",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Ghép được không chứng minh khóa đúng; bảng nhiều-nhiều có thể nhân dòng."
+    },
+    {
+      "id": "S11",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/receivables-how-apply-sales-transactions-manually",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Học logic sổ phụ; không yêu cầu mua hoặc triển khai Dynamics."
+    },
+    {
+      "id": "S12",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/finance/accounts-receivable/customer-aging",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Nhóm tuổi nợ trong roadmap là đề xuất, cần khớp điều khoản công ty."
+    },
+    {
+      "id": "S13",
+      "url": "https://1prd-dxp.cips.org/intelligence-hub/procurement/procurement-supply-cycle",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "CIPS cung cấp phạm vi nghề; lịch học và mã M01-M10 là thiết kế của roadmap."
+    },
+    {
+      "id": "S14",
+      "url": "https://1prd-dxp.cips.org/intelligence-hub/finance/total-cost-of-ownership",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Không gán thời hạn ba năm của case máy tính cho hàng tươi sống."
+    },
+    {
+      "id": "S15",
+      "url": "https://log.logcluster.org/en/general-storage-guidelines",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Bối cảnh kho nhân đạo; không dùng các ngưỡng nhiệt độ chung làm tiêu chuẩn riêng cho trứng, sữa."
+    },
+    {
+      "id": "S16",
+      "url": "https://www.fao.org/dairy-production-products/processing/en/",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Sữa tươi, thanh trùng, tiệt trùng có yêu cầu khác nhau; xác nhận theo từng SKU."
+    },
+    {
+      "id": "S17",
+      "url": "https://asq.org/quality-resources/pdca-cycle",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Chênh lệch trước-sau chưa đủ chứng minh nguyên nhân nếu mùa vụ hoặc cơ cấu bán thay đổi."
+    },
+    {
+      "id": "S18",
+      "url": "https://asq.org/quality-resources/five-whys",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Câu trả lời là giả thuyết cần bằng chứng; không bắt buộc đúng năm lần hỏi."
+    },
+    {
+      "id": "S19",
+      "url": "https://www.strategyzer.com/library/the-value-proposition-canvas",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Chỉ cần đọc phần giải thích công khai; không cần mua playbook hoặc điền mọi ô."
+    },
+    {
+      "id": "S20",
+      "url": "https://www.sba.gov/counseling/plan-your-business/",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Khung câu hỏi dùng được; số liệu thị trường Mỹ không đại diện thị trường địa phương."
+    },
+    {
+      "id": "S21",
+      "url": "https://learn.microsoft.com/en-us/power-automate/get-started-logic-flow",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Dùng môi trường thử; quyền truy cập, connector và giấy phép cần kiểm tra riêng."
+    },
+    {
+      "id": "S22",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Không yêu cầu đọc toàn bộ 64 trang; checklist vận hành trong roadmap là cách chuyển hóa đề xuất."
+    },
+    {
+      "id": "S23",
+      "url": "https://learn.microsoft.com/en-us/training/paths/prepare-data-power-bi/",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Không cần học toàn bộ chứng chỉ; triển khai chia sẻ có yêu cầu giấy phép riêng."
+    },
+    {
+      "id": "S24",
+      "url": "https://www.postgresql.org/docs/current/tutorial.html",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Chỉ học khi có nhu cầu truy vấn ổn định; không yêu cầu quản trị máy chủ hay lập trình nâng cao."
+    },
+    {
+      "id": "S25",
+      "url": "https://www.stage-gate.com/about/stage-gate-innovation-performance-framework/discovery-to-launch-process/",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "SP01-SP06 là phiên bản học được điều chỉnh cho phân phối trứng/sữa; không phải chương trình Stage-Gate được chứng nhận."
+    },
+    {
+      "id": "S26",
+      "url": "https://www.strategyzer.com/library/how-to-systematically-reduce-the-risk-uncertainty-of-new-ideas",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Roadmap bổ sung kiểm tra khả năng tài trợ và thời điểm tiền; lợi nhuận dự kiến chưa chứng minh đủ tiền."
+    },
+    {
+      "id": "S27",
+      "url": "https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Cỡ thử và ngưỡng phải theo rủi ro và dữ liệu công ty; ví dụ không phải tiêu chuẩn ngành."
+    },
+    {
+      "id": "S28",
+      "url": "https://openstax.org/books/principles-managerial-accounting/pages/10-4-evaluate-and-determine-whether-to-keep-or-discontinue-a-segment-or-product",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Không tự loại sản phẩm chỉ vì phần chi phí chung được phân bổ; kiểm tra tác động chéo và nghĩa vụ còn lại."
+    },
+    {
+      "id": "S29",
+      "url": "https://www.managers.org.uk/education-and-learning/professional-standards/professional-standard/",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Khung nghề nghiệp quốc tế; không phải tiêu chuẩn tuyển dụng Việt Nam hay chứng nhận cho V3."
+    },
+    {
+      "id": "S30",
+      "url": "https://www.managers.org.uk/education-and-learning/professional-standards/professional-standard/organisational-performance/",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Chỉ lấy năng lực phù hợp phạm vi; không học toàn bộ chuẩn."
+    },
+    {
+      "id": "S31",
+      "url": "https://www.cipd.org/uk/knowledge/guides/manager-guide-effective-performance-management/",
+      "access": "PUBLIC_INTRO_AND_CONTENTS_ONLY",
+      "limit": "Phần chi tiết yêu cầu đăng nhập/hội viên; dùng S32 mở để thực hành, không coi toàn bài đã đọc."
+    },
+    {
+      "id": "S32",
+      "url": "https://www.cipd.org/globalassets/media/knowledge/knowledge-hub/tools/2025-pdfs/2025-checklist-five-elements-good-performance.pdf",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Khung chẩn đoán; không thay chính sách HR hoặc thủ tục pháp lý."
+    },
+    {
+      "id": "S33",
+      "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/budgeting1.html",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Chỉ đọc phần liên quan; bỏ learning curve/high-low và phần ôn thi nâng cao."
+    },
+    {
+      "id": "S34",
+      "url": "https://ocw.mit.edu/courses/esd-260j-logistics-systems-fall-2006/8b53c45fd26ffff706d815131e8d177e_lect11.pdf",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Nguồn cũ cho nguyên lý ổn định. Không học tối ưu xác suất; phải thêm ràng buộc hàng tươi."
+    },
+    {
+      "id": "S35",
+      "url": "https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/e1800430fdccaf618b22bd551fc00fac_summary.pdf",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Tóm tắt nền lý luận; ví dụ V3 tự xây, không chép bài toán nâng cao."
+    },
+    {
+      "id": "S36",
+      "url": "https://www.fao.org/good-hygiene-practices-haccp-toolbox/ghp/control-of-operation/",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Hướng dẫn quốc tế; Quality xác nhận yêu cầu áp dụng tại Việt Nam và theo từng SKU."
+    },
+    {
+      "id": "S37",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Tham chiếu nguyên lý. Không mặc định công ty Việt Nam đang lập báo cáo theo IFRS; kế toán chốt chế độ áp dụng."
+    },
+    {
+      "id": "S38",
+      "url": "https://1prd-dxp.cips.org/intelligence-hub/global-standard-for-procurement-supply",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Đọc overview, không đánh giá hay cấp CIPS level; không áp cấu trúc phiên bản cũ."
+    },
+    {
+      "id": "S39",
+      "url": "https://tuyendung.kamereo.vn/team/van-hanh",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Trang đội ngũ, không phải JD riêng; 130+ là số người của team trên trang, không chứng minh tổng công ty 50-200 hay doanh thu."
+    },
+    {
+      "id": "S40",
+      "url": "https://tuyendung.kamereo.vn/team/bos",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Yêu cầu SQL/Python/R là mô tả team này; không suy ra mọi Operations Manager phải lập trình."
+    },
+    {
+      "id": "S41",
+      "url": "https://www.topcv.vn/brand/kamereo/tuyen-dung/quan-ly-kho-van-hanh-j2304148.html",
+      "access": "INDEXED_EXTRACT_ONLY",
+      "limit": "Trang trực tiếp không tải được khi kiểm tra; chỉ đọc bản trích được lập chỉ mục. Đã hết hạn; không dùng làm JD đã kiểm toàn văn hoặc tin đang tuyển."
+    },
+    {
+      "id": "S42",
+      "url": "https://vn.linkedin.com/jobs/view/product-quality-operations-manager-vietnam-at-zespri-international-4460452337",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Đã hết hạn. Doanh nghiệp quốc tế; không thuộc mẫu đã xác minh 50-200 người, doanh thu 50-300 tỷ. 6-10 years là yêu cầu riêng của JD."
+    },
+    {
+      "id": "S43",
+      "url": "https://glints.com/vn/opportunities/jobs/operations-manager/bac133c1-4ebd-4432-87e1-acdf786f87b9",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Tin đã đóng. Metadata lương/địa điểm hiển thị bất thường, không dùng. Headcount group 1001-5000 trên trang; hơn 10 năm là metadata riêng, không chuẩn chung."
+    },
+    {
+      "id": "S44",
+      "url": "https://jobs.bbraun.com/job/Manager-SCM/11130-en_US/",
+      "access": "DIRECT_PAGE_READ",
+      "limit": "Khác ngành medical, doanh nghiệp lớn. Trang đọc được ngày kiểm tra nhưng không có ngày đóng trong nội dung đã thấy; chưa xác nhận còn nhận hồ sơ. Không chuyển quy định y tế sang thực phẩm."
+    }
+  ],
+  "local_learning_sources": [
+    "../Part_A_Learning_Library/00_course/lesson_index.md",
+    "../Part_A_Learning_Library/00_course/course_guide.md",
+    "../Part_B_Learning_Library/00_course/learner_index.md",
+    "../Part_B_Learning_Library/07_workbooks/README.md",
+    "../Procurement_Roadmap_V2_Mindmap.pdf"
+  ],
+  "source_module_mapping_checked": "V3codes and FEFO wording checked after source inheritance."
+}

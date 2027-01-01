@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190.55pt" height="841.89pt" viewBox="0 0 1190.55 841.89" role="img" aria-labelledby="title desc"><title id="title">Product and Cash V3</title><desc id="desc">Six product steps,outputs,source IDs and cashcycle; one and two batch financing limits.</desc><rect width="100%" height="100%" fill="white"/><text x="36.00" y="39.00" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#183b4b" text-anchor="start">PRODUCT &amp; CATEGORY MANAGEMENT | CASH THROUGH THE CYCLE</text>
+<text x="36.00" y="62.00" font-family="Arial,sans-serif" font-size="10.9" font-weight="400" fill="#51666f" text-anchor="start">M06 • Weeks 13-18 • SP01-SP06 × 12h = 72h, already included in 336h</text>
+<text x="36.00" y="81.00" font-family="Arial,sans-serif" font-size="9.8" font-weight="400" fill="#51666f" text-anchor="start">Existing assortment + new SKU / Pack Size. Every decision checks demand, economics, cash, quality and capacity.</text>
+<path d="M460.27559055118115,406.8897637795277 C423.1377952755906,406.8897637795277 423.1377952755906,205.8897637795277 386,205.8897637795277" fill="none" stroke="#A2BAC3" stroke-width=".8"/>
+<path d="M460.27559055118115,406.8897637795277 C423.1377952755906,406.8897637795277 423.1377952755906,403.8897637795277 386,403.8897637795277" fill="none" stroke="#A2BAC3" stroke-width=".8"/>
+<path d="M460.27559055118115,406.8897637795277 C423.1377952755906,406.8897637795277 423.1377952755906,601.8897637795277 386,601.8897637795277" fill="none" stroke="#A2BAC3" stroke-width=".8"/>
+<path d="M730.2755905511812,406.8897637795277 C767.4133858267717,406.8897637795277 767.4133858267717,205.8897637795277 804.5511811023623,205.8897637795277" fill="none" stroke="#A2BAC3" stroke-width=".8"/>
+<path d="M730.2755905511812,406.8897637795277 C767.4133858267717,406.8897637795277 767.4133858267717,403.8897637795277 804.5511811023623,403.8897637795277" fill="none" stroke="#A2BAC3" stroke-width=".8"/>
+<path d="M730.2755905511812,406.8897637795277 C767.4133858267717,406.8897637795277 767.4133858267717,601.8897637795277 804.5511811023623,601.8897637795277" fill="none" stroke="#A2BAC3" stroke-width=".8"/>
+<rect x="460.28" y="319.89" width="270.00" height="174.00" rx="12" fill="#183b4b" stroke="#183b4b" stroke-width=".65"/>
+<text x="595.28" y="348.89" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">PRODUCT → CASH</text>
+<text x="595.28" y="370.89" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">→ NEXT BATCH</text>
+<text x="595.28" y="392.89" font-family="Arial,sans-serif" font-size="10.4" font-weight="400" fill="#ffffff" text-anchor="middle">Desirability • Feasibility</text>
+<text x="595.28" y="414.89" font-family="Arial,sans-serif" font-size="10.4" font-weight="400" fill="#ffffff" text-anchor="middle">Viability • Funding</text>
+<text x="595.28" y="436.89" font-family="Arial,sans-serif" font-size="10.4" font-weight="400" fill="#ffffff" text-anchor="middle">Cohort &amp; collection maturity</text>
+<text x="595.28" y="458.89" font-family="Arial,sans-serif" font-size="10.4" font-weight="400" fill="#ffffff" text-anchor="middle">Evidence → decision → review</text>
+<rect x="36.00" y="121.89" width="350.00" height="168.00" rx="8" fill="#f1f6f7" stroke="#d6e1e6" stroke-width=".65"/>
+<text x="49.00" y="141.89" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#136f63" text-anchor="start">SP01  Existing Assortment</text>
+<text x="49.00" y="157.89" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" fill="#51666f" text-anchor="start">Week 13 • 12h • Roadmap: sp01</text>
+<text x="49.00" y="175.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• SKU × Channel × Customer</text>
+<text x="49.00" y="188.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Contribution, Stock, AR, Service</text>
+<text x="49.00" y="201.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Relevant / Avoidable Costs</text>
+<text x="49.00" y="214.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Cannibalization &amp; portfolio effect</text>
+<text x="49.00" y="227.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Keep / change / investigate</text>
+<text x="49.00" y="262.89" font-family="Arial,sans-serif" font-size="9.8" font-weight="700" fill="#233c46" text-anchor="start">Output: Assortment Scorecard</text>
+<text x="49.00" y="278.89" font-family="Arial,sans-serif" font-size="8.2" font-weight="400" fill="#51666f" text-anchor="start">Sources: S05, S28</text>
+<rect x="36.00" y="319.89" width="350.00" height="168.00" rx="8" fill="#f1f6f7" stroke="#d6e1e6" stroke-width=".65"/>
+<text x="49.00" y="339.89" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#136f63" text-anchor="start">SP02  Customer Need &amp; Proposition</text>
+<text x="49.00" y="355.89" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" fill="#51666f" text-anchor="start">Week 14 • 12h • Roadmap: sp02</text>
+<text x="49.00" y="373.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Jobs, Pains, Current Alternatives</text>
+<text x="49.00" y="386.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• SKU / Pack / Price / Channel / Terms</text>
+<text x="49.00" y="399.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Measurable Specification</text>
+<text x="49.00" y="412.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Desirability • Feasibility • Viability</text>
+<text x="49.00" y="425.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Evidence &amp; assumptions</text>
+<text x="49.00" y="460.89" font-family="Arial,sans-serif" font-size="9.8" font-weight="700" fill="#233c46" text-anchor="start">Output: Product Opportunity Brief</text>
+<text x="49.00" y="476.89" font-family="Arial,sans-serif" font-size="8.2" font-weight="400" fill="#51666f" text-anchor="start">Sources: S19, S20, S26</text>
+<rect x="36.00" y="517.89" width="350.00" height="168.00" rx="8" fill="#f1f6f7" stroke="#d6e1e6" stroke-width=".65"/>
+<text x="49.00" y="537.89" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#136f63" text-anchor="start">SP03  Economics &amp; Cash</text>
+<text x="49.00" y="553.89" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" fill="#51666f" text-anchor="start">Week 15 • 12h • Roadmap: sp03-economics</text>
+<text x="49.00" y="571.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Net Sales, COGS, cost scope</text>
+<text x="49.00" y="584.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Sold / Scrap / Ending Inventory</text>
+<text x="49.00" y="597.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Cash Calendar &amp; Peak Funding</text>
+<text x="49.00" y="610.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Overlapping batches / downside</text>
+<text x="49.00" y="623.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Company Cash Forecast link</text>
+<text x="49.00" y="658.89" font-family="Arial,sans-serif" font-size="9.8" font-weight="700" fill="#233c46" text-anchor="start">Output: Business Case + Cash Model</text>
+<text x="49.00" y="674.89" font-family="Arial,sans-serif" font-size="8.2" font-weight="400" fill="#51666f" text-anchor="start">Sources: S02, S03, S04, S37</text>
+<rect x="804.55" y="121.89" width="350.00" height="168.00" rx="8" fill="#f1f6f7" stroke="#d6e1e6" stroke-width=".65"/>
+<text x="817.55" y="141.89" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#136f63" text-anchor="start">SP04  Feasibility &amp; Pilot</text>
+<text x="817.55" y="157.89" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" fill="#51666f" text-anchor="start">Week 16 • 12h • Roadmap: sp04</text>
+<text x="817.55" y="175.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Supplier / Quality / Acceptance</text>
+<text x="817.55" y="188.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• MOQ, Lead Time, shelf life, capacity</text>
+<text x="817.55" y="201.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Hypothesis, Metric, Window, Threshold</text>
+<text x="817.55" y="214.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Cash cap / Stop Rule / Approval</text>
+<text x="817.55" y="227.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Dry-run O2C + P2P</text>
+<text x="817.55" y="262.89" font-family="Arial,sans-serif" font-size="9.8" font-weight="700" fill="#233c46" text-anchor="start">Output: Approved / Proposed Pilot Plan</text>
+<text x="817.55" y="278.89" font-family="Arial,sans-serif" font-size="8.2" font-weight="400" fill="#51666f" text-anchor="start">Sources: S13, S17, S27, S36</text>
+<rect x="804.55" y="319.89" width="350.00" height="168.00" rx="8" fill="#f1f6f7" stroke="#d6e1e6" stroke-width=".65"/>
+<text x="817.55" y="339.89" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#136f63" text-anchor="start">SP05  Pilot Readout</text>
+<text x="817.55" y="355.89" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" fill="#51666f" text-anchor="start">Week 17 • 12h • Roadmap: sp05</text>
+<text x="817.55" y="373.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Actual vs locked Plan</text>
+<text x="817.55" y="386.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Eligible Cohort / Repeat Purchase</text>
+<text x="817.55" y="399.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Sell-in vs Sell-through</text>
+<text x="817.55" y="412.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• AR due / Allocations / Cash</text>
+<text x="817.55" y="425.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Observed • Pending • Uncertain</text>
+<text x="817.55" y="460.89" font-family="Arial,sans-serif" font-size="9.8" font-weight="700" fill="#233c46" text-anchor="start">Output: Pilot Evidence Readout</text>
+<text x="817.55" y="476.89" font-family="Arial,sans-serif" font-size="8.2" font-weight="400" fill="#51666f" text-anchor="start">Sources: S17, S27</text>
+<rect x="804.55" y="517.89" width="350.00" height="168.00" rx="8" fill="#f1f6f7" stroke="#d6e1e6" stroke-width=".65"/>
+<text x="817.55" y="537.89" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#136f63" text-anchor="start">SP06  Portfolio Decision</text>
+<text x="817.55" y="553.89" font-family="Arial,sans-serif" font-size="9.4" font-weight="400" fill="#51666f" text-anchor="start">Week 18 • 12h • Roadmap: sp06</text>
+<text x="817.55" y="571.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Scale / Change / Hold / Stop</text>
+<text x="817.55" y="584.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Cash + Quality + Capacity gates</text>
+<text x="817.55" y="597.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Next batches &amp; Cannibalization</text>
+<text x="817.55" y="610.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Exit: Stock / PO / AR / AP tail</text>
+<text x="817.55" y="623.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">• Owner, approval, next review</text>
+<text x="817.55" y="658.89" font-family="Arial,sans-serif" font-size="9.8" font-weight="700" fill="#233c46" text-anchor="start">Output: Decision Memo + Follow-up</text>
+<text x="817.55" y="674.89" font-family="Arial,sans-serif" font-size="8.2" font-weight="400" fill="#51666f" text-anchor="start">Sources: S25, S28</text>
+<text x="36.00" y="742.89" font-family="Arial,sans-serif" font-size="10.3" font-weight="700" fill="#183b4b" text-anchor="start">CASH MODEL: Setup / Supplier → Inventory → Delivery / Sale → AR → Receipt → overlapping next batches</text>
+<text x="36.00" y="763.89" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#233c46" text-anchor="start">Simulated example: one-batch Peak Funding 22.95m VND; two batches 43.90m; budget30m/reserve0 → gap13.90m.</text>
+<text x="36.00" y="784.89" font-family="Arial,sans-serif" font-size="9.5" font-weight="400" fill="#233c46" text-anchor="start">Trial Result is not Company Net Profit. Include ending stock, tax, finance, shared obligations and cash constraints as applicable.</text>
+<text x="36.00" y="808.89" font-family="Arial,sans-serif" font-size="9" font-weight="400" fill="#51666f" text-anchor="start">10.11.2026 • Pilot time may extend beyond study weeks; Hold is valid when collection / repeat evidence is still pending.</text></svg>

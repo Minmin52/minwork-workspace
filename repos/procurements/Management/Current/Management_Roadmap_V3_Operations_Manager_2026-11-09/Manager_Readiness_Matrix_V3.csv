@@ -1,0 +1,12 @@
+﻿id,area,observable,modules,evidence,current,status,basis
+R01,Finance literacy,Read and explain P&L/BS/Cash; bridge data to decisions,M01;M03;M04,E01;E03;E04,P&L/Budget responsibility self-reported,Not Assessed,S29;S43;S44
+R02,Data/control,"Reconcile source/ledger; grain, keys, cutoff, reliable reporting",M02;M09,E02;E09,"Basic Excel; AI-assisted complexity understood, self-reported",Priority to demonstrate,S06;S43;S44
+R03,Budget ownership,Driver-based plan; Flexed/Actual/Forecast; corrective actions,M04;M08,E04;E08,Budget responsibility self-reported,Evidence not reviewed,S33;S43;S44
+R04,Operational planning,"Demand, inventory, fulfilment, capacity, quality, cash fit",M05;M06,E05;E06,Food distribution context self-reported,Scope/evidence not reviewed,S39;S42;S44
+R05,People leadership,"Delegate, coach, develop, handle underperformance withHR",M07,E07,"5years,10-20people,training self-reported",Lead/Sustain evidence needed,S29;S32;S44
+R06,Stakeholders/execution,Align Sales/Finance/Quality/Procurement; decisions and follow-up,M07;M08;M10,E07;E08;E10,Process optimization responsibility self-reported,Not Assessed,S30;S42;S43;S44
+R07,Controls/improvement,"SOP, risk, continuity, source-backed benefits",M08;M09,E08;E09,Process improvement experience self-reported,Baseline/outcome/adoption evidence needed,S30;S36;S43;S44
+R08,Strategy/businessplanning,90-day priorities; resources/budget; businesscase/results,M04;M10,E04;E10,No portfolio provided,Not Assessed,S29;S30
+R09,English,Role-specific reporting/discussion/interview,M07;M10;weeklypractice,English summary/presentation withfeedback,Intermediate self-reported,No CEFR/professional level confirmed,S42;S44
+R10,Systems,ERP/WMS/document/status/data access literacy plusrole-specificsystems,M09;conditionaltools,Transaction walk-through; tested refresh,Actual ERP/WMS experience notprovided,Must check exact JD,S42;S44
+R11,Education/experience/scope,Must-have vs preferred; similar role/environment/site/P&L size,M10,JD_Match_Template,5manager years; education andP&Lscale notprovided,Do notinfer allmanagercriteria met,S42;S43;S44

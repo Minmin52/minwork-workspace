@@ -1,0 +1,8 @@
+{
+  "revision": "2026-12-11.demo-v1",
+  "nodes": 22,
+  "edges": 56,
+  "communities": 3,
+  "reviewed_causal_edges": 15,
+  "graph_sha256": "19fac1a81aed4844a61c59096206a4ea823ab730f50f42eac069ce592a1f3304"
+}

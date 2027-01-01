@@ -1,0 +1,204 @@
+{
+  "status": "R5_PRACTICE_ACCEPTED_B24_PENDING",
+  "date": "2026-10-29",
+  "checked_utc": "2026-10-29T02:13:51.553841+00:00",
+  "scope": "B17-B23 practice and4R5 evaluation workbooks; B24/G2, reassessment and final audit/delivery remain outstanding",
+  "accepted_lesson_ids": [
+    "B17",
+    "B18",
+    "B19",
+    "B20",
+    "B21",
+    "B22",
+    "B23"
+  ],
+  "core_hours": 35,
+  "lesson_files": [
+    {
+      "file": "03_R5/B17_lesson.md",
+      "sha256": "4d29e71c038402152a52bf524153f1cf23b66860668505dafe76f07b79413723",
+      "content_accepted": true
+    },
+    {
+      "file": "03_R5/B17_solutions.md",
+      "sha256": "410f9174ac7a8fc666be799eba5a5134c61b5f329400441a9cf6742d11e68e69",
+      "content_accepted": true
+    },
+    {
+      "file": "03_R5/B18_lesson.md",
+      "sha256": "763c2cbb68ee3b551c47df50e34ff8a367e753deb6759f4fa2537cec2e3a2748",
+      "content_accepted": true
+    },
+    {
+      "file": "03_R5/B18_solutions.md",
+      "sha256": "280d0c028ec6c98bcefca1158f15923eeb6a65fa1f805ae9a48656512867bae8",
+      "content_accepted": true
+    },
+    {
+      "file": "03_R5/B19_lesson.md",
+      "sha256": "be54371e5d56278ccd4ce9257c21ba0c83acf82dd8bf10c9e504dea6a127c613",
+      "content_accepted": true
+    },
+    {
+      "file": "03_R5/B19_solutions.md",
+      "sha256": "dfd4487d564ab0e759c541157490019beab3257611c46a54680ba56a506a3262",
+      "content_accepted": true
+    },
+    {
+      "file": "03_R5/B20_lesson.md",
+      "sha256": "033c6546a4b99eacd33160c5d4a525920f1e2bb7c3a551596136d2fcd6453d99",
+      "content_accepted": true
+    },
+    {
+      "file": "03_R5/B20_solutions.md",
+      "sha256": "0b807ff22452c9a8d22f5bab6a6737588812b0b71571728502f4cb34291cd3a0",
+      "content_accepted": true
+    },
+    {
+      "file": "03_R5/B21_lesson.md",
+      "sha256": "a0cc804115d5b70548ad5d8e0f5409ee416b75316061f1ca8c9ed42ef6a6d365",
+      "content_accepted": true
+    },
+    {
+      "file": "03_R5/B21_solutions.md",
+      "sha256": "a137e3ceeec4bb27f93807f92823c00ca487722ea729434405132308cf49980d",
+      "content_accepted": true
+    },
+    {
+      "file": "03_R5/B22_lesson.md",
+      "sha256": "a5bd0eb735c96038d029fb17f74f2df4ab88c1fe314a2168fccab7edbd589fbd",
+      "content_accepted": true
+    },
+    {
+      "file": "03_R5/B22_solutions.md",
+      "sha256": "bae0e87567bb315f9366b3b2112d121cc47872d106460651736a46a1e4e345c1",
+      "content_accepted": true
+    },
+    {
+      "file": "03_R5/B23_lesson.md",
+      "sha256": "cc101d26d15a11df127060ffee7a368e14ef94d054d89a1edd477e8db43bdfcf",
+      "content_accepted": true
+    },
+    {
+      "file": "03_R5/B23_solutions.md",
+      "sha256": "78b65f3499c7fd425c1b58303ccb9dce230f36fd07655fb97200fd9303633b0d",
+      "content_accepted": true
+    }
+  ],
+  "workbook_files": [
+    {
+      "file": "07_workbooks/R5_Goods_Evaluation_Learner.xlsx",
+      "sha256": "6fef14761282a53f652bcdb4a9b58fc95eb712b5fbb8bd2026e6717366ea7f82",
+      "formulas": 213,
+      "sheets": 7,
+      "native_checked_hash_matches": true
+    },
+    {
+      "file": "07_workbooks/R5_Goods_Evaluation_Model.xlsx",
+      "sha256": "74092f15c93a215b033cb3a16580c49048b3f09b0cdfdecff33bf9eaf75ff279",
+      "formulas": 213,
+      "sheets": 7,
+      "native_checked_hash_matches": true
+    },
+    {
+      "file": "07_workbooks/R5_Services_Evaluation_Learner.xlsx",
+      "sha256": "cadce946579bac8fc75976c0661720b3afa50776a4cf5d153d5492d788ade7b9",
+      "formulas": 192,
+      "sheets": 7,
+      "native_checked_hash_matches": true
+    },
+    {
+      "file": "07_workbooks/R5_Services_Evaluation_Model.xlsx",
+      "sha256": "b7fd335e33bb05753071625087e0e4aeb28aa8889835ac639d8fdb220053f3be",
+      "formulas": 192,
+      "sheets": 7,
+      "native_checked_hash_matches": true
+    }
+  ],
+  "reviewed_material_manifest": [
+    {
+      "file": "05_shared/R5_release_and_method.md",
+      "sha256": "0bc3f0cd1957acf38dcd7b4e96b8d4ddcbf32f4ba7a64b6270a19191dc1838d1"
+    },
+    {
+      "file": "05_shared/RFx_goods_pack.md",
+      "sha256": "4ec7994fd0fa64e8529ac618c72bc835da46dc1b22340ccd63b2d35c067b8fa0"
+    },
+    {
+      "file": "05_shared/RFx_services_pack.md",
+      "sha256": "219ad798affcd083a66f2f2b426966b4a79b0c70c0462eb3d9d4e1e616c5cdc3"
+    },
+    {
+      "file": "05_shared/R5_goods_offers.md",
+      "sha256": "736a30a01dd443a221779ed392d8dfaca111c64f48ded59b381e6f5350ac611e"
+    },
+    {
+      "file": "05_shared/R5_services_offers.md",
+      "sha256": "86f13765d74b99b4dbc2987daef18de1c1355b06f52875d4dc30b3ac3e4c3b25"
+    },
+    {
+      "file": "05_shared/R5_correspondence.md",
+      "sha256": "0f95a4df45234c8e9af7315e498486c17e085c4753dfdbd29799b2ea21ec6ed1"
+    },
+    {
+      "file": "06_datasets/r5_goods_offer_inputs.csv",
+      "sha256": "6c9b3e381cf1612652be13f6d93d8ef74a94a2c5e815faf0a0cf30240786799d"
+    },
+    {
+      "file": "06_datasets/r5_services_offer_inputs.csv",
+      "sha256": "7a9cef7c73140fa399677d534b80d586c6027c6d979e75e4defe2438c4bb87ac"
+    },
+    {
+      "file": "06_datasets/r5_tco_assumptions.csv",
+      "sha256": "ba46f6ecdaba71d864de06890b5e192dd7b2f184d2c8f752209944b67279a13e"
+    },
+    {
+      "file": "08_templates/T08_rfx_and_response.md",
+      "sha256": "aa9c838dfc920472bdf9be56a2e510738f6be22e40bce676f40f40d4f08ecafd"
+    },
+    {
+      "file": "08_templates/T09_evaluation_and_moderation.md",
+      "sha256": "87a7cbc96d40a79647bf7b7b0cbbd4e9c47d94daaec481e1ccf81403bc08b4a8"
+    },
+    {
+      "file": "08_templates/T10_recommendation_and_handover.md",
+      "sha256": "5b75857f36bb9e7cd2ad5985b2b8fc866522e6791fab856b15d34ee76139255c"
+    },
+    {
+      "file": "08_templates/model/T08_rfx_and_response_example.md",
+      "sha256": "051bb89e403da706110bbf9a6fcfe98f13e3129bc5edc5bc1e3da3bbe4a7dce6"
+    },
+    {
+      "file": "08_templates/model/T09_evaluation_and_moderation_example.md",
+      "sha256": "7a1e6e1572c9228d10761e87ed471daf2c380c5aedffff3945ace96de7243fdc"
+    },
+    {
+      "file": "08_templates/model/T10_recommendation_and_handover_example.md",
+      "sha256": "46e7c841600103e5c65380b77224ca3fcf9a0d97bf3b70df67b1ce9d3f9a1b1b"
+    }
+  ],
+  "formula_count": 810,
+  "sheet_count": 28,
+  "native_baseline_assertions": 48,
+  "original_source_fields_compared": 1066,
+  "distinct_boundary_tests": 59,
+  "boundary_assertions": 131,
+  "visual_unique_views": 114,
+  "full_goal_complete": false,
+  "review_evidence": [
+    "r5_root_content_review.md",
+    "r5_lesson_author_handoff.md",
+    "r5_lesson_independent_arithmetic.json",
+    "r5_case_binding_root.json",
+    "r5_templates_independent_review_author.json",
+    "r5_template_final_binding_root.json",
+    "r5_roadmap_closing_challenge_fix.json",
+    "workbook_report_r5.json"
+  ],
+  "limits": [
+    "Representative rows/wide sections of every worksheet visually inspected, not every cell.",
+    "Native LibreOffice Calc26.2.6.3 and HTML/Edge visual fallback; Excel Desktop not directly opened.",
+    "Timing has not been piloted with learners.",
+    "All supplier records/approvals are simulated; no commitment, payment, learner pass or competence established."
+  ]
+}

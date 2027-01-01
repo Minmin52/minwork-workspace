@@ -1,0 +1,42 @@
+{
+  "Screens": [
+    {
+      "Device": "\\\\.\\DISPLAY1",
+      "Primary": true,
+      "Bounds": {
+        "X": 0,
+        "Y": 0,
+        "Width": 1920,
+        "Height": 1080
+      }
+    }
+  ],
+  "Before": [
+    {
+      "Handle": 2229638,
+      "ProcessId": 17320,
+      "Title": "START_HERE - Procurement Learning Vault - Obsidian 1.15.1",
+      "Visible": false,
+      "Minimized": false,
+      "Left": 282,
+      "Top": 0,
+      "Width": 1355,
+      "Height": 1035
+    }
+  ],
+  "RepairRequested": true,
+  "After": [
+    {
+      "Handle": 2229638,
+      "Visible": true,
+      "Minimized": false,
+      "ForegroundRequested": true,
+      "IsForeground": true,
+      "Left": 282,
+      "Top": 0,
+      "Width": 1355,
+      "Height": 1035
+    }
+  ],
+  "ObsidianUriHandler": "\"D:\\09. TOOLS\\Obsidian\\Obsidian.exe\" \"%1\""
+}

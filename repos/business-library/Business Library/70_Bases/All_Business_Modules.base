@@ -1,0 +1,25 @@
+filters:
+  and:
+    - 'file.inFolder("20_Modules")'
+    - 'file.ext == "md"'
+properties:
+  note.domain:
+    displayName: "Domain"
+  note.module:
+    displayName: "Module"
+  note.note_count:
+    displayName: "Notes"
+  note.vault_revision:
+    displayName: "Vault Rev"
+views:
+  - type: table
+    name: "All Business Modules"
+    sort:
+      - property: domain
+        direction: ASC
+    order:
+      - file.name
+      - domain
+      - module
+      - note_count
+      - vault_revision

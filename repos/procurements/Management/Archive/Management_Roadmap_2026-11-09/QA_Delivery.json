@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-09",
+  "status": "DELIVERED_FILES_REOPENED_AND_VERIFIED",
+  "roadmap_pages": 28,
+  "mindmap_pages": 1,
+  "expected_sections": 28,
+  "section_pages": {
+    "start": 1,
+    "logic": 2,
+    "weeks-1": 3,
+    "weeks-2": 4,
+    "first30": 5,
+    "m01": 6,
+    "m02-data": 7,
+    "m02-ar": 8,
+    "m03": 9,
+    "m04": 10,
+    "m05": 11,
+    "m06": 12,
+    "m07": 13,
+    "m08": 14,
+    "ar-example": 15,
+    "comparison": 16,
+    "data-extensions": 17,
+    "metrics": 18,
+    "procurement": 19,
+    "glossary": 20,
+    "tools": 21,
+    "review": 22,
+    "recheck": 23,
+    "extensions": 24,
+    "sources-1": 25,
+    "sources-2": 26,
+    "sources-3": 27,
+    "sources-4": 28
+  },
+  "sections_spilling": [],
+  "modules": 8,
+  "core_hours": 192,
+  "source_count": 24,
+  "missing_source_ids": [],
+  "local_links": [
+    {
+      "target": "../Part_A_Learning_Library/00_course/lesson_index.md",
+      "exists": true
+    },
+    {
+      "target": "../Part_B_Learning_Library/00_course/learner_index.md",
+      "exists": true
+    },
+    {
+      "target": "../Part_B_Learning_Library/07_workbooks/README.md",
+      "exists": true
+    }
+  ],
+  "arithmetic_checks": {
+    "finance_cash": true,
+    "finance_profit": true,
+    "finance_balance": true,
+    "ar_t0_invoice": true,
+    "ar_t0_ledger": true,
+    "ar_t1_ledger": true,
+    "ar_t1_invoice": true,
+    "ar_allocation_no_double_count": true,
+    "overdue_days": true,
+    "overdue_t1": true,
+    "eggs_contribution": true,
+    "eggs_spoilage": true,
+    "core_hours": true,
+    "combined_hours": true
+  },
+  "unicode_replacement_characters": 0,
+  "visual_review": {
+    "method": "Poppler PNGs; author inspected all page contact sheets and A3 mindmap; revised pages 10, 11 and 25-28 re-inspected at final render",
+    "roadmap_pages_inspected": 28,
+    "mindmap_pages_inspected": 1,
+    "known_layout_defects": 0
+  },
+  "limits": [
+    "No company financial data audited.",
+    "No learner outcome or time pilot observed.",
+    "Author review only; no independent reviewer claimed.",
+    "No Excel Desktop workbook or live automation created.",
+    "Check originals unchanged at delivery."
+  ],
+  "completed_at_utc": "2026-11-09T12:25:19.740679+00:00",
+  "source_review": {
+    "count": 24,
+    "basis": "Web research on primary publisher, regulator, professional body and official product documentation; selected sections only",
+    "curriculum_schedule_and_thresholds": "Author proposal; not issuer accreditation or validated learner timings"
+  },
+  "pdf_bookmarks": 28,
+  "source_urls_embedded_in_pdf": 24,
+  "portable_local_links_checked": 12,
+  "mindmap_topics": 40,
+  "source_material_preservation": {
+    "snapshot_files_checked": 615,
+    "changed_files": [],
+    "hash_algorithm": "SHA-256",
+    "scope_extensions": [
+      ".md",
+      ".csv",
+      ".xlsx",
+      ".pdf",
+      ".docx",
+      ".json"
+    ],
+    "remote_drive_sync_observed": false
+  },
+  "recheck_scope": [
+    "Need to module and prerequisite traceability",
+    "Module to practical output and procurement bridge",
+    "16-week time budget and separate Part A/B hours",
+    "AR partial/multiple payments, unapplied receipts, due date and historical cutoff",
+    "Financial, AR and spoilage arithmetic",
+    "Data grain, joins and period comparability",
+    "Formula/AI/authority boundaries",
+    "Readable Vietnamese glyphs, tables and diagram"
+  ]
+}

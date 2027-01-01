@@ -1,0 +1,957 @@
+{
+  "counts": {
+    "docx": 30,
+    "pdf": 31,
+    "student_lessons": 10,
+    "vocabulary": 4,
+    "keys": 14
+  },
+  "issues": [],
+  "files": [
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_RoadmapDetailed_v1.docx",
+      "pages": 14,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 380,
+          "last_body_y": 746.0
+        },
+        {
+          "page": 2,
+          "words": 148,
+          "last_body_y": 450.8
+        },
+        {
+          "page": 3,
+          "words": 252,
+          "last_body_y": 617.3
+        },
+        {
+          "page": 4,
+          "words": 256,
+          "last_body_y": 450.7
+        },
+        {
+          "page": 5,
+          "words": 252,
+          "last_body_y": 450.7
+        },
+        {
+          "page": 6,
+          "words": 250,
+          "last_body_y": 450.7
+        },
+        {
+          "page": 7,
+          "words": 255,
+          "last_body_y": 450.7
+        },
+        {
+          "page": 8,
+          "words": 253,
+          "last_body_y": 450.7
+        },
+        {
+          "page": 9,
+          "words": 256,
+          "last_body_y": 450.7
+        },
+        {
+          "page": 10,
+          "words": 256,
+          "last_body_y": 450.7
+        },
+        {
+          "page": 11,
+          "words": 248,
+          "last_body_y": 450.7
+        },
+        {
+          "page": 12,
+          "words": 180,
+          "last_body_y": 329.9
+        },
+        {
+          "page": 13,
+          "words": 246,
+          "last_body_y": 434.3
+        },
+        {
+          "page": 14,
+          "words": 298,
+          "last_body_y": 515.0
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L01_GettingAround_Student_v1.docx",
+      "pages": 7,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 180,
+          "last_body_y": 493.0
+        },
+        {
+          "page": 2,
+          "words": 133,
+          "last_body_y": 441.5
+        },
+        {
+          "page": 3,
+          "words": 174,
+          "last_body_y": 401.5
+        },
+        {
+          "page": 4,
+          "words": 264,
+          "last_body_y": 522.3
+        },
+        {
+          "page": 5,
+          "words": 205,
+          "last_body_y": 599.0
+        },
+        {
+          "page": 6,
+          "words": 273,
+          "last_body_y": 535.1
+        },
+        {
+          "page": 7,
+          "words": 232,
+          "last_body_y": 669.0
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L02_ChoosingPlaces_Student_v1.docx",
+      "pages": 7,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 177,
+          "last_body_y": 493.0
+        },
+        {
+          "page": 2,
+          "words": 126,
+          "last_body_y": 441.5
+        },
+        {
+          "page": 3,
+          "words": 175,
+          "last_body_y": 417.9
+        },
+        {
+          "page": 4,
+          "words": 281,
+          "last_body_y": 555.1
+        },
+        {
+          "page": 5,
+          "words": 207,
+          "last_body_y": 615.4
+        },
+        {
+          "page": 6,
+          "words": 229,
+          "last_body_y": 472.5
+        },
+        {
+          "page": 7,
+          "words": 223,
+          "last_body_y": 685.4
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L03_MakingArrangements_Student_v1.docx",
+      "pages": 7,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 190,
+          "last_body_y": 493.0
+        },
+        {
+          "page": 2,
+          "words": 127,
+          "last_body_y": 425.1
+        },
+        {
+          "page": 3,
+          "words": 189,
+          "last_body_y": 417.9
+        },
+        {
+          "page": 4,
+          "words": 263,
+          "last_body_y": 555.1
+        },
+        {
+          "page": 5,
+          "words": 211,
+          "last_body_y": 615.4
+        },
+        {
+          "page": 6,
+          "words": 247,
+          "last_body_y": 520.2
+        },
+        {
+          "page": 7,
+          "words": 245,
+          "last_body_y": 701.8
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L04_UnexpectedEvents_Student_v1.docx",
+      "pages": 7,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 176,
+          "last_body_y": 493.0
+        },
+        {
+          "page": 2,
+          "words": 130,
+          "last_body_y": 425.1
+        },
+        {
+          "page": 3,
+          "words": 181,
+          "last_body_y": 401.5
+        },
+        {
+          "page": 4,
+          "words": 292,
+          "last_body_y": 539.5
+        },
+        {
+          "page": 5,
+          "words": 227,
+          "last_body_y": 615.4
+        },
+        {
+          "page": 6,
+          "words": 222,
+          "last_body_y": 447.4
+        },
+        {
+          "page": 7,
+          "words": 237,
+          "last_body_y": 685.4
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L05_EverydayProblems_Student_v1.docx",
+      "pages": 6,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 349,
+          "last_body_y": 758.3
+        },
+        {
+          "page": 2,
+          "words": 305,
+          "last_body_y": 587.5
+        },
+        {
+          "page": 3,
+          "words": 201,
+          "last_body_y": 450.5
+        },
+        {
+          "page": 4,
+          "words": 155,
+          "last_body_y": 463.9
+        },
+        {
+          "page": 5,
+          "words": 317,
+          "last_body_y": 597.3
+        },
+        {
+          "page": 6,
+          "words": 303,
+          "last_body_y": 650.6
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L06_LifeUpToNow_Student_v1.docx",
+      "pages": 6,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 350,
+          "last_body_y": 725.5
+        },
+        {
+          "page": 2,
+          "words": 321,
+          "last_body_y": 603.9
+        },
+        {
+          "page": 3,
+          "words": 218,
+          "last_body_y": 548.9
+        },
+        {
+          "page": 4,
+          "words": 166,
+          "last_body_y": 463.9
+        },
+        {
+          "page": 5,
+          "words": 340,
+          "last_body_y": 613.7
+        },
+        {
+          "page": 6,
+          "words": 308,
+          "last_body_y": 667.0
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L07_BackupPlans_Student_v1.docx",
+      "pages": 6,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 360,
+          "last_body_y": 698.7
+        },
+        {
+          "page": 2,
+          "words": 324,
+          "last_body_y": 603.9
+        },
+        {
+          "page": 3,
+          "words": 191,
+          "last_body_y": 466.9
+        },
+        {
+          "page": 4,
+          "words": 149,
+          "last_body_y": 480.3
+        },
+        {
+          "page": 5,
+          "words": 348,
+          "last_body_y": 662.9
+        },
+        {
+          "page": 6,
+          "words": 308,
+          "last_body_y": 667.0
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L08_PlanningAVisit_Student_v1.docx",
+      "pages": 6,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 364,
+          "last_body_y": 698.7
+        },
+        {
+          "page": 2,
+          "words": 321,
+          "last_body_y": 603.9
+        },
+        {
+          "page": 3,
+          "words": 177,
+          "last_body_y": 450.5
+        },
+        {
+          "page": 4,
+          "words": 153,
+          "last_body_y": 463.9
+        },
+        {
+          "page": 5,
+          "words": 385,
+          "last_body_y": 662.9
+        },
+        {
+          "page": 6,
+          "words": 293,
+          "last_body_y": 634.2
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L09_IndependentReview_Student_v1.docx",
+      "pages": 6,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 365,
+          "last_body_y": 717.1
+        },
+        {
+          "page": 2,
+          "words": 311,
+          "last_body_y": 620.3
+        },
+        {
+          "page": 3,
+          "words": 176,
+          "last_body_y": 460.9
+        },
+        {
+          "page": 4,
+          "words": 149,
+          "last_body_y": 463.9
+        },
+        {
+          "page": 5,
+          "words": 378,
+          "last_body_y": 662.9
+        },
+        {
+          "page": 6,
+          "words": 327,
+          "last_body_y": 699.8
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L10_CumulativeTest_Student_v1.docx",
+      "pages": 6,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 142,
+          "last_body_y": 435.7
+        },
+        {
+          "page": 2,
+          "words": 132,
+          "last_body_y": 553.0
+        },
+        {
+          "page": 3,
+          "words": 250,
+          "last_body_y": 680.8
+        },
+        {
+          "page": 4,
+          "words": 252,
+          "last_body_y": 714.1
+        },
+        {
+          "page": 5,
+          "words": 24,
+          "last_body_y": 460.7
+        },
+        {
+          "page": 6,
+          "words": 262,
+          "last_body_y": 626.7
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_W01_Vocabulary_Student_v1.docx",
+      "pages": 7,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 248,
+          "last_body_y": 523.7
+        },
+        {
+          "page": 2,
+          "words": 251,
+          "last_body_y": 464.8
+        },
+        {
+          "page": 3,
+          "words": 173,
+          "last_body_y": 433.3
+        },
+        {
+          "page": 4,
+          "words": 96,
+          "last_body_y": 530.3
+        },
+        {
+          "page": 5,
+          "words": 155,
+          "last_body_y": 513.2
+        },
+        {
+          "page": 6,
+          "words": 232,
+          "last_body_y": 500.4
+        },
+        {
+          "page": 7,
+          "words": 108,
+          "last_body_y": 509.1
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_W02_Vocabulary_Student_v1.docx",
+      "pages": 7,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 272,
+          "last_body_y": 539.4
+        },
+        {
+          "page": 2,
+          "words": 117,
+          "last_body_y": 292.1
+        },
+        {
+          "page": 3,
+          "words": 176,
+          "last_body_y": 480.2
+        },
+        {
+          "page": 4,
+          "words": 102,
+          "last_body_y": 530.3
+        },
+        {
+          "page": 5,
+          "words": 156,
+          "last_body_y": 513.2
+        },
+        {
+          "page": 6,
+          "words": 229,
+          "last_body_y": 484.0
+        },
+        {
+          "page": 7,
+          "words": 108,
+          "last_body_y": 509.1
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_W03_Vocabulary_Student_v1.docx",
+      "pages": 7,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 280,
+          "last_body_y": 537.4
+        },
+        {
+          "page": 2,
+          "words": 210,
+          "last_body_y": 398.8
+        },
+        {
+          "page": 3,
+          "words": 219,
+          "last_body_y": 417.6
+        },
+        {
+          "page": 4,
+          "words": 104,
+          "last_body_y": 530.3
+        },
+        {
+          "page": 5,
+          "words": 168,
+          "last_body_y": 513.2
+        },
+        {
+          "page": 6,
+          "words": 234,
+          "last_body_y": 500.4
+        },
+        {
+          "page": 7,
+          "words": 108,
+          "last_body_y": 509.1
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_W04_Vocabulary_Student_v1.docx",
+      "pages": 7,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 261,
+          "last_body_y": 508.1
+        },
+        {
+          "page": 2,
+          "words": 270,
+          "last_body_y": 505.6
+        },
+        {
+          "page": 3,
+          "words": 125,
+          "last_body_y": 229.5
+        },
+        {
+          "page": 4,
+          "words": 108,
+          "last_body_y": 530.3
+        },
+        {
+          "page": 5,
+          "words": 161,
+          "last_body_y": 513.2
+        },
+        {
+          "page": 6,
+          "words": 233,
+          "last_body_y": 500.4
+        },
+        {
+          "page": 7,
+          "words": 108,
+          "last_body_y": 509.1
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L01_GettingAround_TeacherKey_v1.docx",
+      "pages": 2,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 332,
+          "last_body_y": 769.2
+        },
+        {
+          "page": 2,
+          "words": 308,
+          "last_body_y": 526.0
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L02_ChoosingPlaces_TeacherKey_v1.docx",
+      "pages": 2,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 337,
+          "last_body_y": 785.6
+        },
+        {
+          "page": 2,
+          "words": 323,
+          "last_body_y": 542.4
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L03_MakingArrangements_TeacherKey_v1.docx",
+      "pages": 2,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 298,
+          "last_body_y": 763.2
+        },
+        {
+          "page": 2,
+          "words": 341,
+          "last_body_y": 581.2
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L04_UnexpectedEvents_TeacherKey_v1.docx",
+      "pages": 2,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 314,
+          "last_body_y": 763.2
+        },
+        {
+          "page": 2,
+          "words": 328,
+          "last_body_y": 548.4
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L05_EverydayProblems_TeacherKey_v1.docx",
+      "pages": 3,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 286,
+          "last_body_y": 555.1
+        },
+        {
+          "page": 2,
+          "words": 293,
+          "last_body_y": 626.1
+        },
+        {
+          "page": 3,
+          "words": 371,
+          "last_body_y": 607.5
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L06_LifeUpToNow_TeacherKey_v1.docx",
+      "pages": 3,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 295,
+          "last_body_y": 571.5
+        },
+        {
+          "page": 2,
+          "words": 295,
+          "last_body_y": 642.5
+        },
+        {
+          "page": 3,
+          "words": 398,
+          "last_body_y": 656.7
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L07_BackupPlans_TeacherKey_v1.docx",
+      "pages": 3,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 327,
+          "last_body_y": 555.1
+        },
+        {
+          "page": 2,
+          "words": 291,
+          "last_body_y": 626.1
+        },
+        {
+          "page": 3,
+          "words": 381,
+          "last_body_y": 623.9
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L08_PlanningAVisit_TeacherKey_v1.docx",
+      "pages": 3,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 362,
+          "last_body_y": 620.7
+        },
+        {
+          "page": 2,
+          "words": 294,
+          "last_body_y": 626.1
+        },
+        {
+          "page": 3,
+          "words": 387,
+          "last_body_y": 623.9
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L09_IndependentReview_TeacherKey_v1.docx",
+      "pages": 3,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 351,
+          "last_body_y": 604.3
+        },
+        {
+          "page": 2,
+          "words": 286,
+          "last_body_y": 626.1
+        },
+        {
+          "page": 3,
+          "words": 410,
+          "last_body_y": 689.5
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_L10_CumulativeTest_TeacherKey_v1.docx",
+      "pages": 8,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 250,
+          "last_body_y": 616.2
+        },
+        {
+          "page": 2,
+          "words": 272,
+          "last_body_y": 633.9
+        },
+        {
+          "page": 3,
+          "words": 318,
+          "last_body_y": 697.3
+        },
+        {
+          "page": 4,
+          "words": 382,
+          "last_body_y": 762.8
+        },
+        {
+          "page": 5,
+          "words": 236,
+          "last_body_y": 566.5
+        },
+        {
+          "page": 6,
+          "words": 267,
+          "last_body_y": 600.8
+        },
+        {
+          "page": 7,
+          "words": 207,
+          "last_body_y": 551.0
+        },
+        {
+          "page": 8,
+          "words": 188,
+          "last_body_y": 404.2
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_W01_Vocabulary_TeacherKey_v1.docx",
+      "pages": 3,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 197,
+          "last_body_y": 527.0
+        },
+        {
+          "page": 2,
+          "words": 232,
+          "last_body_y": 518.8
+        },
+        {
+          "page": 3,
+          "words": 362,
+          "last_body_y": 507.8
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_W02_Vocabulary_TeacherKey_v1.docx",
+      "pages": 3,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 204,
+          "last_body_y": 527.0
+        },
+        {
+          "page": 2,
+          "words": 239,
+          "last_body_y": 518.8
+        },
+        {
+          "page": 3,
+          "words": 406,
+          "last_body_y": 524.2
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_W03_Vocabulary_TeacherKey_v1.docx",
+      "pages": 3,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 208,
+          "last_body_y": 527.0
+        },
+        {
+          "page": 2,
+          "words": 234,
+          "last_body_y": 502.4
+        },
+        {
+          "page": 3,
+          "words": 337,
+          "last_body_y": 497.4
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_W04_Vocabulary_TeacherKey_v1.docx",
+      "pages": 3,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 211,
+          "last_body_y": 527.0
+        },
+        {
+          "page": 2,
+          "words": 240,
+          "last_body_y": 518.8
+        },
+        {
+          "page": 3,
+          "words": 256,
+          "last_body_y": 403.4
+        }
+      ]
+    },
+    {
+      "file": "261021_GeneralEnglish_A1-A2_M03_ListeningSources_v1.docx",
+      "pages": 4,
+      "page_metrics": [
+        {
+          "page": 1,
+          "words": 305,
+          "last_body_y": 764.3
+        },
+        {
+          "page": 2,
+          "words": 384,
+          "last_body_y": 741.5
+        },
+        {
+          "page": 3,
+          "words": 158,
+          "last_body_y": 638.8
+        },
+        {
+          "page": 4,
+          "words": 163,
+          "last_body_y": 341.9
+        }
+      ]
+    }
+  ]
+}

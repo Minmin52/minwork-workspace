@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "package": "tco-basics-poc",
+  "mode": "package",
+  "created": "2026-12-31",
+  "sources": [
+    {
+      "id": "SRC-01",
+      "type": "local-repo",
+      "title": "Procurement repository reference",
+      "path": "D:\\Workspace\\repos\\procurements",
+      "url": "",
+      "section": "",
+      "notes": "Read-only domain reference for TCO framework structure.",
+      "simulated": false,
+      "recordedAt": "2026-12-31T15:22:35Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\procurements",
+        "repoName": "procurements",
+        "branch": "main",
+        "commit": "743c2fb60b15f0aa20a6fffddae4c914e6cf84ed",
+        "relativePath": "."
+      }
+    },
+    {
+      "id": "SRC-02",
+      "type": "simulated",
+      "title": "Two-supplier TCO bid comparison classroom dataset",
+      "path": "",
+      "url": "",
+      "section": "",
+      "notes": "[SIMULATED DATA] Synthetic unit prices, freight, and defect assumptions for workshop practice.",
+      "simulated": true,
+      "recordedAt": "2026-12-31T15:22:36Z"
+    }
+  ]
+}

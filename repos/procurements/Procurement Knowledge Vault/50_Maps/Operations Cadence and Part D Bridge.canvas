@@ -1,0 +1,38 @@
+{
+	"nodes":[
+		{"id":"a8b2aabf5021ec08","type":"group","label":"Part C Contract & P2P Baseline","x":-40,"y":-60,"width":380,"height":620,"color":"4"},
+		{"id":"f70eb30e96afe030","type":"group","label":"Management M07-M09 Controls","x":400,"y":-60,"width":380,"height":620,"color":"2"},
+		{"id":"f8170ea75be441b4","type":"group","label":"WBR / MBR Cadence Hub","x":840,"y":-60,"width":380,"height":620,"color":"3"},
+		{"id":"7926f7f9e78d32ab","type":"group","label":"Part D/E Readiness & Portfolio","x":1280,"y":-60,"width":380,"height":620,"color":"6"},
+		{"id":"ea20c295b1a981be","type":"file","file":"10_Knowledge/Define a usable supplier performance measure.md","x":0,"y":20,"width":300,"height":90,"color":"4"},
+		{"id":"91bdea92aeb5f909","type":"file","file":"20_Playbooks_and_Tools/Carry the contract into operating review.md","x":0,"y":170,"width":300,"height":90,"color":"4"},
+		{"id":"2ffa6d84a0410644","type":"file","file":"10_Knowledge/Plan replenishment using periodic review protection period and MOQ.md","x":0,"y":320,"width":300,"height":90,"color":"2"},
+		{"id":"b1f28f7b4c999bd9","type":"file","file":"10_Knowledge/Pilot AI document extraction with Finance controls.md","x":0,"y":460,"width":300,"height":90,"color":"4"},
+		{"id":"fa6663f3e77c8896","type":"file","file":"20_Playbooks_and_Tools/Delegate work with a skills matrix, checkpoints, and coaching log.md","x":440,"y":20,"width":300,"height":90,"color":"2"},
+		{"id":"6cf8fd4cbf6a505a","type":"file","file":"20_Playbooks_and_Tools/Run an integrated 14-day demand, stock, and capacity plan.md","x":440,"y":170,"width":300,"height":90,"color":"2"},
+		{"id":"ac6f582b5bd87ddb","type":"file","file":"20_Playbooks_and_Tools/Conduct a monthly flexed budget and variance review.md","x":440,"y":320,"width":300,"height":90,"color":"2"},
+		{"id":"95bafc4ac4475059","type":"file","file":"20_Playbooks_and_Tools/Control Excel, Power Query, and ERP-assisted workflows.md","x":440,"y":460,"width":300,"height":90,"color":"2"},
+		{"id":"e758a0c2a557fe87","type":"file","file":"10_Knowledge/Run WBR, MBR, root-cause analysis, PDCA, and continuity drills.md","x":880,"y":60,"width":300,"height":90,"color":"3"},
+		{"id":"d16075c918bad1c5","type":"file","file":"20_Playbooks_and_Tools/Run WBR and MBR cadences with an auditable SOP and risk log.md","x":880,"y":230,"width":300,"height":90,"color":"3"},
+		{"id":"16ca8cb2b986b8e9","type":"file","file":"30_Cases/M07-M09 cross-functional trade-off, SOP control, and AI verification gate.md","x":880,"y":400,"width":300,"height":90,"color":"3"},
+		{"id":"e7c6dcc24e249ae7","type":"file","file":"10_Knowledge/Transfer the verified baseline and open operating evidence.md","x":1320,"y":60,"width":300,"height":90,"color":"6"},
+		{"id":"0e9ec2cf1918b058","type":"file","file":"10_Knowledge/Translate operational evidence into a 90-day plan and business case.md","x":1320,"y":220,"width":300,"height":90,"color":"6"},
+		{"id":"9318df761f4df2c7","type":"file","file":"20_Playbooks_and_Tools/Assemble a verified manager evidence portfolio and JD match.md","x":1320,"y":380,"width":300,"height":90,"color":"6"},
+		{"id":"da79b65a0a099e2b","type":"file","file":"30_Cases/M10 Vietnam Operations Manager readiness and JD evidence benchmark.md","x":1320,"y":490,"width":300,"height":90,"color":"6"}
+	],
+	"edges":[
+		{"id":"492bdb2d324fb151","fromNode":"ea20c295b1a981be","fromSide":"right","toNode":"d16075c918bad1c5","toSide":"left","label":"R9 bridge","color":"4"},
+		{"id":"b8576fb8fb31e48b","fromNode":"91bdea92aeb5f909","fromSide":"right","toNode":"d16075c918bad1c5","toSide":"left","label":"uses_input","color":"4"},
+		{"id":"c167931cd5c9adc5","fromNode":"e758a0c2a557fe87","fromSide":"right","toNode":"d16075c918bad1c5","toSide":"left","label":"uses_input","color":"3"},
+		{"id":"ae0b4913bfc42fa7","fromNode":"6cf8fd4cbf6a505a","fromSide":"right","toNode":"d16075c918bad1c5","toSide":"left","label":"uses_input","color":"2"},
+		{"id":"64403bf7bc07b6ee","fromNode":"ac6f582b5bd87ddb","fromSide":"right","toNode":"d16075c918bad1c5","toSide":"left","label":"uses_input","color":"2"},
+		{"id":"1331d7f8791479e7","fromNode":"16ca8cb2b986b8e9","fromSide":"right","toNode":"d16075c918bad1c5","toSide":"left","label":"uses_input","color":"3"},
+		{"id":"39e5fdcd12627965","fromNode":"d16075c918bad1c5","fromSide":"right","toNode":"e7c6dcc24e249ae7","toSide":"left","label":"produces","color":"6"},
+		{"id":"abb36e3fc141f704","fromNode":"2ffa6d84a0410644","fromSide":"right","toNode":"e7c6dcc24e249ae7","toSide":"left","label":"R10 bridge","color":"6"},
+		{"id":"ad8bdbceacdcb416","fromNode":"e758a0c2a557fe87","fromSide":"right","toNode":"0e9ec2cf1918b058","toSide":"left","label":"produces","color":"6"},
+		{"id":"84a1851f1873b389","fromNode":"0e9ec2cf1918b058","fromSide":"right","toNode":"9318df761f4df2c7","toSide":"left","label":"uses_input","color":"6"},
+		{"id":"fca12cf593593780","fromNode":"da79b65a0a099e2b","fromSide":"right","toNode":"9318df761f4df2c7","toSide":"left","label":"uses_input","color":"6"},
+		{"id":"1c18d0a982162691","fromNode":"95bafc4ac4475059","fromSide":"right","toNode":"b1f28f7b4c999bd9","toSide":"left","label":"constrains","color":"2"},
+		{"id":"ba7ef40fb6ae59d1","fromNode":"fa6663f3e77c8896","fromSide":"right","toNode":"6cf8fd4cbf6a505a","toSide":"left","label":"uses_input","color":"2"}
+	]
+}

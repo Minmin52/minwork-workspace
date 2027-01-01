@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "skills": [
+    {
+      "name": "antv-g2-chart",
+      "path": ".ai-env/skills/antv-g2-chart"
+    },
+    {
+      "name": "antv-g6-graph",
+      "path": ".ai-env/skills/antv-g6-graph"
+    },
+    {
+      "name": "diagram-design",
+      "path": ".ai-env/skills/diagram-design"
+    },
+    {
+      "name": "frontend-slides",
+      "path": ".ai-env/skills/frontend-slides"
+    },
+    {
+      "name": "slidev",
+      "path": ".ai-env/skills/slidev"
+    }
+  ],
+  "plugins": [
+    {
+      "id": "coach-pedagogy",
+      "version": "0.1.0",
+      "client": "portable",
+      "packagePath": ".ai-env/packages/portable/coach-pedagogy/0.1.0"
+    },
+    {
+      "id": "coach-office-kit",
+      "version": "0.2.0",
+      "client": "portable",
+      "packagePath": ".ai-env/packages/portable/coach-office-kit/0.2.0"
+    },
+    {
+      "id": "coach-vector-kit",
+      "version": "0.1.1",
+      "client": "portable",
+      "packagePath": ".ai-env/packages/portable/coach-vector-kit/0.1.1"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+﻿{
+  "revision": "2026-12-22.85e7695ba015",
+  "endpoints": [
+    {
+      "node_id": "k_performance",
+      "record_id": "K-PERFORMANCE",
+      "title": "Define a usable supplier performance measure",
+      "path": "10_Knowledge/Define a usable supplier performance measure.md",
+      "case_id": "",
+      "source_id": "S-C13",
+      "source_version": "1.0",
+      "source_location": "L9-L14"
+    },
+    {
+      "node_id": "k_operating_handover",
+      "record_id": "K-OPERATING-HANDOVER",
+      "title": "Transfer the verified baseline and open operating evidence",
+      "path": "10_Knowledge/Transfer the verified baseline and open operating evidence.md",
+      "case_id": "",
+      "source_id": "S-C20",
+      "source_version": "1.0",
+      "source_location": "L25-L32"
+    }
+  ],
+  "status": 0,
+  "graphify_output": "Shortest path (2 hops):\n  Define a usable supplier performance measure --uses_input [INFERRED 0.85]--> Run WBR and MBR cadences with an auditable SOP and risk log --produces [INFERRED 0.85]--> Transfer the verified baseline and open operating evidence\nPath confidence: INFERRED (weakest hop 1: uses_input, score 0.85)",
+  "reviewed_hops": [
+    {
+      "source_record": "K-PERFORMANCE",
+      "target_record": "PM-OPS-CADENCE",
+      "relation": "uses_input",
+      "source_id": "S-C13",
+      "source_version": "1.0",
+      "locator": "L33-L45",
+      "case_id": "Part D R9 bridge",
+      "provenance": "INFERRED",
+      "review_status": "reviewed_inference",
+      "scope_reason": "R7 supplier KPI definitions and owners enter M08 WBR/MBR governance for Part D R9."
+    },
+    {
+      "source_record": "PM-OPS-CADENCE",
+      "target_record": "K-OPERATING-HANDOVER",
+      "relation": "produces",
+      "source_id": "S-C20",
+      "source_version": "1.0",
+      "locator": "L33-L38",
+      "case_id": "Part D R9 bridge",
+      "provenance": "INFERRED",
+      "review_status": "reviewed_inference",
+      "scope_reason": "M08 cadence SOP and risk log structure the C-to-D operating evidence handover."
+    }
+  ]
+}

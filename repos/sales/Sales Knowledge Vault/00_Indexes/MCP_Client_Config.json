@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "sales-knowledge-vault": {
+      "command": "D:\\Antigravity\\tools\\uv-tools\\graphifyy\\Scripts\\python.exe",
+      "args": [
+        "-B",
+        "-X",
+        "utf8",
+        "D:\\Workspace\\repos\\sales\\Sales Knowledge Vault\\00_Indexes\\lookup.py",
+        "mcp"
+      ]
+    }
+  }
+}

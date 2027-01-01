@@ -1,0 +1,674 @@
+{
+  "schemaVersion": 1,
+  "package": "2026-12-30_home-repo-sme",
+  "sources": [
+    {
+      "id": "SRC-01",
+      "type": "local-repo",
+      "title": "Home Repo architecture",
+      "path": "D:\\Workspace\\ai-env\\docs\\AI-HARNESS.md",
+      "url": "",
+      "section": "Core principles, profiles and four layers",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:21Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "docs/AI-HARNESS.md"
+      },
+      "sha256": "cc5691450e3b42b70a7d7d03abf6beed6a9211d321cecd9113918ff2a6387a32"
+    },
+    {
+      "id": "SRC-02",
+      "type": "local-repo",
+      "title": "Workspace registry",
+      "path": "D:\\Workspace\\ai-env\\manifests\\repos.json",
+      "url": "",
+      "section": "Enabled entries, including general-english",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:21Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "manifests/repos.json"
+      },
+      "sha256": "021cf1e4794f898fe39b30e2a6aa80c88f001bb25bb2a30269aed2562436a6d0"
+    },
+    {
+      "id": "SRC-03",
+      "type": "local-repo",
+      "title": "Discovery and enrollment",
+      "path": "D:\\Workspace\\ai-env\\harness\\contracts.py",
+      "url": "",
+      "section": "discover_targets and validate_contract_schema",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:22Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "harness/contracts.py"
+      },
+      "sha256": "7eb86e026f74265ddef1e2fb41b4db3c8cdc6a32c52b9abdc4030782e44f0828"
+    },
+    {
+      "id": "SRC-04",
+      "type": "local-repo",
+      "title": "Contract fields",
+      "path": "D:\\Workspace\\ai-env\\harness\\schema\\repo-harness.schema.json",
+      "url": "",
+      "section": "Required keys and supported profiles",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:22Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "harness/schema/repo-harness.schema.json"
+      },
+      "sha256": "2ce09bca226e156918c8b9ecc48e2c69f94b18823154a05417f5710c14f1f849"
+    },
+    {
+      "id": "SRC-05",
+      "type": "local-repo",
+      "title": "Read-only evidence tools",
+      "path": "D:\\Workspace\\ai-env\\harness\\mcp_server.py",
+      "url": "",
+      "section": "list_domains, search_federated, open_evidence, trace_path, validate_repo",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:22Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "harness/mcp_server.py"
+      },
+      "sha256": "3b0a6c0e6b48b5c035c4ba2d6ba3e4d0402b4fc9d508ffe9994274d2cd4bc70b"
+    },
+    {
+      "id": "SRC-06",
+      "type": "local-repo",
+      "title": "What each command runs",
+      "path": "D:\\Workspace\\ai-env\\harness\\cli.py",
+      "url": "",
+      "section": "cmd_check, cmd_verify_math, cmd_rebuild_library and cmd_doctor",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:22Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "harness/cli.py"
+      },
+      "sha256": "81b6f38d904f7bb111cb19a479c64ff5ebbadb193761376eeadbe22a9206039e"
+    },
+    {
+      "id": "SRC-07",
+      "type": "local-repo",
+      "title": "Built-in checks",
+      "path": "D:\\Workspace\\ai-env\\harness\\math_checks.py",
+      "url": "",
+      "section": "B2B checks in markets, sales and finance. Cross-repo tests use the dairy case.",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:22Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "harness/math_checks.py"
+      },
+      "sha256": "55385ffc6cf22debec9ffb5a0d8212e45eed3542483f86caafe58007ebb8958f"
+    },
+    {
+      "id": "SRC-08",
+      "type": "local-repo",
+      "title": "Profile-specific validation",
+      "path": "D:\\Workspace\\ai-env\\harness\\validators.py",
+      "url": "",
+      "section": "validate_target, vault and studio checks",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:23Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "harness/validators.py"
+      },
+      "sha256": "838b46fb8bb8e5e0e2d01b1072032d7a9fa003a343e03133db7fa48d615b7abc"
+    },
+    {
+      "id": "SRC-09",
+      "type": "local-repo",
+      "title": "Common and private tools",
+      "path": "D:\\Workspace\\ai-env\\docs\\REPO-GROUPS.md",
+      "url": "",
+      "section": "Apply, Common and Repo",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:23Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "docs/REPO-GROUPS.md"
+      },
+      "sha256": "92fb862c79e59f525ad2ee9cf936b8fb81bd1bf01e0de49101cb3719b35f7fb6"
+    },
+    {
+      "id": "SRC-10",
+      "type": "local-repo",
+      "title": "Sync and machine setup",
+      "path": "D:\\Workspace\\ai-env\\README.md",
+      "url": "",
+      "section": "env-sync and CloneMissing",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:23Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "README.md"
+      },
+      "sha256": "dbaac7db120ce2fe88e4a5096f50a01132bc6cbaa87c07988ac8100aed08836a"
+    },
+    {
+      "id": "SRC-11",
+      "type": "local-repo",
+      "title": "Teaching workspace",
+      "path": "D:\\Workspace\\ai-env\\coach-studio\\GOAL.md",
+      "url": "",
+      "section": "Input channels and output storage",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:23Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "coach-studio/GOAL.md"
+      },
+      "sha256": "789fde2e4bee7f2137e8f678c2cf06edf6fad86c42769d01db5629424482ea38"
+    },
+    {
+      "id": "SRC-12",
+      "type": "local-repo",
+      "title": "Work cycle",
+      "path": "D:\\Workspace\\ai-env\\core\\skills\\workspace-harness\\references\\cybernetic-loop.md",
+      "url": "",
+      "section": "Initialize through handoff",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:24Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "core/skills/workspace-harness/references/cybernetic-loop.md"
+      },
+      "sha256": "e8d32d273dc07c5e79b9fba11bb647fef29bf444d274a8982c7d453690f83a47"
+    },
+    {
+      "id": "SRC-13",
+      "type": "local-repo",
+      "title": "Obsidian index",
+      "path": "D:\\Workspace\\repos\\business-library\\Business Library\\START_HERE.md",
+      "url": "",
+      "section": "Domain vaults, five Bases and two Canvases",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:24Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\business-library",
+        "repoName": "business-library",
+        "branch": "main",
+        "commit": "0781556b303bf43d58090ec9eca204dd9b365cbc",
+        "relativePath": "Business Library/START_HERE.md"
+      },
+      "sha256": "62e0e0ea51db77e39b45e44d88c7ea5d16870c8cd36e070e3895127a63c33a36"
+    },
+    {
+      "id": "SRC-14",
+      "type": "local-repo",
+      "title": "Federation",
+      "path": "D:\\Workspace\\repos\\business-library\\scripts\\build_library.py",
+      "url": "",
+      "section": "DOMAINS, obs_uri and main",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:24Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\business-library",
+        "repoName": "business-library",
+        "branch": "main",
+        "commit": "0781556b303bf43d58090ec9eca204dd9b365cbc",
+        "relativePath": "scripts/build_library.py"
+      },
+      "sha256": "c425b7d9e9bcee5f99b7aea22328775f4e7d5d2b4f197df67626e9451fd301be"
+    },
+    {
+      "id": "SRC-15",
+      "type": "local-repo",
+      "title": "Business handoffs",
+      "path": "D:\\Workspace\\repos\\business-library\\Business Library\\80_Canvases\\SME_End_to_End_Value_Chain.canvas",
+      "url": "",
+      "section": "Four domain nodes and three handoffs",
+      "notes": "Converted with MarkItDown before the final analysis.",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:24Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\business-library",
+        "repoName": "business-library",
+        "branch": "main",
+        "commit": "0781556b303bf43d58090ec9eca204dd9b365cbc",
+        "relativePath": "Business Library/80_Canvases/SME_End_to_End_Value_Chain.canvas"
+      },
+      "sha256": "02f2d6fa6ef93ec29806754eb8e0686f9aa233d22e6cfe6ed89313e9ae2dbf26"
+    },
+    {
+      "id": "SRC-16",
+      "type": "local-repo",
+      "title": "Case map",
+      "path": "D:\\Workspace\\repos\\business-library\\Business Library\\80_Canvases\\Case_Financial_Reconciliation_Flow.canvas",
+      "url": "",
+      "section": "B2B row, three linked domains",
+      "notes": "Converted with MarkItDown before the final analysis.",
+      "simulated": true,
+      "recordedAt": "2026-12-30T11:51:24Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\business-library",
+        "repoName": "business-library",
+        "branch": "main",
+        "commit": "0781556b303bf43d58090ec9eca204dd9b365cbc",
+        "relativePath": "Business Library/80_Canvases/Case_Financial_Reconciliation_Flow.canvas"
+      },
+      "sha256": "f7292b3c7a28857838b2bd6fb84995e72d902aa09e981e907ffecb5263083af8"
+    },
+    {
+      "id": "SRC-17",
+      "type": "local-repo",
+      "title": "PF-G2-CASH-STRESS",
+      "path": "D:\\Workspace\\repos\\finance\\Finance Knowledge Vault\\20_Playbooks_and_Tools\\Run Gate G2 CCC and B2B deposit liquidity stress test.md",
+      "url": "",
+      "section": "Produces CF-B2B-SVC-FIN. Verified by the local Graphify trace at revision 2026-12-30.fc2c2cad1a7f.",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:25Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\finance",
+        "repoName": "finance",
+        "branch": "main",
+        "commit": "5dbdd9261727125aadb363ddb1f96de5065f5a33",
+        "relativePath": "Finance Knowledge Vault/20_Playbooks_and_Tools/Run Gate G2 CCC and B2B deposit liquidity stress test.md"
+      },
+      "sha256": "12f67efbe7afef5204c6694057fb7574195dc525d922dee07d59e415f53c6569"
+    },
+    {
+      "id": "SRC-18",
+      "type": "local-repo",
+      "title": "Graphify evidence lookup",
+      "path": "D:\\Workspace\\repos\\finance\\Finance Knowledge Vault\\00_Indexes\\lookup.py",
+      "url": "",
+      "section": "Lookup.relate, line 248. Graphify code index commit matched the local HEAD.",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:25Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\finance",
+        "repoName": "finance",
+        "branch": "main",
+        "commit": "5dbdd9261727125aadb363ddb1f96de5065f5a33",
+        "relativePath": "Finance Knowledge Vault/00_Indexes/lookup.py"
+      },
+      "sha256": "4fd756e9881497ee728e81774b07aa5845d69b95c94caa7ff55b4fc4d3b65af3"
+    },
+    {
+      "id": "SRC-19",
+      "type": "local-repo",
+      "title": "KM-CASH-FORECAST",
+      "path": "D:\\Workspace\\repos\\procurements\\Procurement Knowledge Vault\\10_Knowledge\\Build a 13-week rolling cash forecast with daily minimum checks.md",
+      "url": "",
+      "section": "M03, K03. Settlement dates and daily lows",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:25Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\procurements",
+        "repoName": "procurements",
+        "branch": "main",
+        "commit": "b319dc5a89d3cb4ba6c655a6c450ddd26c015690",
+        "relativePath": "Procurement Knowledge Vault/10_Knowledge/Build a 13-week rolling cash forecast with daily minimum checks.md"
+      },
+      "sha256": "cd53af7684cca9671d3cf8ff7c8497dcea15cd2cac70970940f67d174281e539"
+    },
+    {
+      "id": "SRC-20",
+      "type": "local-repo",
+      "title": "DM-CASH-REVIEW",
+      "path": "D:\\Workspace\\repos\\procurements\\Procurement Knowledge Vault\\20_Playbooks_and_Tools\\Run a weekly 13-week rolling cash review.md",
+      "url": "",
+      "section": "M03, E03. Weekly actions and owners",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:25Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\procurements",
+        "repoName": "procurements",
+        "branch": "main",
+        "commit": "b319dc5a89d3cb4ba6c655a6c450ddd26c015690",
+        "relativePath": "Procurement Knowledge Vault/20_Playbooks_and_Tools/Run a weekly 13-week rolling cash review.md"
+      },
+      "sha256": "7a4293739a958e981079ffe81255d6736713312ab05b3fe3f9b76dfbf979b7c5"
+    },
+    {
+      "id": "SRC-21",
+      "type": "local-repo",
+      "title": "CM-B2B-SVC-GTM",
+      "path": "D:\\Workspace\\repos\\markets\\Market Knowledge Vault\\30_Cases\\B2B cold-chain QA service buying center and 120-day funding gap case.md",
+      "url": "",
+      "section": "Scope, buying center and first receipt",
+      "notes": "",
+      "simulated": true,
+      "recordedAt": "2026-12-30T11:51:26Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\markets",
+        "repoName": "markets",
+        "branch": "main",
+        "commit": "adbd17cd7a42a087384960f648456ebef029949b",
+        "relativePath": "Market Knowledge Vault/30_Cases/B2B cold-chain QA service buying center and 120-day funding gap case.md"
+      },
+      "sha256": "80281d78c7d7b7890436d9b1af76c4537e1aa5584be9f3b410eacb154bf882d6"
+    },
+    {
+      "id": "SRC-22",
+      "type": "local-repo",
+      "title": "CS-B2B-SVC-SALES",
+      "path": "D:\\Workspace\\repos\\sales\\Sales Knowledge Vault\\30_Cases\\B2B cold-chain QA service deposit and NRR cohort case.md",
+      "url": "",
+      "section": "Upfront payment and cash needs",
+      "notes": "",
+      "simulated": true,
+      "recordedAt": "2026-12-30T11:51:26Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\sales",
+        "repoName": "sales",
+        "branch": "main",
+        "commit": "b201868068563c38046d9e8d83799298a64ee632",
+        "relativePath": "Sales Knowledge Vault/30_Cases/B2B cold-chain QA service deposit and NRR cohort case.md"
+      },
+      "sha256": "6d380fd0dab2d5195d4b7571f99b87e21fe4767027629795d10f5a33cf042b7c"
+    },
+    {
+      "id": "SRC-23",
+      "type": "local-repo",
+      "title": "CF-B2B-SVC-FIN",
+      "path": "D:\\Workspace\\repos\\finance\\Finance Knowledge Vault\\30_Cases\\B2B cold-chain QA service accrual vs cash and interest case.md",
+      "url": "",
+      "section": "Gross profit and cumulative cash",
+      "notes": "",
+      "simulated": true,
+      "recordedAt": "2026-12-30T11:51:26Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\finance",
+        "repoName": "finance",
+        "branch": "main",
+        "commit": "5dbdd9261727125aadb363ddb1f96de5065f5a33",
+        "relativePath": "Finance Knowledge Vault/30_Cases/B2B cold-chain QA service accrual vs cash and interest case.md"
+      },
+      "sha256": "c4596d0ff4ba0d1c0455ed979210a1f2b40f04ab1422c34a9afcfa97cbe7debf"
+    },
+    {
+      "id": "SRC-24",
+      "type": "local-repo",
+      "title": "CASE-B2B-SVC-GTM-01",
+      "path": "D:\\Workspace\\repos\\markets\\Sources\\02_Cases\\CASE_B2B_SVC_GTM_01_Dataset.csv",
+      "url": "",
+      "section": "Rows 2–7, receipts, costs and cumulative cash",
+      "notes": "Converted with MarkItDown before the final analysis.",
+      "simulated": true,
+      "recordedAt": "2026-12-30T11:51:26Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\markets",
+        "repoName": "markets",
+        "branch": "main",
+        "commit": "adbd17cd7a42a087384960f648456ebef029949b",
+        "relativePath": "Sources/02_Cases/CASE_B2B_SVC_GTM_01_Dataset.csv"
+      },
+      "sha256": "6ecb590fc3425e5320b78c2a5e2d33b067b586ed4594ed11f0ed21372a94cc7e"
+    },
+    {
+      "id": "SRC-25",
+      "type": "local-repo",
+      "title": "CASE-B2B-SVC-SALES-01",
+      "path": "D:\\Workspace\\repos\\sales\\Sources\\02_Cases\\CASE_B2B_SVC_SALES_01_Dataset.csv",
+      "url": "",
+      "section": "Rows 2–7, two receipt schedules",
+      "notes": "Converted with MarkItDown before the final analysis.",
+      "simulated": true,
+      "recordedAt": "2026-12-30T11:51:26Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\sales",
+        "repoName": "sales",
+        "branch": "main",
+        "commit": "b201868068563c38046d9e8d83799298a64ee632",
+        "relativePath": "Sources/02_Cases/CASE_B2B_SVC_SALES_01_Dataset.csv"
+      },
+      "sha256": "131ead2aef86fe5d4d4ea9316de9981d27067809439dde561a1cb5575b288f12"
+    },
+    {
+      "id": "SRC-26",
+      "type": "local-repo",
+      "title": "CASE-B2B-SVC-FIN-01",
+      "path": "D:\\Workspace\\repos\\finance\\Sources\\02_Cases\\CASE_B2B_SVC_FIN_01_Dataset.csv",
+      "url": "",
+      "section": "Rows 2–7, gross profit and cumulative cash",
+      "notes": "Converted with MarkItDown before the final analysis.",
+      "simulated": true,
+      "recordedAt": "2026-12-30T11:51:27Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\finance",
+        "repoName": "finance",
+        "branch": "main",
+        "commit": "5dbdd9261727125aadb363ddb1f96de5065f5a33",
+        "relativePath": "Sources/02_Cases/CASE_B2B_SVC_FIN_01_Dataset.csv"
+      },
+      "sha256": "c5c07ac31625789a5242d6a4feab5b2c63e979bbf0622c2f8219750eced7b8ab"
+    },
+    {
+      "id": "SRC-27",
+      "type": "local-repo",
+      "title": "Obsidian finance card",
+      "path": "D:\\Workspace\\repos\\business-library\\Business Library\\50_Cases\\FINANCE-CF-B2B-SVC-FIN.md",
+      "url": "",
+      "section": "Pinned revision and canonical link",
+      "notes": "",
+      "simulated": true,
+      "recordedAt": "2026-12-30T11:51:27Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\business-library",
+        "repoName": "business-library",
+        "branch": "main",
+        "commit": "0781556b303bf43d58090ec9eca204dd9b365cbc",
+        "relativePath": "Business Library/50_Cases/FINANCE-CF-B2B-SVC-FIN.md"
+      },
+      "sha256": "840515efa98097dfdafe2e6bf5b1673e5c84b79acc7d93a029759e95601a3fe1"
+    },
+    {
+      "id": "SRC-28",
+      "type": "local-repo",
+      "title": "CLI invocation",
+      "path": "D:\\Workspace\\ai-env\\scripts\\env-harness.ps1",
+      "url": "",
+      "section": "Actions, Repo and NoTelemetry",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:27Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "scripts/env-harness.ps1"
+      },
+      "sha256": "f4970181eb6c8e933b703bdd83bfefcd99079ba1f13220b717c7f5425b260874"
+    },
+    {
+      "id": "SRC-29",
+      "type": "local-repo",
+      "title": "Controller scope",
+      "path": "D:\\Workspace\\ai-env\\harness.json",
+      "url": "",
+      "section": "Downstream handshakes",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:27Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "harness.json"
+      },
+      "sha256": "d4702dc85b96161a26ee1cda5af6eb14856d155eef36c17487e5f68a5f39cf00"
+    },
+    {
+      "id": "SRC-30",
+      "type": "local-repo",
+      "title": "Studio contract",
+      "path": "D:\\Workspace\\ai-env\\coach-studio\\harness.json",
+      "url": "",
+      "section": "Profile and upstream handshakes",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:28Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "coach-studio/harness.json"
+      },
+      "sha256": "be9b45d7de7b528e359c05b4aa303f42daccf208cd35db315cbcf1a2abaa58b0"
+    },
+    {
+      "id": "SRC-31",
+      "type": "local-repo",
+      "title": "Local checkout inventory",
+      "path": "D:\\Workspace\\repos\\general-english",
+      "url": "",
+      "section": "Root harness.json absent on 2026-12-30. This enabled repo was absent from the detected set.",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:28Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\repos\\general-english",
+        "repoName": "general-english",
+        "branch": "main",
+        "commit": "b843592bae5f153f7aecfa50bbbf7167f658f2ba",
+        "relativePath": "."
+      }
+    },
+    {
+      "id": "SRC-32",
+      "type": "local-repo",
+      "title": "Shared harness skill",
+      "path": "D:\\Workspace\\ai-env\\core\\skills\\workspace-harness\\SKILL.md",
+      "url": "",
+      "section": "Read-only retrieval and workflow",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:28Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "core/skills/workspace-harness/SKILL.md"
+      },
+      "sha256": "e9edca956c6a7598bc059bea410c7fcf8a8a65429a585d3fd42440a3e6a8c3ec"
+    },
+    {
+      "id": "SRC-33",
+      "type": "local-repo",
+      "title": "Home Repo purpose",
+      "path": "D:\\Workspace\\ai-env\\GOAL.md",
+      "url": "",
+      "section": "Workflow groups and acceptance criteria",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-30T11:51:28Z",
+      "git": {
+        "repoRoot": "D:\\Workspace\\ai-env",
+        "repoName": "ai-env",
+        "branch": "main",
+        "commit": "18c2586aad1d4907dbe01fe730ec6b70f89473f8",
+        "relativePath": "GOAL.md"
+      },
+      "sha256": "1beaef988296a9ecb22c411a0cd497904a27dc099e13d332a081fc534c10c19a"
+    },
+    {
+      "id": "SRC-34",
+      "type": "simulated",
+      "title": "Management stress test",
+      "path": "",
+      "url": "",
+      "section": "Assumed 120 million VND funding limit. Delay only the month 5 receipt to month 6. Vary the advance and the order of receipts and payments.",
+      "notes": "",
+      "simulated": true,
+      "recordedAt": "2026-12-30T11:51:28Z"
+    },
+    {
+      "id": "SRC-35",
+      "type": "simulated",
+      "title": "Proposed service-ops repository",
+      "path": "",
+      "url": "",
+      "section": "Illustrative design and pilot. No repository has been created or enrolled.",
+      "notes": "",
+      "simulated": true,
+      "recordedAt": "2026-12-30T11:51:29Z"
+    }
+  ],
+  "validation": {
+    "date": "2026-12-30",
+    "scope": "local checkout",
+    "tools_found": 7,
+    "Doctor": "PASS",
+    "Check": {
+      "passed": 7,
+      "discovered": [
+        "ai-env",
+        "coach-studio",
+        "procurements",
+        "markets",
+        "sales",
+        "finance",
+        "business-library"
+      ]
+    },
+    "VerifyMath": "PASS",
+    "rebuild_executed": false
+  }
+}

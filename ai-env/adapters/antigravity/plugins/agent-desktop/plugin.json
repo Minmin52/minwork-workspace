@@ -1,0 +1,12 @@
+{
+  "name": "agent-desktop",
+  "displayName": "Agent Desktop (Vercel Labs)",
+  "version": "1.4.1",
+  "description": "Background desktop automation via Windows UI Automation accessibility trees (headless by default), bundled with MCP server, official skills, and safety guardrails.",
+  "author": {
+    "name": "Vercel Labs (local bundle)",
+    "url": "https://github.com/vercel-labs/agent-desktop"
+  },
+  "homepage": "https://github.com/vercel-labs/agent-desktop",
+  "repository": "https://github.com/vercel-labs/agent-desktop"
+}

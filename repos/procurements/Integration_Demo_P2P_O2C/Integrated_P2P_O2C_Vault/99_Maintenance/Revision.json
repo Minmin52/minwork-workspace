@@ -1,0 +1,10 @@
+{
+  "revision": "2026-12-11.demo-v1",
+  "date": "2026-12-11",
+  "notes": 9,
+  "sources": 13,
+  "staged_markitdown_files": 11,
+  "knowledge_index": "00_Indexes/Knowledge_Index.jsonl",
+  "source_index": "00_Indexes/Source_Index.jsonl",
+  "language_standard": "ASD-STE100"
+}

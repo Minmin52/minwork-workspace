@@ -1,0 +1,85 @@
+{
+  "scope": "FX-01 v1",
+  "status": "Fictional example for testing Check Rules v1",
+  "originals": {
+    "vault/Box plurals.md": "# Box plurals\n\nThe plural of \"box\" is \"boxes\".\n\n[[Fixture Lesson#Plural item]]\n",
+    "vault/Fixture Lesson.md": "# Fixture Lesson\n\n## Plural item\n\nUse the FX-01 v1 student paper and its matching key for Q1.\n",
+    "course/FX-01 Student.md": "# FX-01 v1 Student Version\n\nQ1. Write the plural of \"box\". (1 point)\n",
+    "course/FX-01 Teacher Key.md": "# FX-01 v1 Teacher Key\n\nQ1. \"boxes\" (1 point)\n",
+    "references/Reference A.txt": "Fictional Reference A | 1st edition | printed p. 5\nFor this example, the plural of \"box\" is \"boxes\".\n\fFictional Reference A | 1st edition | printed p. 6\nEnd of the fictional reference.\n",
+    "references/Reference A mirror.txt": "Fictional Reference A | 1st edition | printed p. 5\nFor this example, the plural of \"box\" is \"boxes\".\n\fFictional Reference A | 1st edition | printed p. 6\nEnd of the fictional reference.\n",
+    "references/Reference B.txt": "Fictional Reference B | 1st edition | printed p. 11\nThe plural of \"box\" is \"boxes\".\n"
+  },
+  "source_catalogue": {
+    "references/Reference A.txt": {"work_id": "F-A", "author": "Fictional Author A"},
+    "references/Reference A mirror.txt": {"work_id": "F-A", "author": "Fictional Author A"},
+    "references/Reference B.txt": {"work_id": "F-B", "author": "Fictional Author B"}
+  },
+  "inventory": {
+    "vault/Box plurals.md": {"id": "I-001", "disposition": "Retain"},
+    "vault/Fixture Lesson.md": {"id": "I-002", "disposition": "Retain"},
+    "course/FX-01 Student.md": {"id": "I-003", "disposition": "Retain"},
+    "course/FX-01 Teacher Key.md": {"id": "I-004", "disposition": "Retain"},
+    "references/Reference A.txt": {"id": "I-005", "disposition": "Retain", "pages": [1, 2]},
+    "references/Reference A mirror.txt": {"id": "I-006", "disposition": "Duplicate", "reason": "Byte-identical mirror of I-005", "surviving_id": "I-005", "pages": [1, 2]},
+    "references/Reference B.txt": {"id": "I-007", "disposition": "Retain", "pages": [1]}
+  },
+  "link": {
+    "id": "L-001",
+    "path": "vault/Box plurals.md",
+    "line": 5
+  },
+  "claim": {
+    "id": "C-001",
+    "text": "The plural of \"box\" is \"boxes\".",
+    "scope": "The noun box in the specified plural-form example",
+    "occurrence": {"path": "vault/Box plurals.md", "line": 3},
+    "citations": [
+      {
+        "path": "references/Reference A.txt",
+        "page": 1,
+        "printed_page": "5",
+        "line_on_page": 2,
+        "reason": "The original gives the singular noun and the claimed plural together."
+      },
+      {
+        "path": "references/Reference B.txt",
+        "page": 1,
+        "printed_page": "11",
+        "line_on_page": 2,
+        "reason": "A separate fictional work explicitly states the same plural."
+      }
+    ]
+  },
+  "relationship": {
+    "id": "R-001",
+    "claim_id": "C-001",
+    "lesson_id": "Fixture Lesson",
+    "label": "assessed in",
+    "form_version": "FX-01 v1",
+    "item": "Q1",
+    "student": {"path": "course/FX-01 Student.md", "line": 3},
+    "key": {"path": "course/FX-01 Teacher Key.md", "line": 3},
+    "reason": "Q1 requires the plural, and the matching key credits boxes for one point."
+  },
+  "example_independent_review": [
+    {
+      "id": "C-001",
+      "reviewer": "Fictional reviewer",
+      "date": "2026-12-08",
+      "scope": "FX-01 v1",
+      "reopened": ["Reference A page 1 line 2", "Reference B page 1 line 2", "Box plurals.md line 3"],
+      "verdict": "Verified",
+      "reason": "Both original, independently authored sample passages state the exact scoped word form."
+    },
+    {
+      "id": "R-001",
+      "reviewer": "Fictional reviewer",
+      "date": "2026-12-08",
+      "scope": "FX-01 v1",
+      "reopened": ["FX-01 v1 Student Version Q1", "FX-01 v1 Teacher Key Q1"],
+      "verdict": "Verified",
+      "reason": "The versioned Q1 prompt requires the specified plural, and the matching key gives it a point."
+    }
+  ]
+}

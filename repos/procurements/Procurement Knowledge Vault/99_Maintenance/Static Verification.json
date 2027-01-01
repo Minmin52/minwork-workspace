@@ -1,0 +1,77 @@
+{
+  "revision": "2026-12-22.85e7695ba015",
+  "counts": {
+    "knowledge": 82,
+    "playbooks_and_tools": 22,
+    "cases": 17,
+    "sources": 116,
+    "bases": 7,
+    "canvases": 6,
+    "curated_graph_nodes": 222,
+    "curated_graph_edges": 413,
+    "curated_graph_communities": 14,
+    "relation_review_rows": 133
+  },
+  "wikilinks_checked": 3246,
+  "unresolved_links": 0,
+  "unresolved_anchors": 0,
+  "canvas_files": {
+    "Contract to payment.canvas": {
+      "nodes": 6,
+      "edges": 5
+    },
+    "Operations Cadence and Part D Bridge.canvas": {
+      "nodes": 19,
+      "edges": 13
+    },
+    "P2P to O2C Cash and Perishable Inventory.canvas": {
+      "nodes": 18,
+      "edges": 14
+    },
+    "Procurement Knowledge Map.canvas": {
+      "nodes": 115,
+      "edges": 133
+    },
+    "Requirements to obligations.canvas": {
+      "nodes": 7,
+      "edges": 7
+    },
+    "TCO to negotiation.canvas": {
+      "nodes": 6,
+      "edges": 5
+    }
+  },
+  "arithmetic": {
+    "B20_hours": {
+      "calendar_hours": 300,
+      "person_hours": 900,
+      "ratio": "1/3",
+      "pass": true
+    },
+    "B06_fx": {
+      "B": 16550,
+      "C_1.10": 17730,
+      "C_0.95": 16185,
+      "pass": true
+    },
+    "CASE-VN-DAIRY-01": {
+      "alpha_usable_unit_vnd": 25000,
+      "beta_usable_unit_vnd": 28200,
+      "alpha_contribution_vnd": 6300000,
+      "beta_contribution_vnd": 3800000,
+      "alpha_trough_vnd": 20600000,
+      "alpha_peak_funding_vnd": 9400000,
+      "beta_trough_vnd": -36400000,
+      "beta_peak_funding_vnd": 66400000,
+      "flex_bridge_actual_vnd": 15000000,
+      "cold_hold_vnd": 1000000,
+      "pass": true
+    },
+    "VAL_core": {
+      "VAL01_11_14_15_16_23": "pass"
+    }
+  },
+  "protected_originals_clean": true,
+  "errors": [],
+  "warnings": []
+}

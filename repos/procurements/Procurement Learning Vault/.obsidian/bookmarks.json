@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1794963600000,
+      "path": "START_HERE.md",
+      "title": "Start Here"
+    },
+    {
+      "type": "file",
+      "ctime": 1794963600001,
+      "path": "20_Study/Learning Progress.md",
+      "title": "Progress"
+    },
+    {
+      "type": "file",
+      "ctime": 1794963600002,
+      "path": "00_Home/ABC Learning Roadmap.md",
+      "title": "Roadmap"
+    },
+    {
+      "type": "file",
+      "ctime": 1794963600003,
+      "path": "00_Home/Learning Map.canvas",
+      "title": "Canvas"
+    },
+    {
+      "type": "file",
+      "ctime": 1794963600004,
+      "path": "50_Reviews/Review and Weekly Reflection.md",
+      "title": "Review"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"card04","type":"file","file":"10_Knowledge/Follow the purchase order line through Finance.md","x":980,"y":128,"width":440,"height":110,"color":"4"},
+		{"id":"card03","type":"file","file":"10_Knowledge/Distinguish physical receipt from acceptance.md","x":1100,"y":-160,"width":440,"height":96,"color":"4"},
+		{"id":"card02","type":"file","file":"10_Knowledge/Confirm mobilization and incumbent transition evidence.md","x":360,"y":32,"width":510,"height":96,"color":"4"},
+		{"id":"card05","type":"file","file":"10_Knowledge/Hold and reconcile an invoice discrepancy.md","x":320,"y":238,"width":390,"height":96,"color":"5"},
+		{"id":"card01","type":"file","file":"10_Knowledge/Verify the contract release state before ordering.md","x":-280,"y":-160,"width":450,"height":96,"color":"4"},
+		{"id":"card06","type":"file","file":"10_Knowledge/Transfer the verified baseline and open operating evidence.md","x":-320,"y":380,"width":490,"height":96,"color":"5"}
+	],
+	"edges":[
+		{"id":"edge01","fromNode":"card01","fromSide":"right","toNode":"card02","toSide":"left","label":"readiness"},
+		{"id":"edge02","fromNode":"card02","fromSide":"right","toNode":"card03","toSide":"left","label":"test record"},
+		{"id":"edge03","fromNode":"card03","fromSide":"bottom","toNode":"card04","toSide":"top","label":"match"},
+		{"id":"edge04","fromNode":"card04","fromSide":"left","toNode":"card05","toSide":"right","label":"mismatch"},
+		{"id":"edge05","fromNode":"card05","fromSide":"left","toNode":"card06","toSide":"right","label":"handover"}
+	]
+}

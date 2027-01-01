@@ -1,0 +1,49 @@
+English translation of the original Procurement start page
+
+This is an English translation of the source page captured before the vault conversion. The byte-identical original is preserved in the external pre-conversion backup.
+
+START WITH PROCUREMENT
+
+The Procurement system uses the existing Procurements folder. Read and practise in Learning; compare with original content in Sources; find packaged sources in Archive. Management is inside Procurements, following the user's choice to retain inherited sharing.
+
+WHAT TO OPEN FIRST
+
+1. Start Part A with Learning/Part_A_Word_Excel/00_Word_Excel_File_Index.docx, read 00_course/course_guide.docx, then complete 01_diagnostic/diagnostic.docx. Follow the L01-L16 index and eight-week schedule: R0-R2, 80 hours, ending at G1.
+2. Continue Part B with the Word/Excel package's 00_Start_Here.docx and Shared_Resources/Course/learner_index.docx: B01-B24, R3-R5, 120 hours, and G2. The readiness check belongs to B01.
+3. Work from Learner files and blank tools. Save your attempt before opening Solutions/Model files or completed examples. Preserve originals and save your own separate copy. Under the G2 rules, the first opening of any fresh input, dataset, or assessment workbook starts one continuous 180-minute attempt.
+
+FOLDERS AND VERSIONS
+
+- Learning: existing Word/Excel working and download editions; keep each package with its dependencies.
+- Sources: original Part A v1.0 and Part B v1.1 content, plus the overview roadmap. Markdown is the curriculum source; Word/Excel are complementary working editions.
+- Archive/Source_Packages: the two source ZIP packages were compared member by member with the expanded libraries and retained for recovery.
+- Management: the current management roadmap, visual maps, tools, and earlier versions.
+- Records: the old-to-new file catalog, change log, and verification evidence.
+
+Part A and Part B are sequential. Markdown sources, Office editions, and quality records complement one another. Choose editions by their documented roles and content traceability, not only by date or version.
+
+PART A L01 VERSION NOTE
+
+The expanded Office edition remains the current working copy. The full and R0 ZIP versions retain two heading suffixes, " - 15 minutes" and " - 20 minutes"; the working edition removes them. The Markdown source retains both suffixes. These versions are kept separately. Apart from formatting, the joined text differs only in those two suffixes. Consult the catalog and verification evidence when comparing them.
+
+TOOLS AND DOWNLOADS
+
+- Part A learner workbooks accompany their lessons, for example L01_Activities_Learner.xlsx. Reusable templates are in 07_templates/template_library.docx. Part A Downloads retains distribution snapshots; check the L01 difference before using ZIP contents to replace the working edition.
+- Part B tools are under R3/Workbooks, R4/Workbooks, R5/Workbooks, and G2/Workbooks. Start from Shared_Resources/Workbooks/README.docx; R3_Spend_Learner.xlsx is one example.
+- The Part B full ZIP is complete. If using the five separate R3/R4/R5/G2/Shared_Resources ZIPs, extract all five to the same destination so that they create one shared Part_B_Word_Excel folder. A single ZIP does not include every cross-module dependency.
+
+MAINTENANCE AND ROLLBACK
+
+When adding an edition, record its source, role, and active version in the catalog. Archive the previous edition only after comparing content. Move complete packages rather than separating lessons, data, workbooks, or quality records. Do not permanently delete or overwrite existing material.
+
+Audit hashes and absolute paths within existing packages are evidence of previous releases and are retained. Use the file catalog to find current locations. Rebuilding later may require new path configuration. The reorganization did not itself validate Google Drive synchronization or Microsoft Word/Excel Desktop; the verification report records the evidence limits.
+
+To roll back, first save the current state and read the change log in reverse. Restore the six pre-patch files from Management/Archive/Original_Links using the recorded paths, then reverse parent-folder moves in reverse order. Verify hashes and locations after each group. Stop if an old destination already contains data; do not overwrite or permanently delete it. Original_Links copies retain old addresses for recovery and are not current learning editions.
+
+PART C AND THE LINKED A/B/C SOURCE COURSE - 14 NOVEMBER 2026
+
+Continue with Learning/Part_C_START_HERE.md: C01-C20, R6-R8, 100 core hours, including G3, defense, feedback, and planned revision. The new edition uses English Markdown, CSV inputs, and XLSX tools.
+
+Use Sources/00_Course_Hub/README.md for Part A/Part B forward connections, exact dependencies, and handovers. Existing A/B sources and Office editions remain in their established locations.
+
+Save learner attempts before opening the separate Part C assessor index. The complete manifest and integration/verification report state delivery evidence and limits. Actual learner gate outcomes remain unassessed without reviewed submissions. All commercial actions in the cases are simulations.

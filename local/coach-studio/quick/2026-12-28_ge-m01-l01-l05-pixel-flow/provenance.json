@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "package": "2026-12-28_ge-m01-l01-l05-pixel-flow",
+  "mode": "quick",
+  "created": "2026-12-28",
+  "sources": [
+    {
+      "id": "SIM-01",
+      "type": "simulated",
+      "title": "Pixel Survival Game Storyline & Inventory Stats (Terraria-inspired)",
+      "path": "",
+      "url": "",
+      "section": "Scenes 01-12",
+      "notes": "Original 16-bit pixel characters (Leo), creatures (Emerald Slime, Cave Bats, Night Zombie, Crimson Eye Boss), HP hearts, and inventory counts are simulated classroom narrative vehicles.",
+      "simulated": true,
+      "recordedAt": "2026-12-28T05:18:50Z"
+    },
+    {
+      "id": "SRC-01",
+      "type": "local-file",
+      "title": "Month 1 - Foundations (Obsidian Module Overview)",
+      "path": "D:\\Workspace\\repos\\general-english\\English Knowledge Vault\\01 Course\\Month 1 - Foundations.md",
+      "url": "",
+      "section": "Lessons L01-L05 & Focus",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-28T05:18:47Z"
+    },
+    {
+      "id": "SRC-02",
+      "type": "local-file",
+      "title": "L01 Sentence Foundation and Diagnostic",
+      "path": "D:\\Workspace\\repos\\general-english\\English Knowledge Vault\\01 Course\\Month 1\\L01 Sentence Foundation and Diagnostic.md",
+      "url": "",
+      "section": "Knowledge to use, Input & Task",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-28T05:18:48Z"
+    },
+    {
+      "id": "SRC-03",
+      "type": "local-file",
+      "title": "L02 Nouns Articles and Quantifiers",
+      "path": "D:\\Workspace\\repos\\general-english\\English Knowledge Vault\\01 Course\\Month 1\\L02 Nouns Articles and Quantifiers.md",
+      "url": "",
+      "section": "Knowledge to use, Input & Task",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-28T05:18:48Z"
+    },
+    {
+      "id": "SRC-04",
+      "type": "local-file",
+      "title": "L03 Actions Happening Now",
+      "path": "D:\\Workspace\\repos\\general-english\\English Knowledge Vault\\01 Course\\Month 1\\L03 Actions Happening Now.md",
+      "url": "",
+      "section": "Knowledge to use, Input & Task",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-28T05:18:48Z"
+    },
+    {
+      "id": "SRC-05",
+      "type": "local-file",
+      "title": "L04 Daily Routines and Habits",
+      "path": "D:\\Workspace\\repos\\general-english\\English Knowledge Vault\\01 Course\\Month 1\\L04 Daily Routines and Habits.md",
+      "url": "",
+      "section": "Knowledge to use, Input & Task",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-28T05:18:49Z"
+    },
+    {
+      "id": "SRC-06",
+      "type": "local-file",
+      "title": "L05 Habit or Now",
+      "path": "D:\\Workspace\\repos\\general-english\\English Knowledge Vault\\01 Course\\Month 1\\L05 Habit or Now.md",
+      "url": "",
+      "section": "Knowledge to use, Input & Task",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-28T05:18:49Z"
+    },
+    {
+      "id": "SRC-07",
+      "type": "local-file",
+      "title": "Vault Grammar Concepts (Sentence Patterns, Countable/Uncountable, Articles, Quantifiers, Present Simple & Continuous)",
+      "path": "D:\\Workspace\\repos\\general-english\\English Knowledge Vault\\Concepts\\Grammar\\Sentence Patterns.md",
+      "url": "",
+      "section": "Patterns & Repair rules across L01-L05 linked concept notes",
+      "notes": "",
+      "simulated": false,
+      "recordedAt": "2026-12-28T05:18:50Z"
+    }
+  ]
+}

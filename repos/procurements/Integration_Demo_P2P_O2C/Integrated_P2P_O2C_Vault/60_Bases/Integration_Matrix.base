@@ -1,0 +1,62 @@
+filters:
+  or:
+    - file.inFolder("10_Knowledge")
+    - file.inFolder("20_Decision_Models")
+    - file.inFolder("30_Cases")
+
+formulas:
+  kpi_count: 'if(kpi_ids, kpi_ids.length, 0)'
+
+properties:
+  note.id:
+    displayName: "Record ID"
+  note.type:
+    displayName: "Type"
+  note.domain:
+    displayName: "Domain"
+  note.procurement_ids:
+    displayName: "Procurement Refs"
+  note.management_modules:
+    displayName: "Management Modules"
+  note.kpi_ids:
+    displayName: "Linked KPIs"
+  note.review_status:
+    displayName: "Review Status"
+  formula.kpi_count:
+    displayName: "KPI Count"
+
+views:
+  - type: table
+    name: "Integration Matrix"
+    order:
+      - file.name
+      - id
+      - type
+      - domain
+      - procurement_ids
+      - management_modules
+      - kpi_ids
+      - formula.kpi_count
+      - review_status
+    sort:
+      - property: id
+        direction: ASC
+    summaries:
+      formula.kpi_count: Sum
+
+  - type: kanban
+    name: "By Domain"
+    groupBy:
+      property: note.domain
+      direction: ASC
+    groupOrder:
+      - "Working capital and cash"
+      - "Commercial and lot economics"
+      - "Supply and inventory"
+      - "Receiving and P2P controls"
+      - "Simulated Vietnam case"
+    order:
+      - file.name
+      - id
+      - management_modules
+      - kpi_ids

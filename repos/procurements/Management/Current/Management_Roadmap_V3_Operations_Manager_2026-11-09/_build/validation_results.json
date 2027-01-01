@@ -1,0 +1,401 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "id": "VAL01",
+      "name": "Profit/cash/balance bridge",
+      "pass": true,
+      "actual": {
+        "closing_cash": 20,
+        "profit": 20,
+        "inventory": 40,
+        "ar": 60,
+        "assets": 120,
+        "equity": 120
+      },
+      "expected": {
+        "closing_cash": 20,
+        "profit": 20,
+        "inventory": 40,
+        "ar": 60,
+        "assets": 120,
+        "equity": 120
+      },
+      "assumptions": "Only cash purchase and credit sale; no tax/other expenses."
+    },
+    {
+      "id": "VAL02",
+      "name": "Perishable batch cost conservation",
+      "pass": true,
+      "actual": {
+        "contribution": 290000,
+        "naive": 540000,
+        "omitted_loss": 250000
+      },
+      "expected": {
+        "contribution": 290000,
+        "naive": 540000,
+        "omitted_loss": 250000
+      },
+      "assumptions": "All units sold or scrapped; no ending stock."
+    },
+    {
+      "id": "VAL03",
+      "name": "AR at T0",
+      "pass": true,
+      "actual": {
+        "open": 16.5,
+        "unallocated": 1.5,
+        "net": 15.0,
+        "overdue": 7.0,
+        "days_past_due_A": 10
+      },
+      "expected": {
+        "open": 16.5,
+        "unallocated": 1.5,
+        "net": 15,
+        "overdue": 7,
+        "days_past_due_A": 10
+      },
+      "assumptions": "Receipts and credits posted in same AR control."
+    },
+    {
+      "id": "VAL04",
+      "name": "AR at T1",
+      "pass": true,
+      "actual": {
+        "open": 20.5,
+        "unallocated": 1.5,
+        "net": 19.0,
+        "overdue": 9.5
+      },
+      "expected": {
+        "open": 20.5,
+        "unallocated": 1.5,
+        "net": 19,
+        "overdue": 9.5
+      },
+      "assumptions": "New6 less new cash2; B ages without increasing total."
+    },
+    {
+      "id": "VAL05",
+      "name": "Old receipt allocation no second collection",
+      "pass": true,
+      "actual": {
+        "open": 19.0,
+        "unallocated": 0.0,
+        "net": 19.0
+      },
+      "expected": {
+        "open": 19,
+        "unallocated": 0,
+        "net": 19
+      },
+      "assumptions": "Allocate already-received1.5; bank cash unchanged."
+    },
+    {
+      "id": "VAL06",
+      "name": "Refund reduces unapplied cash",
+      "pass": true,
+      "actual": 20,
+      "expected": 20,
+      "assumptions": "Refund taken from unapplied overpayment with correct journal mapping."
+    },
+    {
+      "id": "VAL07",
+      "name": "Future allocation excluded",
+      "pass": true,
+      "actual": {
+        "open": 40,
+        "unallocated": 20,
+        "net": 20
+      },
+      "expected": {
+        "open": 40,
+        "unallocated": 20,
+        "net": 20
+      },
+      "assumptions": "Invoice/receipt posted by cutoff; allocation effective date governs snapshot."
+    },
+    {
+      "id": "VAL08",
+      "name": "Duplicate allocation key detected",
+      "pass": true,
+      "actual": 1,
+      "expected": 1,
+      "assumptions": "Flag duplicates before aggregation; do not silently post again."
+    },
+    {
+      "id": "VAL09",
+      "name": "Net-zero trap",
+      "pass": true,
+      "actual": {
+        "net": 0,
+        "absolute": 100,
+        "unmatched": 2
+      },
+      "expected": {
+        "net": 0,
+        "absolute": 100,
+        "unmatched": 2
+      },
+      "assumptions": "Two keys; same basis/currency."
+    },
+    {
+      "id": "VAL10",
+      "name": "Many-to-many join inflation",
+      "pass": true,
+      "actual": {
+        "rows": 6,
+        "wrong_sales": 300,
+        "wrong_cash": 100,
+        "correct_sales": 100,
+        "correct_cash": 50
+      },
+      "expected": {
+        "rows": 6,
+        "wrong_sales": 300,
+        "wrong_cash": 100,
+        "correct_sales": 100,
+        "correct_cash": 50
+      },
+      "assumptions": "One invoice; aggregate child tables before joining."
+    },
+    {
+      "id": "VAL11",
+      "name": "Budget profit/cost variance bridge",
+      "pass": true,
+      "actual": {
+        "plan_profit": 5000000,
+        "flexed_profit": 7000000,
+        "actual_profit": 4200000,
+        "volume": 2000000,
+        "price": -1200000,
+        "unit_cost": -1200000,
+        "fixed": -400000,
+        "total_variance": -800000,
+        "plan_cost": 25000000,
+        "flexed_cost": 29000000,
+        "actual_cost": 30600000,
+        "activity_cost_effect": 4000000,
+        "performance_cost_effect": 1600000
+      },
+      "expected": {
+        "plan_profit": 5000000,
+        "flexed_profit": 7000000,
+        "actual_profit": 4200000,
+        "volume": 2000000,
+        "price": -1200000,
+        "unit_cost": -1200000,
+        "fixed": -400000,
+        "total_variance": -800000,
+        "plan_cost": 25000000,
+        "flexed_cost": 29000000,
+        "actual_cost": 30600000,
+        "activity_cost_effect": 4000000,
+        "performance_cost_effect": 1600000
+      },
+      "assumptions": "One SKU; fixed/variable valid in range; all units sold."
+    },
+    {
+      "id": "VAL12",
+      "name": "Periodic-review day simulation",
+      "pass": true,
+      "actual": {
+        "protection_period": 9,
+        "target": 900,
+        "order": 700,
+        "naive_order": 0,
+        "correct_shortage": 0,
+        "naive_shortage": 700
+      },
+      "expected": {
+        "protection_period": 9,
+        "target": 900,
+        "order": 700,
+        "naive_order": 0,
+        "correct_shortage": 0,
+        "naive_shortage": 700
+      },
+      "assumptions": "Deterministic demand, zero buffer, arrival before demand that day; no shelf/cash constraints."
+    },
+    {
+      "id": "VAL13",
+      "name": "Capacity feasibility",
+      "pass": true,
+      "actual": {
+        "required": 20.0,
+        "available": 18,
+        "gap": 2.0
+      },
+      "expected": {
+        "required": 20,
+        "available": 18,
+        "gap": 2
+      },
+      "assumptions": "Qualified resources; productive time excludes unavailable hours."
+    },
+    {
+      "id": "VAL14",
+      "name": "One-batch accounting and cash",
+      "pass": true,
+      "actual": {
+        "sales": 28500000,
+        "cogs": 19000000,
+        "scrap_cost": 1000000,
+        "contribution": 7550000,
+        "trial": 5550000,
+        "peak_one": 22950000.0
+      },
+      "expected": {
+        "sales": 28500000,
+        "cogs": 19000000,
+        "scrap_cost": 1000000,
+        "contribution": 7550000,
+        "trial": 5550000,
+        "peak_one": 22950000
+      },
+      "assumptions": "No ending stock; setup expensed once; tax/finance/shared costs excluded."
+    },
+    {
+      "id": "VAL15",
+      "name": "Two-batch funding and gap",
+      "pass": true,
+      "actual": {
+        "peak_two": 43900000.0,
+        "end_two": 13100000.0,
+        "gap_two": 13900000.0
+      },
+      "expected": {
+        "peak_two": 43900000,
+        "end_two": 13100000,
+        "gap_two": 13900000
+      },
+      "assumptions": "Two batches only; dedicated30m; reserve0; setup once."
+    },
+    {
+      "id": "VAL16",
+      "name": "Unsold inventory vs P&L/cash",
+      "pass": true,
+      "actual": {
+        "inventory": 400000,
+        "trial": 5950000,
+        "cash": 5550000.0
+      },
+      "expected": {
+        "inventory": 400000,
+        "trial": 5950000,
+        "cash": 5550000
+      },
+      "assumptions": "20units remain saleable;30scrap; cash purchase unchanged; accounting treatment teaching assumption."
+    },
+    {
+      "id": "VAL17",
+      "name": "Delay need not raise peak in fixed two-batch model",
+      "pass": true,
+      "actual": 43900000.0,
+      "expected": 43900000,
+      "assumptions": "Both receipts+14days, same two purchase batches; trough precedes either receipt."
+    },
+    {
+      "id": "VAL18",
+      "name": "Weighted margin",
+      "pass": true,
+      "actual": {
+        "weighted": 0.14,
+        "naive_mean": 0.3
+      },
+      "expected": {
+        "weighted": 0.14,
+        "naive_mean": 0.3
+      },
+      "assumptions": "Same cost scope and nonzero revenue; amount aggregation first."
+    },
+    {
+      "id": "VAL19",
+      "name": "Cohort maturity denominator",
+      "pass": true,
+      "actual": {
+        "rate": 0.6,
+        "coverage": 0.6666666666666666,
+        "incorrect_rate": 0.4
+      },
+      "expected": {
+        "rate": 0.6,
+        "coverage": 0.6666666666666666,
+        "incorrect_rate": 0.4
+      },
+      "assumptions": "Only10of15 have full observation window;6repeat."
+    },
+    {
+      "id": "VAL20",
+      "name": "Invoice cash attribution conservation",
+      "pass": true,
+      "actual": {
+        "allocations": [
+          3.0,
+          2.0
+        ],
+        "total": 5.0,
+        "wrong_total": 10
+      },
+      "expected": {
+        "allocations": [
+          3,
+          2
+        ],
+        "total": 5,
+        "wrong_total": 10
+      },
+      "assumptions": "Agreed proportional management allocation on same tax basis; not direct bank tagging."
+    },
+    {
+      "id": "VAL21",
+      "name": "Unknown and due-today handling",
+      "pass": true,
+      "actual": {
+        "unknown": 100,
+        "current": 80,
+        "overdue": 40
+      },
+      "expected": {
+        "unknown": 100,
+        "current": 80,
+        "overdue": 40
+      },
+      "assumptions": "Positive open invoices; overdue starts day after due date."
+    },
+    {
+      "id": "VAL22",
+      "name": "Invalid refund rejected",
+      "pass": true,
+      "actual": "REJECT_REFUND_GREATER_THAN_UNALLOCATED",
+      "expected": "REJECT_REFUND_GREATER_THAN_UNALLOCATED",
+      "assumptions": "Cannot refund40 from unallocated30 without other authorised correction/unapplication."
+    },
+    {
+      "id": "VAL23",
+      "name": "Weekly closing hides daily shortfall",
+      "pass": true,
+      "actual": {
+        "week_end": 10.0,
+        "min_cash": -10.0,
+        "funding_gap": 10.0
+      },
+      "expected": {
+        "week_end": 10,
+        "min_cash": -10,
+        "funding_gap": 10
+      },
+      "assumptions": "Opening10, payment20 before receipt20 in same week."
+    }
+  ],
+  "passed": 23,
+  "failed": 0,
+  "method": "Independent event-ledger and quantity/budget/reconciliation counterexamples with literal expected values in validation_inputs.json.",
+  "limits": [
+    "All data simulated; no company records tested.",
+    "Not independent external review or learner assessment.",
+    "Tests establish stated examples/edge cases, not universal completeness."
+  ]
+}

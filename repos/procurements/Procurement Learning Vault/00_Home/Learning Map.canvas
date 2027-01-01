@@ -1,0 +1,33 @@
+{
+	"nodes":[
+		{"id":"559aead08264d579","type":"file","file":"10_Curriculum/Part A.md","x":-520,"y":-80,"width":430,"height":300,"color":"4"},
+		{"id":"df7e70e5021544f4","type":"file","file":"10_Curriculum/Part B.md","x":90,"y":150,"width":430,"height":300,"color":"5"},
+		{"id":"d9a37366a195e2ef","type":"file","file":"10_Curriculum/Modules/R5 - RFx and Supplier Selection.md","x":-305,"y":1060,"width":430,"height":300,"color":"5"},
+		{"id":"ec7e008b5f4d05c4","type":"file","file":"10_Curriculum/Modules/R4 - Supply Markets and Suppliers.md","x":215,"y":820,"width":430,"height":300,"color":"5"},
+		{"id":"6b23c0d5f35d1b11","type":"file","file":"10_Curriculum/Part C.md","x":825,"y":-80,"width":430,"height":300,"color":"6"},
+		{"id":"550a92e330a86fa0","type":"file","file":"10_Curriculum/Modules/R6 - Negotiation.md","x":1360,"y":300,"width":430,"height":300,"color":"6"},
+		{"id":"e74859e65cd1ffc9","type":"file","file":"10_Curriculum/Modules/R7 - Contracts and Mobilization.md","x":645,"y":430,"width":430,"height":300,"color":"6"},
+		{"id":"ec185795d711d3cd","type":"file","file":"10_Curriculum/Modules/R8 - P2P and Exception Handling.md","x":1145,"y":820,"width":430,"height":300,"color":"6"},
+		{"id":"a791366f6f620125","type":"file","file":"10_Curriculum/Modules/R1 - Procurement Process and Controls.md","x":-880,"y":820,"width":430,"height":300,"color":"4"},
+		{"id":"021bbd75cf6530bd","type":"file","file":"10_Curriculum/Modules/R3 - Spend and Cost Analysis.md","x":-340,"y":520,"width":430,"height":300,"color":"5"},
+		{"id":"4439e44862b85cc6","type":"file","file":"10_Curriculum/Modules/R0 - Data and Business Foundations.md","x":-1240,"y":430,"width":430,"height":300,"color":"4"},
+		{"id":"d653b016db1da8f5","type":"file","file":"10_Curriculum/Modules/R2 - Needs and Scope of Work.md","x":-1095,"y":-230,"width":430,"height":300,"color":"4"},
+		{"id":"b5f90a96e680140d","type":"file","file":"20_Study/Learning Progress.md","x":-130,"y":-800,"width":430,"height":300,"color":"2"},
+		{"id":"ada750e3f8464e9e","type":"file","file":"40_Projects/Practice Portfolio.md","x":910,"y":-800,"width":430,"height":300,"color":"2"},
+		{"id":"c97ace4c8fef2cee","type":"file","file":"50_Reviews/Review and Weekly Reflection.md","x":390,"y":-800,"width":430,"height":300,"color":"2"},
+		{"id":"c432b372e0e30267","type":"text","text":"# Procurement A to B to C\n\n60 lessons, nine modules, and 300 design hours. Open a card to visit its page. Progress and assessment results are recorded only from your own work.","x":-665,"y":-800,"width":430,"height":300,"color":"1"}
+	],
+	"edges":[
+		{"id":"5a33e15dd84ada6f","fromNode":"559aead08264d579","fromSide":"right","toNode":"df7e70e5021544f4","toSide":"left","label":"G1"},
+		{"id":"a193b9a9162fb02d","fromNode":"df7e70e5021544f4","fromSide":"right","toNode":"6b23c0d5f35d1b11","toSide":"left","label":"G2"},
+		{"id":"a4ee47fbc2c94586","fromNode":"559aead08264d579","fromSide":"bottom","toNode":"4439e44862b85cc6","toSide":"top"},
+		{"id":"db26446fc9a566ca","fromNode":"559aead08264d579","fromSide":"bottom","toNode":"a791366f6f620125","toSide":"top"},
+		{"id":"a6309cd04a417b1a","fromNode":"559aead08264d579","fromSide":"bottom","toNode":"d653b016db1da8f5","toSide":"bottom"},
+		{"id":"fee36a7fe871cd2b","fromNode":"df7e70e5021544f4","fromSide":"bottom","toNode":"021bbd75cf6530bd","toSide":"top"},
+		{"id":"4d288d8214076942","fromNode":"df7e70e5021544f4","fromSide":"bottom","toNode":"ec7e008b5f4d05c4","toSide":"top"},
+		{"id":"ad5e37d9abf872b9","fromNode":"df7e70e5021544f4","fromSide":"bottom","toNode":"d9a37366a195e2ef","toSide":"top"},
+		{"id":"d7c4ebaf22703589","fromNode":"6b23c0d5f35d1b11","fromSide":"bottom","toNode":"550a92e330a86fa0","toSide":"top"},
+		{"id":"53faab8d5c46abc0","fromNode":"6b23c0d5f35d1b11","fromSide":"bottom","toNode":"e74859e65cd1ffc9","toSide":"top"},
+		{"id":"a749c2b0deb78edc","fromNode":"6b23c0d5f35d1b11","fromSide":"bottom","toNode":"ec185795d711d3cd","toSide":"top"}
+	]
+}

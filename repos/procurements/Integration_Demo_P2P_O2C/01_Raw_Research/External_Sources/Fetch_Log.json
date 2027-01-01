@@ -1,0 +1,80 @@
+[
+  {
+    "source_id": "S-EXT-ACCA-WC",
+    "title": "ACCA - Working Capital Management (Cash Operating Cycle)",
+    "owner": "ACCA",
+    "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f9/technical-articles/wcm.html",
+    "filename": "ACCA_Working_Capital_Cash_Cycle.html",
+    "fetched_utc": "2026-12-11T08:55:09.452625+00:00",
+    "status": 200,
+    "content_type": "text/html;charset=utf-8",
+    "bytes": 142462,
+    "sha256": "d4709ce8add884b5a854a5264f97b36489c302d1ed43e0466908455c40a179bd",
+    "error": ""
+  },
+  {
+    "source_id": "S-EXT-ACCA-FLEX",
+    "title": "ACCA - All About Budgeting Part 1 (Flexible Budgeting)",
+    "owner": "ACCA",
+    "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/budgeting1.html",
+    "filename": "ACCA_Flexible_Budgeting_Variance.html",
+    "fetched_utc": "2026-12-11T08:55:10.861989+00:00",
+    "status": 200,
+    "content_type": "text/html;charset=utf-8",
+    "bytes": 142481,
+    "sha256": "6f63178d023c0551a07b87712f3f2a1e24d69f719aadfbe6957b6076abc53b0b",
+    "error": ""
+  },
+  {
+    "source_id": "S-EXT-OPENSTAX-COST",
+    "title": "OpenStax - Identify Relevant Information for Decision-Making (Relevant Cost & Avoidable Cost)",
+    "owner": "Rice University / OpenStax",
+    "url": "https://openstax.org/books/principles-managerial-accounting/pages/10-1-identify-relevant-information-for-decision-making",
+    "filename": "OpenStax_Relevant_Costs_Decision_Making.html",
+    "fetched_utc": "2026-12-11T08:58:34.063364+00:00",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 301442,
+    "sha256": "e42bb8d6ed75bfa2abf42cf1b154c42ca058493155cdc7b262163750c5d3df7a",
+    "error": ""
+  },
+  {
+    "source_id": "S-EXT-MIT-INV",
+    "title": "MIT OCW - Supply Chain Planning Summary (Protection Period = L + R)",
+    "owner": "MIT OpenCourseWare (Stephen C. Graves)",
+    "url": "https://ocw.mit.edu/courses/15-763j-manufacturing-system-and-supply-chain-design-spring-2005/e1800430fdccaf618b22bd551fc00fac_summary.pdf",
+    "filename": "MIT_OCW_Periodic_Review_Inventory.pdf",
+    "fetched_utc": "2026-12-11T08:55:13.530571+00:00",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 66130,
+    "sha256": "259142bad128387928b325fd0f6960c749a3d7a370232c88853a447583538684",
+    "error": ""
+  },
+  {
+    "source_id": "S-EXT-FAO-IAS2",
+    "title": "IFRS Foundation - IAS 2 Inventories Overview",
+    "owner": "IFRS Foundation",
+    "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/",
+    "filename": "IFRS_IAS2_Inventories_Overview.html",
+    "fetched_utc": "2026-12-11T08:55:15.608750+00:00",
+    "status": 200,
+    "content_type": "text/html;charset=utf-8",
+    "bytes": 112160,
+    "sha256": "f70865fc73888e61f2b693a62c38d31a9b4feb599b4ed2f4b09eac29d1b96123",
+    "error": ""
+  },
+  {
+    "source_id": "S-EXT-FAO-FEFO",
+    "title": "Logistics Cluster & FAO - Perishable Storage and FEFO Controls",
+    "owner": "Logistics Cluster / FAO",
+    "url": "https://log.logcluster.org/en/general-storage-guidelines",
+    "filename": "FAO_Cold_Chain_and_FEFO_Control.html",
+    "fetched_utc": "2026-12-11T08:55:17.146569+00:00",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 47867,
+    "sha256": "55cbf778f8267adec9c0c2d017ce196d5909d4584a1e2480ab2b54e83cc8f568",
+    "error": ""
+  }
+]

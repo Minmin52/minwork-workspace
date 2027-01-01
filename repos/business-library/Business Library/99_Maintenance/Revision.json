@@ -1,0 +1,18 @@
+{
+  "revision": "2026-12-30.federated-156",
+  "date": "2026-12-30",
+  "upstream_revisions": {
+    "markets": "2026-12-30.54fc2849a5f2",
+    "sales": "2026-12-30.f4f7269ce14d",
+    "procurements": "2026-12-22.85e7695ba015",
+    "finance": "2026-12-30.fc2c2cad1a7f"
+  },
+  "totals": {
+    "domains": 4,
+    "modules": 22,
+    "kpis": 50,
+    "playbooks_and_knowledge": 133,
+    "cases": 23,
+    "sources": 160
+  }
+}

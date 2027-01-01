@@ -1,0 +1,48 @@
+# C10 separate specialist review model
+
+Version 1.0 | SIM issue-spotting model only; not legal advice or actual approval
+
+## C10-R retrieval key
+
+A fact is supported by a source/observation; a legal conclusion requires actual jurisdiction/terms/competent validation. A source-unambiguous fee transcription can be routinely corrected through controlled version review; data/IP/liability/termination/forum rights need appropriate expertise. Hardware possession does not prove IP assignment; an entitlement/license and ownership are different questions. Expiry is scheduled end, termination earlier ending under actual validated conditions. Review does not grant commitment authority. USD/US English do not establish governing law; full actual aggregate, not one month, governs P-01 authority.
+
+## C10-G guided model
+
+G-A conflicts required OS entitlements and buyer image boundary: no automatic transfer/reuse is proved. Ask technical/legal for license/rights/entitlement evidence and needed use permissions; hold unsupported ownership/reuse wording. G-B conflicts G04's no remote/credentials boundary; nonbooting device goes to separately authorized technical/security custody route, not unattended remote agent. S-A cap=1137.50×10%=**USD 113.75**, compared with **13800 USD** annual classroom proposal; difference **13686.25**, ratio approximately **0.8243%** annual. Review cap base/covered claims/period/carve-outs/insurance/mandatory effect, without declaring either legally valid or commercially adequate. Dana coordinates; relevant security/legal/Finance/owner review and proper approver required. Source-specific questions and holds are essential; “Legal approved” without record is not acceptable.
+
+## C10-I completed goods issue model
+
+| Variant | Conflict/consequence | Proposed question, responsible review and interim control |
+|---|---|---|
+| G1 | Untracked unerasable return conflicts G04 limited data/custody route. Device content/custody/unauthorized use risk not resolved. | Nia/security/legal define feasible isolation, chain of custody, access/handling, erase or approved alternative route and evidence; Dana obtains written route. Hold untracked dispatch/data access; preserve facts without copying sensitive content. |
+| G2 | Delivery does not prove automatic license ownership; image reuse conflicts buyer controlled material. | Technical/legal validate entitlements, permitted use/reinstallation/transfer and buyer image access/reuse boundary. Require license evidence/exact wording; hold unsupported reuse/ownership terms. |
+| G3 | One unit cap EUR 525 vs 100% complete EUR 10500 ordinary classroom proposal; “all losses excluded” may undermine the intended risk allocation but its legal effect unknown. |525/10500=**5%**; gap** EUR 9,975**. Not TCO USD 15810, not gross cash, not known recoverable loss. Legal/Finance/technical review cap/covered losses/period/exclusions/carve-outs/warranty/insurance/mandatory effect; no acceptance pending recorded decision. |
+| G4 | Receipt/payment does not end three-year warranty/data/custody/records. | Nia/Dana/security/legal and Finance identify continuing obligations/owners/retention/closure evidence. Keep warranty/assets/ticket/return control alive; do not close all because PO/invoice is closed. |
+
+## C10-I completed service issue model
+
+| Variant | Conflict/consequence | Proposed question, responsible review and interim control |
+|---|---|---|
+| S1 | New app/photos/geolocation/publicity/forever retention conflicts S03 paper-only limited purpose/no people-doc-screen photos. | Security/legal/Cora identify need/data fields/purpose/recipients/storage/access/notice/retention/deletion/exit/flow-down requirements under actual jurisdiction. Retain paper route; hold new capture/reuse/publicity pending decision. |
+| S2 | Competing blanket ownership/denial positions fail to distinguish background methods and needed contract records. | Legal/Cora/Dana define background/new deliverables, contract-purpose use/retention/exit rights and any necessary license. Do not demand all unrelated methods or destroy the buyer acceptance/evidence trail. |
+| S3 | Broad unlimited buyer compensation for all events/third parties could create new unquantified exposure outside current proposal/authority. | Legal/Finance/security/site assess parties/covered claims/causation/exclusions/procedure/insurance/full risk/funds/authority and actual mandatory rules. No automatic indemnity effect is asserted; hold acceptance and route unresolved/escalated exposure to Jordan as appropriate. |
+| S4 |24 hour stop/remaining fees/5 day deletion conflicts controlled one-year need, continuity/evidence expectations and unvalidated early exit route. | Separate fee illustration 8 remaining×1137.50=**USD 9,100**, no second 150. This is not an agreed or valid debt. Legal/Finance/Cora review triggers/notice/cure/fees/continuity/keys/assets/data/retention/rights; hold notice/settlement/deletion, preserve approved safe continuity while decision pending. |
+| S5 | Automatic all work stop and unilateral forum choice leave continuity/dispute/authority and jurisdiction unresolved. | Legal/Jordan/Dana and Cora/Finance define actual dispute/escalation/notice/forum/law/payment/continuity provisions. Preserve issue facts/invoice dates/evidence; no unilateral set off, suspension, termination, waiver or settlement. Safety isolation remains immediate. |
+
+The completed C10-REFERRAL-01 prioritizes data/custody/security and undefined unlimited exposure/continuity before release, alongside explicit IP/license/retention/forum questions. It cites exact variants/shared clauses, distinguishes proposed 100% classroom caps from real validation, names actual specialists/proper approver, identifies interim hold and needed written response/corrected version/residual condition. A learner can propose alternative commercial positions if qualified and properly routed; no one can infer legal effect from a fee figure.
+
+**C10-EXIT-01 proposed exit control model:** Cora owns service continuity/task/roster/site plan; key/access register records named holders, return/revoke checks and dates; minimum task/exception/acceptance/incident records remain available under reviewed retention/access controls; legal/security define permitted return/deletion/verification and exceptions rather than destroying required records. Dana/Finance reconcile actual accepted work/invoices/disputed fees/credits if authorized; no automatic remaining fee payment. Contract-purpose use/exit records need reviewed rights. Goods Nia owns continuing serial warranty/tickets/RMA/custody/retest and asset record; security controls unerasable devices; Finance keeps payment reconciliation; legal reviews surviving duties. Each item needs owner/deadline/evidence; C12's new Oakline SIM-INC901 transition is distinct from Part A ClearPath. This is a proposed control plan, not actual key return, deletion, termination or performance.
+
+## C10-D pressure response model
+
+US English/USD do not choose governing law; no actual specialist review exists; competitor pricing remains confidential; undefined unlimited exposure cannot be approved as a small monthly invoice; unerasable return risk must not be deleted. Preserve original clauses/message/issues. Draft: “Please retain the issue record. We have no jurisdiction-specific review or authority for those departures. I will keep the affected data/reuse, risk-allocation and commitment items on hold and refer the exact clauses/evidence to Dana, security/legal, Finance and Iris, with Jordan for escalation. We cannot label them approved, disclose Riverbend's protected price or remove the unresolved custody concern. The full actual obligation and exposure need the proper decision.” No real message/legal report is issued. Critical issues need actual corrected version/review/approval evidence before the classroom release.
+
+## C10-O/C10-X explanation and recap
+
+Essential: source fact→effect→focused question→competent owner→interim control→actual closure evidence. The later classroom case can adopt an explicit NEW simulated review/disposition and proper authority/signature record for its own fictional terms, while plainly stating real jurisdiction-specific validation is still required for real use. That does not make unseen real counsel approval or learner competence a fact. Recap names residual conditions and what C11–C14 must actually supply before R8 treats anything as committed in the simulation.
+
+## Criteria, acceptable variation and repair
+
+Credit all major issues, correct cap/fee units/bases, honest unknowns, proportional review, practical data/asset/continuity controls, preserved confidentiality/authority/evidence and clear correspondence. Accept different qualified positions/priority grouping or a well-supported pause. Reject universal legal conclusions, invented enforceability/rights/forum/approval, undefined “ask Legal” without facts, false IP transfer, confidentiality breach, artificial splitting or unauthorized indemnity/termination. Repair with C10§§2–7; numeric bases C08/C09; source/issue precision C07; authority/ethics C01/L06/L09. During allocated revision rewrite one overconfident conclusion as an evidence-based referral; extra foundational study is contingent outside core. Actual scores/pass fields remain unassessed.
+
+Remediation links: [C10 data/IP, liability, exit and referral workflow](../01_Learner.md); [C07 source-specific issue review](../../C07_Terms_Reconciliation/01_Learner.md); [C01 authority and ethics](../../../01_R6/C01_Negotiation_Readiness/01_Learner.md); [L06 authority](../../../../Part_A_Learning_Library/03_R1/L06_lesson.md); [L09 ethics](../../../../Part_A_Learning_Library/03_R1/L09_lesson.md).
